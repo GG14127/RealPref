@@ -1,0 +1,140 @@
+import openai
+from openai import OpenAI
+import json
+import random
+random.seed(42)
+import numpy as np
+import torch
+import os
+import re
+from datetime import datetime, timedelta
+from sentence_transformers import util
+import ast
+import hashlib
+import base64
+from tqdm import tqdm
+from prompts import *
+from utils import *
+from typing import Mapping, Dict, Any, Optional
+import logging
+import time
+from dotenv import load_dotenv
+load_dotenv()
+
+def read_json(filename):
+    with open(filename, 'r') as file:
+        data = json.load(file)
+    return data
+
+
+def save_json(data, filename):
+    with open(filename, 'w') as file:
+        json.dump(data, file, indent=4)
+
+
+def read_personas(filename="./data/persona_hub.jsonl"):
+    with open(filename, 'r') as file:
+        all_personas = file.readlines()
+    return all_personas
+
+
+def select_personas(n, filename="./data/persona_hub.jsonl"):
+    all_personas = read_personas(filename)
+    selected_persona = [json.loads(persona)["persona"] for persona in random.sample(all_personas, k=n)]
+    return {"persona": selected_persona}
+
+
+def extract_json(text: str):
+    code_block = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", text, re.DOTALL)
+    if code_block:
+        json_str = code_block.group(1)
+    else:
+        brace_match = re.search(r"\{.*\}", text, re.DOTALL)
+        if brace_match:
+            json_str = brace_match.group(0)
+        else:
+            raise ValueError("No JSON Data Found.")
+    try:
+        return json.loads(json_str)
+    except json.JSONDecodeError as e:
+        raise ValueError(f"JSON Decode Error: {e}\n Json String:\n{json_str}")
+    
+
+def query_llm_json(client, prompt, filename='', llm_model="gpt-4o"):
+    flag = True
+    try:
+        response = client.responses.create(
+            model=llm_model,
+            input=[
+                {"role": "user","content": prompt}
+            ]
+        )
+        json_str = re.search(r'```json\n(.*?)\n```', response.output_text, re.DOTALL).group(1)
+        generated_content = json.loads(json_str)
+    except:
+        flag = False
+        print("----- Parse Failed -----")
+        return flag, {"output": response.output_text}
+    if filename and flag:
+        with open(filename, 'w') as file:
+            json.dump(generated_content, file, indent=4)
+    return flag, generated_content
+
+
+def query_llm_json_with_retries(is_router, client, model, sys_prompt, prompt, max_retries=5, retry_interval_sec=20, **kwargs):
+    for n_attempts_remaining in range(max_retries, 0, -1):
+        if sys_prompt:
+            input = [
+                        {"role": "system", "content": sys_prompt},
+                        {"role": "user", "content": prompt},
+                    ]
+        else:
+            input = [
+                        {"role": "user", "content": prompt},
+                    ]
+        try:
+            if not is_router:
+                response = client.responses.create(
+                    model=model,
+                    input=input
+                )
+                json_str = response.output_text
+            else:
+                response = client.chat.completions.create(
+                    model=model,
+                    messages=input,
+                    **kwargs)
+                json_str = response.choices[0].message.content
+            json_content = extract_json(json_str)
+            return json_content
+        except:
+            print(f"Error exception. Retring in {retry_interval_sec} sec... ({n_attempts_remaining - 1} attempts remaining)", flush=True)
+            time.sleep(retry_interval_sec)
+    return {}
+
+
+def chat_completion_with_retries(model: str, sys_prompt: str, prompt: str, max_retries: int = 5, retry_interval_sec: int = 20, **kwargs) -> Mapping:
+
+    api_key = os.getenv("OPENROUTER_API_KEY")
+    client = OpenAI(api_key=api_key,
+                    base_url="https://openrouter.ai/api/v1")
+
+    for n_attempts_remaining in range(max_retries, 0, -1):
+        try:
+            res = client.chat.completions.create(model=model,
+            messages=[
+                    {"role": "system", "content": sys_prompt},
+                    {"role": "user", "content": prompt},
+                ],
+            **kwargs)
+            return res
+
+        except (
+            openai.RateLimitError,
+            openai.APIError,
+            openai.OpenAIError,
+            ) as e:
+            print(e)
+            print(f"openai.error exception. Retring in {retry_interval_sec} sec... ({n_attempts_remaining - 1} attempts remaining)", flush=True)
+            time.sleep(retry_interval_sec)
+    return {}

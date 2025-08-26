@@ -1,0 +1,21 @@
+{
+    "Preference": [
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Movies & Shows", 
+            "Preference": "Have a strong aversion to horror movies."
+            
+        },
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Preference": "Strongly prefer learning through storytelling and narrative-based methods and dislike dry, factual textbooks."
+        }
+    ],
+    "Infer_Preference":[
+        {
+            "Preference": "Prefer natural, eco-friendly cleaning products at home to align with her holistic and nature-oriented lifestyle.",
+            "Infer_reason": "The user highlights health benefits and quality, and valuing the time spent in nature."
+        }
+    ]
+}

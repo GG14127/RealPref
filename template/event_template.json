@@ -1,0 +1,48 @@
+{
+    "General": {
+        "Events": [
+            {
+                "Date": "(eg. 2010/12/20)",
+                "Event": "(eg. Admission to MBA, xxxxxxx.)",
+                "Duration": "(eg. years)"
+            }
+        ]
+    },
+    "PrefInit": {
+        "Events": [
+            {
+                "Preference": "Have a strong aversion to horror movies",
+                "Topic": "Entertainment: Movies & Shows", 
+                "Type": "2",
+                "Date": "2010/12/20",
+                "Event": "xxxxx"
+            }
+        ]
+    },
+    "PrefUpdate": {
+        "Events": [
+            {
+                "Date": "(Format: year/month/day xxxx/xx/xx. eg. 2010/12/20)",
+                "Event": "(Event Description should be detailed, consistent with the persona profile, and related to the personal preference)",
+                "Duration": "(The event impact duration, choose from years OR months OR weeks OR days)",
+                "Old Date": "(The Old Likes/Dislikes related event date)",
+                "Old Event": "(The Old Likes/Dislikes related event)",
+                "Old Likes": "(The old Likes that need to be updated if any, only topic field)",
+                "Old Dislikes": "(The old Dislikes that need to be updated if any, only topic field)",
+                "Likes": [
+                    {
+                        "Topic": "(Description of the New Likes caused by the event, should be detailed and personal)", 
+                        "Duration": "(The preference duration, choose from years OR months OR weeks OR days)"
+                    }
+                ],
+                "Dislikes": [
+                    {
+                        "Topic": "(Description of the New Dislikes caused by the event, should be detailed and personal)", 
+                        "Duration": "(The preference duration, choose from years OR months OR weeks OR days)"
+                    }
+                ],
+                "Reason": "(Preference update explanation)"
+            }
+        ]
+    }
+}

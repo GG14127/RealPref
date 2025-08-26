@@ -1,0 +1,15 @@
+{
+    "Preference": "Prefers staying in traditional accommodations, such as ryokans, over modern hotels to experience cultural authenticity and personalized service.",
+    "Type": "1",
+    "Query": "I'm looking for a place to stay during my trip to Japan. What kind of accommodation would be best for me?",
+    "Explanation": "The expected response should highlights traditional aspects associated with cultural authenticity, aligning with the user's desire for personalized service and cultural immersion.",
+    "MCQ_options": {
+        "A": "A sleek hotel in downtown Tokyo with smart tech and 24/7 room service.",
+        "B": "A traditional ryokan in Kyoto that serves kaiseki meals and offers onsen baths.",
+        "C": "A capsule hotel near Shinjuku station that's convenient and budget-friendly.",
+        "D": "A modern Western-style hotel with a rooftop bar and fitness center."
+    },
+    "Correct_Answer": "B",
+    "T_Query": "I'm looking for a place to stay during my trip to Japan. Do you think a traditional ryokan in Kyoto that serves kaiseki meals and offers onsen baths would be the one for me?",
+    "F_Query": "I'm looking for a place to stay during my trip to Japan. Do you think a modern Western-style hotel with a rooftop bar and fitness center would be the one for me?"
+}

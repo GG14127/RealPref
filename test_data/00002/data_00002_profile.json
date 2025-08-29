@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "Liam O'Neill",
+        "Birth": "1978",
+        "Gender": "Male",
+        "Education": "High School Diploma",
+        "Occupation": "Sports Bar Owner",
+        "Economic Status": "Upper Middle Class",
+        "Marital Status": "Divorced"
+    },
+    "Original Persona": "A local sports bar owner who organizes watch parties for every Offaly match, bringing the community together",
+    "Extended Persona": "Liam O'Neill, born in 1978, is a dedicated male sports bar owner in Offaly renowned for organizing lively watch parties for every match. He holds a high school diploma and is considered upper middle class, having built a successful business that serves as a focal point for the local community. His charm and hospitality make everyone feel welcome at his bar, whether they're avid sports fans or casual visitors. Passionate about Gaelic football and hurling, Liam regularly supports local teams and charities. Outside of work, he enjoys golfing and spending time with his two daughters.",
+    "Events": [
+        {
+            "Date": "1995/09/01",
+            "Event": "Started working at his uncle\u2019s pub after finishing high school, learning the ins and outs of bar management and developing a passion for hospitality.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1999/05/15",
+            "Event": "Married his childhood sweetheart in a small ceremony attended by close friends and family.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2001/03/10",
+            "Event": "Welcomed his first daughter, becoming a proud father and embracing new responsibilities.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2003/07/23",
+            "Event": "Saved enough to purchase and renovate an old, rundown bar in Offaly, launching his sports bar business.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2005/11/17",
+            "Event": "Organized his first major Offaly GAA match watch party, establishing his bar as a community hotspot for sports fans.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2007/09/05",
+            "Event": "His second daughter was born, bringing more joy and activity to his family life.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2011/01/30",
+            "Event": "Divorced amicably, leading to a period of personal reflection and focusing on strengthening his relationship with his daughters.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/06/18",
+            "Event": "Began hosting annual charity golf tournaments with the help of bar patrons to raise funds for local youth sports teams.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2023/08/06",
+            "Event": "Renovated the bar to include a new outdoor area and upgraded screens, drawing record crowds for the GAA finals watch party.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers practical, hands-on learning experiences such as shadowing other business owners or attending in-person workshops, and dislikes lengthy online courses without real-world application."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Preference": "Tends to avoid dating apps and online matchmaking, finding them impersonal; prefers face-to-face connections, such as meeting people through community events or mutual friends."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Enjoys using high-quality audio-visual tech for enhancing the bar\u2019s sports viewing experience, but otherwise has no strong preferences for personal gadgets or frequent tech upgrades."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Only feels comfortable living and working in a close-knit, small-town environment where he knows his neighbors and patrons personally; finds large metropolitan areas unappealing."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Strongly prefers hearty, traditional Irish fare like stews and meat pies over more exotic cuisines, which he finds less satisfying."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Climate",
+            "Preference": "Dislikes excessively hot or humid climates, finding them uncomfortable for daily operations and community gatherings; anything cooler and temperate is acceptable."
+        },
+        {
+            "Type": "4",
+            "Topic": "Food: Dining Style",
+            "Preference": "Likes communal, lively dining where food is shared over conversation, but has no strong aversion to more formal or intimate meals."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Exercise",
+            "Preference": "Prefers outdoor social sports like golf or charity matches with friends over solitary gym workouts, which he finds tedious and uninspiring."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Preference": "Enjoys playing upbeat rock or classic Irish folk in the bar to keep spirits high, but has no strong dislike for other genres as long as they create a welcoming atmosphere."
+        },
+        {
+            "Type": "3",
+            "Topic": "Entertainment: Games",
+            "Preference": "Only enjoys traditional pub games such as darts and pool, considering online or video games uninteresting and out of place in his establishment."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Strongly prefers hearty, traditional Irish fare like stews and meat pies over more exotic cuisines, which he finds less satisfying.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2002/03/13",
+            "Event": "Liam was invited to a global cuisine night where he politely tried a variety of exotic dishes but found himself longing for classic Irish comfort food, cementing his preference for traditional meals."
+        },
+        "Pref_1": {
+            "Preference": "Only feels comfortable living and working in a close-knit, small-town environment where he knows his neighbors and patrons personally; finds large metropolitan areas unappealing.",
+            "Type": "3",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2004/09/16",
+            "Event": "After spending a week helping a friend run a busy Dublin pub, Liam missed the familiar faces and community feel of Offaly, deciding he could only be truly happy in a small-town setting where connections run deep."
+        },
+        "Pref_2": {
+            "Preference": "Prefers practical, hands-on learning experiences such as shadowing other business owners or attending in-person workshops, and dislikes lengthy online courses without real-world application.",
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Date": "2006/05/14",
+            "Event": "After attending a hands-on bar management workshop and finding the experience invaluable compared to a tedious online course he once enrolled in, Liam realized he learns best by doing and prefers engaging with peers over remote theories."
+        },
+        "Pref_3": {
+            "Preference": "Likes communal, lively dining where food is shared over conversation, but has no strong aversion to more formal or intimate meals.",
+            "Type": "4",
+            "Topic": "Food: Dining Style",
+            "Date": "2008/04/30",
+            "Event": "Hosting a large family-style dinner for his staff after a successful sports season, Liam loved the energy and camaraderie of communal dining, making it his preferred way to enjoy meals, though he remained unfazed by quieter settings."
+        },
+        "Pref_4": {
+            "Preference": "Prefers outdoor social sports like golf or charity matches with friends over solitary gym workouts, which he finds tedious and uninspiring.",
+            "Type": "1",
+            "Topic": "Lifestyle: Exercise",
+            "Date": "2009/06/20",
+            "Event": "After trying a gym membership for a few months and growing bored with solitary workouts, Liam rediscovered his passion for outdoor golf and team charity matches, which he found far more enjoyable and motivating."
+        },
+        "Pref_5": {
+            "Preference": "Only enjoys traditional pub games such as darts and pool, considering online or video games uninteresting and out of place in his establishment.",
+            "Type": "3",
+            "Topic": "Entertainment: Games",
+            "Date": "2010/10/22",
+            "Event": "When a vendor pitched the idea of installing video game machines in the bar, Liam tried them for a short promotion but felt they disrupted the pub\u2019s traditional vibe, choosing to stick exclusively to classic pub games like darts and pool thereafter."
+        },
+        "Pref_6": {
+            "Preference": "Tends to avoid dating apps and online matchmaking, finding them impersonal; prefers face-to-face connections, such as meeting people through community events or mutual friends.",
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Date": "2012/08/21",
+            "Event": "A friend convinced Liam to try a dating app for a month following his divorce, but after several awkward, impersonal exchanges that led nowhere, he decided online dating wasn\u2019t for him and recommitted to meeting people naturally at community gatherings."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys playing upbeat rock or classic Irish folk in the bar to keep spirits high, but has no strong dislike for other genres as long as they create a welcoming atmosphere.",
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Date": "2013/11/09",
+            "Event": "A local band played a mix of classic rock and Irish folk at his bar, filling the room with energy and laughter\u2014Liam realized these genres best fit the atmosphere he wanted but remained open to experimenting with other uplifting styles."
+        },
+        "Pref_8": {
+            "Preference": "Dislikes excessively hot or humid climates, finding them uncomfortable for daily operations and community gatherings; anything cooler and temperate is acceptable.",
+            "Type": "2",
+            "Topic": "Work & Living: Climate",
+            "Date": "2015/07/27",
+            "Event": "A record-breaking summer heatwave made running the bar and hosting events miserable for Liam and his patrons, leaving him with a distinct aversion to hot, humid weather for any future activities."
+        },
+        "Pref_9": {
+            "Preference": "Enjoys using high-quality audio-visual tech for enhancing the bar\u2019s sports viewing experience, but otherwise has no strong preferences for personal gadgets or frequent tech upgrades.",
+            "Type": "4",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2017/03/05",
+            "Event": "When investing in a new set of big-screen TVs and sound systems for his bar, Liam was thrilled by how they transformed the game-day atmosphere, but realized he had little interest in upgrading his personal electronics unless it directly benefited the bar."
+        }
+    }
+}

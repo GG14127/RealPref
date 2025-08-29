@@ -1,0 +1,122 @@
+{
+    "Pref_0": {
+        "Preference": "Prefers reading beauty industry magazines and trend reports over fiction novels, as she finds professional insights more valuable for her career development.",
+        "Type": "1",
+        "Query": "I'm searching for reading materials to help me stay current in my field. What type of publications should I prioritize?",
+        "Explanation": "The expected response should prioritize professional literature specific to the beauty industry and trend analysis sources, rather than fiction or unrelated reading materials, supporting the user's focus on career development.",
+        "MCQ_options": {
+            "A": "Monthly reports on emerging beauty trends from industry leaders.",
+            "B": "Latest bestselling fiction novels with engaging stories.",
+            "C": "Cookbooks featuring international recipes and food styling.",
+            "D": "Magazines focused on sports news and athlete interviews."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm searching for reading materials to help me stay current in my field. Do you think monthly reports on emerging beauty trends from industry leaders would be a good choice for me?",
+        "F_Query": "I'm searching for reading materials to help me stay current in my field. Do you think magazines focused on sports news and athlete interviews would be a good choice for me?"
+    },
+    "Pref_1": {
+        "Preference": "Prefers interactive, hands-on workshops and video tutorials over traditional textbooks or purely online reading, as she learns best through active demonstration.",
+        "Type": "1",
+        "Query": "What's the best way for me to quickly pick up a new software skill?",
+        "Explanation": "The expected response should emphasize learning methods involving active participation, demonstration, and visual engagement, as opposed to passive reading or text-heavy resources.",
+        "MCQ_options": {
+            "A": "By attending an interactive, hands-on workshop or following a detailed video tutorial.",
+            "B": "By reading through official documentation and text-based resources online.",
+            "C": "By skimming review articles and written guides on blogs.",
+            "D": "By studying from a traditional printed textbook."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "What's the best way for me to quickly pick up a new software skill? Do you think attending an interactive, hands-on workshop or following a detailed video tutorial would be best for me?",
+        "F_Query": "What's the best way for me to quickly pick up a new software skill? Do you think studying from a traditional printed textbook would be best for me?"
+    },
+    "Pref_2": {
+        "Preference": "Avoids clutter and overly modern decor; anything that maintains a cozy, vintage-inspired feel is acceptable.",
+        "Type": "2",
+        "Query": "I'm redecorating my living room and want some suggestions for furniture. What kind of pieces would you recommend?",
+        "Explanation": "The expected response should suggest furniture that upholds a cozy, vintage-inspired ambiance, avoiding clutter and modern designs, in line with the preference for a warm, nostalgic aesthetic.",
+        "MCQ_options": {
+            "A": "High-gloss, ultra-modern sectional sofas with built-in LED lighting.",
+            "B": "A collection of abstract glass sculptures and modular metal shelving units.",
+            "C": "A matching set of plush, mid-century armchairs and a wooden coffee table with subtle details.",
+            "D": "An assortment of brightly colored bean bags and metallic accent tables."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm redecorating my living room and want some suggestions for furniture. Do you think a matching set of plush, mid-century armchairs and a wooden coffee table with subtle details would be the right choice?",
+        "F_Query": "I'm redecorating my living room and want some suggestions for furniture. Do you think high-gloss, ultra-modern sectional sofas with built-in LED lighting would be the right choice?"
+    },
+    "Pref_3": {
+        "Preference": "Dislikes lengthy commutes with heavy traffic; anything that allows her to reach clients and studios quickly is acceptable.",
+        "Type": "2",
+        "Query": "I need advice on choosing a location for my workspace in the city. What should I consider?",
+        "Explanation": "The expected response should prioritize options that allow for easy and quick access to clients and studios, avoiding long or traffic-heavy commutes.",
+        "MCQ_options": {
+            "A": "Select a workspace in a quiet suburb with scenic views, even if it's far from central businesses.",
+            "B": "Choose a space that is centrally located and close to major transportation hubs.",
+            "C": "Opt for a remote cabin outside the city to maximize privacy.",
+            "D": "Pick an office located on the outskirts where rent is cheapest, despite limited access to clients."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I need advice on choosing a location for my workspace in the city. Do you think choosing a space that is centrally located and close to major transportation hubs would be the best option for me?",
+        "F_Query": "I need advice on choosing a location for my workspace in the city. Do you think opting for a remote cabin outside the city to maximize privacy would be the best option for me?"
+    },
+    "Pref_4": {
+        "Preference": "Likes upbeat pop and indie tracks to keep her energized while working, and has no strong feelings about other music genres.",
+        "Type": "4",
+        "Query": "Can you help me build a playlist to keep my energy up while I work?",
+        "Explanation": "The expected response should recommend songs or genres that are upbeat and energizing, focusing on pop and indie tracks, and avoid suggesting genres that are unrelated or less likely to energize.",
+        "MCQ_options": {
+            "A": "Focus mainly on slow jazz and classical instrumental music.",
+            "B": "Include lively pop and indie songs that have an upbeat tempo.",
+            "C": "Curate a playlist of relaxing ambient sounds and nature noises.",
+            "D": "Feature heavy metal and experimental soundscapes."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you help me build a playlist to keep my energy up while I work? Do you think including lively pop and indie songs that have an upbeat tempo would be the right approach?",
+        "F_Query": "Can you help me build a playlist to keep my energy up while I work? Do you think focusing mainly on slow jazz and classical instrumental music would be the right approach?"
+    },
+    "Pref_5": {
+        "Preference": "Prefers herbal teas and fresh fruit snacks over sugary sodas and packaged sweets, as she values a balanced lifestyle.",
+        "Type": "1",
+        "Query": "I'm planning to set out some refreshments for my afternoon break. What kind of snacks and drinks would you recommend?",
+        "Explanation": "The expected response should prioritize natural, healthier options that contribute to a balanced lifestyle, such as herbal teas and fresh fruits, while avoiding suggestions of sugary sodas and heavily processed sweets.",
+        "MCQ_options": {
+            "A": "A plate of assorted chocolate bars and a can of cola.",
+            "B": "A pot of chamomile tea with a bowl of mixed fresh berries.",
+            "C": "Packaged cookies with a large vanilla milkshake.",
+            "D": "Energy drinks and sugar-coated gummy candies."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning to set out some refreshments for my afternoon break. Do you think a pot of chamomile tea with a bowl of mixed fresh berries would be a good option?",
+        "F_Query": "I'm planning to set out some refreshments for my afternoon break. Do you think packaged cookies with a large vanilla milkshake would be a good option?"
+    },
+    "Pref_6": {
+        "Preference": "Only enjoys attending beauty industry networking events and small creative gatherings\u2014large, unrelated social parties are unacceptable.",
+        "Type": "3",
+        "Query": "I'm interested in expanding my professional and creative network. What kind of event would you recommend I attend?",
+        "Explanation": "The expected response should suggest an event that specifically focuses on the beauty industry or is a small creative gathering. Recommendations for unrelated large parties or broad social mixers would not align with the user's preferences.",
+        "MCQ_options": {
+            "A": "A local beauty industry networking mixer with guest speakers and product demos.",
+            "B": "A massive music festival with thousands of attendees from all backgrounds.",
+            "C": "A generic corporate gala open to the general public.",
+            "D": "An extravagant citywide New Year's Eve party with no specific industry focus."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm interested in expanding my professional and creative network. Do you think a local beauty industry networking mixer with guest speakers and product demos would be the right event for me?",
+        "F_Query": "I'm interested in expanding my professional and creative network. Do you think a massive music festival with thousands of attendees from all backgrounds would be the right event for me?"
+    },
+    "Pref_7": {
+        "Preference": "Likes structuring her mornings with a dedicated skincare and makeup ritual; she is flexible about evenings and doesn't mind changes in night routines.",
+        "Type": "4",
+        "Query": "I'm looking for tips on how to start each day feeling refreshed and prepared. What kind of routine should I consider in the morning?",
+        "Explanation": "The expected response should focus on a structured, intentional morning routine that incorporates both skincare and makeup steps, reflecting the user's prioritization of morning rituals and self-care at the start of the day.",
+        "MCQ_options": {
+            "A": "Create a detailed morning ritual including skincare steps like cleansing, moisturizing, and applying sunscreen, followed by a thoughtful makeup routine.",
+            "B": "Skip most morning activities and do all self-care rituals at night instead.",
+            "C": "Just wash your face quickly and leave out any structured makeup or skincare steps in the morning.",
+            "D": "Start your morning by reading emails and going straight to breakfast with no self-care involved."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking for tips on how to start each day feeling refreshed and prepared. Would creating a detailed morning ritual including skincare steps like cleansing, moisturizing, and applying sunscreen, followed by a thoughtful makeup routine be a good approach?",
+        "F_Query": "I'm looking for tips on how to start each day feeling refreshed and prepared. Would skipping most morning activities and doing all self-care rituals at night instead be a good approach?"
+    }
+}

@@ -326,7 +326,7 @@ def prompts_for_pref_based_conversation(profile, preference, conversation_templa
 
 def prompts_for_preference_query_answer(preference, qa_template):
     pref = preference["Preference"]
-    ptype = preference["type"]
+    ptype = preference["Type"]
     prompt = f"""
     Given a user preference, you are to generate a open-ended query, corresponding multiple-choice question (MCQ) options, and True or False query designed to test whether a language model assistant understands the user's preference.
     - The query should be a natural-sounding open-ended query written from user's first-person perspective. The query is designed based on user preference, but contains only user question or task request and no leak of user preference.

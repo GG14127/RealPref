@@ -11,6 +11,7 @@ from datetime import datetime, timedelta
 from sentence_transformers import util
 import ast
 import hashlib
+from pathlib import Path
 import base64
 from tqdm import tqdm
 from prompts import *
@@ -28,6 +29,8 @@ def read_json(filename):
 
 
 def save_json(data, filename):
+    filename = Path(filename)
+    filename.parent.mkdir(parents=True, exist_ok=True)
     with open(filename, 'w') as file:
         json.dump(data, file, indent=4)
 

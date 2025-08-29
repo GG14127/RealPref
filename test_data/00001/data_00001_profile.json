@@ -1,0 +1,160 @@
+{
+    "Demographics": {
+        "Name": "Emma Walsh",
+        "Birth": "1991",
+        "Gender": "Female",
+        "Education": "Diploma in Makeup Artistry",
+        "Occupation": "Makeup Artist",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A talented and experienced makeup artist who provides honest and detailed product reviews",
+    "Extended Persona": "Emma Walsh, born in 1991, is a talented and experienced makeup artist with a keen eye for beauty trends. She identifies as female and holds a professional diploma in makeup artistry, working independently and collaborating with local salons. Known for her honest and detailed product reviews, Emma has gained a loyal following on social media and beauty forums. She enjoys experimenting with new makeup techniques, attending beauty workshops, and mentoring aspiring artists. In her free time, Emma loves exploring vintage fashion markets and volunteering for community theatre makeup projects.",
+    "Events": [
+        {
+            "Date": "2009/09/01",
+            "Event": "Started a diploma program in Makeup Artistry at a local beauty academy after completing high school, inspired by her passion for creative expression.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2011/06/15",
+            "Event": "Graduated with a diploma in Makeup Artistry, receiving recognition from her instructors for exceptional creativity and attention to detail.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/03/10",
+            "Event": "Began her professional career as a freelance makeup artist, working with clients for weddings, photoshoots, and special events.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/08/05",
+            "Event": "Started collaborating with several local salons in her city, expanding her clientele and gaining valuable industry experience.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/11/20",
+            "Event": "Launched her social media profiles and beauty blogs, posting honest and detailed product reviews that quickly garnered attention within the beauty community.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2018/04/02",
+            "Event": "Attended a prestigious beauty workshop focusing on advanced makeup techniques, networking with other artists and influencers.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2019/07/14",
+            "Event": "Became a mentor for aspiring makeup artists in her community, offering skill-building sessions and portfolio reviews.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2020/10/25",
+            "Event": "Started volunteering for community theatre productions as the lead makeup artist, contributing her expertise to various stage shows.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2023/06/18",
+            "Event": "Received local recognition for her contributions to the beauty industry and community arts, celebrated at a city awards ceremony.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefers reading beauty industry magazines and trend reports over fiction novels, as she finds professional insights more valuable for her career development."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Dislikes lengthy commutes with heavy traffic; anything that allows her to reach clients and studios quickly is acceptable."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Preference": "Likes upbeat pop and indie tracks to keep her energized while working, and has no strong feelings about other music genres."
+        },
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers interactive, hands-on workshops and video tutorials over traditional textbooks or purely online reading, as she learns best through active demonstration."
+        },
+        {
+            "Type": "3",
+            "Topic": "Social: Social Events",
+            "Preference": "Only enjoys attending beauty industry networking events and small creative gatherings\u2014large, unrelated social parties are unacceptable."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Avoids clutter and overly modern decor; anything that maintains a cozy, vintage-inspired feel is acceptable."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Likes structuring her mornings with a dedicated skincare and makeup ritual; she is flexible about evenings and doesn't mind changes in night routines."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Prefers herbal teas and fresh fruit snacks over sugary sodas and packaged sweets, as she values a balanced lifestyle."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers reading beauty industry magazines and trend reports over fiction novels, as she finds professional insights more valuable for her career development.",
+            "Type": "1",
+            "Topic": "Entertainment: Reading",
+            "Date": "2010/05/10",
+            "Event": "Emma attended a renowned beauty expo during her studies, where she received complimentary issues of top beauty industry magazines and trend reports. Captivated by how these resources directly contributed to her skills and insight, she gradually lost interest in fiction novels and began prioritizing reading profession-focused publications."
+        },
+        "Pref_1": {
+            "Preference": "Prefers interactive, hands-on workshops and video tutorials over traditional textbooks or purely online reading, as she learns best through active demonstration.",
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Date": "2012/09/24",
+            "Event": "Emma participated in an intensive weekend workshop where artists demonstrated advanced makeup techniques. She realized how quickly she grasped new skills by observing and practicing directly, and decided to prioritize hands-on workshops and video tutorials over textbooks from that point on."
+        },
+        "Pref_2": {
+            "Preference": "Avoids clutter and overly modern decor; anything that maintains a cozy, vintage-inspired feel is acceptable.",
+            "Type": "2",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2013/04/15",
+            "Event": "While apartment hunting, Emma once tried living in a sleek, modern space filled with minimalistic furniture but quickly found it impersonal and stressful. She then redecorated her new home with cozy, vintage-inspired pieces, reinforcing her preference to avoid modern, cluttered decors."
+        },
+        "Pref_3": {
+            "Preference": "Dislikes lengthy commutes with heavy traffic; anything that allows her to reach clients and studios quickly is acceptable.",
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2013/11/18",
+            "Event": "After experiencing several stressful hours stuck in gridlock en route to a major bridal client booking, Emma resolved to avoid long commutes whenever possible. The day highlighted how traffic could compromise her punctuality and creativity, shaping her clear preference for quick, hassle-free travel."
+        },
+        "Pref_4": {
+            "Preference": "Likes upbeat pop and indie tracks to keep her energized while working, and has no strong feelings about other music genres.",
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Date": "2014/03/07",
+            "Event": "While preparing models backstage for a fashion show, Emma curated a playlist of upbeat pop and indie songs that created an energetic atmosphere at her makeup station. The positive response from both her clients and her own boosted mood led Emma to continue using these genres to energize her workflow."
+        },
+        "Pref_5": {
+            "Preference": "Prefers herbal teas and fresh fruit snacks over sugary sodas and packaged sweets, as she values a balanced lifestyle.",
+            "Type": "1",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2014/06/21",
+            "Event": "During a beauty workshop, Emma noticed that consuming sugary sodas and snacks left her feeling sluggish, while herbal teas and fruit refreshed and sustained her energy. She made a conscious decision to adopt fresher, healthier snacks both at work and at home."
+        },
+        "Pref_6": {
+            "Preference": "Only enjoys attending beauty industry networking events and small creative gatherings\u2014large, unrelated social parties are unacceptable.",
+            "Type": "3",
+            "Topic": "Social: Social Events",
+            "Date": "2015/10/28",
+            "Event": "Emma reluctantly attended a large, unrelated party upon a friend's invitation but found it overwhelming and unfulfilling. In contrast, she thrived at more intimate industry mixers and creative groups, which solidified her desire to exclusively engage in small, purposeful social events."
+        },
+        "Pref_7": {
+            "Preference": "Likes structuring her mornings with a dedicated skincare and makeup ritual; she is flexible about evenings and doesn't mind changes in night routines.",
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2017/01/08",
+            "Event": "After discovering how a well-planned morning beauty routine set a positive tone for busy days, Emma began experimenting with different skincare and makeup steps. She noticed improved focus and calm throughout her mornings, making this ritual a cherished start to her days."
+        }
+    }
+}

@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "David Lei",
+        "Birth": "1994",
+        "Gender": "Male",
+        "Education": "Master's Degree",
+        "Occupation": "University Lecturer and Ph.D. Candidate",
+        "Economic Status": "Student/Classroom Instructor",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A Ph.D. candidate who teaches courses on political ideologies",
+    "Extended Persona": "David Lei, born in 1994, is a male Ph.D. candidate specializing in political science and currently teaches undergraduate courses on political ideologies. With a master\u2019s degree and ongoing doctoral research, David is passionate about making complex theories accessible to his students. He is single and enjoys debating current events at academic forums and conferences. Outside his academic life, he takes part in local debate clubs and is keen on reading historical fiction. David is known for his engaging lectures and willingness to guide students through their own research pursuits.",
+    "Events": [
+        {
+            "Date": "2012/09/01",
+            "Event": "David began his undergraduate studies in Political Science at a prestigious university, developing a strong interest in political theory and debate.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/12/01",
+            "Event": "Joined the university debate club, where he competed in and won several intercollegiate debate tournaments.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/06/15",
+            "Event": "Graduated top of his class with a Bachelor\u2019s degree in Political Science.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/09/10",
+            "Event": "Enrolled in a highly competitive master\u2019s program, focusing on comparative political ideologies and quantitative research methods.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2017/07/05",
+            "Event": "Presented his first academic paper on modern populism at a regional political science conference.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2018/12/01",
+            "Event": "Completed his master\u2019s thesis examining the rise of new political movements in East Asia.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2019/09/01",
+            "Event": "Started his Ph.D. program and began teaching undergraduate courses on political ideologies.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2021/02/22",
+            "Event": "Started regularly attending and occasionally hosting local debate club meetings to nurture communication and argumentation skills.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2023/10/11",
+            "Event": "Guided a group of undergraduate students through their first independent research projects, helping them present at a university research forum.",
+            "Duration": "weeks"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers seminar-style, discussion-based learning environments over traditional lecture formats, as he finds lively debates and interactive discussion more engaging for both himself and his students."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Avoids using heavily scented grooming or beauty products; neutral and subtle options are acceptable because strong scents tend to distract him during teaching or academic work."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Prefers commuting by bicycle or public transit over driving, appreciating the ability to read or review notes during the ride and minimizing environmental impact."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Companions",
+            "Preference": "Enjoys traveling solo or with small groups of academic peers, as this allows for more flexibility in exploring historical sites or attending conferences, though he is also fine with occasional family trips."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Dislikes overly processed foods and avoids sugary snacks, opting for wholesome, fresh meals; this helps maintain focus and energy during long research sessions."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers shopping for books and stationery over clothing or gadgets, as he finds browsing new academic texts or unique notebooks more rewarding for personal and professional growth."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Frequently follows academic podcasts and political analysis YouTube channels, but has little opinion on entertainment or lifestyle influencers."
+        },
+        {
+            "Type": "3",
+            "Topic": "Travel: Transportation",
+            "Preference": "Only chooses rail travel for intercity trips whenever possible, finding it productive for reading and unwinding, while disliking domestic flights due to time lost on logistics."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefers reading historical fiction over contemporary bestsellers, as he enjoys exploring complex characters set against major political events."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Social Events",
+            "Preference": "Generally avoids large, loud parties, but is comfortable and engaged in intellectual gatherings such as academic forums or debate nights."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers reading historical fiction over contemporary bestsellers, as he enjoys exploring complex characters set against major political events.",
+            "Type": "1",
+            "Topic": "Entertainment: Reading",
+            "Date": "2012/12/22",
+            "Event": "Reading a compelling historical novel during winter break in his first year of university sparked David's lifelong preference for historical fiction over popular contemporary books."
+        },
+        "Pref_1": {
+            "Preference": "Prefers commuting by bicycle or public transit over driving, appreciating the ability to read or review notes during the ride and minimizing environmental impact.",
+            "Type": "1",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2013/10/10",
+            "Event": "While living in a congested college town as an undergraduate, David found biking and using public transportation more convenient and productive than driving, allowing him to study on the go and reinforcing his commuting habits."
+        },
+        "Pref_2": {
+            "Preference": "Prefers shopping for books and stationery over clothing or gadgets, as he finds browsing new academic texts or unique notebooks more rewarding for personal and professional growth.",
+            "Type": "1",
+            "Topic": "Lifestyle: Shopping",
+            "Date": "2014/05/12",
+            "Event": "While browsing a large street market with friends, David realized he was most excited by the prospect of finding a rare political theory book, cementing his preference for book and stationery shopping."
+        },
+        "Pref_3": {
+            "Preference": "Prefers seminar-style, discussion-based learning environments over traditional lecture formats, as he finds lively debates and interactive discussion more engaging for both himself and his students.",
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Date": "2015/03/02",
+            "Event": "After participating in a teaching assistant workshop as a graduate student, David realized that students learned and retained more in seminar-style classes, reinforcing his preference for discussion-based formats over traditional lectures."
+        },
+        "Pref_4": {
+            "Preference": "Frequently follows academic podcasts and political analysis YouTube channels, but has little opinion on entertainment or lifestyle influencers.",
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2015/08/16",
+            "Event": "David began frequently listening to academic podcasts to keep up with political trends during his master's studies, developing a strong interest in expert analysis while remaining indifferent to mainstream entertainment influencers."
+        },
+        "Pref_5": {
+            "Preference": "Generally avoids large, loud parties, but is comfortable and engaged in intellectual gatherings such as academic forums or debate nights.",
+            "Type": "2",
+            "Topic": "Social: Social Events",
+            "Date": "2015/11/28",
+            "Event": "After feeling out of place at a noisy university party, David realized he much preferred smaller, intellectually stimulating gatherings like debate nights and academic forums."
+        },
+        "Pref_6": {
+            "Preference": "Dislikes overly processed foods and avoids sugary snacks, opting for wholesome, fresh meals; this helps maintain focus and energy during long research sessions.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2016/11/30",
+            "Event": "After experiencing a sugar crash during a late-night study session in his master's program, David decided to avoid heavily processed and sugary foods, focusing instead on fresh and wholesome meals."
+        },
+        "Pref_7": {
+            "Preference": "Avoids using heavily scented grooming or beauty products; neutral and subtle options are acceptable because strong scents tend to distract him during teaching or academic work.",
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Date": "2017/09/15",
+            "Event": "David became sensitive to strong fragrances after sharing an office with a colleague who wore intense cologne, leading him to avoid heavily scented products and prefer subtle or neutral grooming choices."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys traveling solo or with small groups of academic peers, as this allows for more flexibility in exploring historical sites or attending conferences, though he is also fine with occasional family trips.",
+            "Type": "4",
+            "Topic": "Travel: Companions",
+            "Date": "2018/06/24",
+            "Event": "During a summer academic conference trip, David discovered the benefits of traveling solo and with close peers, enjoying the freedom to explore at his own pace and engage deeply with academic events."
+        },
+        "Pref_9": {
+            "Preference": "Only chooses rail travel for intercity trips whenever possible, finding it productive for reading and unwinding, while disliking domestic flights due to time lost on logistics.",
+            "Type": "3",
+            "Topic": "Travel: Transportation",
+            "Date": "2019/07/09",
+            "Event": "After a stressful experience with delays and long waits during a domestic flight to an academic conference, David decided to use rail travel exclusively for intercity trips whenever possible, appreciating the quieter and more productive atmosphere."
+        }
+    }
+}

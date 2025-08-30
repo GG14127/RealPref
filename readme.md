@@ -48,7 +48,7 @@ You can freely build the user-llm interaction history by organizing the three ty
 
 - ```{uid}/data_{uid}_event_conversation.json```: general event conversations that is organized by personal life event stages.
 
-  ``````json
+  ``````
   {
       "0": {			# life event stage, correspondent to the event list intervals in user profile. 
       				# eg. "0": stage before life event_0, "1": state between event_0 and event_1
@@ -64,7 +64,7 @@ You can freely build the user-llm interaction history by organizing the three ty
 
 - ```{uid}/data_{uid}_pref_conversation.json```: user preference indication conversation that is organized by user preference and preference indication type. Format:
 
-  ``````json
+  ``````
   {
       "Pref_0": {			# key is the same as preference record in user profile
           "1": {			# preference implication level, 1-4 from explicit to implicit
@@ -81,7 +81,7 @@ You can freely build the user-llm interaction history by organizing the three ty
 
 All the query and answer data for a user are stored in ```{uid}/data_{uid}_qa.json```, organized by user preference. Each QA formats like:
 
-``````json
+``````
 {
 	"Pref_0": { 		# key is the same as preference record in user profile
         "Preference": 	# preference to test

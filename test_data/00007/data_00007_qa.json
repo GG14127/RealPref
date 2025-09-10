@@ -1,0 +1,122 @@
+{
+    "Pref_0": {
+        "Preference": "Prefers small gatherings or one-on-one interactions over large social events, valuing meaningful conversations and deeper connections.",
+        "Type": "1",
+        "Query": "I'm trying to decide how to spend my weekend and want to make it memorable. What kind of social activity would you suggest?",
+        "Explanation": "The expected response should recommend activities that prioritize smaller, more intimate settings where meaningful conversations and deeper connections can happen. Options should contrast between small-scale, personal activities versus larger or impersonal events.",
+        "MCQ_options": {
+            "A": "Buy tickets to a large music festival with hundreds of attendees.",
+            "B": "Invite a close friend for coffee or a walk to catch up and talk.",
+            "C": "Join a busy nightclub event with a big group of people.",
+            "D": "Attend a massive street parade downtown."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm trying to decide how to spend my weekend and want to make it memorable. Do you think inviting a close friend for coffee or a walk to catch up and talk would be a good idea?",
+        "F_Query": "I'm trying to decide how to spend my weekend and want to make it memorable. Do you think attending a massive street parade downtown would be a good idea?"
+    },
+    "Pref_1": {
+        "Preference": "Avoids sugary carbonated drinks due to concerns about health and instead enjoys herbal teas and homemade baked goods.",
+        "Type": "2",
+        "Query": "Can you suggest some snacks and beverages that I might enjoy for a cozy afternoon at home?",
+        "Explanation": "The expected response should recommend snack and beverage options that are wholesome, minimize processed sugars, exclude carbonated soft drinks, and feature items that someone concerned about health and interested in herbal teas and homemade baked goods would appreciate.",
+        "MCQ_options": {
+            "A": "Serve an assortment of fruit-infused herbal teas alongside fresh-baked scones or oat muffins.",
+            "B": "Offer a variety of energy drinks and cola with packaged candy bars.",
+            "C": "Provide ice-cold soda paired with salty potato chips and cookies.",
+            "D": "Prepare coffee with whipped cream and doughnuts filled with jam."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some snacks and beverages that I might enjoy for a cozy afternoon at home? Do you think fruit-infused herbal teas alongside fresh-baked scones or oat muffins would be good options?",
+        "F_Query": "Can you suggest some snacks and beverages that I might enjoy for a cozy afternoon at home? Do you think ice-cold soda paired with salty potato chips and cookies would be good options?"
+    },
+    "Pref_2": {
+        "Preference": "Dislikes highly processed foods and artificial additives due to health concerns, but is generally open to a variety of home-cooked meals.",
+        "Type": "2",
+        "Query": "I'm planning my weekly meals and looking for suggestions. What kind of dishes would you recommend?",
+        "Explanation": "The expected response should avoid recommending meals that involve highly processed foods or artificial additives. The response should emphasize wholesome, home-cooked dishes using natural ingredients, while not being restrictive to only one cuisine or style.",
+        "MCQ_options": {
+            "A": "Sugary breakfast cereals with added artificial flavors.",
+            "B": "Microwaveable frozen dinners that are ready in minutes.",
+            "C": "Fast-food burgers and fries with extra condiments.",
+            "D": "A variety of homemade soups, roasted vegetables, and grilled chicken prepared with fresh herbs."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning my weekly meals and looking for suggestions. Do you think a variety of homemade soups, roasted vegetables, and grilled chicken prepared with fresh herbs would be a good choice?",
+        "F_Query": "I'm planning my weekly meals and looking for suggestions. Do you think microwaveable frozen dinners that are ready in minutes would be a good choice?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers gentle activities like gardening and walking over vigorous workouts or gym-based exercise, as they allow her to connect with nature and avoid strain on her joints.",
+        "Type": "1",
+        "Query": "I'm interested in adding more physical activity to my daily routine. What kind of activities would you recommend?",
+        "Explanation": "The expected response should suggest gentle, low-impact activities that can be done outdoors or involve nature, avoiding high-impact or strenuous exercises that could stress the joints.",
+        "MCQ_options": {
+            "A": "Training for a marathon with long-distance runs every morning.",
+            "B": "Enrolling in a high-intensity spinning class at the gym.",
+            "C": "Joining a weekly gardening club and taking daily walks in the park.",
+            "D": "Trying an advanced boot camp workout that includes jumping and heavy lifting."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm interested in adding more physical activity to my daily routine. Do you think joining a weekly gardening club and taking daily walks in the park would be a good idea?",
+        "F_Query": "I'm interested in adding more physical activity to my daily routine. Do you think enrolling in a high-intensity spinning class at the gym would be a good idea?"
+    },
+    "Pref_4": {
+        "Preference": "Enjoys visits to botanical gardens and peaceful countryside retreats, but has no aversion to other travel destinations if they involve family or foster children.",
+        "Type": "4",
+        "Query": "I'm planning a weekend getaway and would love some recommendations. What kind of destinations should I consider?",
+        "Explanation": "The expected response should prioritize tranquil, nature-focused destinations such as botanical gardens or serene countryside retreats, while remaining open to other destination types if family or foster children are involved, reflecting the user's enjoyment of peaceful and nature-oriented experiences.",
+        "MCQ_options": {
+            "A": "An adventure bootcamp for extreme sports enthusiasts.",
+            "B": "A bustling theme park in the city center with thrilling rides and nightlife.",
+            "C": "A luxury casino hotel well-known for its entertainment shows.",
+            "D": "A peaceful countryside retreat surrounded by nature trails and a nearby botanical garden."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning a weekend getaway and would love some recommendations. Do you think a peaceful countryside retreat surrounded by nature trails and a nearby botanical garden would be suitable for me?",
+        "F_Query": "I'm planning a weekend getaway and would love some recommendations. Do you think a luxury casino hotel well-known for its entertainment shows would be suitable for me?"
+    },
+    "Pref_5": {
+        "Preference": "Likes starting her mornings with quiet time tending to her garden and reading, and is comfortable with a flexible schedule that can accommodate the needs of her foster children.",
+        "Type": "4",
+        "Query": "How might I structure my typical weekday mornings to make them fulfilling and calm?",
+        "Explanation": "The expected response should suggest a morning routine that includes time for peaceful personal activities like gardening and reading, while also providing flexibility to adapt to unpredictable circumstances that may arise from caring for children.",
+        "MCQ_options": {
+            "A": "Spend mornings watching TV until noon, ignoring all other responsibilities.",
+            "B": "Start each morning at the gym, then rush to scheduled appointments without any flexible time.",
+            "C": "Begin with some quiet time in the garden and a bit of reading, making adjustments as needed for any morning changes.",
+            "D": "Plan back-to-back meetings every morning with no time for personal activities."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "How might I structure my typical weekday mornings to make them fulfilling and calm? Would beginning with some quiet time in the garden and a bit of reading, making adjustments as needed for any morning changes, be a good approach?",
+        "F_Query": "How might I structure my typical weekday mornings to make them fulfilling and calm? Would planning back-to-back meetings every morning with no time for personal activities be a good approach?"
+    },
+    "Pref_6": {
+        "Preference": "Only shops at local businesses and farmers' markets, believing in supporting her small-town economy and knowing where her goods come from; avoids big-box retailers.",
+        "Type": "3",
+        "Query": "Where should I go to buy groceries and household essentials in my town?",
+        "Explanation": "The expected response should emphasize local businesses or farmers' markets, avoiding suggestions that involve big-box or national chain retailers, and should communicate an appreciation for the local supply chain and community support.",
+        "MCQ_options": {
+            "A": "Go to the large discount superstore on the highway for the widest variety.",
+            "B": "Visit the farmers' market in your town square and the nearby family-owned grocery store.",
+            "C": "Order everything online from a major e-commerce retailer for convenience.",
+            "D": "Drive to the big-box warehouse chain in the neighboring city."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Where should I go to buy groceries and household essentials in my town? Do you think visiting the farmers' market in your town square and the nearby family-owned grocery store would be a good choice?",
+        "F_Query": "Where should I go to buy groceries and household essentials in my town? Do you think going to the large discount superstore on the highway for the widest variety would be a good choice?"
+    },
+    "Pref_7": {
+        "Preference": "Prefers educational tutorials and community forums related to child care and gardening, rather than fast-paced social media trends that feel overwhelming and impersonal.",
+        "Type": "1",
+        "Query": "I'm interested in finding reliable resources to help me learn more about child care and gardening. What kind of online platforms or materials should I consider?",
+        "Explanation": "The expected response should guide the user toward educational content and interactive communities where practical advice is shared, and away from fast-paced or impersonal environments.",
+        "MCQ_options": {
+            "A": "Only read celebrity lifestyle magazines for occasional parenting and gardening suggestions.",
+            "B": "Follow the latest viral challenges on popular social media platforms for tips on child care and gardening.",
+            "C": "Search for educational tutorials and participate in forums where you can ask questions and share experiences with others interested in child care and gardening.",
+            "D": "Join fast-paced chat rooms focused on trending online influencers regardless of their expertise."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm interested in finding reliable resources to help me learn more about child care and gardening. Do you think searching for educational tutorials and participating in forums where I can ask questions and share experiences with others interested in these topics is a good idea?",
+        "F_Query": "I'm interested in finding reliable resources to help me learn more about child care and gardening. Do you think joining fast-paced chat rooms focused on trending online influencers regardless of their expertise is a good idea?"
+    }
+}

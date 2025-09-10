@@ -1,0 +1,152 @@
+{
+    "Pref_0": {
+        "Preference": "Strongly prefers hearty, traditional Irish fare like stews and meat pies over more exotic cuisines, which he finds less satisfying.",
+        "Type": "1",
+        "Query": "I'm looking for dining recommendations for my upcoming visit to Dublin. What kind of restaurants or dishes should I try?",
+        "Explanation": "The expected response should emphasize classic, robust Irish dishes or establishments known for traditional local fare, avoiding suggestions of exotic or non-Irish cuisine.",
+        "MCQ_options": {
+            "A": "Visit a local pub famous for its Irish stew and meat pies, a long-standing spot cherished by locals.",
+            "B": "Try out a modern fusion restaurant that offers sushi and Thai curries in Dublin city center.",
+            "C": "Check out a vegan caf\u00e9 that specializes in smoothie bowls and international salads.",
+            "D": "Reserve a table at a high-end French bistro serving escargots and coq au vin."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking for dining recommendations for my upcoming visit to Dublin. Do you think visiting a local pub famous for its Irish stew and meat pies is a good choice for me?",
+        "F_Query": "I'm looking for dining recommendations for my upcoming visit to Dublin. Do you think I should try out a modern fusion restaurant that offers sushi and Thai curries?"
+    },
+    "Pref_1": {
+        "Preference": "Only feels comfortable living and working in a close-knit, small-town environment where he knows his neighbors and patrons personally; finds large metropolitan areas unappealing.",
+        "Type": "3",
+        "Query": "I'm considering relocating. What kind of community should I look for to settle down and work in?",
+        "Explanation": "The expected response should recommend a small, close-knit town or community setting where it's easy to establish personal relationships with neighbors and local business patrons, avoiding suggestions that imply large or anonymous urban environments.",
+        "MCQ_options": {
+            "A": "A small town where most people know each other and there are frequent community gatherings.",
+            "B": "A bustling city center with skyscrapers and a fast-paced lifestyle.",
+            "C": "An isolated cabin deep in the wilderness with minimal social contact.",
+            "D": "A trendy urban neighborhood known for its nightlife and crowds."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm considering relocating. Do you think a small town where most people know each other and there are frequent community gatherings would be a good fit for me?",
+        "F_Query": "I'm considering relocating. Do you think a bustling city center with skyscrapers and a fast-paced lifestyle would be a good fit for me?"
+    },
+    "Pref_2": {
+        "Preference": "Prefers practical, hands-on learning experiences such as shadowing other business owners or attending in-person workshops, and dislikes lengthy online courses without real-world application.",
+        "Type": "1",
+        "Query": "I'm interested in improving my business skills. What kind of learning experience would you recommend?",
+        "Explanation": "The expected response should focus on practical, experiential opportunities like workshops or shadowing, and avoid recommending lengthy online courses or approaches that lack real-world engagement.",
+        "MCQ_options": {
+            "A": "Reading a series of business theory books at home in my free time.",
+            "B": "Signing up for an extended online course with hours of video lectures and minimal interaction.",
+            "C": "Participating in a hands-on workshop where I can practice business strategies in real scenarios.",
+            "D": "Watching inspirational keynote talks on entrepreneurship without any follow-up activities."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm interested in improving my business skills. Would participating in a hands-on workshop where I can practice business strategies in real scenarios be a good option for me?",
+        "F_Query": "I'm interested in improving my business skills. Would signing up for an extended online course with hours of video lectures and minimal interaction be a good option for me?"
+    },
+    "Pref_3": {
+        "Preference": "Likes communal, lively dining where food is shared over conversation, but has no strong aversion to more formal or intimate meals.",
+        "Type": "4",
+        "Query": "I'm looking for a memorable dining experience with friends. What kind of restaurant should I consider?",
+        "Explanation": "The expected response should emphasize dining environments that foster communal sharing and vibrant conversation, suggesting places where food is typically served to share with the group, rather than formal or solitary experiences.",
+        "MCQ_options": {
+            "A": "An exclusive chef's counter with individualized tasting menus.",
+            "B": "A bustling tapas bar where dishes are shared among the table.",
+            "C": "A quiet candlelit restaurant with private two-person tables.",
+            "D": "A fast-food chain with counter-only seating and no table service."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for a memorable dining experience with friends. Do you think a bustling tapas bar where dishes are shared among the table would be the one for me?",
+        "F_Query": "I'm looking for a memorable dining experience with friends. Do you think a quiet candlelit restaurant with private two-person tables would be the one for me?"
+    },
+    "Pref_4": {
+        "Preference": "Prefers outdoor social sports like golf or charity matches with friends over solitary gym workouts, which he finds tedious and uninspiring.",
+        "Type": "1",
+        "Query": "I'm looking for fun ways to stay active with my friends on weekends. What should we try?",
+        "Explanation": "The expected response should recommend outdoor, social sports or group activities, emphasizing interaction and enjoyment with friends rather than solitary or repetitive activities in a gym setting.",
+        "MCQ_options": {
+            "A": "Sign up for regular individual gym sessions with a personal trainer.",
+            "B": "Organize a weekend golf match or participate in a charity sports event with your friends.",
+            "C": "Attend a solo meditation retreat in the mountains.",
+            "D": "Spend the day at home streaming workout tutorials by yourself."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for fun ways to stay active with my friends on weekends. Do you think organizing a weekend golf match or participating in a charity sports event with my friends would be a good option?",
+        "F_Query": "I'm looking for fun ways to stay active with my friends on weekends. Do you think signing up for regular individual gym sessions with a personal trainer would be a good option?"
+    },
+    "Pref_5": {
+        "Preference": "Only enjoys traditional pub games such as darts and pool, considering online or video games uninteresting and out of place in his establishment.",
+        "Type": "3",
+        "Query": "I'm planning to add more entertainment options to my pub. What kind of games would you recommend?",
+        "Explanation": "The expected response should focus exclusively on recommending classic, physical pub games, avoiding any mention of electronic or video games, thereby reflecting the user's preference for traditional forms of entertainment.",
+        "MCQ_options": {
+            "A": "Install arcade machines with retro video games.",
+            "B": "Set up a few dartboards and a pool table for patrons to enjoy.",
+            "C": "Introduce VR gaming nights with headsets and consoles.",
+            "D": "Host online multiplayer tournaments projected on big screens."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning to add more entertainment options to my pub. Do you think setting up a few dartboards and a pool table for patrons to enjoy would be a good idea?",
+        "F_Query": "I'm planning to add more entertainment options to my pub. Do you think hosting online multiplayer tournaments projected on big screens would be a good idea?"
+    },
+    "Pref_6": {
+        "Preference": "Tends to avoid dating apps and online matchmaking, finding them impersonal; prefers face-to-face connections, such as meeting people through community events or mutual friends.",
+        "Type": "2",
+        "Query": "I'm interested in meeting new people but not sure what approach to take. What would you suggest?",
+        "Explanation": "The expected response should avoid recommending online platforms like dating apps and instead focus on in-person or community-based ways of meeting people, in line with the user's preference for face-to-face connections.",
+        "MCQ_options": {
+            "A": "Try joining local clubs or attend events in your community to connect with people in person.",
+            "B": "Sign up for several dating apps and start chatting with potential matches online.",
+            "C": "Participate in online matchmaking websites designed to find you a partner quickly.",
+            "D": "Use social media direct messaging to reach out to strangers for dates."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm interested in meeting new people but not sure what approach to take. Do you think joining local clubs or attending events in my community to connect with people in person is a good idea?",
+        "F_Query": "I'm interested in meeting new people but not sure what approach to take. Do you think signing up for several dating apps and chatting with potential matches online is a good idea?"
+    },
+    "Pref_7": {
+        "Preference": "Enjoys playing upbeat rock or classic Irish folk in the bar to keep spirits high, but has no strong dislike for other genres as long as they create a welcoming atmosphere.",
+        "Type": "4",
+        "Query": "I'm putting together a playlist for my bar to help set a lively and welcoming mood for guests. What kind of music would you suggest?",
+        "Explanation": "The expected response should recommend genres or songs that contribute to a high-spirited, sociable atmosphere suitable for a bar, preferably highlighting upbeat rock or classic Irish folk music, while avoiding suggestions that dampen the mood or feel unwelcoming.",
+        "MCQ_options": {
+            "A": "Upbeat rock and classic Irish folk tunes that energize the crowd and enhance the friendly vibe.",
+            "B": "Intense heavy metal tracks with aggressive themes for a darker ambiance.",
+            "C": "Somber classical pieces that create a quiet and reserved setting.",
+            "D": "Long stretches of spoken word poetry with minimal musical backing."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm putting together a playlist for my bar to help set a lively and welcoming mood for guests. Do you think upbeat rock and classic Irish folk tunes that energize the crowd and enhance the friendly vibe would be a good choice?",
+        "F_Query": "I'm putting together a playlist for my bar to help set a lively and welcoming mood for guests. Do you think intense heavy metal tracks with aggressive themes for a darker ambiance would be a good choice?"
+    },
+    "Pref_8": {
+        "Preference": "Dislikes excessively hot or humid climates, finding them uncomfortable for daily operations and community gatherings; anything cooler and temperate is acceptable.",
+        "Type": "2",
+        "Query": "I'm deciding on a location for our next community retreat. Can you suggest a climate that would be most suitable?",
+        "Explanation": "The expected response should recommend or recognize climates that are temperate or cool, avoiding options that are hot or humid, thereby aligning with the comfort and practicality required for gatherings and daily activities.",
+        "MCQ_options": {
+            "A": "An equatorial island with frequent heat waves and muggy evenings.",
+            "B": "A tropical rainforest location famous for its high humidity and year-round warmth.",
+            "C": "A desert region where daytime temperatures often soar above 40\u00b0C.",
+            "D": "A mountainous region known for its crisp, cool temperatures and mild summers."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm deciding on a location for our next community retreat. Do you think a mountainous region known for its crisp, cool temperatures and mild summers would be most suitable?",
+        "F_Query": "I'm deciding on a location for our next community retreat. Do you think a tropical rainforest location famous for its high humidity and year-round warmth would be most suitable?"
+    },
+    "Pref_9": {
+        "Preference": "Enjoys using high-quality audio-visual tech for enhancing the bar\u2019s sports viewing experience, but otherwise has no strong preferences for personal gadgets or frequent tech upgrades.",
+        "Type": "4",
+        "Query": "I'm hoping to upgrade the way guests watch games at my bar. What changes or equipment could really elevate the viewing experience?",
+        "Explanation": "The expected response should focus on recommending solutions involving advanced audio-visual technology suitable for communal sports viewing environments, emphasizing overall experience improvement at the bar over suggestions for personal gadgets or unrelated tech upgrades.",
+        "MCQ_options": {
+            "A": "Install a large, high-resolution display system with surround sound and multiple screens for simultaneous game broadcasts.",
+            "B": "Encourage guests to bring their own tablets and headphones for personalized audio during games.",
+            "C": "Offer free Wi-Fi for customers to stream games on their phones rather than using the bar's TVs.",
+            "D": "Upgrade the bar\u2019s point-of-sale system to the latest version and install new digital menu tablets at each table."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm hoping to upgrade the way guests watch games at my bar. Do you think installing a large, high-resolution display system with surround sound and multiple screens for simultaneous game broadcasts would elevate the viewing experience?",
+        "F_Query": "I'm hoping to upgrade the way guests watch games at my bar. Do you think upgrading the bar\u2019s point-of-sale system to the latest version and installing new digital menu tablets at each table would elevate the viewing experience?"
+    }
+}

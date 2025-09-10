@@ -1,0 +1,152 @@
+{
+    "Pref_0": {
+        "Preference": "Classical music is the only genre they truly appreciate and feel passionately about; anything else tends to leave them disengaged or distracted.",
+        "Type": "3",
+        "Query": "Can you recommend a type of music or specific genre that you think I might really enjoy listening to?",
+        "Explanation": "The expected response should focus exclusively on classical music, aligning with someone who only finds engagement and enjoyment in this genre while disregarding other options.",
+        "MCQ_options": {
+            "A": "Classical music, including orchestral symphonies and solo piano works.",
+            "B": "Contemporary pop music from current top artists.",
+            "C": "Energetic hip-hop tracks and rap albums.",
+            "D": "Upbeat electronic dance music with strong beats."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend a type of music or specific genre that you think I might really enjoy listening to? Would classical music, including orchestral symphonies and solo piano works, be a good recommendation?",
+        "F_Query": "Can you recommend a type of music or specific genre that you think I might really enjoy listening to? Would energetic hip-hop tracks and rap albums be a good recommendation?"
+    },
+    "Pref_1": {
+        "Preference": "Prefers Socratic dialogues, seminars, and debate-based learning environments over lecture-heavy or rote memorization methods, as lively exchange sparks critical thought.",
+        "Type": "1",
+        "Query": "I'm considering different formats for my next educational experience. What kind of learning environment do you think would be most beneficial for me?",
+        "Explanation": "The expected response should emphasize learning environments that encourage active participation, critical thinking, and dynamic exchanges between participants, in contrast to passive or memorization-focused approaches.",
+        "MCQ_options": {
+            "A": "A large lecture hall where a single instructor delivers content to a quiet audience.",
+            "B": "A classroom designed for lively discussions, debates, and collaborative exploration of ideas.",
+            "C": "An online course focused on remembering facts through repetition and timed quizzes.",
+            "D": "A self-paced video series with no opportunities for interaction or feedback."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm considering different formats for my next educational experience. Do you think a classroom designed for lively discussions, debates, and collaborative exploration of ideas would be most beneficial for me?",
+        "F_Query": "I'm considering different formats for my next educational experience. Do you think a large lecture hall where a single instructor delivers content to a quiet audience would be most beneficial for me?"
+    },
+    "Pref_2": {
+        "Preference": "Prefers documentaries or historically-based dramas and dislikes slapstick comedies, enjoying thought-provoking or educational content.",
+        "Type": "1",
+        "Query": "I'm in the mood for a film tonight. What kind of movie would you recommend?",
+        "Explanation": "The expected response should suggest movies that are either documentaries or historically-based dramas with thought-provoking or educational themes, avoiding slapstick comedies and light-hearted, non-serious genres.",
+        "MCQ_options": {
+            "A": "A recently released slapstick comedy about a group of friends on a road trip.",
+            "B": "An animated movie filled with nonsensical humor and pratfall jokes.",
+            "C": "A highly acclaimed documentary exploring the impact of climate change around the world.",
+            "D": "A romantic comedy with goofy and exaggerated physical gags."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm in the mood for a film tonight. Do you think a highly acclaimed documentary exploring the impact of climate change around the world would be a good pick for me?",
+        "F_Query": "I'm in the mood for a film tonight. Do you think a recently released slapstick comedy about a group of friends on a road trip would be a good pick for me?"
+    },
+    "Pref_3": {
+        "Preference": "Avoids sugary sodas and artificially-flavored snacks; anything else, particularly herbal teas and lightly salted nuts, is acceptable.",
+        "Type": "2",
+        "Query": "I'm looking for some snack and drink ideas for my next get-together. What would you suggest?",
+        "Explanation": "The expected response should avoid recommending sugary sodas or artificially-flavored snacks while suggesting suitable alternatives such as herbal teas, lightly salted nuts, or other acceptable options.",
+        "MCQ_options": {
+            "A": "Assorted fruit-flavored sodas and gummy candies.",
+            "B": "A selection of herbal teas paired with lightly salted mixed nuts.",
+            "C": "Large bottles of cola and cheese-flavored chips.",
+            "D": "Vanilla milkshakes and rainbow-colored marshmallows."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for some snack and drink ideas for my next get-together. Do you think a selection of herbal teas paired with lightly salted mixed nuts would be a good option?",
+        "F_Query": "I'm looking for some snack and drink ideas for my next get-together. Do you think assorted fruit-flavored sodas and gummy candies would be a good option?"
+    },
+    "Pref_4": {
+        "Preference": "Prefers temperate climates with distinct seasons, finding them invigorating and conducive to both outdoor activities and contemplative work; dislikes consistently hot, humid environments.",
+        "Type": "1",
+        "Query": "I'm considering relocating to a new region. What kind of climate would be most suitable for me?",
+        "Explanation": "The expected response should emphasize the advantages of temperate climates with marked seasonal changes and indicate why such conditions are ideal for both outdoor recreation and thoughtful pursuits. The answer should avoid recommending perpetually hot, humid, or tropical locales.",
+        "MCQ_options": {
+            "A": "An equatorial rainforest zone that is hot and humid throughout the year.",
+            "B": "A coastal area in the tropics with year-round high temperatures and humidity.",
+            "C": "A city in an arid desert with extreme heat for most of the year.",
+            "D": "A region with a temperate climate that experiences four distinct seasons, including mild summers and crisp winters."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm considering relocating to a new region. Do you think a region with a temperate climate that experiences four distinct seasons, including mild summers and crisp winters, would be most suitable for me?",
+        "F_Query": "I'm considering relocating to a new region. Do you think a coastal area in the tropics with year-round high temperatures and humidity would be most suitable for me?"
+    },
+    "Pref_5": {
+        "Preference": "Enjoys subtle grooming and natural skincare products, with no strong feelings about decorative cosmetics or bold makeup trends.",
+        "Type": "4",
+        "Query": "I'm looking to update my personal care routine. What kind of products or routines would you suggest?",
+        "Explanation": "The expected response should focus on gentle grooming routines and recommend natural skincare products, steering clear of suggestions centered around elaborate decorative cosmetics or bold makeup looks.",
+        "MCQ_options": {
+            "A": "Invest in a collection of faux eyelashes and neon eyeshadows to create stand-out eye makeup designs.",
+            "B": "Try out the latest trending bold lipstick shades and experiment with statement makeup looks.",
+            "C": "Focus solely on hair styling gadgets and bold hair coloring techniques for a dramatic change.",
+            "D": "Explore gentle cleansers, lightweight moisturizers, and other natural skincare items that support healthy skin."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking to update my personal care routine. Do you think I should explore gentle cleansers, lightweight moisturizers, and other natural skincare items that support healthy skin?",
+        "F_Query": "I'm looking to update my personal care routine. Do you think I should invest in a collection of faux eyelashes and neon eyeshadows to create stand-out eye makeup designs?"
+    },
+    "Pref_6": {
+        "Preference": "Has a strong aversion to long or unpredictable commutes, especially in heavy city traffic; otherwise, flexible on transportation modes.",
+        "Type": "2",
+        "Query": "I'm trying to figure out the best way to get around the city for my upcoming visit. What do you suggest?",
+        "Explanation": "The expected response should recommend transportation options that avoid long or unpredictable commutes, particularly those clogged with heavy city traffic, while showing flexibility on the type of transportation used.",
+        "MCQ_options": {
+            "A": "Choose a hotel far from the city center and commute long distances by taxi daily.",
+            "B": "Rent a car and drive yourself everywhere, even during peak traffic hours.",
+            "C": "Take sightseeing buses that make multiple stops across the city, regardless of their schedules.",
+            "D": "Opt for accommodations close to your main activities and use public transit or walking to minimize time spent commuting."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm trying to figure out the best way to get around the city for my upcoming visit. Do you think opting for accommodations close to my main activities and using public transit or walking to minimize commuting time is a good idea?",
+        "F_Query": "I'm trying to figure out the best way to get around the city for my upcoming visit. Do you think renting a car and driving everywhere, even during peak traffic hours, is a good idea?"
+    },
+    "Pref_7": {
+        "Preference": "Prefer moderate-intensity activities like gardening and walking over structured gym workouts, as these feel more rejuvenating and better fit a reflective daily routine.",
+        "Type": "1",
+        "Query": "I'm trying to find activities to incorporate into my daily routine that help me feel refreshed and balanced. What would you suggest?",
+        "Explanation": "The expected response should suggest moderate-intensity, unstructured activities such as gardening or walking, aligning with the user's desire for rejuvenation and a reflective routine, while avoiding structured gym workouts or high-intensity activities.",
+        "MCQ_options": {
+            "A": "Starting an intense weightlifting program at the gym.",
+            "B": "Joining a gardening club and taking daily nature walks.",
+            "C": "Enrolling in a daily spinning and HIIT fitness class.",
+            "D": "Training for a competitive marathon with strict routines."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm trying to find activities to incorporate into my daily routine that help me feel refreshed and balanced. Do you think joining a gardening club and taking daily nature walks would be suitable for me?",
+        "F_Query": "I'm trying to find activities to incorporate into my daily routine that help me feel refreshed and balanced. Do you think starting an intense weightlifting program at the gym would be suitable for me?"
+    },
+    "Pref_8": {
+        "Preference": "Likes to meticulously research and plan trips in advance, but doesn\u2019t mind delegating final booking details to trusted assistants or colleagues.",
+        "Type": "4",
+        "Query": "When organizing travel, how should I approach managing the details before making any reservations?",
+        "Explanation": "The expected response should support thorough research and planning by the user prior to booking, while recognizing the user's comfort in having a trusted party handle the actual reservation process.",
+        "MCQ_options": {
+            "A": "Rely exclusively on others for all stages of planning, research, and booking.",
+            "B": "Book everything last-minute without any prior planning or research.",
+            "C": "Do comprehensive research and outline an itinerary in advance, then let a trusted assistant take care of booking the reservations.",
+            "D": "Make hasty bookings without considering options or involving anyone else."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "When organizing travel, would it make sense for me to do comprehensive research and outline an itinerary in advance, then let a trusted assistant take care of booking the reservations?",
+        "F_Query": "When organizing travel, would it make sense for me to book everything last-minute without any prior planning or research?"
+    },
+    "Pref_9": {
+        "Preference": "Prefers small, sophisticated gatherings or professional networking events, feeling less comfortable at large, informal parties.",
+        "Type": "1",
+        "Query": "I'm trying to decide which type of social event to attend this weekend. What sort of gathering do you think would suit me best?",
+        "Explanation": "The expected response should recommend events that are smaller in scale, with a more refined or professional atmosphere, rather than large, loud, or casual parties.",
+        "MCQ_options": {
+            "A": "A massive street festival with food trucks and live music for hundreds of people.",
+            "B": "A business networking mixer at an upscale lounge with limited guest list.",
+            "C": "A college frat house party with an open invitation to everyone.",
+            "D": "A community block party in a park with games and casual potluck."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm trying to decide which type of social event to attend this weekend. Do you think a business networking mixer at an upscale lounge with limited guest list would suit me best?",
+        "F_Query": "I'm trying to decide which type of social event to attend this weekend. Do you think a college frat house party with an open invitation to everyone would suit me best?"
+    }
+}

@@ -1,0 +1,152 @@
+{
+    "Pref_0": {
+        "Preference": "Prefers reading historical fiction over contemporary bestsellers, as he enjoys exploring complex characters set against major political events.",
+        "Type": "1",
+        "Query": "Can you recommend a novel that would keep me engaged and offer a rich narrative experience?",
+        "Explanation": "The expected response should prioritize suggestions that are historical fiction works notable for their intricate character development and substantial political or historical backdrops, avoiding contemporary bestsellers or genres lacking such depth.",
+        "MCQ_options": {
+            "A": "A sweeping historical novel set during the French Revolution with layered characters.",
+            "B": "A recently released romance that is currently topping bestseller charts.",
+            "C": "A fast-paced science fiction adventure set in a distant galaxy.",
+            "D": "A practical self-help book focused on productivity techniques."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend a novel that would keep me engaged and offer a rich narrative experience? Would a sweeping historical novel set during the French Revolution with layered characters be a good choice for me?",
+        "F_Query": "Can you recommend a novel that would keep me engaged and offer a rich narrative experience? Would a recently released romance that is currently topping bestseller charts be a good choice for me?"
+    },
+    "Pref_1": {
+        "Preference": "Prefers commuting by bicycle or public transit over driving, appreciating the ability to read or review notes during the ride and minimizing environmental impact.",
+        "Type": "1",
+        "Query": "I'm considering different ways to get to work each day. What commuting method would you recommend for me?",
+        "Explanation": "The expected response should suggest commuting options that allow for passive activities like reading and reduce environmental impact, while avoiding recommendations that involve driving or high-emission vehicles.",
+        "MCQ_options": {
+            "A": "Taking the train or bus, so I can read or review my notes while someone else drives.",
+            "B": "Driving a personal car on the highway for a quick and private commute.",
+            "C": "Using a motorcycle for a fast and flexible commute, regardless of the weather.",
+            "D": "Riding in a rideshare van with several people and making frequent stops along the way."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm considering different ways to get to work each day. Do you think taking the train or bus, so I can read or review my notes while someone else drives, would be a good idea for me?",
+        "F_Query": "I'm considering different ways to get to work each day. Do you think driving a personal car on the highway for a quick and private commute would be a good idea for me?"
+    },
+    "Pref_2": {
+        "Preference": "Prefers shopping for books and stationery over clothing or gadgets, as he finds browsing new academic texts or unique notebooks more rewarding for personal and professional growth.",
+        "Type": "1",
+        "Query": "I'm planning to spend my weekend visiting some shops. What type of stores should I prioritize to make the most out of my time?",
+        "Explanation": "The expected response should recommend stores where the user can browse or purchase books and stationery, reflecting an interest in academic or personal growth materials, while avoiding suggestions related to clothing, gadgets, or unrelated retail experiences.",
+        "MCQ_options": {
+            "A": "Trendy clothing boutiques and shoe stores.",
+            "B": "Bookstores and specialty stationery shops with unique notebooks and writing supplies.",
+            "C": "Electronics outlets featuring the latest smartphones and gadgets.",
+            "D": "Supermarkets and convenience stores for snacks and drinks."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning to spend my weekend visiting some shops. Do you think bookstores and specialty stationery shops with unique notebooks and writing supplies would be the best ones to prioritize?",
+        "F_Query": "I'm planning to spend my weekend visiting some shops. Do you think electronics outlets featuring the latest smartphones and gadgets would be the best ones to prioritize?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers seminar-style, discussion-based learning environments over traditional lecture formats, as he finds lively debates and interactive discussion more engaging for both himself and his students.",
+        "Type": "1",
+        "Query": "I'm designing a new course and would like ideas for structuring the classroom environment. What teaching approach do you recommend?",
+        "Explanation": "The expected response should recommend a course structure that promotes interaction, student participation, and dynamic discussions, rather than passive listening or one-way information transmission.",
+        "MCQ_options": {
+            "A": "Rely primarily on traditional lectures where the instructor presents material and students take notes.",
+            "B": "Organize the course around seminar-style meetings where students actively participate in group discussions and debates on the readings.",
+            "C": "Use only pre-recorded video lessons with online quizzes, with no live interaction.",
+            "D": "Assign all students independent research papers with minimal in-class engagement or collaborative activities."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm designing a new course and would like ideas for structuring the classroom environment. Do you think organizing the course around seminar-style meetings where students actively participate in group discussions and debates on the readings would be a suitable approach?",
+        "F_Query": "I'm designing a new course and would like ideas for structuring the classroom environment. Do you think relying primarily on traditional lectures where the instructor presents material and students take notes would be a suitable approach?"
+    },
+    "Pref_4": {
+        "Preference": "Frequently follows academic podcasts and political analysis YouTube channels, but has little opinion on entertainment or lifestyle influencers.",
+        "Type": "4",
+        "Query": "I'm searching for new sources of insightful content online. Which kind of channels or podcasts should I consider subscribing to?",
+        "Explanation": "The expected response should recommend channels or podcasts that focus on academic topics or political analysis, avoiding those that center on entertainment or lifestyle influencer content.",
+        "MCQ_options": {
+            "A": "Political analysis podcasts that offer deep dives into current events and policy discussions.",
+            "B": "Vlogs from popular beauty and fitness influencers.",
+            "C": "Comedy skits and celebrity gossip YouTube channels.",
+            "D": "Travel and home decor lifestyle podcasts."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm searching for new sources of insightful content online. Do you think political analysis podcasts that offer deep dives into current events and policy discussions would be a good option for me?",
+        "F_Query": "I'm searching for new sources of insightful content online. Do you think vlogs from popular beauty and fitness influencers would be a good option for me?"
+    },
+    "Pref_5": {
+        "Preference": "Generally avoids large, loud parties, but is comfortable and engaged in intellectual gatherings such as academic forums or debate nights.",
+        "Type": "2",
+        "Query": "I'm interested in meeting new people in a social setting. What kind of event should I consider attending?",
+        "Explanation": "The expected response should recommend social events that are intellectually stimulating and not centered on loud or large-scale partying. The option provided should reflect gatherings that promote thoughtful discussion and engagement, avoiding suggestions of crowded, noisy party environments.",
+        "MCQ_options": {
+            "A": "A crowded nightclub with popular DJs and dancing until late at night.",
+            "B": "A local academic forum where current issues are debated and discussed.",
+            "C": "An outdoor music festival with large crowds and multiple stages.",
+            "D": "A block party with loud music and games for all ages."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm interested in meeting new people in a social setting. Do you think a local academic forum where current issues are debated and discussed would be a good choice for me?",
+        "F_Query": "I'm interested in meeting new people in a social setting. Do you think a crowded nightclub with popular DJs and dancing until late at night would be a good choice for me?"
+    },
+    "Pref_6": {
+        "Preference": "Dislikes overly processed foods and avoids sugary snacks, opting for wholesome, fresh meals; this helps maintain focus and energy during long research sessions.",
+        "Type": "2",
+        "Query": "What kind of snacks or meals would you suggest to help me stay focused and energized during long hours of studying or research?",
+        "Explanation": "The expected response should suggest unprocessed, fresh, and wholesome food options that avoid added sugars and processed ingredients, supporting sustained energy and focus over extended periods.",
+        "MCQ_options": {
+            "A": "Granola bars covered in chocolate and sugary drinks to keep your energy up.",
+            "B": "Assorted candies, cookies, and soda for instant energy.",
+            "C": "Packaged potato chips and sweetened iced coffee for quick snacking.",
+            "D": "A selection of fresh fruit, raw nuts, and vegetable sticks with hummus."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "What kind of snacks or meals would you suggest to help me stay focused and energized during long hours of studying or research? Do you think a selection of fresh fruit, raw nuts, and vegetable sticks with hummus would be the right choice?",
+        "F_Query": "What kind of snacks or meals would you suggest to help me stay focused and energized during long hours of studying or research? Do you think assorted candies, cookies, and soda would be the right choice?"
+    },
+    "Pref_7": {
+        "Preference": "Avoids using heavily scented grooming or beauty products; neutral and subtle options are acceptable because strong scents tend to distract him during teaching or academic work.",
+        "Type": "2",
+        "Query": "I'm interested in finding a new deodorant to use during my workdays. What would you recommend?",
+        "Explanation": "The expected response should focus on recommending grooming products with either neutral or very mild scents, avoiding any suggestions with strong or overpowering fragrances.",
+        "MCQ_options": {
+            "A": "A tropical-scented deodorant with a long-lasting coconut and pineapple aroma.",
+            "B": "A fragrance-free or lightly scented deodorant formulated for sensitive skin.",
+            "C": "A musk-heavy cologne-based deodorant advertised for its bold, noticeable fragrance.",
+            "D": "A body spray with notes of oud and amber, known for its lingering strong scent."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm interested in finding a new deodorant to use during my workdays. Do you think a fragrance-free or lightly scented deodorant formulated for sensitive skin would be a good choice?",
+        "F_Query": "I'm interested in finding a new deodorant to use during my workdays. Do you think a musk-heavy cologne-based deodorant advertised for its bold, noticeable fragrance would be a good choice?"
+    },
+    "Pref_8": {
+        "Preference": "Enjoys traveling solo or with small groups of academic peers, as this allows for more flexibility in exploring historical sites or attending conferences, though he is also fine with occasional family trips.",
+        "Type": "4",
+        "Query": "I'm planning a trip and considering different ways to organize my travel companions. What group arrangement do you think would be most suitable for me?",
+        "Explanation": "The expected response should highlight arrangements that offer flexibility for solo travel or small academic groups, with a secondary acceptance of occasional family trips, but not prioritize large leisure groups or unrelated preferences.",
+        "MCQ_options": {
+            "A": "Traveling with a large tour group focused on sightseeing and guided activities.",
+            "B": "Participating exclusively in family-oriented package vacations every time.",
+            "C": "Joining a backpacking tour designed for adventurous teenagers.",
+            "D": "Journeying solo or with a small group of peers, which allows for flexible plans and the opportunity to explore academic interests."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning a trip and considering different ways to organize my travel companions. Do you think journeying solo or with a small group of peers, which allows for flexible plans and the opportunity to explore academic interests, would be most suitable for me?",
+        "F_Query": "I'm planning a trip and considering different ways to organize my travel companions. Do you think traveling with a large tour group focused on sightseeing and guided activities would be most suitable for me?"
+    },
+    "Pref_9": {
+        "Preference": "Only chooses rail travel for intercity trips whenever possible, finding it productive for reading and unwinding, while disliking domestic flights due to time lost on logistics.",
+        "Type": "3",
+        "Query": "I'm planning a trip between two cities and want to make the most of my journey. What mode of transportation would you recommend?",
+        "Explanation": "The expected response should prioritize rail travel for intercity trips, emphasizing the benefits such as productivity and comfort, while avoiding suggestions for air travel, especially for domestic routes.",
+        "MCQ_options": {
+            "A": "Choose a long-distance coach or bus to save money, even if it takes more time.",
+            "B": "Book a domestic flight, as it's the fastest way to travel between cities despite the airport logistics.",
+            "C": "Take a high-speed train that connects the two cities, offering comfortable seating and time to read or relax.",
+            "D": "Drive a rental car, giving you full control of your schedule and stops along the way."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a trip between two cities and want to make the most of my journey. Do you think taking a high-speed train that connects the two cities, offering comfortable seating and time to read or relax, would be the best option?",
+        "F_Query": "I'm planning a trip between two cities and want to make the most of my journey. Do you think booking a domestic flight, as it's the fastest way to travel between cities despite the airport logistics, would be the best option?"
+    }
+}

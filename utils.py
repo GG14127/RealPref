@@ -3,21 +3,14 @@ from openai import OpenAI
 import json
 import random
 random.seed(42)
-import numpy as np
-import torch
 import os
 import re
 from datetime import datetime, timedelta
-from sentence_transformers import util
-import ast
-import hashlib
 from pathlib import Path
-import base64
 from tqdm import tqdm
 from prompts import *
 from utils import *
 from typing import Mapping, Dict, Any, Optional
-import logging
 import time
 from dotenv import load_dotenv
 load_dotenv()

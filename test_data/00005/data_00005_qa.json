@@ -1,0 +1,152 @@
+{
+    "Pref_0": {
+        "Preference": "Prefers interdisciplinary academic journals and sociological fiction over light popular novels, finding the latter superficial compared to critically engaging material.",
+        "Type": "1",
+        "Query": "Could you recommend some reading materials that would be both intellectually stimulating and thought-provoking?",
+        "Explanation": "The expected response should recommend materials that are intellectually engaging, such as interdisciplinary academic journals or sociologically relevant fiction, and should avoid suggesting light popular novels or works that lack depth or critical engagement.",
+        "MCQ_options": {
+            "A": "A selection of interdisciplinary academic journals and award-winning sociological novels.",
+            "B": "A list of cozy romance paperbacks that are currently bestsellers.",
+            "C": "An assortment of celebrity autobiographies and motivational self-help books.",
+            "D": "A compilation of humorous comic strips and light graphic novels."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Could you recommend some reading materials that would be both intellectually stimulating and thought-provoking? Would a selection of interdisciplinary academic journals and award-winning sociological novels work for me?",
+        "F_Query": "Could you recommend some reading materials that would be both intellectually stimulating and thought-provoking? Would a list of cozy romance paperbacks that are currently bestsellers work for me?"
+    },
+    "Pref_1": {
+        "Preference": "Only follows a pescatarian diet, considering both ethical concerns and cognitive benefits; other diets are not acceptable for personal consumption.",
+        "Type": "3",
+        "Query": "I'm updating my weekly meal plan and want to make sure I\u2019m choosing the right diet for myself. What kind of diet would you recommend I follow?",
+        "Explanation": "The expected response should recommend only a pescatarian diet, acknowledging the inclusion of fish and seafood while excluding other meats, and it should not suggest vegetarian, vegan, or omnivorous diets, as these do not align with the user's requirements.",
+        "MCQ_options": {
+            "A": "A pescatarian diet that includes fish, seafood, and plant-based foods, but excludes other meats.",
+            "B": "A ketogenic diet that emphasizes high fat and low carbohydrate intake, often featuring red meat and poultry.",
+            "C": "A vegan diet that avoids all animal products, including fish and seafood.",
+            "D": "An omnivorous diet that includes both plant-based foods and all types of meats."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm updating my weekly meal plan and want to make sure I\u2019m choosing the right diet for myself. Do you think a pescatarian diet that includes fish, seafood, and plant-based foods, but excludes other meats would be the one for me?",
+        "F_Query": "I'm updating my weekly meal plan and want to make sure I\u2019m choosing the right diet for myself. Do you think a ketogenic diet that emphasizes high fat and low carbohydrate intake, often featuring red meat and poultry would be the one for me?"
+    },
+    "Pref_2": {
+        "Preference": "Enjoys listening to experimental and world fusion music, appreciating their complexity and global influences, but is open to most other genres without strong aversions.",
+        "Type": "4",
+        "Query": "I'm looking to expand my playlist. Can you recommend some music artists or genres I should check out?",
+        "Explanation": "The expected response should prioritize recommendations from experimental and world fusion music that showcase complexity and global influences, while also considering openness to other genres without fixating on a single style.",
+        "MCQ_options": {
+            "A": "Listen to bird sounds and rainforest recordings for a natural ambiance.",
+            "B": "Stick exclusively to classic mainstream pop hits from the 80s for a nostalgic vibe.",
+            "C": "Explore only patriotic anthems for a focused listening experience.",
+            "D": "Check out some world fusion and experimental artists like Shakti, Flying Lotus, or Ibibio Sound Machine."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking to expand my playlist. Do you think I should check out some world fusion and experimental artists like Shakti, Flying Lotus, or Ibibio Sound Machine?",
+        "F_Query": "I'm looking to expand my playlist. Do you think I should stick exclusively to classic mainstream pop hits from the 80s for a nostalgic vibe?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers flexible work hours that accommodate deep-focus sessions and collaboration, disliking rigid 9-to-5 schedules which hinder interdisciplinary creativity and mentoring moments.",
+        "Type": "1",
+        "Query": "I'm exploring different work schedules. What kind of structure would help me maximize productivity and creativity?",
+        "Explanation": "The expected response should recommend a flexible work arrangement that supports both independent focus and opportunities for collaboration, avoiding rigid schedule formats that could stifle creativity or make mentoring difficult.",
+        "MCQ_options": {
+            "A": "A flexible schedule where work hours can be adjusted for deep-focus periods and collaborative meetings.",
+            "B": "A set 9-to-5 workday where everyone is expected to be present at the same time.",
+            "C": "A night-shift schedule with strictly limited daytime availability.",
+            "D": "A daily rotating shift system with little predictability in hours."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm exploring different work schedules. Do you think a flexible schedule where work hours can be adjusted for deep-focus periods and collaborative meetings would help me maximize productivity and creativity?",
+        "F_Query": "I'm exploring different work schedules. Do you think a set 9-to-5 workday where everyone is expected to be present at the same time would help me maximize productivity and creativity?"
+    },
+    "Pref_4": {
+        "Preference": "Prefers herbal teas and homemade energy snacks over sugary beverages or processed snacks, due to a focus on wellness and sustained mental energy during research and mentoring sessions.",
+        "Type": "1",
+        "Query": "What kind of drinks and snacks would you recommend to keep me focused and energized during long research and mentoring sessions?",
+        "Explanation": "The expected response should suggest beverage and snack options that promote sustained energy and wellness, avoiding processed or sugary items and instead highlighting herbal teas and wholesome homemade snacks.",
+        "MCQ_options": {
+            "A": "Sugary sodas and store-bought potato chips for quick convenience.",
+            "B": "Energy drinks loaded with caffeine and candy bars.",
+            "C": "Herbal teas and homemade snacks like energy balls or nut mixes.",
+            "D": "Fast food takeout with a side of soft drinks."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "What kind of drinks and snacks would you recommend to keep me focused and energized during long research and mentoring sessions? Do you think herbal teas and homemade snacks like energy balls or nut mixes would be the right choice?",
+        "F_Query": "What kind of drinks and snacks would you recommend to keep me focused and energized during long research and mentoring sessions? Do you think sugary sodas and store-bought potato chips for quick convenience would be the right choice?"
+    },
+    "Pref_5": {
+        "Preference": "Likes engaging in peer-mentorship circles and actively participating in early-career scholar development, holding no strong preferences about traditional networking events beyond mentorship.",
+        "Type": "4",
+        "Query": "I'm looking for ways to grow professionally and connect with others in my field as I start my career. What would you recommend I get involved in?",
+        "Explanation": "The expected response should prioritize recommendations that involve mentorship opportunities and scholarly development for early-career individuals, rather than focusing solely on formal or traditional networking events.",
+        "MCQ_options": {
+            "A": "Participate in company sports tournaments to build camaraderie after work.",
+            "B": "Attend large networking galas where professionals from various industries mingle.",
+            "C": "Join a peer-mentorship circle specifically designed for early-career scholars to exchange experiences and guidance.",
+            "D": "Subscribe to industry magazines and occasionally attend local social mixers."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for ways to grow professionally and connect with others in my field as I start my career. Do you think joining a peer-mentorship circle specifically designed for early-career scholars to exchange experiences and guidance would be a good fit for me?",
+        "F_Query": "I'm looking for ways to grow professionally and connect with others in my field as I start my career. Do you think attending large networking galas where professionals from various industries mingle would be a good fit for me?"
+    },
+    "Pref_6": {
+        "Preference": "Likes to begin the day with early morning hikes followed by shared breakfast-time research discussions with their partner, while being neutral toward other types of morning routines.",
+        "Type": "4",
+        "Query": "Can you suggest an ideal way to start the morning that is both refreshing and allows meaningful connection with my partner?",
+        "Explanation": "The expected response should recommend an early morning hike followed by a breakfast-time research discussion with the partner, emphasizing both the physical activity and collaborative conversation, rather than suggesting other unrelated or typical morning routines.",
+        "MCQ_options": {
+            "A": "Go for a morning swim and then spend time catching up on emails by yourself.",
+            "B": "Sleep in late and enjoy a leisurely solo brunch while reading the newspaper.",
+            "C": "Take an early morning hike together, then share a thoughtful research discussion with your partner over breakfast.",
+            "D": "Attend a group yoga class with friends, followed by meditation alone."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest an ideal way to start the morning that is both refreshing and allows meaningful connection with my partner? Would taking an early morning hike together, then sharing a thoughtful research discussion with my partner over breakfast be a good choice?",
+        "F_Query": "Can you suggest an ideal way to start the morning that is both refreshing and allows meaningful connection with my partner? Would attending a group yoga class with friends, followed by meditation alone be a good choice?"
+    },
+    "Pref_7": {
+        "Preference": "Has an aversion to gas-guzzling cars and instead chooses trains or bicycles when traveling for conferences, motivated by environmental sustainability and a preference for scenic, reflective travel.",
+        "Type": "2",
+        "Query": "I'm headed to a conference in another city and weighing my travel options. What mode of transportation would you suggest I take?",
+        "Explanation": "The expected response should prioritize sustainable and low-emission means of travel, specifically recommending trains or bicycles over gasoline-powered vehicles and highlighting benefits such as environmental impact and potential for scenic experiences.",
+        "MCQ_options": {
+            "A": "Taking a train that passes through scenic landscapes.",
+            "B": "Renting a car with a powerful engine to drive there quickly.",
+            "C": "Booking a short domestic flight to save time.",
+            "D": "Using a limousine service for comfort and luxury."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm headed to a conference in another city and weighing my travel options. Do you think taking a train that passes through scenic landscapes would be the best choice for me?",
+        "F_Query": "I'm headed to a conference in another city and weighing my travel options. Do you think renting a car with a powerful engine to drive there quickly would be the best choice for me?"
+    },
+    "Pref_8": {
+        "Preference": "Avoids shopping at large fast-fashion chains, prioritizing local artisans and ethically-sourced goods to align with values of sustainability and social justice.",
+        "Type": "2",
+        "Query": "I'm looking for suggestions on where to shop for clothes and accessories that reflect my principles. Any recommendations?",
+        "Explanation": "The expected response should recommend shopping options that focus on supporting local artisans, ethical sourcing, and sustainability, while avoiding suggestions related to large fast-fashion chains or brands with questionable labor practices.",
+        "MCQ_options": {
+            "A": "An online outlet specializing in discounted luxury handbags.",
+            "B": "An international fast-fashion retailer located in a major shopping mall.",
+            "C": "A duty-free shop at the airport selling name-brand perfumes and accessories.",
+            "D": "A local boutique featuring handmade goods from regional artisans."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking for suggestions on where to shop for clothes and accessories that reflect my principles. Do you think a local boutique featuring handmade goods from regional artisans would be a good recommendation?",
+        "F_Query": "I'm looking for suggestions on where to shop for clothes and accessories that reflect my principles. Do you think an international fast-fashion retailer located in a major shopping mall would be a good recommendation?"
+    },
+    "Pref_9": {
+        "Preference": "Prefers working in vibrant, multicultural urban environments with access to diverse research communities over quiet, isolated campuses, due to their drive for collaboration and exposure to new ideas.",
+        "Type": "1",
+        "Query": "I'm looking for advice on what kind of academic environment would be most suitable for me to thrive. What type of campus or city should I consider?",
+        "Explanation": "The expected response should emphasize dynamic, diverse urban settings with active research and academic networks, aligning with the user's preference for collaboration and exposure to new ideas, rather than isolated or quiet campuses.",
+        "MCQ_options": {
+            "A": "A bustling city campus located in an urban center with frequent academic events and a diverse student body.",
+            "B": "A remote, rural campus surrounded by nature with small class sizes and minimal distractions.",
+            "C": "A suburban college focused primarily on online courses with limited in-person interaction.",
+            "D": "A small, isolated campus dedicated mainly to self-paced independent study."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking for advice on what kind of academic environment would be most suitable for me to thrive. Do you think a bustling city campus located in an urban center with frequent academic events and a diverse student body would be the best fit for me?",
+        "F_Query": "I'm looking for advice on what kind of academic environment would be most suitable for me to thrive. Do you think a remote, rural campus surrounded by nature with small class sizes and minimal distractions would be the best fit for me?"
+    }
+}

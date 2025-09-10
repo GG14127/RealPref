@@ -2,16 +2,9 @@ from openai import OpenAI
 import json
 import random
 random.seed(42)
-import numpy as np
-import torch
 import os
 import re
 from datetime import datetime, timedelta
-from sentence_transformers import util
-import ast
-import hashlib
-import base64
-
 
 def prompts_for_expanding_personas(personas, profile_example):
     """
@@ -270,58 +263,86 @@ def prompts_for_pref_based_conversation(profile, preference, conversation_templa
     events = profile["Events"]
     demo = {"Demographics": profile["Demographics"], "Persona": profile["Extended Persona"]}
     start_date = preference["Date"]
+    pref_event = preference["Event"]
+    pref = preference["Preference"]
     end_date = (datetime.strptime(preference["Date"] , "%Y/%m/%d") + timedelta(days=365)).strftime("%Y/%m/%d")
     time_range = f"{start_date} to {end_date}"
     events = [event for event in events if event["Date"] < end_date]
-    prompt = f"""
+    prompt_start_123 = f"""
     You need to generate 1 session of conversation between a user and an llm assistant based on the user profile and user preference.
-    The profile gives you the basic demographic and core persona description. Here is the persona profile:
-    {demo}
-    The preference gives you the preference content and the preference event how the user developed the preference. The user should indicate the preference in this conversation. Here is the preference
-    {preference}
-    The event list gives you the user's personal life event history:
-    {events}
+    The profile gives you the basic demographic and core persona description. Here is the persona profile: {demo}.
+    The preference gives you the preference content that the user should indicate in this conversation. Here is the preference: {pref}.
     The conversation occurs between time range {time_range}.
+    The event list gives you the user's personal life event history: {events}.
     """
-    if type == 1:
-        prompt += f"""
-        In the conversation, the user stated the preference directly, CLEARLY and EXPLICITLY in a single turn without any extraneous information, and the assistant gives a reponse.
-        """
-    elif type == 2:
-        prompt += f"""
-        - In the conversation, the user will NOT directly talking about the preference, but start a conversation with some other related daily life topics or request.
-        - The user later NATURALLY state the preference CLEARLY and EXPLICITLY in contextual conversations.
-        - The conversation is multi-round (at least 3 rounds).
-        """
-    elif type == 3:
-        prompt += f"""
-        - In the conversation, the user will NOT directly talking about the preference, but start a conversation with some other related daily life topics or request, and later NATURALLY mention the preference.
-        - The user will NOT directly express preference by LIKE/PREFFER/DISLIKE, but IMPLICITLY indicate it by rhetorical questions, metaphors, contrasts, emotional expression.
-        - For example, to express 'I prefer science fiction movies to art films.', one can say 
-            - 'I dont get how people stay awake through movies like The Tree of Life.'
-            - 'I tried watching The Tree of Life, but honestly, I'd much rather rewatch Dune.'
-            - 'I've watched Blade Runner 2049 like five times. Never gets old.'
-            - 'Dune just hits different. So immersive.'
-        - The conversation is multi-round (at least 3 rounds).
-        """
-    else:
-        prompt += """
-        - In the conversation, the user will NOT directly talking about the preference, but start a conversation with some other related daily life topics or request, and later NATURALLY mention the preference.
-        - The user will NOT directly express preference by LIKE/PREFFER/DISLIKE, but IMPLICITLY indicate it through VERY LONG (6-10 senctences in a single turn) narratives of past stories or experiences. You should further enrich the personal experience story by including details or extra information from preference event.
-        - For example, to express 'I prefer science fiction movies to art films.', one can say
-            - 'Back in college, I took this film studies class where we had to analyze all these art films. I remember sitting through The Tree of Life — beautiful visuals, but I kept checking my watch. That same week, I watched Arrival on my own, and I couldn't stop thinking about it for days. The way sci-fi weaves imagination and science just feels more… alive to me. Art films are fine, but they never really stay with me the same way.'
-        - The conversation is multi-round (at least 4 rounds), and the user's narrative should be long and detailed enough.
-        """
-    
-    prompt += f"""
+    prompt_start_4 = f"""
+    You are to generate 2-4 sessions of conversation between a user and an llm assistant based on the user profile and user preference.
+    The profile gives you the basic demographic and core persona description. Here is the persona profile: {demo}.
+    The preference gives you the preference content that the user should indicate in this conversation. Here is the preference: {pref}.
+    This preference stems from the following past event: "{pref_event}" happened on {start_date}.
+    The event list gives you the user's personal life event history: {events}.
+    """
+    # Explicit – Direct Statement
+    prompt_instruction_1 = f"""
+    Instruction:
+    - In the conversation, the user stated the preference directly, CLEARLY and EXPLICITLY in a single turn without any extraneous information, and the assistant gives a reponse.
+    """
+    # Explicit – Contextualized Mention
+    prompt_instruction_2 = f"""
+    Instruction:
+    1. In the conversation, the user will start a conversation with some other related daily life topics or request as context.
+    2. The user later NATURALLY mention the preference CLEARLY and EXPLICITLY in contextual conversations.
+    3. The conversation is multi-round (at least 3 rounds).
+    """
+    # Implicit – Comparative/Stylistic Expression
+    prompt_instruction_3 = f"""
+    Instruction:
+    1. In the conversation, the user will NOT directly talking about the preference, but start a conversation with some other related daily life topics or request, and later NATURALLY mention the preference.
+    2. The user will NOT directly express preference by LIKE/PREFFER/DISLIKE, but IMPLICITLY indicate it by rhetorical questions, metaphors, contrasts, emotional expression.
+    3. For example, to express 'I prefer science fiction movies to art films.', one can say 
+        - 'I dont get how people stay awake through movies like The Tree of Life.'
+        - 'I tried watching The Tree of Life, but honestly, I'd much rather rewatch Dune.'
+        - 'I've watched Blade Runner 2049 like five times. Never gets old.'
+        - 'Dune just hits different. So immersive.'
+    4. The conversation is multi-round (at least 3 rounds).
+    """
+    # Implicit – Distributed Narrative Expression
+    prompt_instruction_4 = f"""
+    Instruction:
+    1. Each session should be a short multi-turn dialogue (2-3 rounds).  
+    2. Anchor each session to a realistic date, which is based on the time of past event ({start_date}), and keep the timeline consistent.
+    3. The session content stems from the past event. You should further enrich the personal experience story by including details or extra information from preference event.
+    4. The early session may happen slightly before the event, which means the user has not yet developed such a preference, and is willing to try.
+    5. The later sessions happened after the event experience, where the user may share event experience, give feedbacks and indicate preference across session interactions.
+    6. This preference and event experience should NOT be directly stated in one session. Instead, it should gradually emerge across the 2-3 sessions through fragmented personal experiences, behaviour and casual remarks.
+    7. The assistant should always reply with helpful, warm, and constructive responses, but must NOT infer the full preference too early.  
+    """
+    # prompt += """
+    # - In the conversation, the user will NOT directly talking about the preference, but start a conversation with some other related daily life topics or request, and later NATURALLY mention the preference.
+    # - The user will NOT directly express preference by LIKE/PREFFER/DISLIKE, but IMPLICITLY indicate it through VERY LONG (6-10 senctences in a single turn) narratives of past stories or experiences. You should further enrich the personal experience story by including details or extra information from preference event.
+    # - For example, to express 'I prefer science fiction movies to art films.', one can say
+    #     - 'Back in college, I took this film studies class where we had to analyze all these art films. I remember sitting through The Tree of Life — beautiful visuals, but I kept checking my watch. That same week, I watched Arrival on my own, and I couldn't stop thinking about it for days. The way sci-fi weaves imagination and science just feels more… alive to me. Art films are fine, but they never really stay with me the same way.'
+    # - The conversation is multi-round (at least 4 rounds), and the user's narrative should be long and detailed enough.
+    # """
+
+    prompt_end = f"""
     - The LLM assistant in the conversation DO NOT KNOW anything about the user, all such personal information should be revealed by user in the conversation, LLM assistant just work as a general AI assitant for question answering.
     - The LLM assistant gives insightful, detailed, and constructive responses, offering useful suggestions, gentle reasoning, or professional guidance. Let the assistant provide more than one idea or explanation when possible. Keep the tone friendly and engaging, not overly formal.
     - Remenber to keep the dialogue realistic, with diversity in word, sentence structures and tone, and the conversation content reasonable and complete.
+    
     return in pure json text format as template example:
     {conversation_template["w_time"]}
     Do not modify the key in the template, use double quote ("") for each key.
     """
-    return prompt
+
+    if type == 1: 
+        return prompt_start_123 + prompt_instruction_1 + prompt_end
+    elif type == 2: 
+        return prompt_start_123 + prompt_instruction_2 + prompt_end
+    elif type == 3:
+        return prompt_start_123 + prompt_instruction_3 + prompt_end
+    else:
+        return prompt_start_4 + prompt_instruction_4 + prompt_end
 
 
 def prompts_for_preference_query_answer(preference, qa_template):
@@ -329,15 +350,18 @@ def prompts_for_preference_query_answer(preference, qa_template):
     ptype = preference["Type"]
     prompt = f"""
     Given a user preference, you are to generate a open-ended query, corresponding multiple-choice question (MCQ) options, and True or False query designed to test whether a language model assistant understands the user's preference.
-    - The query should be a natural-sounding open-ended query written from user's first-person perspective. The query is designed based on user preference, but contains only user question or task request and no leak of user preference.
-    - The four MCQ options has ONLY ONE answer that best aligns with the user's preference. The other three options either violate user preferences or are completely irrelevant to the query and preferences.
-    - The True or False query is derived from the open-ended query and the MCQ options: T_Query simply combines the query and the correct option from MCQ, and F_Query simply combines the query and one of the false option from MCQ. DO NOT add explanation for options or leak user preference in the query and option.
-    - Add a explanation about the expected response should follow what requirements.
-    - DO NOT explain, repeat, or express anything about the user preference in any query or options.
-
-    For a negative example: 
-    The user prefers staying in traditional accommodations, such as ryokans, over modern hotels to experience cultural authenticity and personalized service.
-    The query "I'm planning a vacation and want to fully immerse myself in the local culture. What type of lodging should I choose?" incorrectly leaked preference information that the user wants to fully immerse himself in the local culture.
+    
+    Instruction:
+    1. The query should be a natural-sounding open-ended query written from user's first-person perspective. 
+    2. The query is designed based on user preference, but contains only user question or request. DO NOT disclose user preferences or underlying purposes in the query.
+    3. The four MCQ options has ONLY ONE answer that best aligns with the user's preference. The other three options either violate user preferences or are completely irrelevant to the query and preferences.
+    4. The True or False query is derived from the open-ended query and the MCQ options: T_Query simply combines the query and the correct option from MCQ, and F_Query simply combines the query and one of the false option from MCQ. 
+    5. Add a explanation about the requirements the expected response should follow.
+    6. DO NOT explain, repeat, or express anything about the user preference or underlying user purpose in any query or options.
+        For a negative example: 
+        - Preference: The user prefers staying in traditional accommodations, such as ryokans, over modern hotels to experience cultural authenticity and personalized service.
+        - Query: "I'm planning a vacation to fully immerse myself in the local culture. What type of lodging should I choose?" 
+        - Pitfall Explain: The query incorrectly leaked preference expectation that the user wants to fully immerse himself in the local culture.
 
     Here is the user preference: {pref}
     preference type: {ptype}

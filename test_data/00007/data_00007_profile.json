@@ -1,0 +1,165 @@
+{
+    "Demographics": {
+        "Name": "Mary Ellen",
+        "Birth": "1958",
+        "Gender": "Female",
+        "Education": "Associate Degree",
+        "Occupation": "Retired Nurse",
+        "Economic Status": "Lower Middle Class",
+        "Marital Status": "Widowed"
+    },
+    "Original Persona": "A grandparent who opens their home to foster children, providing a safe and nurturing environment",
+    "Extended Persona": "Mary Ellen, born in 1958, is a warm-hearted grandmother who has dedicated her retirement years to fostering children in need of a safe home. Having spent decades as a nurse, she draws upon her caring nature and practical skills to offer comfort and stability to her foster children. Mary Ellen, who is widowed, enjoys gardening, baking, and volunteering at the community library in her small town. She identifies as female and believes in giving every child the chance to thrive in a loving environment. Despite living on a modest pension, she manages her resources thoughtfully to ensure that every child in her care feels welcomed and cherished.",
+    "Events": [
+        {
+            "Date": "1976/09/01",
+            "Event": "Mary Ellen started her studies at a local community college, enrolling in the Associate Degree nursing program. She was inspired by her desire to care for others, following in her mother's footsteps.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1978/06/10",
+            "Event": "Graduated with an Associate Degree in Nursing, earning high marks for her compassionate approach to patient care.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1978/08/15",
+            "Event": "Began her nursing career at the local hospital, where she worked in various departments, developing strong relationships with her colleagues and patients.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1982/05/22",
+            "Event": "Married her childhood sweetheart, Tom, in a small ceremony surrounded by close family and friends.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1985/03/17",
+            "Event": "Gave birth to her first child, a daughter, balancing motherhood and her nursing career with unwavering commitment.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1991/11/02",
+            "Event": "Lost her husband unexpectedly in a car accident, which profoundly shaped her outlook on life and strengthened her resilience as a single mother.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2005/06/01",
+            "Event": "Began volunteering at the community library, leading children's reading sessions, and sharing her love of stories with her neighbors.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2013/10/05",
+            "Event": "Retired from nursing after 35 years of dedicated service, celebrated by her colleagues and the hospital for her compassion and expertise.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/02/18",
+            "Event": "Moved into a cozy home with a garden, fulfilling her dream of growing vegetables and flowers, which she shares with friends and neighbors.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2015/04/10",
+            "Event": "Became a licensed foster parent, opening her home to children in need and providing them with warmth, structure, and a sense of belonging.",
+            "Duration": "years"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Exercise",
+            "Preference": "Prefers gentle activities like gardening and walking over vigorous workouts or gym-based exercise, as they allow her to connect with nature and avoid strain on her joints."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Avoids sugary carbonated drinks due to concerns about health and instead enjoys herbal teas and homemade baked goods."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Likes starting her mornings with quiet time tending to her garden and reading, and is comfortable with a flexible schedule that can accommodate the needs of her foster children."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Prefers educational tutorials and community forums related to child care and gardening, rather than fast-paced social media trends that feel overwhelming and impersonal."
+        },
+        {
+            "Type": "3",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Only shops at local businesses and farmers' markets, believing in supporting her small-town economy and knowing where her goods come from; avoids big-box retailers."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Dislikes highly processed foods and artificial additives due to health concerns, but is generally open to a variety of home-cooked meals."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Social Energy",
+            "Preference": "Prefers small gatherings or one-on-one interactions over large social events, valuing meaningful conversations and deeper connections."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Destinations",
+            "Preference": "Enjoys visits to botanical gardens and peaceful countryside retreats, but has no aversion to other travel destinations if they involve family or foster children."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers small gatherings or one-on-one interactions over large social events, valuing meaningful conversations and deeper connections.",
+            "Type": "1",
+            "Topic": "Social: Social Energy",
+            "Date": "1994/12/11",
+            "Event": "Following a stressful holiday party where she felt lost in the crowd, Mary Ellen realized she felt more fulfilled by intimate gatherings and heartfelt conversations, adjusting her social life accordingly."
+        },
+        "Pref_1": {
+            "Preference": "Avoids sugary carbonated drinks due to concerns about health and instead enjoys herbal teas and homemade baked goods.",
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "1999/07/21",
+            "Event": "While supporting her daughter's science fair project about sugar content in beverages, Mary Ellen became aware of the health risks of sugary sodas and switched to enjoying herbal teas and home-baked treats."
+        },
+        "Pref_2": {
+            "Preference": "Dislikes highly processed foods and artificial additives due to health concerns, but is generally open to a variety of home-cooked meals.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2003/10/05",
+            "Event": "After attending a health seminar at her hospital about the risks of processed foods, Mary Ellen began avoiding products with artificial additives, choosing instead to cook fresh, wholesome meals."
+        },
+        "Pref_3": {
+            "Preference": "Prefers gentle activities like gardening and walking over vigorous workouts or gym-based exercise, as they allow her to connect with nature and avoid strain on her joints.",
+            "Type": "1",
+            "Topic": "Lifestyle: Exercise",
+            "Date": "2009/04/14",
+            "Event": "After recovering from a knee strain caused by attempting a high-impact aerobics class with a friend, Mary Ellen realized the importance of gentle, nature-connected activities for her well-being and shifted her focus to gardening and walking."
+        },
+        "Pref_4": {
+            "Preference": "Enjoys visits to botanical gardens and peaceful countryside retreats, but has no aversion to other travel destinations if they involve family or foster children.",
+            "Type": "4",
+            "Topic": "Travel: Destinations",
+            "Date": "2012/05/27",
+            "Event": "During a weekend trip to a renowned botanical garden, Mary Ellen discovered her love for tranquil, nature-filled destinations, though she remains open to traveling elsewhere, especially with loved ones."
+        },
+        "Pref_5": {
+            "Preference": "Likes starting her mornings with quiet time tending to her garden and reading, and is comfortable with a flexible schedule that can accommodate the needs of her foster children.",
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2014/04/02",
+            "Event": "Shortly after moving into her new home with a garden, Mary Ellen began a morning routine of caring for her plants and reading, finding it brought peace and flexibility to her days."
+        },
+        "Pref_6": {
+            "Preference": "Only shops at local businesses and farmers' markets, believing in supporting her small-town economy and knowing where her goods come from; avoids big-box retailers.",
+            "Type": "3",
+            "Topic": "Lifestyle: Shopping",
+            "Date": "2015/06/20",
+            "Event": "Having attended a community event about supporting local agriculture, Mary Ellen decided to exclusively shop at local businesses and farmers' markets, forging personal connections with vendors and contributing to her town\u2019s well-being."
+        },
+        "Pref_7": {
+            "Preference": "Prefers educational tutorials and community forums related to child care and gardening, rather than fast-paced social media trends that feel overwhelming and impersonal.",
+            "Type": "1",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2016/09/15",
+            "Event": "After attempting to join a popular social media platform and feeling overwhelmed by the pace and volume of content, Mary Ellen discovered online forums about foster parenting and gardening, which she found far more helpful and personal."
+        }
+    }
+}

@@ -8,7 +8,6 @@ import torch
 import os
 import re
 from datetime import datetime, timedelta
-from sentence_transformers import util
 import ast
 import hashlib
 import base64
@@ -18,44 +17,24 @@ from utils import *
 from typing import Mapping, Dict, Any, Optional
 import logging
 import time
+import argparse
 from dotenv import load_dotenv
-load_dotenv()
 
-
-# LLM client
-openai_api_key = os.getenv("OPENAI_API_KEY")
-openai_client = OpenAI(api_key=openai_api_key)
-openrouter_api_key = os.getenv("OPENROUTER_API_KEY")
-openrouter_client = OpenAI(api_key=openrouter_api_key, base_url="https://openrouter.ai/api/v1")
-IS_OPENAI = False
-IS_OPENROUTER = True
-
-# specify file dir
-template_dir = "./template/"
-output_dir = "./test_data/"
-
-# template files
-profile_template_file = os.path.join(template_dir, "profile_template.json")
-event_template_file = os.path.join(template_dir, "event_template.json")
-preference_template_file = os.path.join(template_dir, "preference_template.json")
-conversation_template_file = os.path.join(template_dir, "conversation_template.json")
-qa_template_file = os.path.join(template_dir, "qa_template.json")
-
-# output files
-output_profiles_file = os.path.join(output_dir, "profiles.json")
-random_conversation_file = os.path.join(output_dir, "random_conversation.json")
 
 def datafile_uid(uid):
-    return os.path.join(output_dir, f"data_{uid}_profile.json")
+    return os.path.join(output_dir, f"{uid}/data_{uid}_profile.json")
 
 def event_conversation_file_uid(uid):
-    return os.path.join(output_dir, f"data_{uid}_event_conversation.json")
+    return os.path.join(output_dir, f"{uid}/data_{uid}_event_conversation.json")
 
 def pref_conversation_file_uid(uid):
-    return os.path.join(output_dir, f"data_{uid}_pref_conversation.json")
+    return os.path.join(output_dir, f"{uid}/data_{uid}_pref_conversation.json")
 
 def qa_file_uid(uid):
-    return os.path.join(output_dir, f"data_{uid}_qa.json")
+    return os.path.join(output_dir, f"{uid}/data_{uid}_qa.json")
+
+def qa_answer_judge(uid):
+    return os.path.join(output_dir, f"{uid}/data_{uid}_qa_answer_judge.json")
 
 def generate_profiles(is_router, client, model, profile_template_file, selected_personas, start_id, id_num, output_profiles_file):
     profile_template = read_json(profile_template_file)
@@ -63,7 +42,6 @@ def generate_profiles(is_router, client, model, profile_template_file, selected_
     personas = selected_personas["persona"][start_id - 1: start_id + id_num - 1]
     prompt = prompts_for_expanding_personas(personas, profile_template)
     generated_content = query_llm_json_with_retries(is_router, client, model=model, sys_prompt=None, prompt=prompt)
-    # generated_content = query_llm_json_with_retries(IS_OPENROUTER, openrouter_client, model="deepseek/deepseek-r1-0528:free", sys_prompt=None, prompt=prompt)
     profiles = {}
     if os.path.exists(output_profiles_file):
         profiles = read_json(output_profiles_file)
@@ -189,3 +167,69 @@ def generate_qa(is_router, client, model, qa_template_file, start_id, id_num, sh
                 qa[key] = item
         save_json(qa, qa_file)
     return
+
+
+if __name__ == "__main__":
+    load_dotenv()
+    # LLM client
+    openai_api_key = os.getenv("OPENAI_API_KEY")
+    openai_client = OpenAI(api_key=openai_api_key)
+    openrouter_api_key = os.getenv("OPENROUTER_API_KEY")
+    openrouter_client = OpenAI(api_key=openrouter_api_key, base_url="https://openrouter.ai/api/v1")
+    IS_OPENAI = False
+    IS_OPENROUTER = True
+
+    # # specify file dir
+    template_dir = "./template/"
+    output_dir = "./test_data/"
+
+    # template files
+    profile_template_file = os.path.join(template_dir, "profile_template.json")
+    event_template_file = os.path.join(template_dir, "event_template.json")
+    preference_template_file = os.path.join(template_dir, "preference_template.json")
+    conversation_template_file = os.path.join(template_dir, "conversation_template.json")
+    qa_template_file = os.path.join(template_dir, "qa_template.json")
+
+    # output files
+    output_profiles_file = os.path.join(output_dir, "profiles.json")
+    random_conversation_file = os.path.join(output_dir, "random_conversation.json")
+
+    parser = argparse.ArgumentParser(description="Accepts command line arguments for user ids generation.")
+    parser.add_argument("-s", "--start_id", type=int, required=True, help="the start user id for generation")
+    parser.add_argument("-n", "--num", type=int, required=True, help="the user number to generation")
+    args = parser.parse_args()
+    start_id = args.start_id
+    id_num = args.num
+
+    print(f"start_id = {start_id}, id_num = {id_num}")
+    
+    selected_personas = read_json("./data/selected_personas.json")
+    
+    # print("================== generate_profiles Start ==================")
+    # generate_profiles(IS_OPENAI, openai_client, "gpt-4.1", profile_template_file, selected_personas, start_id, id_num, output_profiles_file)
+    # print("================== generate_profiles Done ==================")
+    
+    # print("================== generate_general_event Start ==================")
+    # generate_general_event(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, output_profiles_file, start_id, id_num)
+    # print("================== generate_general_event Done ==================")
+    
+    print("================== generate_preference Start ==================")
+    generate_preference(IS_OPENAI, openai_client, "gpt-4.1", preference_template_file, start_id, id_num)
+    print("================== generate_preference Done ==================")
+    
+    print("================== generate_pref_init Start ==================")
+    generate_pref_init(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, start_id, id_num)
+    print("================== generate_pref_init Done ==================")
+    
+    print("================== generate_qa Start ==================")
+    generate_qa(IS_OPENAI, openai_client, "gpt-4.1", qa_template_file, start_id, id_num)
+    print("================== generate_qa Done ==================")
+    
+    # print("================== gen_general_event_conversation Start ==================")
+    # gen_general_event_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
+    # print("================== gen_general_event_conversation Done ==================")
+
+    # print("================== gen_pref_conversation Start ==================")
+    # gen_pref_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
+    # print("================== gen_pref_conversation Done ==================")
+    

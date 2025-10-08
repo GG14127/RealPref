@@ -1,0 +1,1 @@
+python .\prepare_data.py -s 1 -n 1 >> ./log/output.log 2>&1

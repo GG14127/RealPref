@@ -107,3 +107,34 @@ def query_llm_json_with_retries(is_router, client, model, sys_prompt, prompt, ma
             print(f"Error exception. Retring in {retry_interval_sec} sec... ({n_attempts_remaining - 1} attempts remaining)", flush=True)
             time.sleep(retry_interval_sec)
     return {}
+
+
+def query_llm_with_retries(is_router, client, model, sys_prompt, prompt, max_retries=5, retry_interval_sec=20, **kwargs):
+    for n_attempts_remaining in range(max_retries, 0, -1):
+        if sys_prompt:
+            input = [
+                        {"role": "system", "content": sys_prompt},
+                        {"role": "user", "content": prompt},
+                    ]
+        else:
+            input = [
+                        {"role": "user", "content": prompt},
+                    ]
+        try:
+            if not is_router:
+                response = client.responses.create(
+                    model=model,
+                    input=input
+                )
+                generated_content = response.output_text
+            else:
+                response = client.chat.completions.create(
+                    model=model,
+                    messages=input,
+                    **kwargs)
+                generated_content = response.choices[0].message.content
+            return generated_content
+        except:
+            print(f"Error exception. Retring in {retry_interval_sec} sec... ({n_attempts_remaining - 1} attempts remaining)", flush=True)
+            time.sleep(retry_interval_sec)
+    return {}

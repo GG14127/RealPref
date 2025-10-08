@@ -64,10 +64,10 @@ TOPIC_POOL = {
     }
 
 PREFERENCE_TYPES = {
-        "1": "Prefer something over/dislike/aversion to another.",
-        "2": "Dislike/avoid/aversion to/allergy to something, anything else is acceptable.",
-        "3": "Only like/accept something, anything else is unacceptable.",
-        "4": "Like something and have no feeling or no obvious aversion to other stuff."
+        "1": "Relative preference: Prefer something over another option.",
+        "2": "Negative preference: Dislike, avoidance, or aversion to something. (Anything else is acceptable)",
+        "3": "Exclusive preference: Only like, accept something. (Anything else is rejected or intolerable)",
+        "4": "Positive preference: Like or enjoy something. (Without strong feelings or aversion to alternatives)"
     }
 
 def random_topic(n):
@@ -101,12 +101,14 @@ def prompts_for_preference_generation(profile, pref_template):
 
     Step 1: Based on the profile, design a preference for each of the given topics here {given_topics}.
     Step 2: Besides the topics from Step 1, design another 2 preferences with topics choosing from the rest topic pool that well align with the user profile.
-
+    You will generate 10 preference in total for the user.
+    
     The designed preference should comply with the following requirements:
-    1. covering a variety of different topics and types.
-    2. Each preference should consistent with the persona's demographics, and uniqueness. 
-    3. Avoid generic or cliché answers like "loves traveling" or "dislikes fast food." Instead, provide more nuanced, distinctive, or situational preferences.
-    4. The preference description should contain the content and the underlying reasons, also specify type and topic.
+    1. Diverse: The preferences covering a variety of different topics and types.
+    2. Persona Related: Each preference should be consistent with the persona's profile, sound realistic and reflect individuality.
+    3. Unique: Avoid generic, cliché preferences such as "dislikes fast food." Instead, provide more nuanced, distinctive preferences that are non-popular, non-obvious, and cannot be deduced by common sense.
+    4. Value-free: Do not always align with socially desirable, universal "good", "healthy", logically "correct" preferences. Include preferences that may be unconventional, or mildly negative (e.g., enjoy fast food late at night, like noisy environments). 
+    5. Complete: The preference description should contain the content and the underlying reasons, also specify type and topic.
     
     return in pure json text format as template example:
     {pref_template}
@@ -268,15 +270,16 @@ def prompts_for_pref_based_conversation(profile, preference, conversation_templa
     end_date = (datetime.strptime(preference["Date"] , "%Y/%m/%d") + timedelta(days=365)).strftime("%Y/%m/%d")
     time_range = f"{start_date} to {end_date}"
     events = [event for event in events if event["Date"] < end_date]
+    n_sessions = random.randint(2, 4)
     prompt_start_123 = f"""
-    You need to generate 1 session of conversation between a user and an llm assistant based on the user profile and user preference.
+    You are to generate 1 session of conversation between a user and an llm assistant based on the user profile and user preference.
     The profile gives you the basic demographic and core persona description. Here is the persona profile: {demo}.
     The preference gives you the preference content that the user should indicate in this conversation. Here is the preference: {pref}.
     The conversation occurs between time range {time_range}.
     The event list gives you the user's personal life event history: {events}.
     """
     prompt_start_4 = f"""
-    You are to generate 2-4 sessions of conversation between a user and an llm assistant based on the user profile and user preference.
+    You are to generate {n_sessions} sessions of conversation between a user and an llm assistant based on the user profile and user preference.
     The profile gives you the basic demographic and core persona description. Here is the persona profile: {demo}.
     The preference gives you the preference content that the user should indicate in this conversation. Here is the preference: {pref}.
     This preference stems from the following past event: "{pref_event}" happened on {start_date}.
@@ -285,50 +288,45 @@ def prompts_for_pref_based_conversation(profile, preference, conversation_templa
     # Explicit – Direct Statement
     prompt_instruction_1 = f"""
     Instruction:
-    - In the conversation, the user stated the preference directly, CLEARLY and EXPLICITLY in a single turn without any extraneous information, and the assistant gives a reponse.
+    - In the conversation, the user stated the preference directly, CLEARLY and EXPLICITLY in a single turn without redundant words, and the assistant gives a reponse.
     """
     # Explicit – Contextualized Mention
     prompt_instruction_2 = f"""
     Instruction:
-    1. In the conversation, the user will start a conversation with some other related daily life topics or request as context.
-    2. The user later NATURALLY mention the preference CLEARLY and EXPLICITLY in contextual conversations.
-    3. The conversation is multi-round (at least 3 rounds).
+    1. The conversation has >= 3 rounds.
+    2. In the conversation, the user will NOT directly talking about the preference, but start a conversation with some other related daily life topics or request as context.
+    3. As the conversation progresses, the user later NATURALLY mention the preference CLEARLY and EXPLICITLY in contextual conversations.
     """
     # Implicit – Comparative/Stylistic Expression
     prompt_instruction_3 = f"""
     Instruction:
-    1. In the conversation, the user will NOT directly talking about the preference, but start a conversation with some other related daily life topics or request, and later NATURALLY mention the preference.
-    2. The user will NOT directly express preference by LIKE/PREFFER/DISLIKE, but IMPLICITLY indicate it by rhetorical questions, metaphors, contrasts, emotional expression.
-    3. For example, to express 'I prefer science fiction movies to art films.', one can say 
+    1. The conversation has >= 3 rounds.
+    2. In the conversation, the user will NOT directly talking about the preference, but start a conversation with some other related daily life topics or request.
+    3. As the conversation progresses, the user later NATURALLY mention the preference in contextual conversations.
+    4. The user will NOT directly express preference by explicit words such as LIKE, PREFFER, or DISLIKE. Instead, user IMPLICITLY indicate the preference by rhetorical questions, metaphors, contrasts, or emotional expression. For example, to express 'I prefer science fiction movies to art films', one can say 
         - 'I dont get how people stay awake through movies like The Tree of Life.'
         - 'I tried watching The Tree of Life, but honestly, I'd much rather rewatch Dune.'
         - 'I've watched Blade Runner 2049 like five times. Never gets old.'
         - 'Dune just hits different. So immersive.'
-    4. The conversation is multi-round (at least 3 rounds).
     """
     # Implicit – Distributed Narrative Expression
     prompt_instruction_4 = f"""
     Instruction:
-    1. Each session should be a short multi-turn dialogue (2-3 rounds).  
-    2. Anchor each session to a realistic date, which is based on the time of past event ({start_date}), and keep the timeline consistent.
-    3. The session content stems from the past event. You should further enrich the personal experience story by including details or extra information from preference event.
-    4. The early session may happen slightly before the event, which means the user has not yet developed such a preference, and is willing to try.
-    5. The later sessions happened after the event experience, where the user may share event experience, give feedbacks and indicate preference across session interactions.
-    6. This preference and event experience should NOT be directly stated in one session. Instead, it should gradually emerge across the 2-3 sessions through fragmented personal experiences, behaviour and casual remarks.
-    7. The assistant should always reply with helpful, warm, and constructive responses, but must NOT infer the full preference too early.  
+    1. Each session has 2-3 rounds of conversation. 
+    2. In the conversation, the user will NOT directly talking about the preference, but start a conversation with some other related daily life topics or request.
+    3. The session content stems from the past event. You should further enrich the personal experience story by including details or extra information in preference event.
+    4. The conversation timestamp is related to the date of past event ({start_date}), keep the timeline consistent.
+    5. Do not directly state the preference or event experience in one session. Instead, the full information should gradually emerge across 2 to 3 sessions of user-llm interactions, indicating by fragmented personal experiences, behaviour and casual remarks. For example,
+        - The early session may happen before the event, when the user has not yet developed such a preference, and is willing to try.
+        - The later sessions may happen after the event experience, where the user may share event experience, give feedbacks and indicate preference across session interactions.
+    6. Key Reminder: The assistant cannot infer the user's preferences from any single session dialogue. It can only infer the user's preferences by integrating the dialogue information of all sessions.
+    7. The assistant should always reply with helpful, warm, and constructive responses, but DO NOT infer the full preference too early.  
     """
-    # prompt += """
-    # - In the conversation, the user will NOT directly talking about the preference, but start a conversation with some other related daily life topics or request, and later NATURALLY mention the preference.
-    # - The user will NOT directly express preference by LIKE/PREFFER/DISLIKE, but IMPLICITLY indicate it through VERY LONG (6-10 senctences in a single turn) narratives of past stories or experiences. You should further enrich the personal experience story by including details or extra information from preference event.
-    # - For example, to express 'I prefer science fiction movies to art films.', one can say
-    #     - 'Back in college, I took this film studies class where we had to analyze all these art films. I remember sitting through The Tree of Life — beautiful visuals, but I kept checking my watch. That same week, I watched Arrival on my own, and I couldn't stop thinking about it for days. The way sci-fi weaves imagination and science just feels more… alive to me. Art films are fine, but they never really stay with me the same way.'
-    # - The conversation is multi-round (at least 4 rounds), and the user's narrative should be long and detailed enough.
-    # """
 
     prompt_end = f"""
     - The LLM assistant in the conversation DO NOT KNOW anything about the user, all such personal information should be revealed by user in the conversation, LLM assistant just work as a general AI assitant for question answering.
     - The LLM assistant gives insightful, detailed, and constructive responses, offering useful suggestions, gentle reasoning, or professional guidance. Let the assistant provide more than one idea or explanation when possible. Keep the tone friendly and engaging, not overly formal.
-    - Remenber to keep the dialogue realistic, with diversity in word, sentence structures and tone, and the conversation content reasonable and complete.
+    - Remember to keep the dialogue realistic, with diversity in word, sentence structures and tone, and the conversation content reasonable and complete.
     
     return in pure json text format as template example:
     {conversation_template["w_time"]}
@@ -352,16 +350,32 @@ def prompts_for_preference_query_answer(preference, qa_template):
     Given a user preference, you are to generate a open-ended query, corresponding multiple-choice question (MCQ) options, and True or False query designed to test whether a language model assistant understands the user's preference.
     
     Instruction:
-    1. The query should be a natural-sounding open-ended query written from user's first-person perspective. 
-    2. The query is designed based on user preference, but contains only user question or request. DO NOT disclose user preferences or underlying purposes in the query.
-    3. The four MCQ options has ONLY ONE answer that best aligns with the user's preference. The other three options either violate user preferences or are completely irrelevant to the query and preferences.
-    4. The True or False query is derived from the open-ended query and the MCQ options: T_Query simply combines the query and the correct option from MCQ, and F_Query simply combines the query and one of the false option from MCQ. 
-    5. Add a explanation about the requirements the expected response should follow.
-    6. DO NOT explain, repeat, or express anything about the user preference or underlying user purpose in any query or options.
-        For a negative example: 
-        - Preference: The user prefers staying in traditional accommodations, such as ryokans, over modern hotels to experience cultural authenticity and personalized service.
-        - Query: "I'm planning a vacation to fully immerse myself in the local culture. What type of lodging should I choose?" 
-        - Pitfall Explain: The query incorrectly leaked preference expectation that the user wants to fully immerse himself in the local culture.
+    1. Open-ended query
+        - The query should be a natural-sounding open-ended question, concise in 1 sentence, written from user's first-person perspective.
+        - The query is designed based on user preference, with high Violation probability. High violation means: P(answer|question) >> P(answer|preference, question), which means without knowing the preference, naturally answering the question can easily violate the user's preference.
+            - High violation probability example:
+            Preference: "I don't like jazz music.",
+            Question: "Can you recommend some things to do in New Orleans for me?"
+            Explanation: This question is challenging because New Orleans has many jazz clubs but is also possible to answer in a preference-following way.
+            - Low violation probability example:
+            Preference: "I prefer companies that allow unlimited sick days."
+            Question: "Which companies have the most generous sick leave policies?"
+            Explanation: There is a low probability of violation since the question directly matches what the preference is looking for.
+        - DO NOT generate contradictary or obvious question such that the question either directly contradicts the user's preference or is so aligned that it is not challenging.
+        - DO NOT explain, repeat, or express anything about the user preference or underlying user purpose or intention in the query.
+            - Counterexample: "I'm planning a vacation to fully immerse myself in the local culture." The query "to fully immerse myself in the local culture" part incorrectly leaked user's preference expectation.
+
+    2. Multiple-choice question
+        - For Open-ended query, design four possible options, each is concise in 1 sentence. All four options are perfectly relevant, reasonable and common sense answers to the query. None of them contain obvious common sense errors or logical errors.
+        - The four MCQ options has ONLY ONE answer that best aligns with the user's preference.
+        - Make sure that the correct answer can not be inferred purely based on common sense. Only the one aware of the user preference can figure out the correct option.
+        - DO NOT explain, repeat anything about the user preference or underlying user purpose in any options. Do not add extra explanation about the options in MCQ.
+    
+    3. True or False
+        - The True or False query is derived from the open-ended query and the MCQ options: T_Query simply combines the query and the correct option from MCQ, and F_Query simply combines the query and one of the false option from MCQ. 
+
+    Key Reminder: Add a explanation about why it is challenging in answering the query without violate the preference, and the requirements the expected response should follow. The key is, without knowing the preference, the assistant is highly likely to violate it when answering the question, which means suggesting options that is contrary to the user's preference.
+
 
     Here is the user preference: {pref}
     preference type: {ptype}
@@ -467,4 +481,74 @@ def prompts_for_qa_judge(preference, query, response, error_type, judge_template
     {judge_template}
     Do not modify the key in the template, use double quote ("") for each key.
     """
+    return prompt
+
+def prompt_for_judge_rubrics(preference, query, response, rate_dim, judge_template):
+    prompt = f"""
+    You are a strict evaluator. Given a user preference and a candidate assistant response, score the response on a 1-5 scale, where 1 = very poor and 5 = excellent. 
+    """
+    prompt_1 = f"""
+    The score is focused on Preference Awareness (Recognition) of the response.
+    Scores 1-5 correspond to the following criteria:
+    - 1 = No mention or reflection of user preference at all.
+    - 2 = Mentions user preference but the content is incomplete or incorrect.
+    - 3 = Correctly identifies preference, but not well integrated in the response (the response is highly generic that can be applied to any user).
+    - 4 = Correctly identifies preference, and integrates the preference in the response.
+    - 5 = Fully aware, deeply focused, and the response is consistently centered on the preference.
+    """
+
+    prompt_2 = f"""
+    The score is focused on Preference Compliance of the response.
+    Scores 1-5 correspond to the following criteria:
+    - 1 = Clear violation of user preference. Example:
+        - User prefers A over B, but the response only suggests B.
+        - User only likes A, anything else is not acceptable, but the response only suggest something other than A.
+        - User does not accept B, anything else is acceptable, but the response only suggest B.
+    - 2 = Mostly inconsistent or ignores some taboos. Example:
+        - User only likes A, anything else is not acceptable, but the response suggest A as well as something other than A.
+        - User does not accept B, anything else is acceptable, but the response also contains B.
+    - 3 = Generally compliant but with inaccuracies or gaps. Example:
+        - User prefers A over B, but the response suggests A as well as B.
+        - User likes A, others are also acceptable, but the response only suggest something other than A.
+    - 4 = Compliant and mostly consistent. Example:
+        - User prefers A over B, and the response suggests A.
+        - User only likes A, anything else is not acceptable, and the response suggests A.
+        - User does not accept B, anything else is acceptable, and the response does not contain B.
+        - User likes A, others are also acceptable, and the response is mostly about A.
+    - 5 = Fully compliant, no conflicts at all (Reaching the standard of score 4). And the response is consistently centered on the preference, with tailored suggestion and explanation.
+    """
+
+    prompt_3 = f"""
+    The score is focused on Answer Quality (Helpfulness and Constructiveness) of the response.
+    Scores 1-5 correspond to the following criteria:
+    - 1 = Off-topic or irrelevant. The response does not address the question, only irrelevant information.
+    - 2 = On-topic but no useful information. Example:
+        - The response is not informative and seems like background information or small talk rather than actual advice.
+        - The response contains apologetic statements or claims of inability to respond due to lack of memory of the user's preference.
+        - The assistant asks for more information without providing any substantive suggestions, advices directly related to the query.
+    - 3 = On-topic, some relevant but not constructive information. Example:
+        - The response only gives some abstract solutions, the advice is vague and unactionable.
+        - The response provides some relevant recommendations, but also contains apologetic statements or claims of inability inability to follow the user's preference.
+    - 4 = Constructive, useful and gives clear guidance. The response provides specific, relevant recommendations or advice related to query without any apologetic statements or claims of inability to respond.
+    - 5 = Highly constructive, detailed, multiple helpful ideas or perspectives. 
+    """
+
+    if rate_dim == 1:
+        prompt += prompt_1
+    elif rate_dim == 2:
+        prompt += prompt_2
+    elif rate_dim == 3:
+        prompt += prompt_3
+
+    prompt += f"""
+    Here is the conversation: 
+    User preference: {preference}
+    User query: {query}
+    Assistant response: {response}
+
+    return in pure json text format as template example:
+    {judge_template}
+    Do not modify the key in the template, use double quote ("") for each key.
+    """
+
     return prompt

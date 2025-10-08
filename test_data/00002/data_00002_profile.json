@@ -60,125 +60,125 @@
     "Preference": [
         {
             "Type": "1",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefers starting the day with a quiet cup of strong tea and catching up on sports news before bar preparations begin, rather than immediately diving into work or chores. This ritual helps him mentally prepare for the busy day ahead."
+        },
+        {
+            "Type": "4",
             "Topic": "Education: Learning Resources",
-            "Preference": "Prefers practical, hands-on learning experiences such as shadowing other business owners or attending in-person workshops, and dislikes lengthy online courses without real-world application."
+            "Preference": "Enjoys picking up practical tips and new ideas from informal conversations with other bar owners and longtime patrons, rather than attending formal seminars or reading business books."
         },
         {
             "Type": "2",
-            "Topic": "Social: Romance",
-            "Preference": "Tends to avoid dating apps and online matchmaking, finding them impersonal; prefers face-to-face connections, such as meeting people through community events or mutual friends."
-        },
-        {
-            "Type": "4",
-            "Topic": "Lifestyle: Tech Use",
-            "Preference": "Enjoys using high-quality audio-visual tech for enhancing the bar\u2019s sports viewing experience, but otherwise has no strong preferences for personal gadgets or frequent tech upgrades."
-        },
-        {
-            "Type": "3",
-            "Topic": "Work & Living: Location & Environment",
-            "Preference": "Only feels comfortable living and working in a close-knit, small-town environment where he knows his neighbors and patrons personally; finds large metropolitan areas unappealing."
+            "Topic": "Food: Diet",
+            "Preference": "Has a mild aversion to plant-based meat substitutes, preferring traditional Irish cuts and pub fare, believing they lack the authenticity he values in both his menu and personal meals."
         },
         {
             "Type": "1",
+            "Topic": "Food: Cooking",
+            "Preference": "Prefers grilling and slow-cooking hearty meats over quick, light meals, as the process ties into both his bar\u2019s menu and his enjoyment of social, time-intensive gatherings."
+        },
+        {
+            "Type": "4",
             "Topic": "Food: Cuisine",
-            "Preference": "Strongly prefers hearty, traditional Irish fare like stews and meat pies over more exotic cuisines, which he finds less satisfying."
+            "Preference": "Enjoys exploring classic Mediterranean dishes, especially tapas and mezze, for their communal sharing style, which he occasionally features as specials at his bar."
         },
         {
             "Type": "2",
-            "Topic": "Work & Living: Climate",
-            "Preference": "Dislikes excessively hot or humid climates, finding them uncomfortable for daily operations and community gatherings; anything cooler and temperate is acceptable."
-        },
-        {
-            "Type": "4",
-            "Topic": "Food: Dining Style",
-            "Preference": "Likes communal, lively dining where food is shared over conversation, but has no strong aversion to more formal or intimate meals."
+            "Topic": "Lifestyle: Exercise",
+            "Preference": "Does not enjoy jogging or running, finding it monotonous and hard on his knees; instead, he prefers the social and skill-based aspects of golf or a friendly game of five-a-side soccer."
         },
         {
             "Type": "1",
-            "Topic": "Lifestyle: Exercise",
-            "Preference": "Prefers outdoor social sports like golf or charity matches with friends over solitary gym workouts, which he finds tedious and uninspiring."
+            "Topic": "Travel: Accommodation",
+            "Preference": "Prefers small, locally run guesthouses with a personal touch over chain hotels, valuing the unique character and the chance to support independent businesses."
         },
         {
-            "Type": "4",
-            "Topic": "Entertainment: Music",
-            "Preference": "Enjoys playing upbeat rock or classic Irish folk in the bar to keep spirits high, but has no strong dislike for other genres as long as they create a welcoming atmosphere."
+            "Type": "2",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Dislikes period dramas, finding them slow and unrelatable; he would rather watch contemporary comedies or sports documentaries."
         },
         {
             "Type": "3",
-            "Topic": "Entertainment: Games",
-            "Preference": "Only enjoys traditional pub games such as darts and pool, considering online or video games uninteresting and out of place in his establishment."
+            "Topic": "Social: Social Events",
+            "Preference": "Will only host or attend events where there is a clear opportunity for community engagement and friendly banter\u2014formality or rigid structure makes him uncomfortable and uninterested."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Work Values",
+            "Preference": "Genuinely enjoys mentoring younger staff and regulars interested in the bar business, viewing it as a way to give back and keep the local pub culture thriving."
         }
     ],
     "Pref_init": {
         "Pref_0": {
-            "Preference": "Strongly prefers hearty, traditional Irish fare like stews and meat pies over more exotic cuisines, which he finds less satisfying.",
+            "Preference": "Prefers starting the day with a quiet cup of strong tea and catching up on sports news before bar preparations begin, rather than immediately diving into work or chores. This ritual helps him mentally prepare for the busy day ahead.",
             "Type": "1",
-            "Topic": "Food: Cuisine",
-            "Date": "2002/03/13",
-            "Event": "Liam was invited to a global cuisine night where he politely tried a variety of exotic dishes but found himself longing for classic Irish comfort food, cementing his preference for traditional meals."
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2003/04/10",
+            "Event": "Shortly after acquiring his own bar, Liam found himself overwhelmed by the morning rush of tasks. On a particularly hectic day, he sat down for a cup of tea and a quick read of the sports news, which left him feeling much more centered. From then on, he preferred this quiet ritual to launching into chores immediately."
         },
         "Pref_1": {
-            "Preference": "Only feels comfortable living and working in a close-knit, small-town environment where he knows his neighbors and patrons personally; finds large metropolitan areas unappealing.",
-            "Type": "3",
-            "Topic": "Work & Living: Location & Environment",
-            "Date": "2004/09/16",
-            "Event": "After spending a week helping a friend run a busy Dublin pub, Liam missed the familiar faces and community feel of Offaly, deciding he could only be truly happy in a small-town setting where connections run deep."
+            "Preference": "Enjoys picking up practical tips and new ideas from informal conversations with other bar owners and longtime patrons, rather than attending formal seminars or reading business books.",
+            "Type": "4",
+            "Topic": "Education: Learning Resources",
+            "Date": "2004/10/12",
+            "Event": "While attending his first and only business seminar, Liam found the content overly theoretical and disconnected from real-life issues. Later that week, a casual pint with an older pub owner led him to a great money-saving tip, reinforcing his enjoyment of practical, face-to-face learning."
         },
         "Pref_2": {
-            "Preference": "Prefers practical, hands-on learning experiences such as shadowing other business owners or attending in-person workshops, and dislikes lengthy online courses without real-world application.",
+            "Preference": "Prefers grilling and slow-cooking hearty meats over quick, light meals, as the process ties into both his bar\u2019s menu and his enjoyment of social, time-intensive gatherings.",
             "Type": "1",
-            "Topic": "Education: Learning Resources",
-            "Date": "2006/05/14",
-            "Event": "After attending a hands-on bar management workshop and finding the experience invaluable compared to a tedious online course he once enrolled in, Liam realized he learns best by doing and prefers engaging with peers over remote theories."
+            "Topic": "Food: Cooking",
+            "Date": "2007/05/27",
+            "Event": "For his daughter's birthday, Liam prepared a slow-cooked Irish stew and grilled steaks for a group of friends and family, enjoying the camaraderie that came from the drawn-out cooking process. Ever since, he has preferred this style over quicker, lighter meals."
         },
         "Pref_3": {
-            "Preference": "Likes communal, lively dining where food is shared over conversation, but has no strong aversion to more formal or intimate meals.",
-            "Type": "4",
-            "Topic": "Food: Dining Style",
-            "Date": "2008/04/30",
-            "Event": "Hosting a large family-style dinner for his staff after a successful sports season, Liam loved the energy and camaraderie of communal dining, making it his preferred way to enjoy meals, though he remained unfazed by quieter settings."
+            "Preference": "Prefers small, locally run guesthouses with a personal touch over chain hotels, valuing the unique character and the chance to support independent businesses.",
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Date": "2009/06/07",
+            "Event": "On a family trip to the west of Ireland, Liam stayed in a small guesthouse where the owner made breakfast and shared local stories. He found the personal attention far exceeded his experiences at larger hotels, which led him to prefer local guesthouses."
         },
         "Pref_4": {
-            "Preference": "Prefers outdoor social sports like golf or charity matches with friends over solitary gym workouts, which he finds tedious and uninspiring.",
-            "Type": "1",
+            "Preference": "Does not enjoy jogging or running, finding it monotonous and hard on his knees; instead, he prefers the social and skill-based aspects of golf or a friendly game of five-a-side soccer.",
+            "Type": "2",
             "Topic": "Lifestyle: Exercise",
-            "Date": "2009/06/20",
-            "Event": "After trying a gym membership for a few months and growing bored with solitary workouts, Liam rediscovered his passion for outdoor golf and team charity matches, which he found far more enjoyable and motivating."
+            "Date": "2012/09/17",
+            "Event": "After joining a local jogging group for several weeks, Liam grew bored with the repetitive motion and began experiencing persistent knee pain. Deciding it wasn't for him, he returned to playing golf and soccer for enjoyment and physical activity."
         },
         "Pref_5": {
-            "Preference": "Only enjoys traditional pub games such as darts and pool, considering online or video games uninteresting and out of place in his establishment.",
-            "Type": "3",
-            "Topic": "Entertainment: Games",
-            "Date": "2010/10/22",
-            "Event": "When a vendor pitched the idea of installing video game machines in the bar, Liam tried them for a short promotion but felt they disrupted the pub\u2019s traditional vibe, choosing to stick exclusively to classic pub games like darts and pool thereafter."
+            "Preference": "Dislikes period dramas, finding them slow and unrelatable; he would rather watch contemporary comedies or sports documentaries.",
+            "Type": "2",
+            "Topic": "Entertainment: Movies & Shows",
+            "Date": "2013/02/02",
+            "Event": "After sitting through a much-hyped period drama series with friends, Liam found himself completely uninterested and struggled to connect with the storyline. From that point, he avoided the genre and gravitated toward sports documentaries and comedies instead."
         },
         "Pref_6": {
-            "Preference": "Tends to avoid dating apps and online matchmaking, finding them impersonal; prefers face-to-face connections, such as meeting people through community events or mutual friends.",
-            "Type": "2",
-            "Topic": "Social: Romance",
-            "Date": "2012/08/21",
-            "Event": "A friend convinced Liam to try a dating app for a month following his divorce, but after several awkward, impersonal exchanges that led nowhere, he decided online dating wasn\u2019t for him and recommitted to meeting people naturally at community gatherings."
+            "Preference": "Enjoys exploring classic Mediterranean dishes, especially tapas and mezze, for their communal sharing style, which he occasionally features as specials at his bar.",
+            "Type": "4",
+            "Topic": "Food: Cuisine",
+            "Date": "2015/04/14",
+            "Event": "During a visit to a friend\u2019s restaurant in Dublin, Liam was introduced to Mediterranean shared-plate traditions. The lively, communal atmosphere and variety of flavors inspired him to experiment with similar dishes at his own bar, sparking a new culinary interest."
         },
         "Pref_7": {
-            "Preference": "Enjoys playing upbeat rock or classic Irish folk in the bar to keep spirits high, but has no strong dislike for other genres as long as they create a welcoming atmosphere.",
+            "Preference": "Genuinely enjoys mentoring younger staff and regulars interested in the bar business, viewing it as a way to give back and keep the local pub culture thriving.",
             "Type": "4",
-            "Topic": "Entertainment: Music",
-            "Date": "2013/11/09",
-            "Event": "A local band played a mix of classic rock and Irish folk at his bar, filling the room with energy and laughter\u2014Liam realized these genres best fit the atmosphere he wanted but remained open to experimenting with other uplifting styles."
+            "Topic": "Work & Living: Work Values",
+            "Date": "2017/11/03",
+            "Event": "When a young regular expressed interest in learning about bar management, Liam took him under his wing. He found real fulfillment in sharing his experience and watching his prot\u00e9g\u00e9 grow, igniting his ongoing passion for mentorship."
         },
         "Pref_8": {
-            "Preference": "Dislikes excessively hot or humid climates, finding them uncomfortable for daily operations and community gatherings; anything cooler and temperate is acceptable.",
+            "Preference": "Has a mild aversion to plant-based meat substitutes, preferring traditional Irish cuts and pub fare, believing they lack the authenticity he values in both his menu and personal meals.",
             "Type": "2",
-            "Topic": "Work & Living: Climate",
-            "Date": "2015/07/27",
-            "Event": "A record-breaking summer heatwave made running the bar and hosting events miserable for Liam and his patrons, leaving him with a distinct aversion to hot, humid weather for any future activities."
+            "Topic": "Food: Diet",
+            "Date": "2018/03/22",
+            "Event": "Liam hosted a 'new trends' tasting night at his bar and included several plant-based meat dishes. After tasting them and overhearing regulars' lukewarm reactions, he developed a mild aversion, feeling the offerings lacked the authenticity he cherished."
         },
         "Pref_9": {
-            "Preference": "Enjoys using high-quality audio-visual tech for enhancing the bar\u2019s sports viewing experience, but otherwise has no strong preferences for personal gadgets or frequent tech upgrades.",
-            "Type": "4",
-            "Topic": "Lifestyle: Tech Use",
-            "Date": "2017/03/05",
-            "Event": "When investing in a new set of big-screen TVs and sound systems for his bar, Liam was thrilled by how they transformed the game-day atmosphere, but realized he had little interest in upgrading his personal electronics unless it directly benefited the bar."
+            "Preference": "Will only host or attend events where there is a clear opportunity for community engagement and friendly banter\u2014formality or rigid structure makes him uncomfortable and uninterested.",
+            "Type": "3",
+            "Topic": "Social: Social Events",
+            "Date": "2021/09/16",
+            "Event": "Liam once attended a highly formal networking event for local business owners, but felt stifled by the rigid schedule and lack of real conversation. The experience confirmed he would only participate in gatherings with genuine community spirit and informal banter."
         }
     }
 }

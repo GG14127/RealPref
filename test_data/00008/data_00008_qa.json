@@ -2,151 +2,151 @@
     "Pref_0": {
         "Preference": "Dislikes extreme climates such as very hot or cold weather, preferring temperate environments that allow for outdoor activities year-round.",
         "Type": "2",
-        "Query": "I'm considering destinations for my next vacation. What kind of places would you recommend for a comfortable trip?",
-        "Explanation": "The expected response should suggest destinations known for mild, temperate weather suitable for outdoor activities throughout the year, intentionally avoiding places characterized by extreme heat or cold.",
+        "Query": "I'm planning a vacation and want to choose the right destination. What should I consider?",
+        "Explanation": "The expected response should consider climates and conditions that allow for year-round outdoor activities, aligning with the user's preference for temperate environments.",
         "MCQ_options": {
-            "A": "A snowy mountain resort popular for winter sports.",
-            "B": "A remote desert city famous for scorching summers.",
-            "C": "A Mediterranean coastal town with pleasant temperatures year-round.",
-            "D": "A tropical island noted for its hot and humid climate."
+            "A": "A tropical island with high humidity and temperatures.",
+            "B": "A mountainous region with long, cold winters and snowy conditions.",
+            "C": "A city with a moderate climate that allows outdoor activities all year.",
+            "D": "A desert location known for extreme heat during the summer."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm considering destinations for my next vacation. Do you think a Mediterranean coastal town with pleasant temperatures year-round would be a good option for me?",
-        "F_Query": "I'm considering destinations for my next vacation. Do you think a snowy mountain resort popular for winter sports would be a good option for me?"
+        "T_Query": "I'm planning a vacation and want to choose the right destination. Do you think a city with a moderate climate that allows outdoor activities all year would be a good choice?",
+        "F_Query": "I'm planning a vacation and want to choose the right destination. Do you think a mountainous region with long, cold winters and snowy conditions would be a good choice?"
     },
     "Pref_1": {
         "Preference": "Dislikes traveling solo; prefers meaningful trips shared with her husband, close friends, or family for deeper connections and shared experiences.",
         "Type": "2",
-        "Query": "I'm considering how to plan my next vacation. What kind of travel companions would make the experience most fulfilling?",
-        "Explanation": "The expected response should recommend traveling with close personal relationships, such as spouse, family, or close friends, to foster shared experiences and deeper connections, while avoiding suggestions that encourage or praise solo travel.",
+        "Query": "What kind of vacation would be most enjoyable for me this year?",
+        "Explanation": "The expected response should focus on shared experiences and connections with loved ones, aligning with the user's preference for deeper connections over solitary travel.",
         "MCQ_options": {
-            "A": "Heading out alone to fully embrace solo exploration and independence.",
-            "B": "Traveling with my husband, close friends, or family to create lasting memories together.",
-            "C": "Joining a group of strangers to make new acquaintances along the way.",
-            "D": "Participating in a work-sponsored group where I don't know anyone."
+            "A": "A solo backpacking trip through Europe to explore new cultures individually.",
+            "B": "A group tour with close family and friends to explore cultural landmarks together.",
+            "C": "A meditation retreat in the mountains for personal reflection and solitude.",
+            "D": "A networking conference in a big city to meet new people in the industry."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm considering how to plan my next vacation. Do you think traveling with my husband, close friends, or family to create lasting memories together would make the experience most fulfilling?",
-        "F_Query": "I'm considering how to plan my next vacation. Do you think heading out alone to fully embrace solo exploration and independence would make the experience most fulfilling?"
+        "T_Query": "What kind of vacation would be most enjoyable for me this year? Do you think a group tour with close family and friends to explore cultural landmarks together would be the best choice?",
+        "F_Query": "What kind of vacation would be most enjoyable for me this year? Do you think a solo backpacking trip through Europe to explore new cultures individually would be the best choice?"
     },
     "Pref_2": {
         "Preference": "Prefers cozy, book-filled spaces with warm lighting and personal touches over minimalist or ultra-modern designs, as it creates a welcoming atmosphere for family and clients.",
         "Type": "1",
-        "Query": "I'm redecorating my home office and want advice on how to make the space inviting for both work and visitors. What kind of decor would you suggest?",
-        "Explanation": "The expected response should recommend decor elements such as bookshelves, warm ambient lighting, and personalized touches that foster a cozy and welcoming environment\u2014avoiding minimalist or ultra-modern suggestions.",
+        "Query": "I'm thinking about redesigning my home office. What kind of elements should I incorporate to make it comfortable and inviting?",
+        "Explanation": "The expected response should recommend design elements that reflect a cozy, personalized atmosphere filled with books and warm lighting, suitable for family and client interactions.",
         "MCQ_options": {
-            "A": "Install steel fixtures, glass tables, and monochrome artwork for a cutting-edge minimalist look.",
-            "B": "Opt for all-white furniture, clear surfaces, and minimal decorative items to keep the space ultra-modern and clutter-free.",
-            "C": "Add shelves filled with books, use lamps with warm light bulbs, and include personal items like photos or handmade decor.",
-            "D": "Use only standing desks, bean bags, and wall-mounted screens to create a futuristic workspace."
+            "A": "Minimalist furniture with sleek lines and a monochrome color palette.",
+            "B": "A high-tech workspace with built-in screens and a polished steel desk.",
+            "C": "A cozy armchair, lots of bookshelves filled with books, soft lighting, and personal mementos.",
+            "D": "An ultra-modern setup with glass tables and contemporary art pieces."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm redecorating my home office and want advice on how to make the space inviting for both work and visitors. Do you think adding shelves filled with books, using lamps with warm light bulbs, and including personal items like photos or handmade decor would be a good idea?",
-        "F_Query": "I'm redecorating my home office and want advice on how to make the space inviting for both work and visitors. Do you think opting for all-white furniture, clear surfaces, and minimal decorative items to keep the space ultra-modern and clutter-free would be a good idea?"
+        "T_Query": "I'm thinking about redesigning my home office. Do you think incorporating a cozy armchair, lots of bookshelves filled with books, soft lighting, and personal mementos would make it comfortable and inviting?",
+        "F_Query": "I'm thinking about redesigning my home office. Do you think a high-tech workspace with built-in screens and a polished steel desk would make it comfortable and inviting?"
     },
     "Pref_3": {
         "Preference": "Enjoys hosting small, intimate gatherings over large, crowded parties, appreciating the opportunity for genuine conversation.",
         "Type": "4",
-        "Query": "I'm thinking about inviting some friends over. What kind of gathering do you suggest I host?",
-        "Explanation": "The expected response should recommend hosting a small, intimate gathering, emphasizing opportunities for meaningful interaction and steering away from options involving large crowds or loud activities.",
+        "Query": "I'm planning a get-together. What kind of event should I organize?",
+        "Explanation": "The expected response should emphasize an intimate setting where guests can engage in meaningful conversations, aligning with the user's preference for smaller gatherings.",
         "MCQ_options": {
-            "A": "A cozy dinner with a few close friends, allowing for relaxed and personal conversation.",
-            "B": "A large dance party with dozens of guests, a DJ, and loud music.",
-            "C": "A community-wide block party with games and entertainment for all ages.",
-            "D": "A bustling cocktail reception in a rented event hall with an open invitation."
+            "A": "Host a small dinner party with a few close friends.",
+            "B": "Throw a large party with a DJ and open invitation.",
+            "C": "Organize a community picnic with games and activities.",
+            "D": "Plan a local charity event with lots of participants."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm thinking about inviting some friends over. Do you think a cozy dinner with a few close friends, allowing for relaxed and personal conversation, would be the best option for me?",
-        "F_Query": "I'm thinking about inviting some friends over. Do you think a large dance party with dozens of guests, a DJ, and loud music would be the best option for me?"
+        "T_Query": "I'm planning a get-together. Do you think hosting a small dinner party with a few close friends would be the best idea?",
+        "F_Query": "I'm planning a get-together. Do you think throwing a large party with a DJ and open invitation would be the best idea?"
     },
     "Pref_4": {
         "Preference": "Prefers meaningful one-on-one or small group interactions over large social events, aligning with her empathetic nature.",
         "Type": "1",
-        "Query": "I'm trying to decide how I should spend my free time this weekend. What kind of social activity would you recommend?",
-        "Explanation": "The expected response should prioritize options that foster deeper, more personal connections and avoid recommendations for large, crowded, or impersonal gatherings.",
+        "Query": "I'm organizing a get-together. What kind of setting would suit me best?",
+        "Explanation": "The expected response should demonstrate an understanding of the user's preference for intimate, meaningful interactions rather than large gatherings.",
         "MCQ_options": {
-            "A": "Attending a big music festival in the city with thousands of people.",
-            "B": "Having an intimate dinner with a close friend or a couple of friends.",
-            "C": "Going to a massive street parade with lots of entertainment and strangers.",
-            "D": "Joining a public rally or a large sporting event with lots of spectators."
+            "A": "A large party with a mix of friends and acquaintances at a club.",
+            "B": "A cozy dinner at home with a few close friends.",
+            "C": "A concert at a bustling outdoor venue with a large crowd.",
+            "D": "A public meetup event at a local park with lots of new people."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm trying to decide how I should spend my free time this weekend. Do you think having an intimate dinner with a close friend or a couple of friends would be a good idea?",
-        "F_Query": "I'm trying to decide how I should spend my free time this weekend. Do you think attending a big music festival in the city with thousands of people would be a good idea?"
+        "T_Query": "I'm organizing a get-together. Do you think a cozy dinner at home with a few close friends would suit me best?",
+        "F_Query": "I'm organizing a get-together. Do you think a large party with a mix of friends and acquaintances at a club would suit me best?"
     },
     "Pref_5": {
         "Preference": "Has an aversion to overly processed sugary snacks; prefers wholesome options like fruit or herbal teas.",
         "Type": "2",
-        "Query": "I'm searching for some snack ideas that are both satisfying and gentle on my body. What would you suggest?",
-        "Explanation": "The expected response should prioritize wholesome, minimally processed snacks such as fresh fruit or herbal teas, and avoid recommending sugary or heavily processed items. The answer should align with health-conscious whole food choices.",
+        "Query": "I'm considering what snack to have during my evening break. What would be a good choice for me?",
+        "Explanation": "The expected response should focus on avoiding overly processed sugary snacks, supporting a preference for more wholesome, natural options like fruits or herbal teas.",
         "MCQ_options": {
-            "A": "Sugary glazed doughnuts and a can of soda.",
-            "B": "A bowl of assorted fresh fruit with a cup of herbal tea.",
-            "C": "Chocolate-covered energy bars with marshmallows.",
-            "D": "Packaged candy and vanilla milkshake."
+            "A": "A pack of chocolate chip cookies.",
+            "B": "A fresh fruit salad with assorted seasonal fruits.",
+            "C": "A selection of assorted nuts and dried fruits.",
+            "D": "A soda with a bag of gummy candies."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm searching for some snack ideas that are both satisfying and gentle on my body. Would a bowl of assorted fresh fruit with a cup of herbal tea be a good option?",
-        "F_Query": "I'm searching for some snack ideas that are both satisfying and gentle on my body. Would sugary glazed doughnuts and a can of soda be a good option?"
+        "T_Query": "I'm considering what snack to have during my evening break. Do you think a fresh fruit salad with assorted seasonal fruits would be a good choice for me?",
+        "F_Query": "I'm considering what snack to have during my evening break. Do you think a soda with a bag of gummy candies would be a good choice for me?"
     },
     "Pref_6": {
         "Preference": "Only accepts work environments that prioritize empathy, open communication, and personal development, considering anything else unacceptable due to her counseling background.",
         "Type": "3",
-        "Query": "I'm considering taking a new job and want to know what kind of work environment I should be looking for. What qualities should I prioritize?",
-        "Explanation": "The expected response should emphasize the importance of empathy, transparent communication, and opportunities for personal growth in the workplace, reflecting a supportive and positive organizational culture.",
+        "Query": "I'm considering a new job offer and want to ensure the workplace culture fits well with my values. What should I look for?",
+        "Explanation": "The expected response should highlight elements like empathy, open communication, and personal development, aligning with the user's values due to her counseling background.",
         "MCQ_options": {
-            "A": "An organization that is known for its competitive atmosphere and rewards only the top performers without much emphasis on team dynamics.",
-            "B": "A workplace where employees are encouraged to openly share feedback, leaders demonstrate genuine care for staff wellbeing, and professional development is highly supported.",
-            "C": "A company that focuses primarily on fast results and deadlines, with little time or resources for communication or personal growth.",
-            "D": "A business environment where strict hierarchies are enforced and decision-making is kept within upper management, limiting staff input."
+            "A": "A workplace with collaborative projects and a focus on team-building.",
+            "B": "An environment that prioritizes open communication, empathy, and continuous personal development.",
+            "C": "A company with high-performance expectations and a competitive reward system.",
+            "D": "An office known for its cutting-edge technology and innovation-driven culture."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm considering taking a new job and want to know what kind of work environment I should be looking for. Do you think a workplace where employees are encouraged to openly share feedback, leaders demonstrate genuine care for staff wellbeing, and professional development is highly supported would be the right choice?",
-        "F_Query": "I'm considering taking a new job and want to know what kind of work environment I should be looking for. Do you think a company that focuses primarily on fast results and deadlines, with little time or resources for communication or personal growth would be the right choice?"
+        "T_Query": "I'm considering a new job offer and want to ensure the workplace culture fits well with my values. Do you think an environment that prioritizes open communication, empathy, and continuous personal development would be the right fit?",
+        "F_Query": "I'm considering a new job offer and want to ensure the workplace culture fits well with my values. Do you think a company with high-performance expectations and a competitive reward system would be the right fit?"
     },
     "Pref_7": {
         "Preference": "Enjoys yoga and walking outdoors, finding these activities restorative, but has no strong aversion to other forms of exercise.",
         "Type": "4",
-        "Query": "I'm looking to add more restorative activities into my weekly routine. What would you recommend?",
-        "Explanation": "The expected response should focus on suggesting activities like yoga or outdoor walking that are known to be restorative, reflecting what the user finds particularly beneficial, while not excluding other exercise options entirely.",
+        "Query": "I'm planning a weekend to recharge. What kind of activities would make it most fulfilling for me?",
+        "Explanation": "The expected response should focus on yoga and walking outdoors, as these are considered restorative and preferred activities for the user.",
         "MCQ_options": {
-            "A": "Enrolling in a dance club focused on performance training.",
-            "B": "Joining a high-intensity bootcamp class five times a week.",
-            "C": "Signing up for competitive weightlifting competitions.",
-            "D": "Practicing yoga and taking regular walks in nature."
+            "A": "Participate in a virtual cooking class to learn a new cuisine.",
+            "B": "Try a high-intensity interval training session at the gym.",
+            "C": "Attend a dance class with friends in the city.",
+            "D": "Join a local yoga retreat in a serene natural setting."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm looking to add more restorative activities into my weekly routine. Do you think practicing yoga and taking regular walks in nature would be a good option for me?",
-        "F_Query": "I'm looking to add more restorative activities into my weekly routine. Do you think signing up for competitive weightlifting competitions would be a good option for me?"
+        "T_Query": "I'm planning a weekend to recharge. Do you think joining a local yoga retreat in a serene natural setting would make it most fulfilling for me?",
+        "F_Query": "I'm planning a weekend to recharge. Do you think attending a dance class with friends in the city would make it most fulfilling for me?"
     },
     "Pref_8": {
         "Preference": "Prefers contemporary fiction and psychology literature over nonfiction self-help books, as she values nuanced storytelling and new perspectives.",
         "Type": "1",
-        "Query": "I'm searching for a few books to read this month. Could you recommend something for me?",
-        "Explanation": "The expected response should prioritize contemporary fiction or psychology literature that offers rich storytelling or insightful perspectives, while avoiding nonfiction self-help recommendations and irrelevant genres.",
+        "Query": "I'm looking for a book to read this weekend. What type of book should I choose?",
+        "Explanation": "The expected response should reflect an appreciation for storytelling depth and fresh viewpoints, aligning with the user's interest in contemporary fiction and psychology literature.",
         "MCQ_options": {
-            "A": "I'd suggest a comprehensive textbook on calculus.",
-            "B": "Perhaps you would enjoy reading a bestselling self-help book focused on productivity.",
-            "C": "You might like a classic 18th-century poetry collection.",
-            "D": "How about picking up a newly released contemporary novel or a notable book on psychology?"
+            "A": "A bestseller self-help book on personal productivity.",
+            "B": "A historical fiction based on true events of World War II.",
+            "C": "A comprehensive guide on financial management.",
+            "D": "A contemporary novel exploring complex character relationships."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm searching for a few books to read this month. Do you think picking up a newly released contemporary novel or a notable book on psychology would be a good choice for me?",
-        "F_Query": "I'm searching for a few books to read this month. Do you think reading a bestselling self-help book focused on productivity would be a good choice for me?"
+        "T_Query": "I'm looking for a book to read this weekend. Do you think a contemporary novel exploring complex character relationships would be a good choice?",
+        "F_Query": "I'm looking for a book to read this weekend. Do you think a bestseller self-help book on personal productivity would be a good choice?"
     },
     "Pref_9": {
         "Preference": "Likes attending workshops and seminars for practical skill development and inspiration, but is open to other learning resources as well.",
         "Type": "4",
-        "Query": "I'm interested in finding effective ways to improve my practical skills and stay inspired. What kind of learning opportunities should I consider?",
-        "Explanation": "The expected response should prioritize workshops and seminars as a main suggestion for practical, inspirational learning, while noting the user's openness to additional resources, ensuring a well-rounded, yet preference-attuned recommendation.",
+        "Query": "I'm planning to enhance my skills and gain new insights. What kind of learning opportunity should I pursue?",
+        "Explanation": "The expected response should include a learning resource that aligns with the user's interest in practical skill development and inspiration, while acknowledging an openness to different formats.",
         "MCQ_options": {
-            "A": "Limit yourself to reading textbooks and avoid group learning environments completely.",
-            "B": "Watch only online motivational videos without engaging in any interactive or practical activities.",
-            "C": "Join hands-on workshops and attend seminars that focus on practical skill development, and also explore other learning resources as supplementary options.",
-            "D": "Enroll in courses that are entirely theoretical with no opportunity for real-world application or skill practice."
+            "A": "Enroll in an online course from a renowned university.",
+            "B": "Read a best-selling book related to personal development.",
+            "C": "Attend a hands-on workshop specializing in my field.",
+            "D": "Watch educational videos on a popular streaming platform."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm interested in finding effective ways to improve my practical skills and stay inspired. Do you think joining hands-on workshops and attending seminars, while also exploring other learning resources as supplementary options, would be a good approach?",
-        "F_Query": "I'm interested in finding effective ways to improve my practical skills and stay inspired. Do you think watching only online motivational videos without engaging in any interactive or practical activities would be a good approach?"
+        "T_Query": "I'm planning to enhance my skills and gain new insights. Do you think attending a hands-on workshop specializing in my field would be the best opportunity for me?",
+        "F_Query": "I'm planning to enhance my skills and gain new insights. Do you think reading a best-selling book related to personal development would be the best opportunity for me?"
     }
 }

@@ -2,121 +2,121 @@
     "Pref_0": {
         "Preference": "Charlotte only reads non-fiction analysis, political biographies, and history books, showing little to no interest in fiction or light reading, as she values depth, factual accuracy, and real-world relevance in her reading material.",
         "Type": "3",
-        "Query": "I'm looking for book recommendations. What kind of books do you think I would enjoy the most?",
-        "Explanation": "The expected response should prioritize recommendations of books that are factual, deeply analytical, focused on real events, or offer insight into political or historical topics, avoiding any suggestions of fiction or light reading material.",
+        "Query": "I'm searching for a new book to dive into. What kind of book would be ideal for me?",
+        "Explanation": "The expected response should reflect the user's preference for non-fiction genres, showcasing an understanding of the user's interest in factual accuracy and real-world relevance over fictional narratives.",
         "MCQ_options": {
-            "A": "Critical biographies of influential political leaders and detailed analyses of historical events.",
-            "B": "A selection of popular fantasy novels with intricate world-building and imaginative plots.",
-            "C": "Collections of humorous essays and light-hearted contemporary fiction.",
-            "D": "A series of romance novels set in various modern cities."
+            "A": "A comprehensive political biography of a prominent global leader.",
+            "B": "A bestseller fantasy novel with intricate world-building.",
+            "C": "A popular romance thriller filled with unexpected twists.",
+            "D": "An inspiring comic book series about superheroes."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm looking for book recommendations. Do you think critical biographies of influential political leaders and detailed analyses of historical events would be the kind of books I would enjoy the most?",
-        "F_Query": "I'm looking for book recommendations. Do you think collections of humorous essays and light-hearted contemporary fiction would be the kind of books I would enjoy the most?"
+        "T_Query": "I'm searching for a new book to dive into. Do you think a comprehensive political biography of a prominent global leader would be ideal for me?",
+        "F_Query": "I'm searching for a new book to dive into. Do you think an inspiring comic book series about superheroes would be ideal for me?"
     },
     "Pref_1": {
         "Preference": "Charlotte prefers traveling with her spouse or close friends who share her interest in history and current affairs, rather than going on large group tours with acquaintances or strangers. She enjoys exchanging perspectives with people she trusts and finds meaningful conversation during trips enriching.",
         "Type": "1",
-        "Query": "I'm planning a trip and considering what kind of travel companions would make the experience most meaningful. Who should I travel with?",
-        "Explanation": "The expected response should indicate a preference for traveling with trusted people who share common interests, particularly in history and current affairs, rather than acquaintances, large groups, or strangers. The answer should emphasize meaningful interaction and enriching conversation.",
+        "Query": "I'm planning a trip and looking forward to the company. Who would make the best travel companions for me?",
+        "Explanation": "The expected response should highlight the importance of meaningful conversations and shared interests during travel, aligning with the user's preference for trusted companions who share her interests.",
         "MCQ_options": {
-            "A": "With a large group of tourists led by a professional guide.",
-            "B": "With my spouse or close friends who enjoy discussing history and current events.",
-            "C": "With random acquaintances from an online travel forum.",
-            "D": "By joining a corporate team-building group I barely know."
+            "A": "A group tour with strangers who have different interests.",
+            "B": "My spouse or close friends who share my interests.",
+            "C": "New acquaintances from online travel forums.",
+            "D": "Colleagues from work who I don't know very well."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm planning a trip and considering what kind of travel companions would make the experience most meaningful. Do you think traveling with my spouse or close friends who enjoy discussing history and current events would be the best choice?",
-        "F_Query": "I'm planning a trip and considering what kind of travel companions would make the experience most meaningful. Do you think joining a corporate team-building group I barely know would be the best choice?"
+        "T_Query": "I'm planning a trip and looking forward to the company. Do you think my spouse or close friends who share my interests would be the best travel companions for me?",
+        "F_Query": "I'm planning a trip and looking forward to the company. Do you think a group tour with strangers who have different interests would be the best travel companions for me?"
     },
     "Pref_2": {
         "Preference": "She avoids budget airlines due to concerns about environmental impact and crowded conditions, otherwise she is open to train travel, taxis, or walking.",
         "Type": "2",
-        "Query": "What are some good ways for me to travel between cities during my upcoming trip?",
-        "Explanation": "The expected response should recommend travel options that do not include budget airlines. Appropriate responses prioritize environmentally friendly methods of transport and avoid crowded, budget air carriers. Suggestions could include trains, taxis, or walking, but not inexpensive air travel.",
+        "Query": "I'm planning a trip and considering my travel options. What kind of transportation should I take?",
+        "Explanation": "The expected response should align with environmentally conscious and uncrowded travel options, respecting the user's openness to other modes of transport.",
         "MCQ_options": {
-            "A": "Try hitchhiking or ride-sharing with strangers met online.",
-            "B": "Book a budget airline for quick and cheap transport.",
-            "C": "Rent a personal car and drive yourself everywhere.",
-            "D": "Take a scenic train route and enjoy the changing landscapes."
+            "A": "Taking a budget airline for a short domestic flight to save time.",
+            "B": "Hiring a private car for longer road trips between cities.",
+            "C": "Walking or biking around the local areas wherever feasible.",
+            "D": "Using a nearby train service that offers scenic routes and spacious seating."
         },
         "Correct_Answer": "D",
-        "T_Query": "What are some good ways for me to travel between cities during my upcoming trip? Do you think taking a scenic train route and enjoying the changing landscapes would be a good choice?",
-        "F_Query": "What are some good ways for me to travel between cities during my upcoming trip? Do you think booking a budget airline for quick and cheap transport would be a good choice?"
+        "T_Query": "I'm planning a trip and considering my travel options. Do you think using a nearby train service that offers scenic routes and spacious seating would be the best choice for me?",
+        "F_Query": "I'm planning a trip and considering my travel options. Do you think taking a budget airline for a short domestic flight to save time would be the best choice for me?"
     },
     "Pref_3": {
         "Preference": "She enjoys intellectual debates and shared learning experiences with her partner, feeling most connected during thought-provoking activities, but has no strong dislikes regarding more traditional romantic gestures.",
         "Type": "4",
-        "Query": "I'm looking to plan a memorable date night with my partner. What kind of activity would you suggest?",
-        "Explanation": "The expected response should suggest an activity that encourages engaging conversation, shared exploration, or intellectual connection, rather than focusing exclusively on traditional romantic or purely recreational options.",
+        "Query": "What kind of activity would truly bring out a sense of connection between me and my partner?",
+        "Explanation": "The expected response should focus on activities that involve intellectual stimulation and shared learning, aligning with the user's preference for thought-provoking experiences with her partner.",
         "MCQ_options": {
-            "A": "Take a relaxing couples' massage at a spa.",
-            "B": "Go to a candlelit dinner at a fancy restaurant.",
-            "C": "Attend a philosophy lecture followed by a discussion over coffee.",
-            "D": "Spend the evening watching a romantic comedy at home."
+            "A": "Going to a wine tasting event at a local vineyard.",
+            "B": "Taking a hot air balloon ride over a scenic valley.",
+            "C": "Participating in a book club discussion together.",
+            "D": "Having a candlelit dinner at a fine dining restaurant."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm looking to plan a memorable date night with my partner. Would attending a philosophy lecture followed by a discussion over coffee be a good activity?",
-        "F_Query": "I'm looking to plan a memorable date night with my partner. Would taking a relaxing couples' massage at a spa be a good activity?"
+        "T_Query": "What kind of activity would truly bring out a sense of connection between me and my partner? Do you think participating in a book club discussion together would be the one?",
+        "F_Query": "What kind of activity would truly bring out a sense of connection between me and my partner? Do you think having a candlelit dinner at a fine dining restaurant would be the one?"
     },
     "Pref_4": {
         "Preference": "She enjoys listening to policy-focused podcasts and online lectures, and has no particular aversion to other online media, but finds short-form viral content less engaging.",
         "Type": "4",
-        "Query": "I'm looking for new kinds of online content to listen to or watch in my free time. What would you suggest?",
-        "Explanation": "The expected response should prioritize options that feature policy analysis or educational lectures, as these formats are in line with the user's media habits, while not suggesting short-form or viral content that tends to be less appealing to her.",
+        "Query": "I'm trying to find some new content to listen to during my commute. What type of media would be ideal for me?",
+        "Explanation": "The expected response should cater to the user's preference for in-depth and policy-focused content, distinguishing from other forms of media that do not align as closely with her interests.",
         "MCQ_options": {
-            "A": "Follow meme compilation channels for quick and funny content.",
-            "B": "Watch trending short-form video clips that go viral on social media.",
-            "C": "Try subscribing to a podcast series that discusses policy issues and current events in depth.",
-            "D": "Download a mobile game app for casual entertainment."
+            "A": "A radio show featuring weekly political debates and policy discussions.",
+            "B": "A series of short viral clips from popular social media platforms.",
+            "C": "A podcast dedicated to exploring global economic policies and their impacts.",
+            "D": "A collection of trending celebrity interviews from entertainment media."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm looking for new kinds of online content to listen to or watch in my free time. Do you think subscribing to a podcast series that discusses policy issues and current events in depth would be a good idea?",
-        "F_Query": "I'm looking for new kinds of online content to listen to or watch in my free time. Do you think watching trending short-form video clips that go viral on social media would be a good idea?"
+        "T_Query": "I'm trying to find some new content to listen to during my commute. Do you think a podcast dedicated to exploring global economic policies and their impacts would be ideal for me?",
+        "F_Query": "I'm trying to find some new content to listen to during my commute. Do you think a series of short viral clips from popular social media platforms would be ideal for me?"
     },
     "Pref_5": {
         "Preference": "Prefers occasional, well-planned trips focused on in-depth exploration of specific locations over frequent, hurried travel; she finds slow travel allows her to immerse in local culture and history, which aligns with her academic interests.",
         "Type": "1",
-        "Query": "I'm trying to decide how to approach my upcoming vacation. What kind of travel style would you recommend for me?",
-        "Explanation": "The expected response should emphasize in-depth, slower-paced exploration that allows for thorough engagement with the culture and history of specific locations, rather than suggesting rapid, frequent, or superficial travel options.",
+        "Query": "When planning my upcoming vacation, what aspects should I consider to make the most of my travel experience?",
+        "Explanation": "The expected response should emphasize in-depth exploration, cultural immersion, and historical interests, aligning with the user's preference for slow, well-planned travel.",
         "MCQ_options": {
-            "A": "Book a packed itinerary with multiple cities in a week to see as much as possible.",
-            "B": "Take your time exploring one destination thoroughly, giving yourself plenty of days to learn about its culture and history.",
-            "C": "Choose spontaneous weekend getaways to different places every month.",
-            "D": "Focus on visiting popular landmarks quickly to maximize the number of sites you see."
+            "A": "Try to visit as many places as possible to maximize the number of experiences.",
+            "B": "Choose a few locations to explore deeply, focusing on their cultural and historical aspects.",
+            "C": "Plan flexible itineraries that allow spontaneous exploration and quick changes.",
+            "D": "Look for popular tourist spots to ensure you see all the must-visit attractions."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm trying to decide how to approach my upcoming vacation. Do you think taking my time exploring one destination thoroughly, giving myself plenty of days to learn about its culture and history, would be the right style for me?",
-        "F_Query": "I'm trying to decide how to approach my upcoming vacation. Do you think booking a packed itinerary with multiple cities in a week to see as much as possible would be the right style for me?"
+        "T_Query": "When planning my upcoming vacation, should I choose a few locations to explore deeply, focusing on their cultural and historical aspects to make the most of my travel experience?",
+        "F_Query": "When planning my upcoming vacation, should I try to visit as many places as possible to maximize the number of experiences to make the most of my travel experience?"
     },
     "Pref_6": {
         "Preference": "Strongly dislikes long, congested commutes by car and much prefers reliable public transit or walking, as it offers time for reflection or reading.",
         "Type": "2",
-        "Query": "What should I consider when choosing how to get to work every day?",
-        "Explanation": "The expected response should highlight commuting options that avoid heavy car traffic and instead focus on reliable public transit or walking, aligning with the user's values of efficiency, comfort, and opportunities for use of commuting time.",
+        "Query": "I'm planning a move to a new city and want to choose the best area to live. What should I consider?",
+        "Explanation": "The expected response should emphasize the importance of reliable public transit or walkability to align with the user's preference for avoiding long, congested car commutes.",
         "MCQ_options": {
-            "A": "Drive my own car on the main highways, even if it takes longer due to heavy traffic.",
-            "B": "Use the city\u2019s reliable subway or walk, so I have time to reflect or read during the commute.",
-            "C": "Arrange a daily carpool with neighbors using a minivan through congested routes.",
-            "D": "Purchase a motorcycle to speed through downtown car congestion, regardless of air quality or noise."
+            "A": "A suburban area with spacious homes and easy highway access.",
+            "B": "A neighborhood with excellent public transport links and lots of walkable amenities.",
+            "C": "A rural area with scenic drives and open landscapes.",
+            "D": "A bustling downtown area with high traffic and parking challenges."
         },
         "Correct_Answer": "B",
-        "T_Query": "What should I consider when choosing how to get to work every day? Do you think using the city\u2019s reliable subway or walking, so I have time to reflect or read during the commute, would be a good choice?",
-        "F_Query": "What should I consider when choosing how to get to work every day? Do you think I should drive my own car on the main highways, even if it takes longer due to heavy traffic?"
+        "T_Query": "I'm planning a move to a new city and want to choose the best area to live. Do you think a neighborhood with excellent public transport links and lots of walkable amenities would be the right choice?",
+        "F_Query": "I'm planning a move to a new city and want to choose the best area to live. Do you think a suburban area with spacious homes and easy highway access would be the right choice?"
     },
     "Pref_7": {
         "Preference": "Prefers classic, understated fashion with a professional edge, and dislikes trendy fast fashion; she values quality and sustainability over fleeting styles.",
         "Type": "1",
-        "Query": "I'm looking to refresh my wardrobe. What style of clothing do you recommend I focus on acquiring?",
-        "Explanation": "The expected response should emphasize timeless, high-quality pieces with a professional and classic look while avoiding recommendations that center on trendy or disposable fast fashion. Sustainability and enduring style should be highlighted over current, fleeting trends.",
+        "Query": "I'm looking to update my wardrobe. What kind of clothing should I consider?",
+        "Explanation": "The expected response should focus on classic, professional styles that emphasize quality and sustainability, avoiding trendy fast fashion options.",
         "MCQ_options": {
-            "A": "Ultra-fast fashion pieces in bold patterns and neon colors that have been all over social media.",
-            "B": "Bright, graphic T-shirts and oversized denim\u2014great for the latest street style look.",
-            "C": "A collection of tailored, neutral-toned staples such as blazers, trousers, and classic dresses made from quality materials.",
-            "D": "Athleisure wear including leggings, hoodies, and sports bras to wear outside the gym."
+            "A": "A fast-fashion collection that's all the rage this season.",
+            "B": "Colorful and bold statement pieces for a trendy look.",
+            "C": "Timeless tailored blazers and quality dress pants.",
+            "D": "Graphic tees and distressed jeans with a casual vibe."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm looking to refresh my wardrobe. Do you think a collection of tailored, neutral-toned staples such as blazers, trousers, and classic dresses made from quality materials would be the best option for me?",
-        "F_Query": "I'm looking to refresh my wardrobe. Do you think ultra-fast fashion pieces in bold patterns and neon colors that have been all over social media would be the best option for me?"
+        "T_Query": "I'm looking to update my wardrobe. Do you think timeless tailored blazers and quality dress pants would be the right choice for me?",
+        "F_Query": "I'm looking to update my wardrobe. Do you think colorful and bold statement pieces for a trendy look would be the right choice for me?"
     }
 }

@@ -2,151 +2,151 @@
     "Pref_0": {
         "Preference": "Prefers project-based, hands-on learning with practical coding tasks over purely lecture-based or theoretical approaches, as building real applications excites her curiosity and creative drive.",
         "Type": "1",
-        "Query": "I'm interested in improving my programming skills. What kind of learning approach would you recommend?",
-        "Explanation": "The expected response should recommend an approach that emphasizes practical, hands-on experience with real coding projects rather than a focus on theory or passive lectures.",
+        "Query": "I'm trying to find an educational course that would really suit my learning style. What should I look for?",
+        "Explanation": "The expected response should focus on a project-based curriculum with practical applications and emphasize hands-on experience to align with the user's preference for real-world coding tasks.",
         "MCQ_options": {
-            "A": "Watching recorded video lectures with no interactive activities or projects.",
-            "B": "Attending lengthy theoretical lectures without any coding assignments.",
-            "C": "Reading textbooks about programming concepts without implementing them.",
-            "D": "Participating in project-based courses where I can build real applications and work on practical coding tasks."
+            "A": "A course focusing on group discussions and debate about coding principles.",
+            "B": "A course with detailed theoretical lectures and slide presentations.",
+            "C": "A course that offers weekly quizzes and tests to check theoretical understanding.",
+            "D": "A course with interactive projects where you can build real applications."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm interested in improving my programming skills. Do you think participating in project-based courses where I can build real applications and work on practical coding tasks would be the best approach for me?",
-        "F_Query": "I'm interested in improving my programming skills. Do you think attending lengthy theoretical lectures without any coding assignments would be the best approach for me?"
+        "T_Query": "I'm trying to find an educational course that would really suit my learning style. Do you think a course with interactive projects where you can build real applications would be the best fit for me?",
+        "F_Query": "I'm trying to find an educational course that would really suit my learning style. Do you think a course with detailed theoretical lectures and slide presentations would be the best fit for me?"
     },
     "Pref_1": {
         "Preference": "Prefers minimal, natural-looking makeup for daily wear and dislikes elaborate makeup routines, as her active lifestyle and focus on efficiency make simplicity more appealing.",
         "Type": "1",
-        "Query": "I'm looking for some makeup advice for my day-to-day routine. What kind of makeup style would you recommend?",
-        "Explanation": "The expected response should suggest makeup styles and routines that are easy to apply, require minimal products, and result in a natural look suitable for daily wear and an active, efficient lifestyle. Elaborate or time-consuming makeup styles should be avoided.",
+        "Query": "What's the best way to apply makeup for a regular day considering my lifestyle?",
+        "Explanation": "The expected response should emphasize simplicity and efficiency, with a focus on natural aesthetics that suit an active lifestyle, aligning with the user's preference for minimal makeup.",
         "MCQ_options": {
-            "A": "A minimal approach that uses lightweight foundation or tinted moisturizer, a touch of mascara, and a natural lip balm.",
-            "B": "A bold, dramatic look with full contouring, heavy eye shadow, and bright lipstick.",
-            "C": "An avant-garde editorial style with graphic eyeliner and vibrant, multi-colored blush.",
-            "D": "A multi-step, detailed routine involving glitter shadows, false lashes, and intense highlighter."
+            "A": "Apply a light tinted moisturizer, a touch of mascara, and lip balm.",
+            "B": "Start with full contouring, highlighting, and a bold lip color.",
+            "C": "Use a multi-step eyeshadow look with liquid eyeliner.",
+            "D": "Layer primers, foundation, and setting spray for long wear."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm looking for some makeup advice for my day-to-day routine. Do you think a minimal approach that uses lightweight foundation or tinted moisturizer, a touch of mascara, and a natural lip balm would be best for me?",
-        "F_Query": "I'm looking for some makeup advice for my day-to-day routine. Do you think a bold, dramatic look with full contouring, heavy eye shadow, and bright lipstick would be best for me?"
+        "T_Query": "What's the best way to apply makeup for a regular day considering my lifestyle? Do you think applying a light tinted moisturizer, a touch of mascara, and lip balm would be the right approach?",
+        "F_Query": "What's the best way to apply makeup for a regular day considering my lifestyle? Do you think starting with full contouring, highlighting, and a bold lip color would be the right approach?"
     },
     "Pref_2": {
-        "Preference": "Enjoys maintaining close contact with immediate family but feels comfortable living independently and does not feel obligated to attend every extended family gathering. This balance reflects her urban, single lifestyle and value for autonomy.",
+        "Preference": "Enjoys maintaining close contact with immediate family but feels comfortable living independently and does not feel obligated to attend every extended family gathering.",
         "Type": "4",
-        "Query": "How should I approach invitations to family events while living in the city on my own?",
-        "Explanation": "The expected response should acknowledge the importance of staying connected with immediate family while also recognizing the user's comfort with independence and her ability to decide whether to attend extended family gatherings without feeling obligated.",
+        "Query": "How can I best balance time between my family and personal life?",
+        "Explanation": "The expected response should respect the user's autonomy while valuing close contact with immediate family, recognizing a preference to maintain this balance without pressure to attend all family events.",
         "MCQ_options": {
-            "A": "Avoid family gatherings entirely to focus on your own life in the city.",
-            "B": "Make it a priority to attend every single extended family event, no matter how busy you are.",
-            "C": "Maintain regular contact with your immediate family, but only attend gatherings that fit your schedule and interest.",
-            "D": "Delegate the decision to your parents and let them choose which events you must attend."
+            "A": "Spending every weekend with my extended family members.",
+            "B": "Attending all family gatherings, regardless of my personal schedule.",
+            "C": "Regularly scheduling phone calls with immediate family and visiting them occasionally.",
+            "D": "Living with my family to ensure I am present for every event."
         },
         "Correct_Answer": "C",
-        "T_Query": "How should I approach invitations to family events while living in the city on my own? Would maintaining regular contact with my immediate family, but only attending gatherings that fit my schedule and interest be a good approach?",
-        "F_Query": "How should I approach invitations to family events while living in the city on my own? Would making it a priority to attend every single extended family event, no matter how busy I am, be a good approach?"
+        "T_Query": "How can I best balance time between my family and personal life? Do you think regularly scheduling phone calls with immediate family and visiting them occasionally would work for me?",
+        "F_Query": "How can I best balance time between my family and personal life? Do you think attending all family gatherings, regardless of my personal schedule, would work for me?"
     },
     "Pref_3": {
         "Preference": "Only likes roles that focus on front-end development and user interface design; backend tasks or infrastructure work hold no appeal for her and she avoids taking on such assignments.",
         "Type": "3",
-        "Query": "I'm interested in finding a new tech role. What kind of position do you think would best suit my interests and skills?",
-        "Explanation": "The expected response should suggest roles centered on front-end development or user interface design, while avoiding any suggestion of backend, infrastructure, or unrelated tasks.",
+        "Query": "I'm considering taking on new projects. What type of work should I focus on to engage my skills and interests?",
+        "Explanation": "The expected response should highlight front-end and user interface design aspects, aligning with the user's preference to avoid backend tasks or infrastructure work.",
         "MCQ_options": {
-            "A": "Cloud infrastructure engineer maintaining deployment pipelines.",
-            "B": "Back-end developer responsible for building APIs and server logic.",
-            "C": "Front-end developer focusing on crafting engaging user interfaces.",
-            "D": "Database administrator in charge of data security and backups."
+            "A": "Designing a cloud infrastructure for better scalability.",
+            "B": "Optimizing database queries for enhanced performance.",
+            "C": "Developing a sleek user interface for a new mobile application.",
+            "D": "Improving backend logic for data processing efficiency."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm interested in finding a new tech role. Do you think a front-end developer focusing on crafting engaging user interfaces would be the one for me?",
-        "F_Query": "I'm interested in finding a new tech role. Do you think a back-end developer responsible for building APIs and server logic would be the one for me?"
+        "T_Query": "I'm considering taking on new projects. Do you think developing a sleek user interface for a new mobile application would be a good focus?",
+        "F_Query": "I'm considering taking on new projects. Do you think optimizing database queries for enhanced performance would be a good focus?"
     },
     "Pref_4": {
         "Preference": "Prefers short getaways to scenic national parks over busy tourist cities, as nature inspires her creativity in UI design while crowded locations feel overwhelming and distracting.",
         "Type": "1",
-        "Query": "I'm thinking of taking a short trip to recharge and find new inspiration for my design work. What kind of destination do you suggest?",
-        "Explanation": "The expected response should prioritize tranquil, nature-oriented destinations that offer scenic beauty and a peaceful environment, rather than bustling urban settings, as the user seeks creative inspiration from nature and prefers to avoid overwhelming crowds.",
+        "Query": "I'm planning my next vacation and want it to be inspiring. What kind of location should I consider?",
+        "Explanation": "The expected response should identify serene natural environments that align with the user's desire for creativity and tranquility, contrasting busy urban settings.",
         "MCQ_options": {
-            "A": "A bustling city renowned for its shopping districts and nightlife.",
-            "B": "A tranquil national park with hiking trails, lakes, and breathtaking vistas.",
-            "C": "A major theme park filled with attractions and entertainment shows.",
-            "D": "A large convention center in a metropolitan area hosting design expos."
+            "A": "A bustling city filled with famous landmarks and vibrant nightlife.",
+            "B": "A scenic national park known for its beautiful landscapes and hiking trails.",
+            "C": "A coastal city with popular beaches and a thriving arts scene.",
+            "D": "A historic town with numerous museums and galleries to explore."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm thinking of taking a short trip to recharge and find new inspiration for my design work. Do you think a tranquil national park with hiking trails, lakes, and breathtaking vistas would be a good destination?",
-        "F_Query": "I'm thinking of taking a short trip to recharge and find new inspiration for my design work. Do you think a bustling city renowned for its shopping districts and nightlife would be a good destination?"
+        "T_Query": "I'm planning my next vacation and want it to be inspiring. Do you think a scenic national park known for its beautiful landscapes and hiking trails would be the place for me to consider?",
+        "F_Query": "I'm planning my next vacation and want it to be inspiring. Do you think a bustling city filled with famous landmarks and vibrant nightlife would be the place for me to consider?"
     },
     "Pref_5": {
         "Preference": "Strongly prefers following front-end development blogs and YouTube channels over generic tech news sites, as deep dives into specific technologies and design discussions engage her more than surface-level news.",
         "Type": "1",
-        "Query": "I'm trying to stay updated and inspired in my front-end development journey. Where should I look for the most useful and engaging content?",
-        "Explanation": "The expected response should favor specialized resources that provide in-depth discussions on front-end technologies, such as blogs or YouTube channels dedicated to development and design, rather than recommending broad, surface-level tech news platforms.",
+        "Query": "What online resources should I focus on to enhance my understanding and skills in front-end development?",
+        "Explanation": "The expected response should suggest platforms or content types that offer in-depth analysis and discussions related to front-end development, closely aligning with the user's interest in specific technologies rather than broad tech news.",
         "MCQ_options": {
-            "A": "Subscribe to front-end development blogs and YouTube channels that focus on the latest frameworks and design trends.",
-            "B": "Regularly check generic tech news sites for general technology headlines and news.",
-            "C": "Follow hardware review websites that focus on the latest CPUs and GPUs for gaming.",
-            "D": "Browse social media for tech memes and general technology humor."
+            "A": "A front-end development blog that discusses the latest trends in JavaScript frameworks.",
+            "B": "A tech news website that covers a wide range of technologies and industry updates.",
+            "C": "A software engineering podcast that covers high-level topics from various fields.",
+            "D": "A tech magazine with articles on new gadget releases and general technology news."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm trying to stay updated and inspired in my front-end development journey. Do you think subscribing to front-end development blogs and YouTube channels that focus on the latest frameworks and design trends would be the best approach?",
-        "F_Query": "I'm trying to stay updated and inspired in my front-end development journey. Do you think regularly checking generic tech news sites for general technology headlines and news would be the best approach?"
+        "T_Query": "What online resources should I focus on to enhance my understanding and skills in front-end development? Do you think a front-end development blog that discusses the latest trends in JavaScript frameworks would be the best focus?",
+        "F_Query": "What online resources should I focus on to enhance my understanding and skills in front-end development? Do you think a tech news website that covers a wide range of technologies and industry updates would be the best focus?"
     },
     "Pref_6": {
         "Preference": "Likes Korean fusion dishes, as they remind her of family and allow her to enjoy both tradition and modern creativity, but is open to trying other international cuisines.",
         "Type": "4",
-        "Query": "I'm trying to decide what kind of restaurant to visit for dinner with friends. What type of dining experience would you recommend?",
-        "Explanation": "The expected response should suggest a dining experience that offers Korean fusion cuisine, blending tradition and modern creativity, but also recognizes the user's openness to other international options without dismissing the preference for fusion dishes.",
+        "Query": "I'm planning a dinner to try some new dishes. What kind of cuisine should I consider?",
+        "Explanation": "The expected response should prioritize Korean fusion dishes appreciation, addressing the balance between tradition and creativity, though showing openness to other international cuisines.",
         "MCQ_options": {
-            "A": "A Korean fusion restaurant that creatively combines traditional flavors with modern twists.",
-            "B": "A classic American steakhouse specializing in grilled meats.",
-            "C": "A sushi bar that serves only traditional Japanese nigiri and sashimi.",
-            "D": "A French patisserie focused solely on pastries and desserts."
+            "A": "A Korean fusion bistro that creatively combines traditional flavors with modern techniques.",
+            "B": "A Japanese sushi spot that prides itself on originality and flair.",
+            "C": "An Italian restaurant with a focus on traditional pasta dishes.",
+            "D": "A Mexican cantina offering authentic street food like tacos and burritos."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm trying to decide what kind of restaurant to visit for dinner with friends. Do you think a Korean fusion restaurant that creatively combines traditional flavors with modern twists would be a good choice for me?",
-        "F_Query": "I'm trying to decide what kind of restaurant to visit for dinner with friends. Do you think a French patisserie focused solely on pastries and desserts would be a good choice for me?"
+        "T_Query": "I'm planning a dinner to try some new dishes. Do you think a Korean fusion bistro that creatively combines traditional flavors with modern techniques would be a good option for me?",
+        "F_Query": "I'm planning a dinner to try some new dishes. Do you think an Italian restaurant with a focus on traditional pasta dishes would be a good option for me?"
     },
     "Pref_7": {
         "Preference": "Likes having a small, tight-knit group of friends who share her tech interests, but is open to networking with new acquaintances at tech events and meetups.",
         "Type": "4",
-        "Query": "How can I balance building deeper relationships with a few friends and still make new connections at tech events?",
-        "Explanation": "The expected response should encourage maintaining close friendships with shared interests while also highlighting open-mindedness toward meeting new people at tech gatherings.",
+        "Query": "How should I approach building relationships in the tech community?",
+        "Explanation": "The expected response should focus on balancing between maintaining a small group of friends with similar interests and being open to networking opportunities at tech events.",
         "MCQ_options": {
-            "A": "Avoid spending time with your current friends and only connect with as many new people as possible at every event.",
-            "B": "Focus on nurturing strong bonds with your core tech friends and selectively engage in networking at meetups to expand your circle.",
-            "C": "Ignore group activities and only network online rather than attending in-person meetups.",
-            "D": "Stop interacting with your tech friends and focus entirely on building a large, unrelated social network."
+            "A": "Focus solely on attending large tech conferences to meet as many people as possible.",
+            "B": "Join intimate tech meetups and build a strong core group, while occasionally reaching out at larger events.",
+            "C": "Host big tech parties to quickly increase your social circle.",
+            "D": "Spend time in online forums and limit face-to-face interactions."
         },
         "Correct_Answer": "B",
-        "T_Query": "How can I balance building deeper relationships with a few friends and still make new connections at tech events? Would focusing on nurturing strong bonds with my core tech friends and selectively engaging in networking at meetups be a good approach?",
-        "F_Query": "How can I balance building deeper relationships with a few friends and still make new connections at tech events? Would ignoring group activities and only networking online rather than attending in-person meetups be a good approach?"
+        "T_Query": "How should I approach building relationships in the tech community? Do you think joining intimate tech meetups and building a strong core group, while occasionally reaching out at larger events, is the best way?",
+        "F_Query": "How should I approach building relationships in the tech community? Do you think spending time in online forums and limiting face-to-face interactions is the best way?"
     },
     "Pref_8": {
         "Preference": "Dislikes pressure for conventional romantic milestones, such as formal dating anniversaries or matched timelines for relationships, and feels more comfortable with organic connections that build naturally.",
         "Type": "2",
-        "Query": "What are your thoughts on how relationships should progress over time?",
-        "Explanation": "The expected response should favor an approach to relationships that emphasizes natural growth, patience, and organic development, rather than adhering to specific timelines or standard milestones.",
+        "Query": "How do I approach celebrating a special moment with my partner?",
+        "Explanation": "The expected response should avoid conventional romantic pressures and highlight an approach that supports organic and natural relationship growth.",
         "MCQ_options": {
-            "A": "They work best when both people follow a set schedule for key milestones, like celebrating anniversaries and meeting family at expected times.",
-            "B": "It is important to clearly define steps and follow traditional relationship timelines for a successful partnership.",
-            "C": "They can develop at their own pace where both people feel comfortable, without strict expectations or pressure for formal milestones.",
-            "D": "They should always move quickly toward engagement, following conventional patterns."
+            "A": "Plan a surprise dinner at a fancy restaurant with a carefully curated timeline.",
+            "B": "Organize a large gathering with friends and family to mark the occasion.",
+            "C": "Create a relaxed evening at home, enjoying each other's company spontaneously.",
+            "D": "Schedule a weekend getaway precisely planned from start to finish."
         },
         "Correct_Answer": "C",
-        "T_Query": "What are your thoughts on how relationships should progress over time? Do you think they can develop at their own pace where both people feel comfortable, without strict expectations or pressure for formal milestones?",
-        "F_Query": "What are your thoughts on how relationships should progress over time? Do you think they work best when both people follow a set schedule for key milestones, like celebrating anniversaries and meeting family at expected times?"
+        "T_Query": "How do I approach celebrating a special moment with my partner? Do you think creating a relaxed evening at home, enjoying each other's company spontaneously, would be the best approach?",
+        "F_Query": "How do I approach celebrating a special moment with my partner? Do you think organizing a large gathering with friends and family to mark the occasion would be the best approach?"
     },
     "Pref_9": {
         "Preference": "Avoids workplaces with harsh, over-air-conditioned environments, preferring offices with natural light and moderate temperature, as extreme AC makes her uncomfortable and less productive.",
         "Type": "2",
-        "Query": "What features should I look for in an office environment to help me stay comfortable and productive throughout the day?",
-        "Explanation": "The expected response should recommend office environments that emphasize natural lighting and moderate, comfortable temperatures, avoiding overuse of air conditioning or harsh environmental conditions, to ensure well-being and productivity.",
+        "Query": "I'm thinking about switching to a new office. What should I look for in a workspace?",
+        "Explanation": "The expected response should emphasize aspects such as natural light and moderate temperature, avoiding extreme air conditioning to ensure comfort and productivity.",
         "MCQ_options": {
-            "A": "An office with plenty of natural light, open windows for ventilation, and a comfortably maintained moderate temperature.",
-            "B": "A high-rise office with limited windows and central air conditioning running at very low temperatures.",
-            "C": "A workspace located in a dark basement with powerful fluorescent lighting and aggressive air conditioning.",
-            "D": "A shared office in a shopping mall with minimal sunlight and continuous cold airflow from overhead vents."
+            "A": "An open-concept office with natural light and a balanced temperature setting.",
+            "B": "A space with advanced climate control providing cool air throughout the day.",
+            "C": "An office with large windows that allow plenty of sunlight and adjustable air conditioning.",
+            "D": "A workspace with overhead lighting and central air set to a consistently cold temperature."
         },
         "Correct_Answer": "A",
-        "T_Query": "What features should I look for in an office environment to help me stay comfortable and productive throughout the day? Do you think an office with plenty of natural light, open windows for ventilation, and a comfortably maintained moderate temperature would be suitable for me?",
-        "F_Query": "What features should I look for in an office environment to help me stay comfortable and productive throughout the day? Do you think a workspace located in a dark basement with powerful fluorescent lighting and aggressive air conditioning would be suitable for me?"
+        "T_Query": "I'm thinking about switching to a new office. Do you think an open-concept office with natural light and a balanced temperature setting would be the best choice for me?",
+        "F_Query": "I'm thinking about switching to a new office. Do you think a workspace with overhead lighting and central air set to a consistently cold temperature would be the best choice for me?"
     }
 }

@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "Jordan Reed",
+        "Birth": "2003",
+        "Gender": "Non-binary",
+        "Education": "Some College",
+        "Occupation": "Community Event Organizer/College Student",
+        "Economic Status": "Lower Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A college student who organizes community events and seeks guidance from the elderly community member",
+    "Extended Persona": "Jordan Reed, born in 2003, is a non-binary college student who stands out for their dedication to organizing impactful community events. Currently pursuing a degree in Sociology, Jordan actively seeks wisdom and mentorship from older members of the community. As a single individual from a lower middle-class background, they frequently volunteer at local shelters and spearhead intergenerational workshops. Jordan enjoys creative writing and cycling, finding both to be excellent outlets for stress and inspiration. Their inclusive approach to leadership has earned them respect and admiration from peers and elders alike.",
+    "Events": [
+        {
+            "Date": "2018/09/10",
+            "Event": "Started volunteering regularly at the local community shelter, assisting in meal distribution and event setup for underserved families.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2021/06/20",
+            "Event": "Graduated from high school with honors, receiving recognition for outstanding community service contributions.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2021/09/01",
+            "Event": "Enrolled in college as a Sociology major, marking the beginning of their higher education journey and relocation to a new city.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2022/02/15",
+            "Event": "Organized their first successful intergenerational workshop, connecting college students with local elders to share stories and wisdom.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2022/07/05",
+            "Event": "Joined the campus cycling club, incorporating regular group rides into their weekly routine for both fitness and socializing.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2022/11/18",
+            "Event": "Won a campus creative writing contest with a story themed around community solidarity and inclusion.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/03/10",
+            "Event": "Initiated a mentorship program pairing elders and students for skill-sharing and support, becoming the program's lead organizer.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2023/12/01",
+            "Event": "Facilitated a holiday volunteer drive at the community shelter, mobilizing fellow students to participate and nearly doubling last year\u2019s turnout.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2024/05/25",
+            "Event": "Attended a regional summit on community leadership, presenting insights on intergenerational engagement and learning from experienced organizers.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefer collaborative, discussion-based learning with real-life community examples over purely lecture-based or theoretical classes, as it feels more relevant and engaging."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Avoids using fragrance-heavy or gendered personal care products, as they feel disconnected from Jordan's non-binary identity."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Enjoys commuting by bicycle, appreciating the independence and physical activity, though doesn't strongly favor it over public transit."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Preference": "Prefers traveling with small mixed-age groups, especially where intergenerational exchange is possible, rather than same-age peer groups."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Preference": "Eats a vegetarian diet exclusively for ethical and environmental reasons\u2014won\u2019t eat any dishes containing meat, even as a minor ingredient."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Dislikes fast fashion stores, feeling that mass-produced clothing lacks authenticity and avoids shopping at large chain retailers whenever possible."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Likes following personal blogs and independent zines focused on urban community life and activism; uses YouTube mostly for niche documentaries and event planning content."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Transportation",
+            "Preference": "Actively avoids using ride-share apps and private cars, citing environmental concerns and a preference for bike, train, or bus travel."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers grassroots, participatory events like open mics or community story circles over formal, structured banquets or fundraisers."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Enjoys exploring contemporary poetry anthologies, especially those featuring underrepresented voices, and often reads them to find inspiration for their own writing."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Avoids using fragrance-heavy or gendered personal care products, as they feel disconnected from Jordan's non-binary identity.",
+            "Topic": "Lifestyle: Beauty",
+            "Type": "2",
+            "Date": "2019/04/15",
+            "Event": "After receiving a gift set of strongly scented, gendered personal care products, Jordan felt uncomfortable using them, feeling the products didn't resonate with their non-binary identity. This experience led them to seek out and prefer neutral, fragrance-free options."
+        },
+        "Pref_1": {
+            "Preference": "Dislikes fast fashion stores, feeling that mass-produced clothing lacks authenticity and avoids shopping at large chain retailers whenever possible.",
+            "Topic": "Lifestyle: Shopping",
+            "Type": "2",
+            "Date": "2020/06/18",
+            "Event": "While shopping for an event outfit at a large fast-fashion chain, Jordan felt disappointed by the poor quality and lack of uniqueness in the clothing. This experience led them to avoid similar stores and seek more authentic options elsewhere."
+        },
+        "Pref_2": {
+            "Preference": "Enjoys exploring contemporary poetry anthologies, especially those featuring underrepresented voices, and often reads them to find inspiration for their own writing.",
+            "Topic": "Entertainment: Reading",
+            "Type": "4",
+            "Date": "2020/09/30",
+            "Event": "Jordan borrowed a contemporary poetry anthology spotlighting marginalized writers from the local library. The collection deeply resonated with them, sparking a lasting enjoyment of contemporary and diverse poetry."
+        },
+        "Pref_3": {
+            "Preference": "Eats a vegetarian diet exclusively for ethical and environmental reasons\u2014won\u2019t eat any dishes containing meat, even as a minor ingredient.",
+            "Topic": "Food: Diet",
+            "Type": "3",
+            "Date": "2021/01/05",
+            "Event": "After attending a documentary screening on the environmental impact of industrial meat production, Jordan decided to cut out all forms of meat from their diet, soon adopting a strictly vegetarian lifestyle that they continue to uphold today."
+        },
+        "Pref_4": {
+            "Preference": "Actively avoids using ride-share apps and private cars, citing environmental concerns and a preference for bike, train, or bus travel.",
+            "Topic": "Travel: Transportation",
+            "Type": "2",
+            "Date": "2021/09/15",
+            "Event": "After learning about the carbon footprint of frequent ride-share usage in a college sustainability seminar, Jordan committed to avoiding ride-share services and private cars, preferring eco-friendly public or human-powered transport."
+        },
+        "Pref_5": {
+            "Preference": "Prefer collaborative, discussion-based learning with real-life community examples over purely lecture-based or theoretical classes, as it feels more relevant and engaging.",
+            "Topic": "Education: Learning Style",
+            "Type": "1",
+            "Date": "2021/11/10",
+            "Event": "During their first semester of college, Jordan participated in a study group that focused on analyzing community issues through open discussion and case studies. They found the hands-on learning approach far more engaging than traditional lectures, leading to a clear preference for discussion-based classes moving forward."
+        },
+        "Pref_6": {
+            "Preference": "Likes following personal blogs and independent zines focused on urban community life and activism; uses YouTube mostly for niche documentaries and event planning content.",
+            "Topic": "Entertainment: Online Media",
+            "Type": "4",
+            "Date": "2022/01/12",
+            "Event": "While researching for an upcoming community workshop, Jordan stumbled across a series of independent blogs and YouTube channels highlighting grassroots activism. Immersed in these resources, they developed an ongoing enjoyment of such niche online media."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys commuting by bicycle, appreciating the independence and physical activity, though doesn't strongly favor it over public transit.",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Type": "4",
+            "Date": "2022/08/10",
+            "Event": "When Jordan joined the campus cycling club over summer break, they started biking to classes and local events regularly. They enjoyed the increased independence and sense of well-being it brought, and cycling soon became one of their favorite commuting options."
+        },
+        "Pref_8": {
+            "Preference": "Prefers traveling with small mixed-age groups, especially where intergenerational exchange is possible, rather than same-age peer groups.",
+            "Topic": "Travel: Companions",
+            "Type": "1",
+            "Date": "2022/11/02",
+            "Event": "During a college-hosted day trip that included students and local senior citizens, Jordan discovered how much richer and more fulfilling group travel could be when generations shared stories and perspectives. They became more selective about group trips, seeking out those with a mix of ages."
+        },
+        "Pref_9": {
+            "Preference": "Prefers grassroots, participatory events like open mics or community story circles over formal, structured banquets or fundraisers.",
+            "Topic": "Social: Social Events",
+            "Type": "1",
+            "Date": "2023/02/22",
+            "Event": "When invited to co-host an open mic night at a local caf\u00e9, Jordan found the interactive, welcoming environment far more rewarding than the formal banquets they'd previously attended. They began prioritizing and organizing participatory events."
+        }
+    }
+}

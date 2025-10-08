@@ -9,6 +9,7 @@ work/
 ├── prompts.py 				# prompts for data curation and llms-as-judge (under testing)
 ├── readme.md
 ├── utils.py 				# utils for data generation
+├── run.sh 				    # bash script example for running prepare_data.py
 │
 ├── data/
 │   └── persona_hub.jsonl 	# PersonaHub: the persona pool from which our seed personas are sampling from

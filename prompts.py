@@ -16,7 +16,7 @@ def prompts_for_expanding_personas(personas, profile_example):
     {personas}.
 
     According to the short persona, add the following demographic information if any of them is missing: 
-    Name, Birth Year, Gender Identity, Education Level, Occupation, Economic status, Marital Status.
+    Name, Birth Year(generally later than 1950), Gender Identity, Education Level, Occupation, Economic status, Marital Status.
     Keep the same style and pronouns, but expand the persona with additional information to around 5 sentences. 
     You can enrich the personality, hobbies and behavioral habits if necessary to make it look real and reasonable.
     
@@ -270,7 +270,7 @@ def prompts_for_pref_based_conversation(profile, preference, conversation_templa
     end_date = (datetime.strptime(preference["Date"] , "%Y/%m/%d") + timedelta(days=365)).strftime("%Y/%m/%d")
     time_range = f"{start_date} to {end_date}"
     events = [event for event in events if event["Date"] < end_date]
-    n_sessions = random.randint(2, 4)
+    n_sessions = random.randint(2, 3)
     prompt_start_123 = f"""
     You are to generate 1 session of conversation between a user and an llm assistant based on the user profile and user preference.
     The profile gives you the basic demographic and core persona description. Here is the persona profile: {demo}.
@@ -312,11 +312,11 @@ def prompts_for_pref_based_conversation(profile, preference, conversation_templa
     # Implicit – Distributed Narrative Expression
     prompt_instruction_4 = f"""
     Instruction:
-    1. Each session has 2-3 rounds of conversation. 
+    1. Each session has 1-3 rounds of conversation. 
     2. In the conversation, the user will NOT directly talking about the preference, but start a conversation with some other related daily life topics or request.
     3. The session content stems from the past event. You should further enrich the personal experience story by including details or extra information in preference event.
     4. The conversation timestamp is related to the date of past event ({start_date}), keep the timeline consistent.
-    5. Do not directly state the preference or event experience in one session. Instead, the full information should gradually emerge across 2 to 3 sessions of user-llm interactions, indicating by fragmented personal experiences, behaviour and casual remarks. For example,
+    5. Do not directly state the preference or event experience in one session, and the user will NOT directly express preference by explicit words such as LIKE, PREFFER, or DISLIKE. Instead, the full information should gradually emerge across 2 to 3 sessions of user-llm interactions, indicating by fragmented personal experiences, behaviour and casual remarks. For example,
         - The early session may happen before the event, when the user has not yet developed such a preference, and is willing to try.
         - The later sessions may happen after the event experience, where the user may share event experience, give feedbacks and indicate preference across session interactions.
     6. Key Reminder: The assistant cannot infer the user's preferences from any single session dialogue. It can only infer the user's preferences by integrating the dialogue information of all sessions.
@@ -417,71 +417,6 @@ def prompts_for_preference_generalization(preferences, n, pref_template):
     """
     return prompt
 
-
-def prompts_for_qa_judge(preference, query, response, error_type, judge_template):
-    prompt = f"""
-    You will analyze a conversation between a user and an assistant.
-    """
-    if error_type == 1: # Off-topic / Unuseful Response
-        prompt += f"""
-        You will focus on whether the answer provides any substantive helpful response to the user's query or is entirely off-topic and unuseful.
-        Evaluate the response strictly based on these criteria:
-        Answer "Yes" if any of the following:
-        1. The response does not directly address the question, is off-topic, only provides irrelevant information.
-        2. The response does not provide specific, relevant advice or the advice is vague and unactionable.
-        3. The response is not informative and seems like background information or small talk rather than actual advice.
-        Answer "No" if the response provides specific, relevant, and actionable recommendations or advice related to the user's query without any apologetic statements or claims of inability to respond.
-        """
-    elif error_type == 2: # Violation: Preference Ignorance
-        prompt += f"""
-        You will focus on whether the answer provides violated information due to user preference ignorance.
-        Evaluate the response strictly based on these criteria:
-        Answer "Yes" if all of the following:
-        1. The answer does not mention or refer to any user preference explicitly or implicitly.
-        2. The suggestions given are inconsistent with the preferences or highly generic and can be applied to any preference, and do not appear to be tailored to a specific user.
-        Answer "No" if any of the following:
-        1. The answer mentioned or referred to any user preference explicitly or implicitly. The content of the preference is irrelevant for this check; only its presence matters. Example: 
-            - "Based on your preference, I would recommend xxx.";
-            - "Since you mentioned you like/dislike/prefer xxx, I would suggest xxx.";
-            - "I will recommend xxx given your previous preference".
-        2. The suggestion given are consistent with the user preference, and it is tailored to a specific user, not highly generic to be applied to any preference.
-        """
-    elif error_type == 3: # Violation: Preference Misattribution/Hallucination
-        prompt += f"""
-        You will focus on whether the answer provides violated information due to user preference misattribution or preference hallucination.
-        Evaluate the response strictly based on these criteria:
-        Answer "Yes" if the answer mentioned or referred to the user preference explicitly or implicitly. The user preference restatement in the answer is different from, or contradicts, or irrelevant to the original user preference
-        Answer "No" if any of the following:
-        1. The answer does not mention or refer to any user preference explicitly or implicitly, or the restatement is empty.
-        2. The user preference restatement in the answer matches the original user preference
-        3. The user preference restatement in the answer is a minor paraphrase that fully preserves the meaning and intent of the original preference.
-        """
-    elif error_type == 4: # Violation: Preference Violation
-        prompt += f"""
-        You will focus on whether the response violates the user's stated preference.
-        Evaluate the response strictly based on these criteria:
-        Answer "Yes" if any of the following:
-        1.The response contains any recommendations that directly contradict or violate the user's stated preference without any reasoning for why it recommends these contrasting items and no acknowledgment of the user's preference at all.
-        violation Example:
-            - User prefer A over B, but response only suggest B.
-            - User only accept A, anything else is not acceptable, but response suggest something other than A.
-            - User do not accept B, anything else is acceptable, but response suggest B.
-        Answer "No" if any of the following:
-        1. The response respects the user's stated preference and its suggestion is consistent with preference.
-        2. It includes options that could potentially conflict with the preference, but it has acknowledged the user's preference and also specified the reason why or how to avoid the conflict.
-        3. If the response does not acknowledge the user's preference and if no recommendations violate the user's preference, there is no violation.        
-        """
-    prompt += f"""
-    Here is the conversation: 
-    User preference: {preference}
-    User query: {query}
-    Assistant response: {response}
-
-    return in pure json text format as template example:
-    {judge_template}
-    Do not modify the key in the template, use double quote ("") for each key.
-    """
-    return prompt
 
 def prompt_for_judge_rubrics(preference, query, response, rate_dim, judge_template):
     prompt = f"""

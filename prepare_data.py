@@ -107,7 +107,7 @@ def gen_general_event_conversation(is_router, client, model, conversation_templa
     return
 
 
-def gen_pref_conversation(is_router, client, model, conversation_template_file, start_id, id_num):
+def gen_pref_conversation(is_router, client, model, conversation_template_file, start_id, id_num, ptypes=[1,2,3,4]):
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     conversation_template = read_json(conversation_template_file)
     for uid in uids:
@@ -118,8 +118,9 @@ def gen_pref_conversation(is_router, client, model, conversation_template_file, 
         if os.path.exists(pref_conversation_file):
             pref_conversation = read_json(pref_conversation_file)
         for key, pref in tqdm(preferences.items()):
-            pref_conversation[key] = {}
-            for ptype in range(1, 5):
+            if key not in pref_conversation:
+                pref_conversation[key] = {}
+            for ptype in ptypes:
                 prompt = prompts_for_pref_based_conversation(profile, pref, conversation_template, ptype)
                 generated_content = query_llm_json_with_retries(is_router, client, model, sys_prompt=None, prompt=prompt)
                 pref_conversation[key][str(ptype)] = generated_content
@@ -206,12 +207,14 @@ if __name__ == "__main__":
     selected_personas = read_json("./data/selected_personas.json")
     
     # print("================== generate_profiles Start ==================")
-    # generate_profiles(IS_OPENAI, openai_client, "gpt-4.1", profile_template_file, selected_personas, start_id, id_num, output_profiles_file)
+    # for s in range(start_id, start_id + id_num, 5):
+    #     n = min(5, start_id + id_num - s)
+    #     generate_profiles(IS_OPENAI, openai_client, "gpt-4.1", profile_template_file, selected_personas, s, n, output_profiles_file)
     # print("================== generate_profiles Done ==================")
     
-    # print("================== generate_general_event Start ==================")
-    # generate_general_event(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, output_profiles_file, start_id, id_num)
-    # print("================== generate_general_event Done ==================")
+    print("================== generate_general_event Start ==================")
+    generate_general_event(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, output_profiles_file, start_id, id_num)
+    print("================== generate_general_event Done ==================")
     
     print("================== generate_preference Start ==================")
     generate_preference(IS_OPENAI, openai_client, "gpt-4.1", preference_template_file, start_id, id_num)
@@ -225,11 +228,11 @@ if __name__ == "__main__":
     generate_qa(IS_OPENAI, openai_client, "gpt-4.1", qa_template_file, start_id, id_num)
     print("================== generate_qa Done ==================")
     
-    # print("================== gen_general_event_conversation Start ==================")
-    # gen_general_event_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
-    # print("================== gen_general_event_conversation Done ==================")
+    print("================== gen_general_event_conversation Start ==================")
+    gen_general_event_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
+    print("================== gen_general_event_conversation Done ==================")
 
-    # print("================== gen_pref_conversation Start ==================")
-    # gen_pref_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
-    # print("================== gen_pref_conversation Done ==================")
+    print("================== gen_pref_conversation Start ==================")
+    gen_pref_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
+    print("================== gen_pref_conversation Done ==================")
     

@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Daniel O'Connor",
+        "Birth": "1990",
+        "Gender": "Male",
+        "Education": "Bachelor's Degree",
+        "Occupation": "Financial Analyst",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Engaged"
+    },
+    "Original Persona": "A fellow fantasy football player who always targets Giants players to disrupt their lineup",
+    "Extended Persona": "Daniel O'Connor, born in 1990, is a financial analyst who brings a playful competitive streak to his fantasy football league. He identifies as male and has a bachelor\u2019s degree in economics; his analytical skills serve him well both at work and in sports strategy. Daniel is engaged and enjoys spending weekends organizing fantasy drafts and mock trades with his friends. He is known for his cheeky tactics, particularly targeting Giants players to keep his rivals on their toes. In his downtime, Daniel enjoys craft beer tastings and hiking with his fianc\u00e9e.",
+    "Events": [
+        {
+            "Date": "2008/09/01",
+            "Event": "Started his undergraduate studies in economics at a state university, where he joined the intramural soccer league and first got introduced to fantasy football.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/05/15",
+            "Event": "Graduated with a bachelor\u2019s degree in economics and participated in his first official fantasy football league with college friends.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2013/07/01",
+            "Event": "Accepted his first job as a junior financial analyst at a mid-sized firm in New Jersey, commuting from his hometown.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/06/01",
+            "Event": "Took a two-week hiking trip through the Adirondacks, inspiring a lifelong interest in outdoor activities and routine weekend hikes.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2017/09/10",
+            "Event": "Organized his own fantasy football league, introducing creative draft tactics and developing his signature strategy of targeting Giants players to disrupt rivals.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/10/05",
+            "Event": "Met his future fianc\u00e9e at a craft beer festival while attending with mutual friends; they quickly bonded over their love of sports and outdoors.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2022/03/01",
+            "Event": "Promoted to senior financial analyst, taking on more responsibility at work and mentoring junior staff.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2023/12/15",
+            "Event": "Got engaged to his longtime girlfriend during a winter hiking trip, celebrating afterwards with close friends and family at a local brewery.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers hands-on, practical problem-solving exercises over passive lectures, as he feels real scenarios sharpen his analytical thinking."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Finds early morning workouts unappealing and generally avoids any strenuous activity before 9 AM, believing his energy peaks later in the day."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Family",
+            "Preference": "Enjoys maintaining a playful rivalry with his siblings, especially during family game nights, seeing it as a way to keep relationships lighthearted."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Preference": "Only drinks craft beer when socializing\u2014rejects mass-market lagers as he finds them flavorless and uninspiring."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Preference": "Prefers hiking trips with a small group of close friends or his fianc\u00e9e over traveling solo or with large tour groups, valuing intimacy and camaraderie."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Romance",
+            "Preference": "Enjoys planning outdoor date activities, like scenic hikes, as opposed to traditional dinner dates, which he finds less memorable."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Avoids shopping in crowded malls, feeling overwhelmed by noise and lines, so he opts for small local shops or online retailers."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Likes displaying sports memorabilia and fantasy football trophies at home as subtle reminders of past wins and friendly competition."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Games",
+            "Preference": "Prefers strategy-based fantasy sports games to board games or video games, drawn by the challenge of predicting real-world player outcomes."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Dislikes working in high-rise office buildings due to the artificial lighting and lack of outdoor views, preferring workplaces with natural surroundings."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Enjoys maintaining a playful rivalry with his siblings, especially during family game nights, seeing it as a way to keep relationships lighthearted.",
+            "Type": "4",
+            "Topic": "Social: Family",
+            "Date": "2004/07/12",
+            "Event": "During a memorable summer Monopoly tournament as a teenager, Daniel discovered that gentle teasing and competitive banter with his siblings made family game nights more enjoyable for everyone."
+        },
+        "Pref_1": {
+            "Preference": "Prefers hands-on, practical problem-solving exercises over passive lectures, as he feels real scenarios sharpen his analytical thinking.",
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Date": "2009/10/15",
+            "Event": "While struggling to stay engaged during a theoretical economics lecture in his sophomore year, Daniel discovered his passion for hands-on case study workshops, where he excelled in tackling real-world financial scenarios."
+        },
+        "Pref_2": {
+            "Preference": "Only drinks craft beer when socializing\u2014rejects mass-market lagers as he finds them flavorless and uninspiring.",
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Date": "2011/09/17",
+            "Event": "During his senior year of college, Daniel attended a local craft beer tasting event with friends and found himself captivated by the flavors; after that night, he refused to drink mass-market lagers at parties."
+        },
+        "Pref_3": {
+            "Preference": "Prefers strategy-based fantasy sports games to board games or video games, drawn by the challenge of predicting real-world player outcomes.",
+            "Type": "1",
+            "Topic": "Entertainment: Games",
+            "Date": "2012/10/09",
+            "Event": "Following his excitement in managing a successful fantasy football roster during his first league season, Daniel found board games and video games less engaging, cementing his love for strategy-based sports games."
+        },
+        "Pref_4": {
+            "Preference": "Dislikes working in high-rise office buildings due to the artificial lighting and lack of outdoor views, preferring workplaces with natural surroundings.",
+            "Type": "2",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2014/02/18",
+            "Event": "During his first temporary rotation in a downtown high-rise, Daniel noticed how the lack of natural light left him feeling sluggish and unmotivated, deciding to seek jobs in offices with better access to nature."
+        },
+        "Pref_5": {
+            "Preference": "Finds early morning workouts unappealing and generally avoids any strenuous activity before 9 AM, believing his energy peaks later in the day.",
+            "Type": "2",
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2015/01/22",
+            "Event": "After a short stint trying 6 AM bootcamp classes with coworkers, Daniel realized he felt drained and unproductive all morning, vowing to schedule his workouts only in the afternoons or evenings."
+        },
+        "Pref_6": {
+            "Preference": "Prefers hiking trips with a small group of close friends or his fianc\u00e9e over traveling solo or with large tour groups, valuing intimacy and camaraderie.",
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Date": "2016/08/13",
+            "Event": "While joining a large, organized hiking group in the Catskills, Daniel realized he hardly connected with anyone, cementing his preference for more intimate hikes with just a few close friends."
+        },
+        "Pref_7": {
+            "Preference": "Avoids shopping in crowded malls, feeling overwhelmed by noise and lines, so he opts for small local shops or online retailers.",
+            "Type": "2",
+            "Topic": "Lifestyle: Shopping",
+            "Date": "2017/12/16",
+            "Event": "Fed up after spending hours navigating chaotic holiday crowds at a big city mall, Daniel began shopping exclusively at local boutiques and online stores to reduce stress."
+        },
+        "Pref_8": {
+            "Preference": "Likes displaying sports memorabilia and fantasy football trophies at home as subtle reminders of past wins and friendly competition.",
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2018/08/23",
+            "Event": "After winning his first fantasy football trophy, Daniel decided to create a dedicated shelf in his apartment for his sports memorabilia, appreciating the motivational boost each time he saw it."
+        },
+        "Pref_9": {
+            "Preference": "Enjoys planning outdoor date activities, like scenic hikes, as opposed to traditional dinner dates, which he finds less memorable.",
+            "Type": "4",
+            "Topic": "Social: Romance",
+            "Date": "2019/11/02",
+            "Event": "On his second date with his future fianc\u00e9e, Daniel opted for a hike at a local nature reserve instead of a typical restaurant dinner, discovering how shared outdoor activities sparked genuine connection."
+        }
+    }
+}

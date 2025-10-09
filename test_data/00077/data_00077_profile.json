@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Rebecca Tan",
+        "Birth": "1985",
+        "Gender": "Female",
+        "Education": "Master's Degree",
+        "Occupation": "Culinary Expert",
+        "Economic Status": "Upper Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A culinary expert specializing in California cuisine and wine pairing",
+    "Extended Persona": "Rebecca Tan, born in 1985, is a renowned culinary expert with a master\u2019s degree in Gastronomy. She specializes in California cuisine and wine pairing, and her expertise is highly sought after by restaurants and food magazines alike. Rebecca, who is single and identifies as female, has a refined palate and adventurous spirit when it comes to food experimentation. She regularly hosts pop-up dinners and virtual wine tasting sessions. Outside work, Rebecca explores local farmers markets, enjoys food photography, and practices yoga.",
+    "Events": [
+        {
+            "Date": "2003/09/01",
+            "Event": "Rebecca began her undergraduate studies in Food Science at the University of California, where she discovered her passion for California cuisine and sustainable food practices.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2007/06/15",
+            "Event": "Graduated with a Bachelor's degree in Food Science and immediately began working as a junior chef at a renowned California restaurant.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2010/09/01",
+            "Event": "Enrolled in a Master's program in Gastronomy, focusing her research on wine pairing and regional Californian ingredients.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/05/20",
+            "Event": "Completed her Master's degree and published a thesis on the evolution of California cuisine in contemporary fine dining.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2013/03/10",
+            "Event": "Started hosting monthly pop-up dinners featuring seasonal California produce, quickly gaining a dedicated following among local food enthusiasts.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2017/08/23",
+            "Event": "Became a frequent contributor for food magazines, publishing articles on wine pairing, local food trends, and chef interviews.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2020/04/05",
+            "Event": "Launched virtual wine tasting sessions during the pandemic, attracting clients from across the country and building an online community.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2023/06/01",
+            "Event": "Spent three weeks traveling through Napa and Sonoma, visiting wineries and curating content for her upcoming cookbook and food photography portfolio.",
+            "Duration": "weeks"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Travel: Pace & Frequency",
+            "Preference": "Prefers immersive, slow-paced travel focused on exploring a region\u2019s food culture in depth over quick city-hopping itineraries, as she finds lingering in one place more rewarding for culinary discoveries."
+        },
+        {
+            "Type": "3",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Insists on keeping her kitchen open-plan and minimalist, refusing any clutter or purely decorative appliances because she values clear space for food prep and spontaneous cooking sessions."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Dislikes overly processed meat alternatives, avoiding them even when dining out, since she prefers real seasonal vegetables and finds artificial flavors distracting from authentic cuisine."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Avoids competitive multiplayer video games, finding them stressful and disruptive to her sense of relaxation and mindful living."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Enjoys using artisanal, food-based skincare products, especially those featuring olive oil or grape extracts, drawn by the connection to her culinary passions."
+        },
+        {
+            "Type": "4",
+            "Topic": "Food: Cooking",
+            "Preference": "Loves experimenting with fermentation projects\u2014like making kimchi and kombucha at home\u2014due to her fascination with how flavor evolves naturally."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefers reading contemporary food memoirs over traditional cookbooks, as personal stories about culinary journeys inspire her more than recipes alone."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Cuisine",
+            "Preference": "Only accepts California cuisine as the centerpiece for her signature events, considering it uniquely versatile and integral to her culinary identity\u2014she rarely features other regional cuisines in her pop-ups."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefers urban neighborhoods with easy access to both boutique grocers and farmers markets over suburban or rural settings, as proximity to fresh ingredients directly impacts her work."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Preference": "Enjoys attending intimate, invitation-only dinner parties with experimental menus, drawn by the possibilities for creative culinary collaboration."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers reading contemporary food memoirs over traditional cookbooks, as personal stories about culinary journeys inspire her more than recipes alone.",
+            "Type": "1",
+            "Topic": "Entertainment: Reading",
+            "Date": "2008/08/19",
+            "Event": "Rebecca discovered a memoir by a well-known chef that brought to life the emotional journey behind culinary artistry. Since then, she found herself consistently drawn to personal stories over conventional recipe books."
+        },
+        "Pref_1": {
+            "Preference": "Prefers immersive, slow-paced travel focused on exploring a region\u2019s food culture in depth over quick city-hopping itineraries, as she finds lingering in one place more rewarding for culinary discoveries.",
+            "Type": "1",
+            "Topic": "Travel: Pace & Frequency",
+            "Date": "2011/07/15",
+            "Event": "During a summer trip through California\u2019s Central Coast, Rebecca spent two weeks in a single small town, forming deep connections with local farmers and chefs. The slow immersion inspired her love for extended, food-focused stays instead of rushed, multi-city tours."
+        },
+        "Pref_2": {
+            "Preference": "Loves experimenting with fermentation projects\u2014like making kimchi and kombucha at home\u2014due to her fascination with how flavor evolves naturally.",
+            "Type": "4",
+            "Topic": "Food: Cooking",
+            "Date": "2012/10/21",
+            "Event": "As part of a culinary workshop during her master's, Rebecca created her first batch of homemade kimchi, sparking her love for home fermentation and the science behind flavor development."
+        },
+        "Pref_3": {
+            "Preference": "Only accepts California cuisine as the centerpiece for her signature events, considering it uniquely versatile and integral to her culinary identity\u2014she rarely features other regional cuisines in her pop-ups.",
+            "Type": "3",
+            "Topic": "Food: Cuisine",
+            "Date": "2013/02/23",
+            "Event": "While planning her first series of pop-up dinners, Rebecca realized the storytelling power and guest enthusiasm surrounding California cuisine. She decided to exclusively feature it as the heart of all her signature events from then on."
+        },
+        "Pref_4": {
+            "Preference": "Prefers urban neighborhoods with easy access to both boutique grocers and farmers markets over suburban or rural settings, as proximity to fresh ingredients directly impacts her work.",
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2014/04/30",
+            "Event": "After a short stint living on the edge of a suburb, Rebecca struggled to source fresh ingredients for her culinary projects, solidifying her preference for vibrant urban neighborhoods rich in specialty food vendors."
+        },
+        "Pref_5": {
+            "Preference": "Insists on keeping her kitchen open-plan and minimalist, refusing any clutter or purely decorative appliances because she values clear space for food prep and spontaneous cooking sessions.",
+            "Type": "3",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2014/09/04",
+            "Event": "After struggling to prepare a complicated tasting menu in a cramped and cluttered kitchen during a pop-up event, Rebecca decided she would only accept minimalist and open kitchen designs for all her own cooking spaces henceforth."
+        },
+        "Pref_6": {
+            "Preference": "Dislikes overly processed meat alternatives, avoiding them even when dining out, since she prefers real seasonal vegetables and finds artificial flavors distracting from authentic cuisine.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2015/03/22",
+            "Event": "At a popular restaurant, Rebecca was disappointed by the artificial taste and texture of an acclaimed plant-based meat dish, leading to her ongoing aversion to overly processed meat alternatives."
+        },
+        "Pref_7": {
+            "Preference": "Avoids competitive multiplayer video games, finding them stressful and disruptive to her sense of relaxation and mindful living.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2016/11/10",
+            "Event": "After joining friends in a high-stakes online multiplayer game session, Rebecca felt tense and unable to unwind, prompting her to avoid competitive gaming ever since."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys attending intimate, invitation-only dinner parties with experimental menus, drawn by the possibilities for creative culinary collaboration.",
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Date": "2017/05/12",
+            "Event": "Rebecca was invited to an exclusive chef\u2019s table dinner where guests collaborated on flavorful dishes and shared kitchen secrets, fueling her passion for small, experimental gatherings ever since."
+        },
+        "Pref_9": {
+            "Preference": "Enjoys using artisanal, food-based skincare products, especially those featuring olive oil or grape extracts, drawn by the connection to her culinary passions.",
+            "Type": "4",
+            "Topic": "Lifestyle: Beauty",
+            "Date": "2018/02/05",
+            "Event": "While touring an olive farm in Sonoma, Rebecca discovered a line of artisanal olive oil-based skincare and became enchanted with the natural aromas and textures, fueling her ongoing enthusiasm for food-based beauty products."
+        }
+    }
+}

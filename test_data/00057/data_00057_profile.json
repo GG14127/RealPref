@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "David Carter",
+        "Birth": "1975",
+        "Gender": "Male",
+        "Education": "Associate Degree",
+        "Occupation": "Homeowner / Freelance Consultant",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Married"
+    },
+    "Original Persona": "A thrifty homeowner who is meticulous in researching and documenting every aspect of home renovation costs.",
+    "Extended Persona": "David Carter, born in 1975, is a married middle-class homeowner who prides himself on his diligence and attention to detail. He holds an associate degree and works as a freelance consultant, which allows him to dedicate time to meticulously planning and documenting every aspect of his home renovations. David identifies as male and is known by friends and family for his carefully organized spreadsheets and his knack for scoring the best deals on materials. When not working on his house, he enjoys woodworking, gardening, and sharing renovation tips with his online community. His thrifty habits have helped him turn home improvement into both a passion and a rewarding challenge.",
+    "Events": [
+        {
+            "Date": "1993/09/01",
+            "Event": "Enrolled in a local community college to pursue an associate degree in business administration, building a foundation for future career flexibility.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1997/06/15",
+            "Event": "Graduated with an associate degree and began working in entry-level administrative roles, quickly gaining a reputation for organizational skills and efficiency.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2002/05/25",
+            "Event": "Married his college sweetheart, bought their first modest home together, and started planning small renovation projects to personalize the space.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2005/07/10",
+            "Event": "Transitioned to freelance consulting after several years in corporate roles, valuing the flexibility to manage his own hours and dedicate time to his home's ongoing renovations.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2010/09/17",
+            "Event": "Embarked on a major kitchen remodel, meticulously researching suppliers and documenting every expense in detailed spreadsheets to stay within budget.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2015/04/03",
+            "Event": "Joined an online homeowners' community to exchange renovation tips, share budget strategies, and showcase his progress on home improvement projects.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/06/18",
+            "Event": "Took up woodworking as a hobby, building custom furniture for his home and documenting each project for online tutorials.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2022/08/21",
+            "Event": "Completed a solar panel installation on his roof after extensive research into government rebates and energy savings, further cementing his reputation for thrifty, sustainable upgrades.",
+            "Duration": "weeks"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Food: Diet",
+            "Preference": "Prefers home-cooked meals using discounted or bulk-purchased ingredients over dining at trendy restaurants, valuing the satisfaction of saving money and controlling the cooking process."
+        },
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers hands-on, project-based learning (such as DIY tutorials or step-by-step guides), finding traditional lectures or purely theoretical resources less engaging."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Has a mild aversion to beauty routines or personal grooming trends, considering them unnecessary distractions from more practical household tasks."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Enjoys working from home and finds satisfaction in altogether avoiding commuting, appreciating the extra time to invest in home improvement."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Preference": "Prefers traveling with close family members over friends or tour groups, enjoying the predictability and shared routines with immediate loved ones."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Social Events",
+            "Preference": "Dislikes large, unstructured social gatherings and avoids events without a clear agenda or purpose, finding them inefficient and taxing."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Tends to avoid luck-based or gambling games, preferring games with clear strategies or logical rules that reward planning."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Enjoys watching detailed renovation and woodworking tutorials on YouTube, often saving them for reference rather than casual streaming or entertainment."
+        },
+        {
+            "Type": "3",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Only accepts decor items in his home that are either self-made or acquired at significant discounts; rejects full-price, brand-new decorative items as wasteful."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Work Style & Tasks",
+            "Preference": "Prefers complex, multi-step consulting projects that require planning and spreadsheet tracking over routine or repetitive tasks, enjoying the challenge of optimization."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers hands-on, project-based learning (such as DIY tutorials or step-by-step guides), finding traditional lectures or purely theoretical resources less engaging.",
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Date": "1995/02/02",
+            "Event": "During a business course at community college, David excelled in a group project that required building a mock business plan, while finding little value in the passive lecture-only classes. This experience solidified his preference for practical, hands-on learning."
+        },
+        "Pref_1": {
+            "Preference": "Prefers home-cooked meals using discounted or bulk-purchased ingredients over dining at trendy restaurants, valuing the satisfaction of saving money and controlling the cooking process.",
+            "Type": "1",
+            "Topic": "Food: Diet",
+            "Date": "2003/03/28",
+            "Event": "After a disappointing and expensive dinner at a highly rated new restaurant, David realized he much preferred cooking meals at home with ingredients bought on sale. He began experimenting with bulk meal prepping shortly after."
+        },
+        "Pref_2": {
+            "Preference": "Has a mild aversion to beauty routines or personal grooming trends, considering them unnecessary distractions from more practical household tasks.",
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Date": "2006/11/12",
+            "Event": "While preparing for a family event, David grew frustrated at the time his wife spent on elaborate grooming routines. He decided then that he would focus on practical tasks over beauty trends."
+        },
+        "Pref_3": {
+            "Preference": "Enjoys working from home and finds satisfaction in altogether avoiding commuting, appreciating the extra time to invest in home improvement.",
+            "Type": "4",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2008/01/17",
+            "Event": "Stuck in a traffic jam for over an hour returning from a client meeting, David decided to restructure his consulting work to be home-based whenever possible, relishing the added free time for home projects."
+        },
+        "Pref_4": {
+            "Preference": "Tends to avoid luck-based or gambling games, preferring games with clear strategies or logical rules that reward planning.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2009/12/27",
+            "Event": "David joined a family poker night during the holidays and quickly grew bored with the unpredictability, affirming his preference for strategy games that require skill and forethought."
+        },
+        "Pref_5": {
+            "Preference": "Prefers complex, multi-step consulting projects that require planning and spreadsheet tracking over routine or repetitive tasks, enjoying the challenge of optimization.",
+            "Type": "1",
+            "Topic": "Work & Living: Work Style & Tasks",
+            "Date": "2011/03/09",
+            "Event": "Assigned a repetitive data entry project by a client, David found himself unfulfilled, prompting him to seek out and specialize in multi-faceted consulting projects that required extensive planning and tracking."
+        },
+        "Pref_6": {
+            "Preference": "Prefers traveling with close family members over friends or tour groups, enjoying the predictability and shared routines with immediate loved ones.",
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Date": "2012/08/04",
+            "Event": "After an exhausting vacation with a large group of friends where schedules constantly clashed, David resolved to travel exclusively with his immediate family for smoother and more enjoyable experiences."
+        },
+        "Pref_7": {
+            "Preference": "Dislikes large, unstructured social gatherings and avoids events without a clear agenda or purpose, finding them inefficient and taxing.",
+            "Type": "2",
+            "Topic": "Social: Social Events",
+            "Date": "2013/05/19",
+            "Event": "Attending a neighbor's chaotic block party reinforced David's distaste for big, aimless gatherings, prompting him to politely decline similar invitations in the future unless there was a clear plan."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys watching detailed renovation and woodworking tutorials on YouTube, often saving them for reference rather than casual streaming or entertainment.",
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2016/10/22",
+            "Event": "While researching a complex shelving project, David stumbled on a series of detailed woodworking tutorials on YouTube. He began bookmarking helpful videos for future reference, turning viewing into a practical learning tool."
+        },
+        "Pref_9": {
+            "Preference": "Only accepts decor items in his home that are either self-made or acquired at significant discounts; rejects full-price, brand-new decorative items as wasteful.",
+            "Type": "3",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2017/11/15",
+            "Event": "After seeing an expensive decor item at a home goods store, David realized he preferred making his own or hunting for bargains rather than buying anything new and full-price. From then on, he only allowed such items into his home."
+        }
+    }
+}

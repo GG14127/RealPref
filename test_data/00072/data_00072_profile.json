@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Marcelo Ortega",
+        "Birth": "1985",
+        "Gender": "Male",
+        "Education": "Bachelor of Fine Arts",
+        "Occupation": "Filmmaker",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A filmmaker working on a project about the impact of cars on society",
+    "Extended Persona": "Marcelo, born in 1985, is an inquisitive filmmaker passionate about exploring societal issues through visual storytelling. He graduated with a Bachelor of Fine Arts and is currently single, living in a bustling urban neighborhood. Known for his curiosity and attention to detail, Marcelo is drawn to stories about urban development and its social implications, currently focusing on the transformative effect of cars on communities. Outside of filmmaking, he enjoys cycling, photography, and attending film festivals to stay inspired and connected with fellow creatives.",
+    "Events": [
+        {
+            "Date": "2003/09/01",
+            "Event": "Enrolled in a Bachelor of Fine Arts program at a local university, nurturing his passion for visual arts and storytelling.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2007/05/20",
+            "Event": "Graduated with a Bachelor of Fine Arts, producing a short documentary for his thesis that was well received within the university community.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2008/09/15",
+            "Event": "Started his first job as an assistant director on an independent film, gaining practical experience in film production.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/06/10",
+            "Event": "Moved to a bustling urban neighborhood to immerse himself in the vibrant local art and film scenes, expanding his network of creatives.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/10/04",
+            "Event": "Participated in his first international film festival, where his short film about urban living received an honorable mention.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2017/03/12",
+            "Event": "Took up cycling as both a hobby and environmental statement, joining a local cycling club and participating in urban mobility events.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2019/05/18",
+            "Event": "Began an ongoing photography project documenting changes in his city\u2019s urban landscape, fueling his interest in the social effects of development.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2023/09/01",
+            "Event": "Started working on his latest film project exploring the impact of cars on communities, conducting interviews and field research in various neighborhoods.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Food: Diet",
+            "Preference": "Prefers eating light, plant-forward meals over protein-heavy dishes, as they feel less sluggish and more creative after such meals."
+        },
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Preference": "Strongly prefers hands-on, experiential learning such as workshops and field research, finding traditional lectures uninspiring and difficult to retain."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Dislikes following rigid grooming routines or mainstream beauty standards, viewing them as restrictive to personal authenticity."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Has a strong aversion to commuting by car, feeling disconnected from city life and environmental issues when not using a bicycle or public transit."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Preference": "Prefers traveling with fellow creatives or artists over casual tourists, as he enjoys deep conversations and spontaneous creative collaborations during trips."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Preference": "Enjoys small, informal film screenings or underground art shows, valuing genuine exchanges with a niche crowd over large, crowded parties."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Does not enjoy competitive or fast-paced video games and tends to avoid them, as they feel distracting and misaligned with his slower, reflective temperament."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Enjoys following independent filmmakers\u2019 vlogs and urban exploration channels online, finding them inspiring for his own projects."
+        },
+        {
+            "Type": "3",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Exclusively uses analog cameras for personal photography, as he believes digital cameras detract from the authenticity and process of capturing a moment."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Likes living in older, mixed-use neighborhoods with a blend of residential, small businesses, and cultural venues, appreciating the sense of layered history they provide."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Strongly prefers hands-on, experiential learning such as workshops and field research, finding traditional lectures uninspiring and difficult to retain.",
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Date": "2006/02/13",
+            "Event": "During his university years, Marcelo struggled to stay engaged in large lecture courses but thrived in a documentary filmmaking workshop, cementing his preference for experiential, hands-on learning environments."
+        },
+        "Pref_1": {
+            "Preference": "Does not enjoy competitive or fast-paced video games and tends to avoid them, as they feel distracting and misaligned with his slower, reflective temperament.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2009/10/29",
+            "Event": "At a friend's gathering, Marcelo joined in a fast-paced multiplayer video game session but quickly felt stressed and uninterested, leading him to avoid such games in the future."
+        },
+        "Pref_2": {
+            "Preference": "Dislikes following rigid grooming routines or mainstream beauty standards, viewing them as restrictive to personal authenticity.",
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Date": "2010/08/21",
+            "Event": "While working on a set, Marcelo was required to follow a strict grooming and dress code for a short promotional video, which left him feeling stifled and disconnected from his sense of self, leading him to avoid such routines thereafter."
+        },
+        "Pref_3": {
+            "Preference": "Prefers eating light, plant-forward meals over protein-heavy dishes, as they feel less sluggish and more creative after such meals.",
+            "Type": "1",
+            "Topic": "Food: Diet",
+            "Date": "2011/04/07",
+            "Event": "After attending a lifestyle retreat for artists, Marcelo experimented with a plant-based diet and noticed pronounced improvements in his energy and creativity, leading him to favor lighter, plant-forward meals over heavier, protein-centric dishes."
+        },
+        "Pref_4": {
+            "Preference": "Likes living in older, mixed-use neighborhoods with a blend of residential, small businesses, and cultural venues, appreciating the sense of layered history they provide.",
+            "Type": "4",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2012/07/30",
+            "Event": "Moving into a historic, mixed-use neighborhood, Marcelo was quickly enchanted by the blend of old architecture, local businesses, and eclectic cultural venues, developing a fondness for such environments."
+        },
+        "Pref_5": {
+            "Preference": "Has a strong aversion to commuting by car, feeling disconnected from city life and environmental issues when not using a bicycle or public transit.",
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2013/11/06",
+            "Event": "After spending several weeks commuting by car to a distant set location, Marcelo realized he felt cut off from urban life and frustrated by traffic, sparking his ongoing aversion to car commuting."
+        },
+        "Pref_6": {
+            "Preference": "Prefers traveling with fellow creatives or artists over casual tourists, as he enjoys deep conversations and spontaneous creative collaborations during trips.",
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Date": "2015/08/15",
+            "Event": "While on a group trip abroad with a collective of filmmakers and artists, Marcelo experienced meaningful discussions and impromptu collaborations, making him prefer such artistic travel companions moving forward."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys small, informal film screenings or underground art shows, valuing genuine exchanges with a niche crowd over large, crowded parties.",
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Date": "2016/04/23",
+            "Event": "Attending a cozy underground short film screening held in a small art caf\u00e9, Marcelo was captivated by the authentic conversations and creative intimacy, solidifying his enjoyment of these smaller events."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys following independent filmmakers\u2019 vlogs and urban exploration channels online, finding them inspiring for his own projects.",
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2018/02/17",
+            "Event": "After discovering several independent filmmaker vlogs and urban exploration channels online, Marcelo began regularly following their content, drawing inspiration for his own creative endeavors."
+        },
+        "Pref_9": {
+            "Preference": "Exclusively uses analog cameras for personal photography, as he believes digital cameras detract from the authenticity and process of capturing a moment.",
+            "Type": "3",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2019/06/11",
+            "Event": "During a photography exhibition, Marcelo realized that the tactile nature and unpredictability of analog cameras deeply resonated with him, prompting his decision to exclusively shoot on film from that point forward."
+        }
+    }
+}

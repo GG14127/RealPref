@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Marcus Dunn",
+        "Birth": "1990",
+        "Gender": "Male",
+        "Education": "High School Diploma",
+        "Occupation": "Personal Trainer",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A traditional boxer transitioning to muay thai",
+    "Extended Persona": "Marcus Dunn, born in 1990, is a disciplined athlete who is making the challenging move from traditional boxing to Muay Thai. He identifies as male and uses his experience as a personal trainer to help others improve their fitness and fighting technique. Passionate about martial arts, Marcus spends his days balancing gym sessions with intense Muay Thai classes. Single and committed to his craft, he often studies fight footage late into the night, looking for technical improvements. Outside the ring, he enjoys meal prepping, motivational podcasts, and running in the park.",
+    "Events": [
+        {
+            "Date": "2008/06/15",
+            "Event": "Graduated from high school and started training seriously in traditional boxing at a local gym under a seasoned coach.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/05/01",
+            "Event": "Began working as a certified personal trainer, helping clients with general fitness and boxing techniques while building his reputation in the community.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2015/08/22",
+            "Event": "Entered and won his first amateur boxing competition in his city, after months of dedicated preparation and practice.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2018/02/10",
+            "Event": "Sustained a minor hand injury during a boxing match, which required focused rehabilitation and temporarily limited his training.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2020/01/04",
+            "Event": "Discovered Muay Thai through a friend and decided to attend introductory classes, quickly developing an interest in the new martial art form.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2021/05/16",
+            "Event": "Started transitioning full-time from traditional boxing to Muay Thai, adapting his training schedule and learning new striking and clinch techniques.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2022/11/09",
+            "Event": "Participated in his first amateur Muay Thai bout, experiencing the challenges of adapting his boxing skills to the different rule set.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/07/21",
+            "Event": "Launched his own YouTube channel, sharing fitness tips, nutrition advice, and his journey from boxing to Muay Thai with a growing online audience.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "2",
+            "Topic": "Travel: Transportation",
+            "Preference": "Dislikes traveling by rideshare apps or taxis, finding them impersonal and often unclean, preferring means of transportation that allow for solo reflection or exercise like cycling."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Preference": "Exclusively follows a high-protein, low-carb regimen and rejects any form of sugary sports drinks or desserts, believing they disrupt focus and training results."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers Southeast Asian cuisine, especially Thai and Vietnamese, over traditional American fare, because the flavors align with his Muay Thai interest and offer more balanced, fresh options."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Preference": "Enjoys seeking out local combat sports gyms and training with amateur fighters when visiting new cities, finding it more meaningful than typical sightseeing."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Strongly prefers sports documentaries and martial arts films over comedies or dramas, as he feels inspired picking up real technical insights from athletes\u2019 stories."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Family",
+            "Preference": "Avoids frequent family gatherings, feeling they often distract from his strict training schedule and focused lifestyle."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Will only live in neighborhoods with a reputable gym or martial arts academy nearby; unwilling to settle anywhere lacking these facilities."
+        },
+        {
+            "Type": "4",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Enjoys learning from slow-motion fight analysis videos online, as they allow him to break down specific techniques and replay segments multiple times."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Dislikes using scented grooming products, associating strong fragrances with discomfort during intense training sessions."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers decorating his apartment with minimalist functional gear racks and framed fight event posters, rather than traditional artwork or ornamental d\u00e9cor."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Strongly prefers sports documentaries and martial arts films over comedies or dramas, as he feels inspired picking up real technical insights from athletes\u2019 stories.",
+            "Type": "1",
+            "Topic": "Entertainment: Movies & Shows",
+            "Date": "2013/09/14",
+            "Event": "After watching a gripping martial arts documentary recommended by a mentor, Marcus found himself deeply motivated by the analysis of fighters' strategies. Since then, sports documentaries and fight films have dominated his viewing time."
+        },
+        "Pref_1": {
+            "Preference": "Avoids frequent family gatherings, feeling they often distract from his strict training schedule and focused lifestyle.",
+            "Type": "2",
+            "Topic": "Social: Family",
+            "Date": "2014/12/23",
+            "Event": "During a busy fight preparation period, Marcus felt unable to focus due to numerous family events and gatherings. The experience convinced him to limit family socializing in order to preserve his training intensity."
+        },
+        "Pref_2": {
+            "Preference": "Dislikes using scented grooming products, associating strong fragrances with discomfort during intense training sessions.",
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Date": "2015/04/08",
+            "Event": "After experiencing irritation and distraction from a newly purchased scented body wash during a sparring session, Marcus began to avoid all strongly-scented grooming products."
+        },
+        "Pref_3": {
+            "Preference": "Dislikes traveling by rideshare apps or taxis, finding them impersonal and often unclean, preferring means of transportation that allow for solo reflection or exercise like cycling.",
+            "Type": "2",
+            "Topic": "Travel: Transportation",
+            "Date": "2016/03/14",
+            "Event": "After a particularly uncomfortable and unclean taxi ride to a competition, Marcus realized how much he valued the clarity and solitude he experienced when cycling to the gym. Since then, he intentionally avoided rideshare apps and taxis whenever possible."
+        },
+        "Pref_4": {
+            "Preference": "Exclusively follows a high-protein, low-carb regimen and rejects any form of sugary sports drinks or desserts, believing they disrupt focus and training results.",
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Date": "2017/01/10",
+            "Event": "Following a period of feeling sluggish after indulging in sweets and commercial sports drinks at a post-fight celebration, Marcus meticulously studied the impact of diet on athletic performance, prompting his strict commitment to a high-protein, low-carb regimen and total avoidance of sugary products."
+        },
+        "Pref_5": {
+            "Preference": "Will only live in neighborhoods with a reputable gym or martial arts academy nearby; unwilling to settle anywhere lacking these facilities.",
+            "Type": "3",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2018/06/01",
+            "Event": "While apartment hunting, Marcus rejected a promising rental because it was far from any quality gym. This marked the point when he set a strict rule to only live within walking distance of reputable training facilities."
+        },
+        "Pref_6": {
+            "Preference": "Enjoys seeking out local combat sports gyms and training with amateur fighters when visiting new cities, finding it more meaningful than typical sightseeing.",
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Date": "2019/06/25",
+            "Event": "While traveling to another city for a fitness conference, Marcus skipped tourism spots in favor of joining a training session at a local martial arts gym. The camaraderie and technical exchanges with other fighters left a lasting impression and became his preferred way to explore new places."
+        },
+        "Pref_7": {
+            "Preference": "Prefers Southeast Asian cuisine, especially Thai and Vietnamese, over traditional American fare, because the flavors align with his Muay Thai interest and offer more balanced, fresh options.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2020/02/18",
+            "Event": "During his early days attending Muay Thai classes, a training partner introduced Marcus to a nearby Thai restaurant. The vibrant flavors and balanced meals quickly became his top culinary choice, overshadowing the heavier American dishes he grew up with."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys learning from slow-motion fight analysis videos online, as they allow him to break down specific techniques and replay segments multiple times.",
+            "Type": "4",
+            "Topic": "Education: Learning Resources",
+            "Date": "2020/09/12",
+            "Event": "Marcus stumbled upon an in-depth slow-motion breakdown of a Muay Thai bout on a fight analysis channel. Fascinated by the clarity it provided, he started regularly seeking out and studying such videos for technique improvement."
+        },
+        "Pref_9": {
+            "Preference": "Prefers decorating his apartment with minimalist functional gear racks and framed fight event posters, rather than traditional artwork or ornamental d\u00e9cor.",
+            "Type": "1",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2021/03/17",
+            "Event": "When redesigning his apartment after transitioning to Muay Thai, Marcus chose functional gear storage and inspirational fight posters over conventional decorations, finding that this setup best supported his training mindset and minimalist lifestyle."
+        }
+    }
+}

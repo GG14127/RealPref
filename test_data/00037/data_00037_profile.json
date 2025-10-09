@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Jordan Lee",
+        "Birth": "1983",
+        "Gender": "Nonbinary",
+        "Education": "Master's Degree in Journalism",
+        "Occupation": "Political Journalist",
+        "Economic Status": "Upper Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A journalist covering political news and relying on the consultant as a trusted source",
+    "Extended Persona": "Jordan Lee, born in 1983, is a nonbinary political journalist known for sharp insights and reliable sources. With a master's degree in journalism, they have established themselves as a reputable figure in the national news arena. Jordan enjoys chasing complex stories and building trust with their sources to uncover the full picture. Outside of work, they\u2019re passionate about urban cycling and volunteer at a community radio station. Despite the demands of the job, Jordan maintains a balanced lifestyle and values authenticity in both reporting and personal relationships.",
+    "Events": [
+        {
+            "Date": "2001/09/01",
+            "Event": "Started undergraduate studies in Communications at a prestigious urban university, making the decision to pursue a career in journalism after being inspired by investigative news coverage post-9/11.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2005/05/25",
+            "Event": "Graduated with honors and completed a thesis on media representation of marginalized communities, which was later published in an academic journal.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2007/08/20",
+            "Event": "Enrolled in a Master\u2019s program in Journalism; spent time interning at a major national newspaper, learning the ropes of political reporting.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2011/03/15",
+            "Event": "Began full-time role as a political journalist, quickly gaining recognition for in-depth coverage during a major election year.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2015/06/10",
+            "Event": "Moved to a bustling metropolis to join a leading national news outlet as a senior correspondent, expanding their network of trusted sources in government.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2017/09/12",
+            "Event": "Participated in and reported on a landmark protest rally, breaking an exclusive story about policy changes; coverage was nominated for a national journalism award.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2020/05/01",
+            "Event": "Started volunteering at a community radio station, mentoring young journalists and producing a weekly segment on civic engagement.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2023/04/22",
+            "Event": "Completed a month-long urban cycling challenge to promote sustainable city living, documenting the experience on a personal blog.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers primary source materials, such as declassified documents and long-form interviews, over textbooks or summary articles, finding authenticity and nuance in originals."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Preference": "Dislikes grand or flashy dating gestures; finds them performative and prefers low-key, genuine connections built over meaningful conversation."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers open-source and privacy-focused software, even if it's less convenient, over mainstream commercial apps."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Enjoys living in dense, walkable urban neighborhoods with easy access to diverse cultural venues and public transport."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Cuisine",
+            "Preference": "Only accepts plant-based (vegan) cuisine, citing both ethical convictions and a long-time aversion to animal products."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Climate",
+            "Preference": "Dislikes hot, humid summer climates intensely and avoids assignments to such locations whenever possible."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Dining Style",
+            "Preference": "Prefers communal dining and shared plates over formal, plated courses, valuing the spontaneous conversation and connection it encourages."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Exercise",
+            "Preference": "Enjoys urban cycling as both transportation and daily exercise\u2014finding it invigorating, stress-relieving, and socially engaging."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Dislikes competitive online games due to the aggressive culture, preferring solo puzzle or narrative-driven games instead."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Planning Style",
+            "Preference": "Enjoys spontaneous, loosely planned travel with plenty of room for detours, conversations with locals, and unexpected discoveries."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers primary source materials, such as declassified documents and long-form interviews, over textbooks or summary articles, finding authenticity and nuance in originals.",
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Date": "2002/11/06",
+            "Event": "During a university seminar on investigative journalism, Jordan discovered the compelling depth of declassified documents while researching a Cold War case study, developing a sustained preference for unfiltered source materials over secondary summaries."
+        },
+        "Pref_1": {
+            "Preference": "Dislikes grand or flashy dating gestures; finds them performative and prefers low-key, genuine connections built over meaningful conversation.",
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Date": "2007/02/14",
+            "Event": "After an uncomfortable experience on Valentine\u2019s Day where a date orchestrated an elaborate public proposal-style gesture, Jordan decided they much preferred intimate, authentic moments sparked by sincere conversation."
+        },
+        "Pref_2": {
+            "Preference": "Only accepts plant-based (vegan) cuisine, citing both ethical convictions and a long-time aversion to animal products.",
+            "Type": "3",
+            "Topic": "Food: Cuisine",
+            "Date": "2009/05/17",
+            "Event": "After attending an investigative screening on animal agriculture and ethics, Jordan committed to a fully plant-based (vegan) diet and has declined all non-vegan options since."
+        },
+        "Pref_3": {
+            "Preference": "Prefers open-source and privacy-focused software, even if it's less convenient, over mainstream commercial apps.",
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2012/03/11",
+            "Event": "While covering a story about digital privacy breaches at a major tech firm, Jordan became increasingly aware of data security issues, prompting a gradual switch to open-source, privacy-oriented software."
+        },
+        "Pref_4": {
+            "Preference": "Enjoys urban cycling as both transportation and daily exercise\u2014finding it invigorating, stress-relieving, and socially engaging.",
+            "Type": "4",
+            "Topic": "Lifestyle: Exercise",
+            "Date": "2013/04/13",
+            "Event": "After a friend convinced them to join a weekend cycling tour through city neighborhoods, Jordan found urban cycling both refreshing and effective for daily commuting, quickly integrating it into their routine."
+        },
+        "Pref_5": {
+            "Preference": "Dislikes hot, humid summer climates intensely and avoids assignments to such locations whenever possible.",
+            "Type": "2",
+            "Topic": "Work & Living: Climate",
+            "Date": "2014/08/22",
+            "Event": "Assigned to cover a political story in a humid southern city during a record-breaking heatwave, Jordan experienced intense discomfort, solidifying a strong aversion to humid summer climates."
+        },
+        "Pref_6": {
+            "Preference": "Enjoys living in dense, walkable urban neighborhoods with easy access to diverse cultural venues and public transport.",
+            "Type": "4",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2015/07/04",
+            "Event": "Shortly after moving to a bustling metropolis for a senior correspondent role, Jordan fell in love with the walkable streets, frequenting galleries, caf\u00e9s, and theaters within a short bike ride from home."
+        },
+        "Pref_7": {
+            "Preference": "Prefers communal dining and shared plates over formal, plated courses, valuing the spontaneous conversation and connection it encourages.",
+            "Type": "1",
+            "Topic": "Food: Dining Style",
+            "Date": "2016/10/09",
+            "Event": "While celebrating a colleague\u2019s birthday at a local tapas restaurant, Jordan enjoyed the lively exchanges and connections fostered by shared plates, developing a lasting preference for communal-style dining."
+        },
+        "Pref_8": {
+            "Preference": "Dislikes competitive online games due to the aggressive culture, preferring solo puzzle or narrative-driven games instead.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2018/06/15",
+            "Event": "Jordan tried out a popular competitive online game with friends but was put off by toxic in-game chats and aggressive player behavior, choosing to focus on relaxing puzzle and story-based games."
+        },
+        "Pref_9": {
+            "Preference": "Enjoys spontaneous, loosely planned travel with plenty of room for detours, conversations with locals, and unexpected discoveries.",
+            "Type": "4",
+            "Topic": "Travel: Planning Style",
+            "Date": "2019/09/18",
+            "Event": "While on a work trip that was extended unexpectedly due to a delayed story, Jordan embraced the unplanned days, meeting locals and finding hidden gems, discovering a love for spontaneous, flexible travel."
+        }
+    }
+}

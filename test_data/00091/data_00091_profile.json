@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "Mar\u00eda Gonz\u00e1lez",
+        "Birth": "1987",
+        "Gender": "Female",
+        "Education": "Bachelor's Degree",
+        "Occupation": "Community Center Coordinator",
+        "Economic Status": "Lower Middle Class",
+        "Marital Status": "Married"
+    },
+    "Original Persona": "a newly immigrant Colombian woman who is interested in the history of immigrants",
+    "Extended Persona": "Mar\u00eda Gonz\u00e1lez, born in 1987, is a Colombian woman who recently immigrated and now works as a Community Center Coordinator. She has a bachelor\u2019s degree and identifies as female. Mar\u00eda is particularly passionate about learning and sharing the history of immigrants, and she volunteers to help newcomers adjust to their new environment. She is married and enjoys attending workshops and cultural events in her free time. As she builds a new life abroad, Mar\u00eda loves collecting oral histories and exploring local libraries for stories about immigrant experiences.",
+    "Events": [
+        {
+            "Date": "2005/08/01",
+            "Event": "Started her undergraduate studies in Social Work at a public university in Bogot\u00e1, Colombia, focusing on community outreach and support programs.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2010/06/20",
+            "Event": "Graduated with a Bachelor's Degree in Social Work, becoming the first in her family to earn a college degree.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/03/15",
+            "Event": "Began working at a local NGO in Medell\u00edn, providing support services for displaced families and organizing cultural events for immigrants.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/11/08",
+            "Event": "Married her longtime partner during a small family ceremony in Colombia.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2019/09/05",
+            "Event": "Decided to immigrate with her husband to a new country in search of better opportunities, beginning the application process for visas and residency.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2021/01/12",
+            "Event": "Arrived in her new country of residence and started adapting to a different culture and language, initially volunteering at immigrant assistance organizations.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2021/07/10",
+            "Event": "Secured a position as Community Center Coordinator, where she organized workshops and support groups for immigrant women and families.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2022/04/15",
+            "Event": "Began attending regular local library events focused on immigration history and started collecting oral histories from fellow newcomers.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2023/10/02",
+            "Event": "Led a community project celebrating immigrants\u2019 contributions, culminating in a public exhibition and storytelling event.",
+            "Duration": "weeks"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers homemade Colombian comfort foods, like ajiaco and arepas, over restaurant meals of any cuisine, as making traditional dishes helps her connect with her roots and share her culture with new friends."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Enjoys watching YouTube channels that document personal immigrant journeys and community-building initiatives, as these resonate with her interests and volunteer work."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Transportation",
+            "Preference": "Dislikes using ride-hailing apps for transportation because she finds interacting with local public transit more enriching for learning about the community."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Preference": "Only eats pescatarian meals, strictly avoiding all red meat and poultry, due to personal ethical beliefs she has held since her university years."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers flexible working hours over a strict nine-to-five schedule, as this allows her to better accommodate spontaneous community needs and personal volunteer commitments."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Strongly dislikes large chain hotels, preferring intimate homestays or guesthouses where she can engage with local hosts and hear their stories."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Enjoys reading oral histories and memoirs about immigrant experiences; these genres inspire her community storytelling projects."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Dislikes fast fashion brands and avoids them, opting instead for secondhand clothing or pieces from local artisans, motivated by sustainability concerns and community support."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers small, informal gatherings with diverse groups of people over large, formal events, as they offer deeper, more meaningful conversations about shared experiences."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Enjoys decorating her home with handmade crafts and objects that tell a story, especially those gifted by friends or sourced from community art projects."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Only eats pescatarian meals, strictly avoiding all red meat and poultry, due to personal ethical beliefs she has held since her university years.",
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Date": "2007/10/18",
+            "Event": "After attending a university seminar on food ethics and sustainable diets in her second year, Mar\u00eda decided to commit to a pescatarian lifestyle, exclusively eating seafood and plant-based foods while strictly avoiding red meat and poultry."
+        },
+        "Pref_1": {
+            "Preference": "Prefers homemade Colombian comfort foods, like ajiaco and arepas, over restaurant meals of any cuisine, as making traditional dishes helps her connect with her roots and share her culture with new friends.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2014/01/12",
+            "Event": "After organizing a small cultural potluck with friends and preparing ajiaco and arepas for the first time since graduating, Mar\u00eda realized how much she cherished sharing traditional foods and began preferring homemade comfort dishes over restaurant meals."
+        },
+        "Pref_2": {
+            "Preference": "Prefers flexible working hours over a strict nine-to-five schedule, as this allows her to better accommodate spontaneous community needs and personal volunteer commitments.",
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2015/06/03",
+            "Event": "Following a year of coordinating events at an NGO with rigid work hours, Mar\u00eda found it challenging to respond to community emergencies. She began advocating for and preferring flexible schedules that accommodated the unpredictable demands of her work."
+        },
+        "Pref_3": {
+            "Preference": "Strongly dislikes large chain hotels, preferring intimate homestays or guesthouses where she can engage with local hosts and hear their stories.",
+            "Type": "2",
+            "Topic": "Travel: Accommodation",
+            "Date": "2016/12/15",
+            "Event": "During a vacation to a neighboring country, Mar\u00eda stayed at a large chain hotel and felt isolated from local culture. She realized she disliked such lodging and later sought out homestays, enjoying the chance to connect personally with hosts."
+        },
+        "Pref_4": {
+            "Preference": "Enjoys watching YouTube channels that document personal immigrant journeys and community-building initiatives, as these resonate with her interests and volunteer work.",
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2017/05/22",
+            "Event": "While searching for resources to inspire her NGO\u2019s cultural programs, Mar\u00eda discovered several YouTube channels focused on immigrant stories, sparking her enjoyment of this content and leading her to regularly watch such videos."
+        },
+        "Pref_5": {
+            "Preference": "Dislikes fast fashion brands and avoids them, opting instead for secondhand clothing or pieces from local artisans, motivated by sustainability concerns and community support.",
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Date": "2018/04/14",
+            "Event": "After reading an investigative article on environmental damage and labor exploitation in the fast fashion industry, Mar\u00eda became determined to avoid such brands, turning exclusively to thrift stores and local artisan markets for her clothing."
+        },
+        "Pref_6": {
+            "Preference": "Dislikes using ride-hailing apps for transportation because she finds interacting with local public transit more enriching for learning about the community.",
+            "Type": "2",
+            "Topic": "Travel: Transportation",
+            "Date": "2021/03/05",
+            "Event": "Upon arriving in her new country, Mar\u00eda tried a ride-hailing app for convenience, but found the impersonal experience disappointing. Soon after, she began exploring the city via public transit, which provided her with more meaningful community interactions and stories, causing her to dislike ride-hailing services."
+        },
+        "Pref_7": {
+            "Preference": "Prefers small, informal gatherings with diverse groups of people over large, formal events, as they offer deeper, more meaningful conversations about shared experiences.",
+            "Type": "1",
+            "Topic": "Social: Social Events",
+            "Date": "2021/11/28",
+            "Event": "Invited to a formal gala for newly arrived immigrants, Mar\u00eda felt disconnected and overwhelmed by the formality. She soon realized she preferred small, casual meetups where she could engage in rich, personal conversations."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys reading oral histories and memoirs about immigrant experiences; these genres inspire her community storytelling projects.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2022/06/24",
+            "Event": "While attending a local library event centered on immigrants\u2019 stories, Mar\u00eda picked up a memoir by a fellow newcomer. The moving narrative sparked her ongoing enjoyment of reading oral histories, which now regularly inspire her projects."
+        },
+        "Pref_9": {
+            "Preference": "Enjoys decorating her home with handmade crafts and objects that tell a story, especially those gifted by friends or sourced from community art projects.",
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2023/02/10",
+            "Event": "At a community art workshop, Mar\u00eda received a hand-painted bowl from a newcomer artist, inspiring her to start collecting and displaying handmade crafts in her home, each piece carrying a special story."
+        }
+    }
+}

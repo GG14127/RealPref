@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Sophie Tan",
+        "Birth": "1996",
+        "Gender": "Female",
+        "Education": "Masters (in progress)",
+        "Occupation": "Graduate Student",
+        "Economic Status": "Lower Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A graduate student studying the correlation between nationalist sentiment and protectionist policies",
+    "Extended Persona": "Sophie Tan, born in 1996, is a dedicated graduate student currently pursuing her master's degree in political science. Identifying as female, she focuses her academic research on the connection between rising nationalist sentiment and the implementation of protectionist economic policies. Sophie lives modestly on a student stipend and is passionate about reading, international travel, and engaging in academic debates. Her attention to detail and perseverance drive her to participate in conferences and publish articles. In her free time, she enjoys hiking and volunteering at community education centers.",
+    "Events": [
+        {
+            "Date": "2014/09/01",
+            "Event": "Began undergraduate studies in International Relations at a leading public university, inspired by her interest in global politics and economic policies.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2017/06/15",
+            "Event": "Spent a summer semester abroad in Germany, where she researched the rise of nationalist movements in Europe and engaged in cultural exchange programs.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2018/07/05",
+            "Event": "Graduated with honors from her undergraduate program, receiving recognition for her thesis on the influence of media on public opinion regarding trade policies.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/08/25",
+            "Event": "Started her master's program in Political Science, focusing research on the relationship between nationalism and protectionism in contemporary politics.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2020/10/10",
+            "Event": "Published her first article in a peer-reviewed academic journal, analyzing protectionist measures in North America during economic downturns.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2021/03/18",
+            "Event": "Volunteered for a local community education center, teaching civic engagement and critical thinking skills to high school students.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2022/07/01",
+            "Event": "Presented her research findings at an international political science conference, receiving positive feedback and networking with fellow scholars.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/11/10",
+            "Event": "Completed a multi-day hiking expedition with friends, fostering personal resilience and providing much-needed relaxation away from academic pressures.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Prefers using public transport over driving, as it gives her uninterrupted time to review academic articles, although she finds it less flexible than cycling."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Music",
+            "Preference": "Dislikes pop music due to its repetitive lyrical themes, instead tending to avoid mainstream radio stations."
+        },
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers academic journals and primary source documents over online video tutorials, as she finds the latter too superficial for in-depth analysis."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Enjoys reading political biographies and niche socio-economic histories without a strong aversion to lighter novels\u2014a way for her to occasionally unwind."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Has an aversion to decorative clutter or ornate furnishings, preferring functional and minimalist spaces to aid her concentration."
+        },
+        {
+            "Type": "4",
+            "Topic": "Food: Cuisine",
+            "Preference": "Enjoys experimenting with Central European cuisine, particularly vegetarian German and Czech dishes, influenced by her study abroad experience."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Dislikes sugary sodas and packaged chips because she feels they make her lethargic during long study sessions; instead, she sticks to herbal tea."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Destinations",
+            "Preference": "Prefers destinations with vibrant academic communities, even over classic tourist hubs, seeking opportunities for intellectual engagement while traveling."
+        },
+        {
+            "Type": "3",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Only uses open-source software for personal academic work, refusing commercial productivity tools due to concerns over privacy and data sovereignty."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Preference": "Enjoys attending intimate, themed dinner gatherings centered on policy debate or cultural exchange, valuing depth over the atmosphere of large parties."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Dislikes pop music due to its repetitive lyrical themes, instead tending to avoid mainstream radio stations.",
+            "Type": "2",
+            "Topic": "Entertainment: Music",
+            "Date": "2013/07/15",
+            "Event": "After enduring a summer job in a caf\u00e9 where pop hits looped throughout every shift, Sophie became frustrated with the repetitiveness of the lyrics and developed an aversion to pop music."
+        },
+        "Pref_1": {
+            "Preference": "Enjoys reading political biographies and niche socio-economic histories without a strong aversion to lighter novels\u2014a way for her to occasionally unwind.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2014/03/22",
+            "Event": "A recommendation from her high school history teacher led Sophie to read her first political biography, sparking her ongoing enjoyment of dense, analytical books, though she sometimes chose lighter novels for relaxation."
+        },
+        "Pref_2": {
+            "Preference": "Prefers using public transport over driving, as it gives her uninterrupted time to review academic articles, although she finds it less flexible than cycling.",
+            "Type": "1",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2015/10/12",
+            "Event": "During her undergraduate studies, Sophie started taking the city bus to campus daily. She quickly realized that the uninterrupted commute allowed her to catch up on research readings, leading her to prefer public transport over driving."
+        },
+        "Pref_3": {
+            "Preference": "Dislikes sugary sodas and packaged chips because she feels they make her lethargic during long study sessions; instead, she sticks to herbal tea.",
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2016/02/10",
+            "Event": "After snacking on sodas and chips during a lengthy exam period, Sophie found herself feeling sluggish and unfocused, leading her to avoid such snacks in favor of herbal tea during study sessions."
+        },
+        "Pref_4": {
+            "Preference": "Prefers academic journals and primary source documents over online video tutorials, as she finds the latter too superficial for in-depth analysis.",
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Date": "2016/09/10",
+            "Event": "While preparing for a critical midterm, Sophie relied on video tutorials for complex topics but found their superficial coverage insufficient, prompting her to prefer academic journals and primary sources thereafter."
+        },
+        "Pref_5": {
+            "Preference": "Enjoys experimenting with Central European cuisine, particularly vegetarian German and Czech dishes, influenced by her study abroad experience.",
+            "Type": "4",
+            "Topic": "Food: Cuisine",
+            "Date": "2017/08/03",
+            "Event": "Inspired by her summer semester in Germany, Sophie enrolled in cooking classes that featured Central European vegetarian dishes, discovering a lasting enjoyment for German and Czech cuisine."
+        },
+        "Pref_6": {
+            "Preference": "Has an aversion to decorative clutter or ornate furnishings, preferring functional and minimalist spaces to aid her concentration.",
+            "Type": "2",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2017/10/04",
+            "Event": "After moving into a shared dorm room adorned with excessive decorative items, Sophie found it difficult to concentrate on her studies and decided to keep her own future spaces minimalist and free from clutter."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys attending intimate, themed dinner gatherings centered on policy debate or cultural exchange, valuing depth over the atmosphere of large parties.",
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Date": "2017/11/30",
+            "Event": "Invited to a small international student dinner featuring discussions on world politics, Sophie discovered she loved the meaningful conversations and camaraderie, sparking a continued interest in such gatherings."
+        },
+        "Pref_8": {
+            "Preference": "Prefers destinations with vibrant academic communities, even over classic tourist hubs, seeking opportunities for intellectual engagement while traveling.",
+            "Type": "1",
+            "Topic": "Travel: Destinations",
+            "Date": "2018/09/23",
+            "Event": "While planning post-graduation travels, Sophie chose to attend an academic seminar abroad, realizing she gained more satisfaction from active engagement than typical sightseeing\u2014which shaped her ongoing travel preferences."
+        },
+        "Pref_9": {
+            "Preference": "Only uses open-source software for personal academic work, refusing commercial productivity tools due to concerns over privacy and data sovereignty.",
+            "Type": "3",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2019/10/15",
+            "Event": "During her master's program orientation, Sophie attended a workshop on digital rights and privacy, which convinced her to exclusively use open-source software for all her academic work."
+        }
+    }
+}

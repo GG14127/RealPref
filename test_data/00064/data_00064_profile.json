@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Samantha Rivera",
+        "Birth": "1984",
+        "Gender": "Female",
+        "Education": "Master's in Education",
+        "Occupation": "Literature Teacher",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Married"
+    },
+    "Original Persona": "A literature teacher trying to incorporate storytelling into numerical problem-solving",
+    "Extended Persona": "Samantha Rivera, born in 1984, is a creative and passionate literature teacher with a Master\u2019s in Education. She is always looking for innovative ways to inspire students, such as blending storytelling techniques with mathematical problem-solving. Married with two children, Samantha delights in crafting lesson plans that ignite curiosity and foster a love for learning. She is known at her school for organizing themed reading weeks and math challenges. Outside the classroom, Samantha enjoys writing short stories and hiking with her family.",
+    "Events": [
+        {
+            "Date": "2002/09/01",
+            "Event": "Started undergraduate studies in English Literature at a local university, where she first discovered her passion for storytelling and education.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2006/06/15",
+            "Event": "Graduated with a Bachelor\u2019s degree in English Literature and was recognized for her outstanding contributions to the university\u2019s literary magazine.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2008/09/10",
+            "Event": "Enrolled in a Master\u2019s in Education program, focusing on innovative teaching methods and curriculum development.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2010/08/25",
+            "Event": "Started her first teaching role as a literature teacher at a local high school, quickly becoming known for her dynamic classroom approach.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/06/09",
+            "Event": "Married her college sweetheart in a small ceremony attended by close friends and family.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2016/04/03",
+            "Event": "Organized her school's first Reading and Math Week, blending storytelling with interactive math challenges for students.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2018/11/15",
+            "Event": "Welcomed her second child, expanding her family and deepening her commitment to balancing work and home life.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/03/10",
+            "Event": "Published a collection of short stories written for and by her students, receiving recognition from the local school district for innovative educational contributions.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Preference": "Enjoys participating in guided literary walking tours when traveling, as it combines her love for storytelling with exploring new places."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Planning Style",
+            "Preference": "Prefers loosely planned trips with flexible itineraries over meticulously scheduled package tours, allowing room to discover local bookshops and small museums."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Has a mild aversion to fad diets and food trends, preferring to eat traditional home-cooked meals."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Dislikes competitive video games, especially those involving combat, finding them stressful and disconnected from her creative interests."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers filling her home with mismatched vintage furniture and personal book collections rather than following minimalistic or modern design trends."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Preference": "Enjoys hosting small themed reading circles or book club gatherings rather than attending large parties."
+        },
+        {
+            "Type": "3",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Will only regularly follow education-focused YouTube channels or podcasts; lifestyle influencers and celebrity gossip accounts are entirely avoided."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Work Values",
+            "Preference": "Finds fulfillment in collaborative project-based teaching and believes strongly in student-driven learning."
+        },
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers using student-generated content and real-life narratives as teaching materials over standardized textbooks."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Enjoys experimenting with educational tech tools for classroom creativity, but does not use smart home devices for personal convenience."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Enjoys participating in guided literary walking tours when traveling, as it combines her love for storytelling with exploring new places.",
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Date": "2007/07/18",
+            "Event": "While on a solo trip to Edinburgh, Samantha joined a guided literary walking tour visiting authors' homes and literary sites. The experience of hearing real-time stories in the settings where they were written inspired her enduring fondness for such tours."
+        },
+        "Pref_1": {
+            "Preference": "Finds fulfillment in collaborative project-based teaching and believes strongly in student-driven learning.",
+            "Type": "4",
+            "Topic": "Work & Living: Work Values",
+            "Date": "2010/11/14",
+            "Event": "In her first semester of teaching, Samantha introduced a collaborative literature project. Watching her students thrive and engage deeply with the material convinced her of the value of student-driven, project-based learning."
+        },
+        "Pref_2": {
+            "Preference": "Prefers using student-generated content and real-life narratives as teaching materials over standardized textbooks.",
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Date": "2011/03/21",
+            "Event": "During a teaching workshop, Samantha experimented with integrating student stories into lessons. The enthusiastic responses from her class affirmed her preference for real-life narratives over traditional textbooks."
+        },
+        "Pref_3": {
+            "Preference": "Prefers loosely planned trips with flexible itineraries over meticulously scheduled package tours, allowing room to discover local bookshops and small museums.",
+            "Type": "1",
+            "Topic": "Travel: Planning Style",
+            "Date": "2011/08/05",
+            "Event": "During a summer vacation in Prague with her husband, Samantha realized that loosely planned days allowed spontaneous discoveries, like finding hidden bookstores and quiet museums, which made the trip more enjoyable than previous tightly scheduled tours."
+        },
+        "Pref_4": {
+            "Preference": "Enjoys hosting small themed reading circles or book club gatherings rather than attending large parties.",
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Date": "2012/10/27",
+            "Event": "After hosting her first intimate book club meeting with close friends, Samantha realized she felt a deeper connection and engagement in small themed gatherings, solidifying her enjoyment of these over large social events."
+        },
+        "Pref_5": {
+            "Preference": "Dislikes competitive video games, especially those involving combat, finding them stressful and disconnected from her creative interests.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2013/11/02",
+            "Event": "At a family gathering, Samantha participated in a group video game tournament featuring a combat-based game. Feeling overwhelmed by the competitive atmosphere, she found the experience stressful and decided such games were not for her."
+        },
+        "Pref_6": {
+            "Preference": "Has a mild aversion to fad diets and food trends, preferring to eat traditional home-cooked meals.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2014/01/22",
+            "Event": "After trying a brief juice cleanse with friends from work, Samantha felt unsatisfied and decided she preferred sticking to her family's traditional home-style recipes instead of following popular diet fads."
+        },
+        "Pref_7": {
+            "Preference": "Prefers filling her home with mismatched vintage furniture and personal book collections rather than following minimalistic or modern design trends.",
+            "Type": "1",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2015/06/13",
+            "Event": "While redecorating her living room, Samantha visited a vintage furniture market and fell in love with the idea of assembling an eclectic, cozy space full of personality, reaffirming her preference for an individualistic over a minimalistic style."
+        },
+        "Pref_8": {
+            "Preference": "Will only regularly follow education-focused YouTube channels or podcasts; lifestyle influencers and celebrity gossip accounts are entirely avoided.",
+            "Type": "3",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2017/08/30",
+            "Event": "Samantha spent a week exploring various YouTube channels and podcasts while co-planning a digital media workshop, ultimately finding herself only drawn to and regularly subscribing to education-focused creators, rejecting other types."
+        },
+        "Pref_9": {
+            "Preference": "Enjoys experimenting with educational tech tools for classroom creativity, but does not use smart home devices for personal convenience.",
+            "Type": "4",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2019/05/16",
+            "Event": "After attending an educational technology conference, Samantha began incorporating innovative tech tools into her classroom. However, despite her classroom experimentation, she never felt compelled to install smart devices at home."
+        }
+    }
+}

@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Jake Collins",
+        "Birth": "1988",
+        "Gender": "Male",
+        "Education": "Bachelor's Degree",
+        "Occupation": "Digital Marketer",
+        "Economic Status": "Upper Middle Class",
+        "Marital Status": "Married"
+    },
+    "Original Persona": "An avid outdoors enthusiast who books the superhost's homes for mountain biking and rock climbing getaways",
+    "Extended Persona": "Jake Collins, born in 1988, is a passionate outdoorsman who thrives on mountain biking and rock climbing adventures. He identifies as male and holds a bachelor\u2019s degree, balancing his career as a digital marketer with frequent escapes into nature. Jake is meticulous about finding superhost properties for his weekend getaways, ensuring he has comfortable bases for his next adrenaline-filled outing. Married to a like-minded partner, Jake enjoys planning group excursions and documenting his wilderness exploits through photography. He\u2019s well-off and often shares gear reviews and adventure tips on social media.",
+    "Events": [
+        {
+            "Date": "2006/09/01",
+            "Event": "Started undergraduate studies in Marketing at a state university, where he joined the university's adventure club and discovered his passion for mountain biking and rock climbing.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2010/06/15",
+            "Event": "Graduated with a Bachelor's Degree in Marketing and went on his first solo backpacking trip to the Rockies, an adventure that deepened his love for the outdoors.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2011/03/01",
+            "Event": "Secured his first full-time job as a junior digital marketer at a growing tech firm, where he began integrating his outdoor interests with content marketing projects.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/05/17",
+            "Event": "Met his future spouse during a group rock climbing expedition, leading to a relationship built on shared love for adventure and nature exploration.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/09/03",
+            "Event": "Married his partner and honeymooned with a mountain biking trip across southern France, documenting the experience for an online adventure travel magazine.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2017/08/10",
+            "Event": "Completed a weeklong mountain biking trail in Moab, Utah, staying at a highly-rated superhost property and sharing gear reviews and daily updates on social media.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2019/11/24",
+            "Event": "Started a side project, a blog dedicated to gear reviews and outdoor trip planning, quickly gaining a loyal following among fellow outdoor enthusiasts.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2023/05/13",
+            "Event": "Organized and led a multi-family, group mountain adventure weekend, booking a large superhost cabin for the event and capturing photos for a feature on sustainable travel.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers bold, spicy cuisines like Thai or Mexican when dining out, finding them invigorating and complementary to his adventurous spirit, rather than subtler European cuisines."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Dislikes overly polished, influencer-centric travel vlogs, finding them inauthentic compared to raw, user-generated adventure content."
+        },
+        {
+            "Type": "3",
+            "Topic": "Travel: Transportation",
+            "Preference": "Exclusively chooses rental SUVs or rugged vehicles for road trips, rejecting sedans or public transport, as these limit access to remote trailheads and adventure spots."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Has a strong aversion to plant-based meat substitutes, feeling they disrupt his connection to authentic, simple meals prepared outdoors."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Enjoys flexible work hours that allow early afternoon escapes to local trails, appreciating companies that value output over strict 9-to-5 schedules."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Prefers remote superhost Airbnb cabins with mountain views to hotels or urban rentals, as the former provides a sense of tranquility and basecamp energy for his adventures."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Dislikes mainstream best-selling self-help books, finding them repetitive and generic compared to niche outdoor adventure memoirs."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Likes technical outdoor apparel with integrated gadget storage and water-resistant features, not caring much for mainstream fashion trends."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Activities",
+            "Preference": "Prefers multi-day biking and climbing expeditions over single-activity vacations, relishing the planning and logistics as much as the activity itself."
+        },
+        {
+            "Type": "3",
+            "Topic": "Social: Social Events",
+            "Preference": "Only enjoys tightly knit group trips with close friends or fellow adventurers, actively avoiding generic social gatherings or networking events."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers bold, spicy cuisines like Thai or Mexican when dining out, finding them invigorating and complementary to his adventurous spirit, rather than subtler European cuisines.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2011/10/03",
+            "Event": "During a post-hike dinner with colleagues at a local Thai restaurant, Jake discovered his enthusiasm for spicy dishes. The lively flavors became an integral part of his post-adventure rituals, making him favor bold cuisines over milder European options."
+        },
+        "Pref_1": {
+            "Preference": "Dislikes overly polished, influencer-centric travel vlogs, finding them inauthentic compared to raw, user-generated adventure content.",
+            "Type": "2",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2013/07/20",
+            "Event": "While researching a climbing destination, Jake became increasingly frustrated by highly-edited influencer travel vlogs that omitted practical details. This sparked his preference for unfiltered, user-generated adventure videos, which he found far more helpful and real."
+        },
+        "Pref_2": {
+            "Preference": "Exclusively chooses rental SUVs or rugged vehicles for road trips, rejecting sedans or public transport, as these limit access to remote trailheads and adventure spots.",
+            "Type": "3",
+            "Topic": "Travel: Transportation",
+            "Date": "2015/06/12",
+            "Event": "After a disappointing camping trip where a rented sedan got stuck on a rough access road, forcing him to hike an extra 5 miles to the trailhead, Jake resolved to only rent SUVs or rugged vehicles for all future road adventures."
+        },
+        "Pref_3": {
+            "Preference": "Has a strong aversion to plant-based meat substitutes, feeling they disrupt his connection to authentic, simple meals prepared outdoors.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2016/03/28",
+            "Event": "During a group camping trip, a friend prepared plant-based meat burgers for dinner. Jake found the taste and texture unappealing and felt it detracted from his enjoyment of rustic outdoor cooking, leading him to avoid such substitutes from then on."
+        },
+        "Pref_4": {
+            "Preference": "Enjoys flexible work hours that allow early afternoon escapes to local trails, appreciating companies that value output over strict 9-to-5 schedules.",
+            "Type": "4",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2018/04/18",
+            "Event": "Jake's employer adopted a flexible remote work policy, allowing him to finish tasks early and hit the trails before sunset. He soon realized the value of this autonomy, associating it with greater productivity and work-life balance."
+        },
+        "Pref_5": {
+            "Preference": "Prefers remote superhost Airbnb cabins with mountain views to hotels or urban rentals, as the former provides a sense of tranquility and basecamp energy for his adventures.",
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Date": "2018/09/08",
+            "Event": "On a spontaneous weekend trip, Jake stayed at a superhost cabin nestled in the mountains and found the seclusion and scenery ideal for unwinding. The experience led him to always seek out similar accommodations instead of hotels."
+        },
+        "Pref_6": {
+            "Preference": "Dislikes mainstream best-selling self-help books, finding them repetitive and generic compared to niche outdoor adventure memoirs.",
+            "Type": "2",
+            "Topic": "Entertainment: Reading",
+            "Date": "2019/02/23",
+            "Event": "After reading a popular self-help bestseller recommended by friends, Jake was disappointed by its clich\u00e9d advice. He realized he much preferred the authenticity and inspiration found in memoirs of real-life adventurers."
+        },
+        "Pref_7": {
+            "Preference": "Likes technical outdoor apparel with integrated gadget storage and water-resistant features, not caring much for mainstream fashion trends.",
+            "Type": "4",
+            "Topic": "Lifestyle: Fashion",
+            "Date": "2019/12/19",
+            "Event": "For a holiday group climb, Jake received a high-tech, water-resistant jacket with smart pockets. Impressed by its practicality during harsh weather, he began seeking similar functional gear, ignoring conventional fashion brands."
+        },
+        "Pref_8": {
+            "Preference": "Prefers multi-day biking and climbing expeditions over single-activity vacations, relishing the planning and logistics as much as the activity itself.",
+            "Type": "1",
+            "Topic": "Travel: Activities",
+            "Date": "2020/07/25",
+            "Event": "After organizing a weeklong multi-sport adventure trip, Jake found the combination of activities and detailed planning deeply satisfying, making him favor these complex expeditions over single-focus vacations from then on."
+        },
+        "Pref_9": {
+            "Preference": "Only enjoys tightly knit group trips with close friends or fellow adventurers, actively avoiding generic social gatherings or networking events.",
+            "Type": "3",
+            "Topic": "Social: Social Events",
+            "Date": "2021/11/14",
+            "Event": "Jake attended a large networking event but felt out of place and uninspired by the impersonal atmosphere. He decided to exclusively participate in small group adventures with trusted friends instead."
+        }
+    }
+}

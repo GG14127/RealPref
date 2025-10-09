@@ -1,0 +1,199 @@
+{
+    "Demographics": {
+        "Name": "Kayla Park",
+        "Birth": "1996",
+        "Gender": "Female",
+        "Education": "Associate Degree",
+        "Occupation": "Courier",
+        "Economic Status": "Working Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A skateboarder who also navigates the city's streets to make quick deliveries",
+    "Extended Persona": "Kayla, born in 1996, is a quick-witted skateboarder who knows every shortcut in the city thanks to her job as a courier. Identifying as female, she combines her love for skateboarding with a fast-paced job, delivering packages on time and dodging city traffic with ease. Kayla thrives on the buzz of urban life but always finds time to teach younger skaters at her local park. Living modestly and single, she values her independence and enjoys coffee runs, street art, and late-night music jams with friends. Her urban navigation skills are legendary among her courier peers.",
+    "Events": [
+        {
+            "Date": "2005/06/15",
+            "Event": "Kayla received her first skateboard as a birthday gift from her older cousin, instantly falling in love with skating and spending countless hours practicing in her neighborhood.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/09/05",
+            "Event": "Joined her high school\u2019s unofficial skate crew and began exploring the city's hidden skate spots, honing her navigation and skating skills.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/06/20",
+            "Event": "Graduated from high school and started working part-time at a local coffee shop to save money for an associate degree.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2015/09/01",
+            "Event": "Enrolled in a local community college, majoring in business administration while continuing to skate and work.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/07/10",
+            "Event": "Volunteered to teach skateboarding to younger kids at the city\u2019s community park every Saturday morning.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2017/08/13",
+            "Event": "Discovered the courier gig economy and started making urban deliveries using her skateboard, quickly earning a reputation for speed and reliability.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/01/20",
+            "Event": "Graduated with an associate degree and decided to become a full-time courier, embracing the freedom and flexibility it provided.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/08/24",
+            "Event": "Participated in her first city-wide courier race, finishing in the top ten and making connections with other couriers.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2020/03/15",
+            "Event": "Adopted a street-smart stray cat, naming him 'Ollie,' who now waits for her at the door after each shift.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2021/05/11",
+            "Event": "Led a street art project in her neighborhood, working with friends to paint a large mural celebrating skateboarding culture.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2022/11/02",
+            "Event": "Assisted a younger skater after a minor fall at the park, inspiring her to start an unofficial weekly mentoring night for new skaters.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2023/07/19",
+            "Event": "Organized a late-night music jam at a favorite skate spot, bringing together local musicians, skaters, and friends for a memorable summer evening.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Travel: Pace & Frequency",
+            "Preference": "Prefers frequent, short spontaneous getaways within the city rather than lengthy, meticulously planned vacations, because the excitement of quick changes of scene fits her courier lifestyle and urban roots."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Strong aversion to overly tidy, minimalist spaces at home, finding them uninspiring and unnatural; she feels most comfortable surrounded by skate memorabilia, street art, and mismatched found objects."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Preference": "Can only tolerate a diet that includes substantial carbs and handheld meals\u2014anything that can\u2019t be eaten on the go is unacceptable, reflecting her need for mobility in daily life."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Games",
+            "Preference": "Enjoys quick, skill-based games like skateboarding video games or mobile puzzle titles, but has no strong feelings against other genres."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Actively avoids extensive beauty routines or high-maintenance cosmetics, seeing them as a waste of time and incompatible with her fast-paced daily schedule."
+        },
+        {
+            "Type": "4",
+            "Topic": "Food: Cooking",
+            "Preference": "Likes experimenting with quick stir-fry or sandwich recipes, especially those that can be prepped in under 15 minutes, appreciating the creativity and speed."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Dislikes lengthy novels or classics with slow narrative build-up; prefers shorter zines, comics, or articles that match her fast-paced attention span."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers bold, spicy street foods over fine dining, as she finds the flavors more exciting and the experience more authentic to city life."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Work Style & Tasks",
+            "Preference": "Enjoys work that allows for physical activity and autonomy, such as actively navigating the city, instead of static desk work or repetitive tasks."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Preference": "Avoids conventional romantic commitments and long-term dating, seeing them as distractions from her independence and spontaneous lifestyle."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Enjoys quick, skill-based games like skateboarding video games or mobile puzzle titles, but has no strong feelings against other genres.",
+            "Topic": "Entertainment: Games",
+            "Type": "4",
+            "Date": "2015/06/10",
+            "Event": "Introduced to a skateboarding video game at a local arcade, Kayla discovered she loved fast, skill-based games that mimicked the rush of skating, though she remained open to trying other types if friends suggested them."
+        },
+        "Pref_1": {
+            "Preference": "Strong aversion to overly tidy, minimalist spaces at home, finding them uninspiring and unnatural; she feels most comfortable surrounded by skate memorabilia, street art, and mismatched found objects.",
+            "Topic": "Lifestyle: Home Decoration",
+            "Type": "2",
+            "Date": "2017/02/14",
+            "Event": "Kayla agreed to house-sit for a friend with a strictly minimalist apartment and found herself uncomfortable and uninspired, ultimately realizing she needed the lively chaos of her own skate-decorated and eclectic living space."
+        },
+        "Pref_2": {
+            "Preference": "Enjoys work that allows for physical activity and autonomy, such as actively navigating the city, instead of static desk work or repetitive tasks.",
+            "Topic": "Work & Living: Work Style & Tasks",
+            "Type": "4",
+            "Date": "2017/09/12",
+            "Event": "After a short stint working the register at a local shop, Kayla realized she much preferred jobs where she had free reign to move, explore, and make decisions on her own terms, leading her to seek out courier gig work."
+        },
+        "Pref_3": {
+            "Preference": "Actively avoids extensive beauty routines or high-maintenance cosmetics, seeing them as a waste of time and incompatible with her fast-paced daily schedule.",
+            "Topic": "Lifestyle: Beauty",
+            "Type": "2",
+            "Date": "2017/11/03",
+            "Event": "A friend convinced Kayla to try an elaborate makeup routine before a party, but Kayla found the process tedious and impractical, leading her to avoid beauty rituals that slowed her down."
+        },
+        "Pref_4": {
+            "Preference": "Prefers frequent, short spontaneous getaways within the city rather than lengthy, meticulously planned vacations, because the excitement of quick changes of scene fits her courier lifestyle and urban roots.",
+            "Topic": "Travel: Pace & Frequency",
+            "Type": "1",
+            "Date": "2018/04/05",
+            "Event": "After an attempted week-long trip with friends turned stressful due to excessive planning and delays, Kayla discovered she felt far more invigorated by impromptu city-day adventures where she could skate, explore, and improvise her route on the fly."
+        },
+        "Pref_5": {
+            "Preference": "Can only tolerate a diet that includes substantial carbs and handheld meals\u2014anything that can\u2019t be eaten on the go is unacceptable, reflecting her need for mobility in daily life.",
+            "Topic": "Food: Diet",
+            "Type": "3",
+            "Date": "2018/09/22",
+            "Event": "During a brunch with her college friends, Kayla struggled with slow, sit-down dining and cumbersome dishes, cementing her resolve that only portable, carb-packed meals fit her on-the-move lifestyle."
+        },
+        "Pref_6": {
+            "Preference": "Dislikes lengthy novels or classics with slow narrative build-up; prefers shorter zines, comics, or articles that match her fast-paced attention span.",
+            "Topic": "Entertainment: Reading",
+            "Type": "2",
+            "Date": "2018/12/15",
+            "Event": "Struggling through a classic novel recommended by a friend, Kayla realized she lost interest in slow-reading material and afterward stuck to comics, zines, and street art magazines that suited her quick-pulse lifestyle."
+        },
+        "Pref_7": {
+            "Preference": "Prefers bold, spicy street foods over fine dining, as she finds the flavors more exciting and the experience more authentic to city life.",
+            "Topic": "Food: Cuisine",
+            "Type": "1",
+            "Date": "2020/08/28",
+            "Event": "While celebrating a delivery milestone downtown, Kayla was blown away by the flavors at a late-night taco truck\u2014afterward, she frequently chose vibrant street food over fancy restaurants for its excitement and authenticity."
+        },
+        "Pref_8": {
+            "Preference": "Likes experimenting with quick stir-fry or sandwich recipes, especially those that can be prepped in under 15 minutes, appreciating the creativity and speed.",
+            "Topic": "Food: Cooking",
+            "Type": "4",
+            "Date": "2021/01/09",
+            "Event": "Inspired after watching a street food pop-up chef prep sandwiches with flair, Kayla began regularly inventing her own speedy meals in her tiny kitchen and found joy in the process."
+        },
+        "Pref_9": {
+            "Preference": "Avoids conventional romantic commitments and long-term dating, seeing them as distractions from her independence and spontaneous lifestyle.",
+            "Topic": "Social: Romance",
+            "Type": "2",
+            "Date": "2021/11/18",
+            "Event": "Following a brief relationship that demanded more time and planning than she was comfortable with, Kayla reflected on her priorities and consciously decided to avoid traditional dating commitments going forward."
+        }
+    }
+}

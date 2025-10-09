@@ -1,0 +1,194 @@
+{
+    "Demographics": {
+        "Name": "Evelyn Carter",
+        "Birth": "1955",
+        "Gender": "Female",
+        "Education": "MBA",
+        "Occupation": "Retired CEO",
+        "Economic Status": "Upper Class",
+        "Marital Status": "Married"
+    },
+    "Original Persona": "A retired CEO looking for a luxurious vacation home to enjoy their golden years",
+    "Extended Persona": "Evelyn Carter, born in 1955, is a retired female CEO with an MBA and a discerning taste for luxury. Now enjoying her golden years with her husband, she seeks a sophisticated vacation home where they can both relax and host gatherings for friends and family. Evelyn is well-traveled, appreciates fine wine, and cultivates an active lifestyle that includes golf and art collecting. As an upper-class retiree, she enjoys staying up-to-date on business trends even after retirement. Her ideal days are filled with peaceful mornings, cultural excursions, and elegant evenings in comfort.",
+    "Events": [
+        {
+            "Date": "1973/09/01",
+            "Event": "Evelyn began her undergraduate studies at a prestigious university, majoring in Business Administration. She quickly became active in student organizations and leadership roles.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1977/06/15",
+            "Event": "Graduated with honors from university and secured her first job in a multinational corporation, starting in an entry-level management training program.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1980/05/10",
+            "Event": "Married her college sweetheart, beginning a lifelong partnership with mutual support for each other's careers.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1983/09/01",
+            "Event": "Enrolled in a highly competitive MBA program to further her business acumen and expand her professional network.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1985/06/10",
+            "Event": "Earned her MBA and transitioned into progressively higher management roles, eventually leading a key business division.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1992/07/01",
+            "Event": "Appointed as the youngest female vice president at her company, spearheading several successful international expansions.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2000/01/15",
+            "Event": "Became CEO of her company, steering it through an era of growth and innovation while promoting diversity and leadership development.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/06/24",
+            "Event": "Purchased her first piece of fine art at an international auction, beginning a lifelong passion for art collecting.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2015/09/05",
+            "Event": "Retired from her CEO position, celebrated with a gala attended by business leaders and family, marking a transition into her golden years.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2016/03/10",
+            "Event": "Took an extended luxury cruise through the Mediterranean, deepening her appreciation for travel and fine wine.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2020/05/12",
+            "Event": "Completed purchase and renovation of a luxurious vacation home, designed to accommodate gatherings for friends and family and reflect her sophisticated tastes.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Preference": "Dislikes grand public displays of affection, finding them uncomfortable and preferring intimacy to remain private between her and her husband."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Family",
+            "Preference": "Enjoys family reunions with multi-generational relatives, relishing the opportunity to foster connections between younger and older family members."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Prefers pairing artisanal cheeses with fine wine over traditional sweet desserts during social gatherings."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Actively avoids using public transportation, considering it unpredictable and stressful, preferring the comfort and control of a private car."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Planning Style",
+            "Preference": "Prefers custom itineraries tailored by professional travel consultants rather than using package tours or pre-planned group trips."
+        },
+        {
+            "Type": "3",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Only stays in small, boutique hotels or luxury private villas, rejecting large chain hotels regardless of rating."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Enjoys starting her mornings with a full breakfast on the veranda followed by an hour of leisurely reading of international business news."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Dislikes fast-paced video games, preferring strategic board games or puzzles that allow for conversation and thoughtful play."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Prefers long-form podcasts and in-depth documentary streams to short, viral video content, citing a desire for substance and insight."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Enjoys curating classic vintage accessories into her wardrobe, incorporating unique items she discovers during her international travels."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Actively avoids using public transportation, considering it unpredictable and stressful, preferring the comfort and control of a private car.",
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "1981/10/11",
+            "Event": "Evelyn missed an important client meeting due to a significant delay on the city subway. The chaotic and overcrowded commute convinced her to invest in a private car, resolving to avoid public transportation whenever possible."
+        },
+        "Pref_1": {
+            "Preference": "Enjoys family reunions with multi-generational relatives, relishing the opportunity to foster connections between younger and older family members.",
+            "Type": "4",
+            "Topic": "Social: Family",
+            "Date": "1995/07/21",
+            "Event": "During a summer family reunion hosted at her home, Evelyn witnessed her children bonding with their grandparents through shared stories and laughter. The warmth and connection inspired her to host annual gatherings to reinforce family bonds across generations."
+        },
+        "Pref_2": {
+            "Preference": "Dislikes grand public displays of affection, finding them uncomfortable and preferring intimacy to remain private between her and her husband.",
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Date": "1997/04/18",
+            "Event": "While attending a lavish anniversary party for a business associate, Evelyn was caught off-guard by an unexpected onstage declaration of love from her husband, which left her feeling deeply embarrassed. From that moment, she decided she preferred to keep romantic gestures private and intimate rather than shared in public settings."
+        },
+        "Pref_3": {
+            "Preference": "Prefers custom itineraries tailored by professional travel consultants rather than using package tours or pre-planned group trips.",
+            "Type": "1",
+            "Topic": "Travel: Planning Style",
+            "Date": "2004/03/28",
+            "Event": "After participating in a rigid package tour of Italy that left little room for her personal interests, Evelyn enlisted a travel consultant for her next international trip. Delighted by the bespoke experience, she developed a clear preference for custom, consultant-designed itineraries."
+        },
+        "Pref_4": {
+            "Preference": "Only stays in small, boutique hotels or luxury private villas, rejecting large chain hotels regardless of rating.",
+            "Type": "3",
+            "Topic": "Travel: Accommodation",
+            "Date": "2008/09/10",
+            "Event": "During a business conference, Evelyn stayed at a large international hotel chain but found the service impersonal and the ambiance uninspiring. Since then, she refuses to stay anywhere but boutique hotels or private villas for both business and leisure travel."
+        },
+        "Pref_5": {
+            "Preference": "Dislikes fast-paced video games, preferring strategic board games or puzzles that allow for conversation and thoughtful play.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2010/02/12",
+            "Event": "After trying out fast-paced video games with her grandchildren one weekend, Evelyn felt the experience was overly frenetic and lacked meaningful interaction. She reaffirmed her preference for classic board games that encouraged conversation and strategic thinking."
+        },
+        "Pref_6": {
+            "Preference": "Enjoys curating classic vintage accessories into her wardrobe, incorporating unique items she discovers during her international travels.",
+            "Type": "4",
+            "Topic": "Lifestyle: Fashion",
+            "Date": "2012/04/08",
+            "Event": "On a spring visit to Paris, Evelyn found a vintage silk scarf at a small boutique, which she later paired elegantly with her evening attire. The compliments she received sparked a passion for collecting and wearing vintage accessories from around the world."
+        },
+        "Pref_7": {
+            "Preference": "Prefers pairing artisanal cheeses with fine wine over traditional sweet desserts during social gatherings.",
+            "Type": "1",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2014/11/15",
+            "Event": "At an exclusive wine and cheese tasting event in Bordeaux, Evelyn discovered the nuanced pleasures of artisanal cheese paired with fine wines. She became especially fond of this sophisticated combination, favoring it over dessert options for future entertaining."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys starting her mornings with a full breakfast on the veranda followed by an hour of leisurely reading of international business news.",
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2016/05/05",
+            "Event": "On her extended Mediterranean cruise, Evelyn found great joy in having leisurely breakfasts with a panoramic sea view and reading the Financial Times. This became her ideal morning routine, carried over into daily life after retirement."
+        },
+        "Pref_9": {
+            "Preference": "Prefers long-form podcasts and in-depth documentary streams to short, viral video content, citing a desire for substance and insight.",
+            "Type": "1",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2017/08/22",
+            "Event": "Evelyn subscribed to an acclaimed business podcast series that offered deep dives into leadership and global affairs. Impressed by the depth and nuance, she began to seek out long-form audio and video content, largely ignoring popular viral videos."
+        }
+    }
+}

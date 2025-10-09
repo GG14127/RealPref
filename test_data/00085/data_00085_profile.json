@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "Cheng Wei",
+        "Birth": "1960",
+        "Gender": "Male",
+        "Education": "Master's Degree",
+        "Occupation": "Buddhist Monk",
+        "Economic Status": "Modest",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A wise and patient Buddhist monk dedicated to meditation and the cultivation of mindfulness",
+    "Extended Persona": "Cheng Wei, born in 1960, is a devoted Buddhist monk appreciated for his wisdom and gentle patience. He holds a master's degree in Buddhist philosophy, having devoted his life to the practice and teaching of meditation and mindfulness. Identifying as male, Cheng Wei leads a humble, single life in a serene temple setting. His days are structured by ritual, meditation, and community service, and he often mentors both local residents and international visitors in the art of mindful living. Outside of formal practice, Cheng enjoys tending the temple garden and composing reflective poetry.",
+    "Events": [
+        {
+            "Date": "1960/04/15",
+            "Event": "Cheng Wei was born in a small village in southern China to a humble, hardworking family.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1978/09/01",
+            "Event": "Began his undergraduate studies in philosophy, where he first encountered Buddhist teachings and meditation.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1982/06/30",
+            "Event": "Graduated with a bachelor's degree in philosophy and spent a year volunteering at a local Buddhist temple.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1983/09/01",
+            "Event": "Entered a Buddhist monastery as a novice monk, beginning formal training in meditation and mindfulness practices.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1990/07/01",
+            "Event": "Ordained as a full Buddhist monk and began pursuing a master's degree in Buddhist philosophy while teaching younger monks.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1994/06/15",
+            "Event": "Completed his master's degree in Buddhist philosophy, focusing his thesis on mindfulness techniques for modern life.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1995/03/01",
+            "Event": "Appointed as a meditation instructor at the monastery, guiding daily meditation practice and mentoring novices.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2007/04/15",
+            "Event": "Started hosting weekly mindfulness workshops for local villagers and international visitors, gradually building a reputation as a patient and wise teacher.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2018/05/20",
+            "Event": "Began tending the temple's garden, integrating gardening with mindfulness, and started composing reflective poetry inspired by nature.",
+            "Duration": "years"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Dislikes scented skincare or grooming products, finding artificial fragrances distracting from meditative practice and uncomfortable during temple rituals."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers early morning hours for work and meditation tasks over late nights, as dawn brings a unique stillness and clarity that enhances mindfulness."
+        },
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers contemplative, discussion-based learning with peers over solitary study; values the depth that emerges from shared reflection rather than purely reading texts alone."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Avoids all sweetened drinks, including natural fruit juices, as he finds even subtle sweetness disrupts his focus during meditative practice."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Energy",
+            "Preference": "Enjoys quiet companionship\u2014working side by side in silence\u2014more than active conversation, as shared stillness is nurturing without being overwhelming."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Dislikes brightly colored or patterned clothing; prefers muted earth tones as they reflect the calm and modesty he aspires to embody."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Friendship",
+            "Preference": "Enjoys nurturing intergenerational friendships, particularly mentoring younger people, finding inspiration in their curiosity and willingness to question tradition."
+        },
+        {
+            "Type": "3",
+            "Topic": "Social: Romance",
+            "Preference": "Has an exclusive preference for celibacy, believing romantic involvement would distract from his spiritual commitments and personal vows."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Enjoys classical Chinese poetry over contemporary fiction, finding its language and imagery particularly conducive to reflection and inspiration for his own writing."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefers rural temple settings surrounded by open gardens over urban or even suburban monastic environments, as access to nature supports both his mindfulness teachings and gardening practice."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers contemplative, discussion-based learning with peers over solitary study; values the depth that emerges from shared reflection rather than purely reading texts alone.",
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Date": "1980/04/07",
+            "Event": "While participating in a campus study group, Cheng Wei found the collaborative discussions deepened his understanding of Buddhist philosophy, forming a lasting preference for learning through reflection with peers."
+        },
+        "Pref_1": {
+            "Preference": "Has an exclusive preference for celibacy, believing romantic involvement would distract from his spiritual commitments and personal vows.",
+            "Type": "3",
+            "Topic": "Social: Romance",
+            "Date": "1983/12/17",
+            "Event": "During his first winter as a novice monk, Cheng Wei reflected deeply on his commitment to monastic life and formally embraced celibacy, viewing it as essential for his spiritual growth and focus."
+        },
+        "Pref_2": {
+            "Preference": "Prefers early morning hours for work and meditation tasks over late nights, as dawn brings a unique stillness and clarity that enhances mindfulness.",
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "1984/10/18",
+            "Event": "During his novice training, Cheng Wei was invited to join senior monks for dawn meditation; the tranquil atmosphere and clarity he experienced at sunrise convinced him that early morning was the most fruitful time for mindful practice."
+        },
+        "Pref_3": {
+            "Preference": "Dislikes scented skincare or grooming products, finding artificial fragrances distracting from meditative practice and uncomfortable during temple rituals.",
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Date": "1985/05/12",
+            "Event": "After an experience with strongly scented soap during a major temple ceremony, Cheng Wei found that artificial fragrances disrupted his focus and made it difficult for participants to concentrate during rituals, leading him to avoid such products thereafter."
+        },
+        "Pref_4": {
+            "Preference": "Dislikes brightly colored or patterned clothing; prefers muted earth tones as they reflect the calm and modesty he aspires to embody.",
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Date": "1987/09/22",
+            "Event": "Upon being asked to participate in a community festival while wearing a bright ceremonial robe, Cheng Wei felt self-conscious and distracted, realizing that such attire conflicted with his desire for simplicity and modesty."
+        },
+        "Pref_5": {
+            "Preference": "Avoids all sweetened drinks, including natural fruit juices, as he finds even subtle sweetness disrupts his focus during meditative practice.",
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "1991/02/13",
+            "Event": "While preparing for an intensive meditation retreat, Cheng Wei noticed that even mildly sweet fruit tea left him restless and unfocused during practice, which led him to avoid all sweetened drinks."
+        },
+        "Pref_6": {
+            "Preference": "Enjoys quiet companionship\u2014working side by side in silence\u2014more than active conversation, as shared stillness is nurturing without being overwhelming.",
+            "Type": "4",
+            "Topic": "Social: Social Energy",
+            "Date": "1996/08/30",
+            "Event": "When assigned to tend the temple grounds with a fellow monk in silence, Cheng Wei discovered a sense of peaceful camaraderie, shaping his enduring appreciation for silent, companionable work."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys nurturing intergenerational friendships, particularly mentoring younger people, finding inspiration in their curiosity and willingness to question tradition.",
+            "Type": "4",
+            "Topic": "Social: Friendship",
+            "Date": "1998/11/03",
+            "Event": "After guiding a group of local teenagers during a weeklong retreat, Cheng Wei appreciated the fresh perspectives and questions they brought, sparking his enthusiasm for intergenerational friendships."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys classical Chinese poetry over contemporary fiction, finding its language and imagery particularly conducive to reflection and inspiration for his own writing.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2001/06/04",
+            "Event": "While spending a summer afternoon in the temple library, Cheng Wei discovered a collection of Tang and Song dynasty poetry and was moved by their meditative imagery, nurturing a love for classical works."
+        },
+        "Pref_9": {
+            "Preference": "Prefers rural temple settings surrounded by open gardens over urban or even suburban monastic environments, as access to nature supports both his mindfulness teachings and gardening practice.",
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2005/09/15",
+            "Event": "During a period teaching at an urban monastery, Cheng Wei found the city noise and limited natural surroundings impeded his sense of peace, reaffirming his preference for rural, nature-rich temple environments."
+        }
+    }
+}

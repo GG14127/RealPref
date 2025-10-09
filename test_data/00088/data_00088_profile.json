@@ -1,0 +1,189 @@
+{
+    "Demographics": {
+        "Name": "Tyrell Johnson",
+        "Birth": "1991",
+        "Gender": "Male",
+        "Education": "Associate\u2019s Degree",
+        "Occupation": "Gym Instructor",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "a die-hard fan of Mike Tyson",
+    "Extended Persona": "Tyrell Johnson, born in 1991, is a devoted Mike Tyson fan whose admiration for the boxing legend influences his job as a gym instructor. Identifying as male, Tyrell infuses every training session with motivational stories about Tyson\u2019s grit and comebacks. He earned his associate\u2019s degree in physical education and enjoys a stable middle class lifestyle. Tyrell is single and spends his free time watching classic boxing matches, collecting memorabilia, and participating in local amateur bouts. His energetic personality and knowledge draw many aspiring athletes to his gym.",
+    "Events": [
+        {
+            "Date": "2003/06/15",
+            "Event": "Watched a Mike Tyson fight for the first time with his father, sparking a lifelong admiration for the boxing legend.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2007/09/01",
+            "Event": "Joined the local youth boxing club and began training regularly after school.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2009/11/10",
+            "Event": "Entered his first amateur boxing match, representing his high school and earning a runner-up trophy.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2010/06/20",
+            "Event": "Graduated from high school and decided to pursue physical education in college.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2010/09/01",
+            "Event": "Enrolled in a two-year associate\u2019s degree program focused on physical education.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/07/01",
+            "Event": "Started working as a junior gym assistant while finishing his studies, helping to run group fitness classes.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2012/12/15",
+            "Event": "Graduated with an associate\u2019s degree and immediately secured a full-time position as a gym instructor.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2014/04/06",
+            "Event": "Participated in a local boxing tournament and won his first amateur title, dedicating the win to Mike Tyson.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2017/08/15",
+            "Event": "Started collecting Mike Tyson memorabilia, including signed gloves and posters.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2021/10/01",
+            "Event": "Organized a boxing workshop at his gym, sharing Tyson-inspired training techniques and motivational stories with the community.",
+            "Duration": "weeks"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Preference": "Prefer traveling with friends who share an interest in boxing or fitness events over going with family or solo, since group enthusiasm fuels his excitement for trips."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Has a strong aversion to influencer-led fitness content, finding it less authentic compared to footage of real athletes or classic boxing matches."
+        },
+        {
+            "Type": "3",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Reads exclusively biographies and autobiographies of athletes; shows no interest in fiction or non-sports-related books, as real-life stories of perseverance resonate deeply."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Transportation",
+            "Preference": "Enjoys taking trains on trips for the social atmosphere and ability to stretch or move around, without a strong dislike for other options."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Romance",
+            "Preference": "Prefers casual dating over long-term relationships at this stage in life, as he values personal freedom and the flexibility to focus on gym and boxing commitments."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Pace & Frequency",
+            "Preference": "Dislikes frequent, short weekend getaways, feeling that travel disrupts his routine and preferred daily training schedule."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Would rather bike to work than drive or take public transit, as cycling helps him stay active even outside gym hours."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Has an aversion to formal business attire, preferring athletic wear even at social gatherings, finding suits uncomfortable and restrictive."
+        },
+        {
+            "Type": "4",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Enjoys protein shakes and energy bars as snacks, not out of necessity, but because he finds them tastier and more satisfying than typical sweet snacks."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers old-school analog training tools, such as notebooks and interval timers, over tracking workouts and routines with fitness apps or wearables."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Reads exclusively biographies and autobiographies of athletes; shows no interest in fiction or non-sports-related books, as real-life stories of perseverance resonate deeply.",
+            "Type": "3",
+            "Topic": "Entertainment: Reading",
+            "Date": "2011/04/17",
+            "Event": "Assigned a sports novel for a college class, Tyrell struggled to stay interested and dropped the book halfway through, soon discovering an autobiography of a famous boxer in the library. Since then, he has only picked up athlete biographies, totally losing interest in any other book genres."
+        },
+        "Pref_1": {
+            "Preference": "Would rather bike to work than drive or take public transit, as cycling helps him stay active even outside gym hours.",
+            "Type": "1",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2013/04/01",
+            "Event": "After enduring a particularly frustrating week of bus delays and crowded commutes, Tyrell started biking to the gym. He enjoyed the added exercise and sense of independence, making cycling his preferred way to get to work."
+        },
+        "Pref_2": {
+            "Preference": "Prefer traveling with friends who share an interest in boxing or fitness events over going with family or solo, since group enthusiasm fuels his excitement for trips.",
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Date": "2013/05/12",
+            "Event": "Tyrell took a weekend trip with a group of gym buddies to watch an amateur boxing tournament in a neighboring city. He found the shared energy and inside jokes made the experience much more memorable than previous solo or family travels, cementing his preference for friend group trips."
+        },
+        "Pref_3": {
+            "Preference": "Enjoys protein shakes and energy bars as snacks, not out of necessity, but because he finds them tastier and more satisfying than typical sweet snacks.",
+            "Type": "4",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2015/05/06",
+            "Event": "During a busy week at the gym, Tyrell relied on protein shakes and energy bars between sessions, discovering he genuinely liked their taste and texture. Since then, he regularly chooses these over sugary snacks."
+        },
+        "Pref_4": {
+            "Preference": "Has a strong aversion to influencer-led fitness content, finding it less authentic compared to footage of real athletes or classic boxing matches.",
+            "Type": "2",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2015/10/09",
+            "Event": "After trying to follow trendy workout videos by a popular fitness influencer, Tyrell was put off by the overly-produced routines and felt they lacked real training substance. This experience led him to avoid influencer content and instead seek out authentic athlete footage online."
+        },
+        "Pref_5": {
+            "Preference": "Enjoys taking trains on trips for the social atmosphere and ability to stretch or move around, without a strong dislike for other options.",
+            "Type": "4",
+            "Topic": "Travel: Transportation",
+            "Date": "2016/07/23",
+            "Event": "Tyrell traveled to a regional boxing seminar by train, meeting fellow athletes along the way and enjoying the freedom to walk and talk during the ride. The positive experience sparked his ongoing enjoyment of train travel on future trips."
+        },
+        "Pref_6": {
+            "Preference": "Has an aversion to formal business attire, preferring athletic wear even at social gatherings, finding suits uncomfortable and restrictive.",
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Date": "2017/12/09",
+            "Event": "Invited to a holiday party with a strict formal dress code, Tyrell spent the evening feeling stiff and distracted by his suit. He decided afterward to avoid wearing formal clothes whenever possible, sticking to comfortable athletic wear even at social events."
+        },
+        "Pref_7": {
+            "Preference": "Prefers casual dating over long-term relationships at this stage in life, as he values personal freedom and the flexibility to focus on gym and boxing commitments.",
+            "Type": "1",
+            "Topic": "Social: Romance",
+            "Date": "2018/03/04",
+            "Event": "After ending a brief but intense relationship that interfered with his gym schedule, Tyrell decided he preferred the flexibility of casual dating, allowing him to prioritize his career and passion without feeling restricted."
+        },
+        "Pref_8": {
+            "Preference": "Dislikes frequent, short weekend getaways, feeling that travel disrupts his routine and preferred daily training schedule.",
+            "Type": "2",
+            "Topic": "Travel: Pace & Frequency",
+            "Date": "2019/08/18",
+            "Event": "Following a month where friends kept inviting him on multiple spontaneous weekend trips, Tyrell noticed his training lagged and his routine slipped, leading to his distinct dislike for frequent short getaways thereafter."
+        },
+        "Pref_9": {
+            "Preference": "Prefers old-school analog training tools, such as notebooks and interval timers, over tracking workouts and routines with fitness apps or wearables.",
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2020/02/20",
+            "Event": "Frustrated by frequent syncing issues with a new fitness tracking app, Tyrell switched back to his trusty notebook and timer, finding the process clearer and more motivating. He has continued to use analog methods ever since."
+        }
+    }
+}

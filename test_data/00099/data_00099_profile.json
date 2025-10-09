@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Sophie Harris",
+        "Birth": "1991",
+        "Gender": "Female",
+        "Education": "Master's Degree",
+        "Occupation": "Writer and Editor",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A writer and sailing enthusiast interested in publishing the retired Olympic sailor's memoir",
+    "Extended Persona": "Sophie, born in 1991, is an adventurous and detail-oriented writer and editor with a deep passion for sailing. Holding a master's degree in Literature, she is eager to combine her love for storytelling with her hobby by documenting the memoirs of a retired Olympic sailor. Sophie is known among peers for her meticulous research and genuine curiosity about people's unique life journeys. She frequently participates in amateur sailing regattas and finds inspiration for her writing while out on the water. When not sailing or writing, Sophie enjoys hiking and organizing writer's workshops in her community.",
+    "Events": [
+        {
+            "Date": "2009/09/01",
+            "Event": "Began undergraduate studies in English Literature at a prestigious university, where she discovered both her love for writing and the campus sailing club.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/05/15",
+            "Event": "Took her first solo sailing trip along the coast, an experience that deepened her passion for sailing and inspired her to join local regattas.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2013/06/30",
+            "Event": "Graduated with a Bachelor's degree in English Literature and was recognized with a university award for outstanding creative writing.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2013/09/10",
+            "Event": "Enrolled in a Master\u2019s program in Literature, specializing in narrative nonfiction, while continuing to participate in amateur sailing competitions.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2015/08/20",
+            "Event": "Completed her Master's degree and published her thesis on storytelling in sports memoirs, which fueled her ambition to write about notable athletes.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/03/01",
+            "Event": "Started working as a freelance writer and editor, taking on assignments for lifestyle magazines and sailing journals.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2018/04/07",
+            "Event": "Participated in her first regional sailing regatta as team captain, successfully leading her crew to a top-three finish.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/11/02",
+            "Event": "Initiated the project to co-write and edit the memoir of a retired Olympic sailor, combining her storytelling expertise with her sailing experience.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers immersive, discussion-based learning and real-life application over traditional lectures, because exchanging ideas with peers and practical engagement spark inspiration for her writing."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Enjoys starting her mornings with a brisk walk or light sailing to gather thoughts, finding that early movement helps her creativity flow before a long writing session."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Family",
+            "Preference": "Tends to avoid frequent family gatherings, feeling that too many familial obligations disrupt her personal projects and the independent rhythm she values."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Diet",
+            "Preference": "Prefers fresh seafood over red meat due to her affinity with maritime life and the feeling of connection to her sailing experiences while eating ocean-inspired dishes."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Preference": "Prefers traveling with small, like-minded groups of fellow writers or sailors rather than family or large tourist groups, finding creative collaboration and shared hobbies more rewarding."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Romance",
+            "Preference": "Enjoys the idea of adventurous, seasonally spontaneous romantic relationships, and finds routine, overly predictable dating less appealing."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Has a mild aversion to big-box shopping malls, preferring the charm and individuality of local bookstores, nautical shops, and artisan markets."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Likes to decorate her home with sailing memorabilia, vintage maps, and eclectic literature-inspired pieces\u2014valuing spaces that stimulate creativity and reflect her passions."
+        },
+        {
+            "Type": "3",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Only reads nonfiction memoirs and literary journalism\u2014finds little satisfaction or patience for fantasy or science fiction genres, believing real stories offer deeper meaning and connection."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Dislikes long commutes and avoids crowded public transport, choosing freelance and remote work so she can stay close to both the waterfront and her creative workspace."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Only reads nonfiction memoirs and literary journalism\u2014finds little satisfaction or patience for fantasy or science fiction genres, believing real stories offer deeper meaning and connection.",
+            "Type": "3",
+            "Topic": "Entertainment: Reading",
+            "Date": "2010/04/05",
+            "Event": "After a disappointing attempt to read a popular fantasy series in her first year at university, Sophie realized she only truly felt engaged with real-life stories. From then on, she exclusively read memoirs and literary nonfiction."
+        },
+        "Pref_1": {
+            "Preference": "Prefers immersive, discussion-based learning and real-life application over traditional lectures, because exchanging ideas with peers and practical engagement spark inspiration for her writing.",
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Date": "2010/11/08",
+            "Event": "During her second year of university, Sophie attended an interactive writing seminar that emphasized group discussions and peer feedback. The experience was so invigorating compared to her usual lecture-heavy classes that she began deliberately enrolling in workshops and seminar-style courses thereafter."
+        },
+        "Pref_2": {
+            "Preference": "Prefers fresh seafood over red meat due to her affinity with maritime life and the feeling of connection to her sailing experiences while eating ocean-inspired dishes.",
+            "Type": "1",
+            "Topic": "Food: Diet",
+            "Date": "2012/08/19",
+            "Event": "After savoring a seaside seafood feast with fellow regatta participants during her first solo sailing trip, Sophie found she deeply enjoyed dishes fresh from the ocean and gradually began choosing seafood over red meat at meals."
+        },
+        "Pref_3": {
+            "Preference": "Enjoys starting her mornings with a brisk walk or light sailing to gather thoughts, finding that early movement helps her creativity flow before a long writing session.",
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2014/07/14",
+            "Event": "After struggling with morning writer's block during her master\u2019s studies, Sophie experimented with taking brisk walks along the waterfront. She noticed her ideas flowed better on days she incorporated movement, sparking a routine that quickly became a favorite part of her mornings."
+        },
+        "Pref_4": {
+            "Preference": "Has a mild aversion to big-box shopping malls, preferring the charm and individuality of local bookstores, nautical shops, and artisan markets.",
+            "Type": "2",
+            "Topic": "Lifestyle: Shopping",
+            "Date": "2015/11/21",
+            "Event": "Overwhelmed during a crowded Black Friday sale at a large shopping mall, Sophie discovered she felt much more comfortable and inspired browsing independent bookstores and quirky nautical shops, which led to her gradual avoidance of malls thereafter."
+        },
+        "Pref_5": {
+            "Preference": "Dislikes long commutes and avoids crowded public transport, choosing freelance and remote work so she can stay close to both the waterfront and her creative workspace.",
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2016/09/12",
+            "Event": "Following a month-long magazine internship that required daily rush-hour commuting, Sophie grew frustrated with the exhausting and crowded journey. She subsequently decided to pursue freelance and remote work arrangements instead."
+        },
+        "Pref_6": {
+            "Preference": "Tends to avoid frequent family gatherings, feeling that too many familial obligations disrupt her personal projects and the independent rhythm she values.",
+            "Type": "2",
+            "Topic": "Social: Family",
+            "Date": "2016/12/25",
+            "Event": "Following a particularly busy holiday season filled with extended family events, Sophie realized how much these gatherings interrupted her writing and sailing schedule. She decided from then on to limit attendance at large family get-togethers, prioritizing her personal space and creative time."
+        },
+        "Pref_7": {
+            "Preference": "Prefers traveling with small, like-minded groups of fellow writers or sailors rather than family or large tourist groups, finding creative collaboration and shared hobbies more rewarding.",
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Date": "2017/06/10",
+            "Event": "Sophie joined a small retreat for writers on a coastal island and loved the camaraderie and creative energy. The trip was far more fulfilling than prior family vacations or organized tours, shaping her travel preferences going forward."
+        },
+        "Pref_8": {
+            "Preference": "Likes to decorate her home with sailing memorabilia, vintage maps, and eclectic literature-inspired pieces\u2014valuing spaces that stimulate creativity and reflect her passions.",
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2018/02/01",
+            "Event": "When Sophie moved into her new apartment by the water, she spent weeks selecting vintage maps, regatta trophies, and literary prints, savoring how the eclectic d\u00e9cor made the space uniquely her own and served as daily creative inspiration."
+        },
+        "Pref_9": {
+            "Preference": "Enjoys the idea of adventurous, seasonally spontaneous romantic relationships, and finds routine, overly predictable dating less appealing.",
+            "Type": "4",
+            "Topic": "Social: Romance",
+            "Date": "2019/05/23",
+            "Event": "After spending a summer involved in a lighthearted romance with a fellow sailor that revolved around regatta travels and impromptu outings, Sophie realized she thrived in relationships with spontaneity and a sense of adventure."
+        }
+    }
+}

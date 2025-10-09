@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "Rachel Kim",
+        "Birth": "1992",
+        "Gender": "Female",
+        "Education": "Bachelor's Degree",
+        "Occupation": "Website Creator",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "a website creator who is proficient in HTML, CSS, and JavaScript",
+    "Extended Persona": "Rachel Kim, born in 1992, is a skilled website creator with a bachelor's degree in Information Technology. As a single woman, she spends much of her time coding beautiful and responsive websites using HTML, CSS, and JavaScript. Rachel runs her own freelance business, serving a diverse range of clients from startups to artists. In her free time, she enjoys attending tech meetups, working on open-source projects, and sketching UI designs. She\u2019s known for her creativity, attention to detail, and love for problem-solving.",
+    "Events": [
+        {
+            "Date": "2010/09/01",
+            "Event": "Started her bachelor's degree in Information Technology at a local university, where she developed a passion for web development and design.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/07/10",
+            "Event": "Completed a summer internship at a digital marketing agency, gaining hands-on experience in HTML, CSS, and JavaScript on real client projects.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2014/05/25",
+            "Event": "Graduated from university with honors and earned her bachelor's degree in Information Technology.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2015/02/15",
+            "Event": "Launched her own freelance web development business, focusing on building responsive websites for local startups and artists.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2017/09/18",
+            "Event": "Joined a local tech community and began regularly attending web development meetups, where she connected with fellow tech enthusiasts.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/04/05",
+            "Event": "Contributed to an open-source UI framework on GitHub, enhancing her reputation in the developer community.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2020/06/12",
+            "Event": "Completed a major website redesign project for an up-and-coming artist, earning excellent client feedback and referrals.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2021/11/28",
+            "Event": "Held her first solo online workshop on front-end development, teaching beginners the basics of HTML, CSS, and JavaScript.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/03/15",
+            "Event": "Started sketching UI designs as a personal hobby, integrating creativity into her daily routine for inspiration in her work.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Prefers sipping non-caffeinated herbal teas over coffee while working late into the night, appreciating their calming effect for focused coding."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Preference": "Enjoys listening to ambient electronic music, especially minimalist synthwave playlists, while working or sketching UI designs; finds it sparks creativity."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Dislikes fixed 9-to-5 office hours, feeling confined and less productive with strict schedules."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefers working late into the evening over starting work early in the morning, as she finds her creativity peaks at night."
+        },
+        {
+            "Type": "3",
+            "Topic": "Travel: Transportation",
+            "Preference": "Exclusively prefers using ride-sharing apps when traveling in unfamiliar cities, completely avoiding public transportation due to discomfort with crowded spaces."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Enjoys reading long-form digital articles about design theory and technology trends, but remains ambivalent toward printed books."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Avoids very spicy foods, as she finds they distract her focus and hinder her concentration during work sessions."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers shopping for tech gadgets and digital art supplies online rather than visiting physical stores, valuing the convenience and broader selection."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Climate",
+            "Preference": "Only tolerates mild to cool climates in her workspace, refusing to work in hot or humid environments as it diminishes her productivity and mood."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Preference": "Enjoys intimate, small-group tech meetups over large social gatherings, appreciating deeper conversations and meaningful networking."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Dislikes fixed 9-to-5 office hours, feeling confined and less productive with strict schedules.",
+            "Type": "2",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2012/08/15",
+            "Event": "During her summer internship, Rachel was required to follow a strict 9-to-5 schedule. She soon realized that the rigid hours made her feel less inspired and productive, leading to a lasting dislike for fixed office routines."
+        },
+        "Pref_1": {
+            "Preference": "Prefers sipping non-caffeinated herbal teas over coffee while working late into the night, appreciating their calming effect for focused coding.",
+            "Type": "1",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2013/05/02",
+            "Event": "During an intense final exam project in university, Rachel discovered that drinking herbal tea helped her stay calm and focused, unlike coffee, which made her jittery. Since then, she has preferred herbal teas as her go-to drink during late-night coding sessions."
+        },
+        "Pref_2": {
+            "Preference": "Avoids very spicy foods, as she finds they distract her focus and hinder her concentration during work sessions.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2014/09/05",
+            "Event": "After eating an especially spicy meal during a lunch break and struggling to concentrate on her client code review that afternoon, Rachel decided to avoid spicy foods before or during work from then on."
+        },
+        "Pref_3": {
+            "Preference": "Prefers working late into the evening over starting work early in the morning, as she finds her creativity peaks at night.",
+            "Type": "1",
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2015/10/13",
+            "Event": "A major freelance project deadline pushed Rachel to work late into the night, and she discovered that her best ideas and creative flows happened after sunset. Since this experience, she has structured her work hours to suit her nocturnal peak."
+        },
+        "Pref_4": {
+            "Preference": "Enjoys listening to ambient electronic music, especially minimalist synthwave playlists, while working or sketching UI designs; finds it sparks creativity.",
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Date": "2016/11/21",
+            "Event": "While redesigning a client's website for the first time as a freelancer, Rachel experimented with various music genres and found that ambient electronic and synthwave playlists significantly boosted her creativity. She started making this a regular part of her workflow."
+        },
+        "Pref_5": {
+            "Preference": "Exclusively prefers using ride-sharing apps when traveling in unfamiliar cities, completely avoiding public transportation due to discomfort with crowded spaces.",
+            "Type": "3",
+            "Topic": "Travel: Transportation",
+            "Date": "2017/06/24",
+            "Event": "On a trip to a web development conference in another city, Rachel had an uncomfortable experience using crowded public transportation. From that day, she decided to use only ride-sharing apps when traveling in unfamiliar places."
+        },
+        "Pref_6": {
+            "Preference": "Enjoys intimate, small-group tech meetups over large social gatherings, appreciating deeper conversations and meaningful networking.",
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Date": "2017/11/12",
+            "Event": "After attending both a large conference and a small tech meetup, Rachel found she much more enjoyed and benefited from the meaningful discussions and connections made in the cozier setting of small gatherings."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys reading long-form digital articles about design theory and technology trends, but remains ambivalent toward printed books.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2018/12/02",
+            "Event": "While following online tech forums, Rachel found herself captivated by detailed digital articles and e-magazines about design and tech trends. She noticed she rarely picked up printed books in comparison, cementing her preference for long-form digital content."
+        },
+        "Pref_8": {
+            "Preference": "Prefers shopping for tech gadgets and digital art supplies online rather than visiting physical stores, valuing the convenience and broader selection.",
+            "Type": "1",
+            "Topic": "Lifestyle: Shopping",
+            "Date": "2019/08/14",
+            "Event": "Looking for a hard-to-find drawing tablet in stores, Rachel became frustrated with the limited selection and crowded aisles. She later found exactly what she needed online with ease, leading her to prefer virtual shopping for tech and art supplies."
+        },
+        "Pref_9": {
+            "Preference": "Only tolerates mild to cool climates in her workspace, refusing to work in hot or humid environments as it diminishes her productivity and mood.",
+            "Type": "3",
+            "Topic": "Work & Living: Climate",
+            "Date": "2022/07/06",
+            "Event": "During a particularly hot summer, her air conditioning broke and the resulting heat in her home office made Rachel irritable and unproductive. She resolved to maintain a mild-to-cool workspace at all times, even investing in backup cooling options."
+        }
+    }
+}

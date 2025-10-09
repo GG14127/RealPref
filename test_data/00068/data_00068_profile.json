@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Priya Desai",
+        "Birth": "1991",
+        "Gender": "Female",
+        "Education": "Bachelor's in Mechanical Engineering",
+        "Occupation": "ROV Engineer",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A remotely operated vehicle (ROV) engineer assisting in the exploration and data collection of deep-sea trenches",
+    "Extended Persona": "Priya Desai, born in 1991, is a skilled female ROV engineer specializing in deep-sea exploration and data collection. With her bachelor\u2019s degree in mechanical engineering, she plays a vital role in marine research expeditions, operating high-tech submersibles to unlock secrets of the ocean\u2019s depths. Priya is single, enjoys travel, and is fascinated by marine biology. She thrives in team environments and is known for her problem-solving skills and resilience at sea. When not on expeditions, Priya likes scuba diving and learning about new advances in underwater robotics.",
+    "Events": [
+        {
+            "Date": "2009/07/10",
+            "Event": "Graduated from high school with top marks in math and science, sparking her decision to pursue mechanical engineering.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2009/09/01",
+            "Event": "Enrolled in a Bachelor\u2019s in Mechanical Engineering program at a leading technical university, participating actively in robotics and underwater vehicle student clubs.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2013/05/15",
+            "Event": "Completed her bachelor\u2019s degree and interned for six months at a marine technology firm where she first worked with ROVs.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2014/02/25",
+            "Event": "Joined a prominent marine research organization as a junior ROV engineer, contributing to multiple shallow-sea survey missions.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2017/08/18",
+            "Event": "Participated in her first deep-sea expedition in the Indian Ocean, where she operated an ROV to collect geological samples from a trench.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2018/06/03",
+            "Event": "Became certified in advanced scuba diving, fueling her love for underwater exploration and furthering her technical diving skills.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2020/01/12",
+            "Event": "Led a team in developing a new subsystems upgrade for ROVs, improving performance during extended deep-sea missions.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2022/10/05",
+            "Event": "Presented her team\u2019s findings on deep-sea biodiversity at an international marine technology conference.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Actively avoids daily rush hour commutes and finds routine, crowded public transit draining; often chooses assignments with variable or unusual schedules to sidestep heavy traffic."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Feels uninterested in competitive multiplayer video games and prefers not to engage in any sort of virtual competition, associating them with unnecessary stress and distraction."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Preference": "Prefers sea or boat travel over air travel whenever viable, as it resonates with her comfort and fascination for the ocean, while finding air travel sterile and disconnected from her passion."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Family",
+            "Preference": "Tends to spend extended holidays with cousins rather than immediate family; enjoys the dynamic and shared sense of adventure cousins bring compared to her more reserved parents."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Only accepts work that allows deployment on expeditions lasting multiple weeks at sea; rejects strictly office-based or routine 9-to-5 jobs as intolerable."
+        },
+        {
+            "Type": "4",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Enjoys savory roasted chickpeas as a preferred snack during expeditions, appreciating their portability and crunch, but is open to various other snacks."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Diet",
+            "Preference": "Prefers pescatarian options when available, enjoying the diversity of marine cuisine rather than red meat, connecting her meals with her interest in the ocean."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Social Events",
+            "Preference": "Tends to shy away from formal networking events or black-tie galas, finding them stilted and less conducive to meaningful conversations about technology or exploration."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Preference": "Likes to plan short scuba or snorkeling excursions during downtime on work trips, even if it means skipping more typical tourist attractions."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers hands-on tinkering with marine robotics prototypes in her personal workspace over consuming tech news online; finds personal experimentation more satisfying than passive consumption."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Feels uninterested in competitive multiplayer video games and prefers not to engage in any sort of virtual competition, associating them with unnecessary stress and distraction.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2012/11/11",
+            "Event": "While in university, Priya joined her friends for a weekend marathon of multiplayer online games and found herself distracted and stressed by the aggressive competition and fast-paced environment, leading her to avoid these games in favor of more relaxing pastimes."
+        },
+        "Pref_1": {
+            "Preference": "Actively avoids daily rush hour commutes and finds routine, crowded public transit draining; often chooses assignments with variable or unusual schedules to sidestep heavy traffic.",
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2014/06/30",
+            "Event": "After her first few months commuting daily to the marine research organization during standard office hours, Priya experienced overwhelming agitation and fatigue from overcrowded trains and buses, prompting her to negotiate for shifts with off-peak travel times or accept assignments that avoided rush hour altogether."
+        },
+        "Pref_2": {
+            "Preference": "Prefers sea or boat travel over air travel whenever viable, as it resonates with her comfort and fascination for the ocean, while finding air travel sterile and disconnected from her passion.",
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Date": "2015/03/18",
+            "Event": "On an early work trip to a remote island research station, Priya experienced her first long ferry journey and, captivated by the open water and marine views, realized she enjoyed sea travel far more than a subsequent sterile and turbulent flight to another project location."
+        },
+        "Pref_3": {
+            "Preference": "Prefers pescatarian options when available, enjoying the diversity of marine cuisine rather than red meat, connecting her meals with her interest in the ocean.",
+            "Type": "1",
+            "Topic": "Food: Diet",
+            "Date": "2015/07/04",
+            "Event": "While dining with an international research team, Priya tried an array of local seafood dishes and realized she enjoyed them far more than red meat, leading her to choose pescatarian options whenever possible."
+        },
+        "Pref_4": {
+            "Preference": "Tends to spend extended holidays with cousins rather than immediate family; enjoys the dynamic and shared sense of adventure cousins bring compared to her more reserved parents.",
+            "Type": "1",
+            "Topic": "Social: Family",
+            "Date": "2016/12/24",
+            "Event": "During a holiday season, Priya joined a hiking and diving trip organized by her cousins, which contrasted sharply with her quieter, routine celebrations at home and sparked her preference for adventurous trips with cousins over family gatherings with her parents."
+        },
+        "Pref_5": {
+            "Preference": "Only accepts work that allows deployment on expeditions lasting multiple weeks at sea; rejects strictly office-based or routine 9-to-5 jobs as intolerable.",
+            "Type": "3",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2017/01/05",
+            "Event": "Following a short-term placement in the organization\u2019s administrative department, Priya felt unfulfilled and restless with the routine office environment, convincing herself never to accept strictly office-based or 9-to-5 work, and to pursue long-term field expeditions instead."
+        },
+        "Pref_6": {
+            "Preference": "Likes to plan short scuba or snorkeling excursions during downtime on work trips, even if it means skipping more typical tourist attractions.",
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Date": "2018/07/22",
+            "Event": "On a research trip to a coastal city, Priya chose to explore local dive sites during her time off instead of joining her colleagues for city tours, cementing her habit of prioritizing water-based excursions on her travels."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys savory roasted chickpeas as a preferred snack during expeditions, appreciating their portability and crunch, but is open to various other snacks.",
+            "Type": "4",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2018/09/10",
+            "Event": "During a lengthy at-sea mission, Priya discovered roasted chickpeas in her snack stash and grew fond of their flavor and practicality, often packing them for expeditions thereafter."
+        },
+        "Pref_8": {
+            "Preference": "Tends to shy away from formal networking events or black-tie galas, finding them stilted and less conducive to meaningful conversations about technology or exploration.",
+            "Type": "2",
+            "Topic": "Social: Social Events",
+            "Date": "2019/11/15",
+            "Event": "Priya attended her first black-tie gala hosted by the marine research institute, but felt uncomfortable with the formal atmosphere and small talk, prompting her to avoid such events in favor of more genuine scientific meetups."
+        },
+        "Pref_9": {
+            "Preference": "Prefers hands-on tinkering with marine robotics prototypes in her personal workspace over consuming tech news online; finds personal experimentation more satisfying than passive consumption.",
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2021/03/12",
+            "Event": "After several months tracking latest underwater robotics innovations online, Priya realized she missed hands-on work and set up a home lab where she began experimenting with prototypes, cementing her preference for practical building over reading tech news."
+        }
+    }
+}

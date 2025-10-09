@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "Margot Delarue",
+        "Birth": "1972",
+        "Gender": "Female",
+        "Education": "Master's in Fine Arts",
+        "Occupation": "Gallery Owner",
+        "Economic Status": "Upper Middle Class",
+        "Marital Status": "Married"
+    },
+    "Original Persona": "A gallery owner specializing in macabre and horror-themed artwork",
+    "Extended Persona": "Margot Delarue, born in 1972, is a French gallery owner who has built a reputation for curating macabre and horror-themed artwork. She holds a Master\u2019s in Fine Arts and channels her lifelong fascination with the gothic into both her business and personal style. Margot is married to a fellow art lover and enjoys hosting elaborate, theatrical exhibitions that attract collectors and alternative art enthusiasts. Outside of work, she collects rare occult books and enjoys vintage horror films. Her gallery is known as a haven for creative minds who appreciate the darker aspects of art.",
+    "Events": [
+        {
+            "Date": "1990/09/01",
+            "Event": "Margot began her studies in Fine Arts at a prestigious university in Paris, where she developed a strong affinity for gothic and macabre art styles.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1996/06/15",
+            "Event": "She received her Master\u2019s in Fine Arts, graduating with a thesis on the influence of horror in 19th-century European painting.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1997/03/10",
+            "Event": "Margot secured her first job as an assistant curator at a well-known Parisian art gallery known for its avant-garde collections.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1999/10/21",
+            "Event": "She traveled through Europe, visiting historic sites and meeting with contemporary artists to expand her knowledge of dark and alternative art forms.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2002/05/18",
+            "Event": "Margot married a fellow art enthusiast whom she met at an exhibition; together, they began collecting rare occult books and artifacts.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2005/11/05",
+            "Event": "She founded her own gallery in Paris, focusing exclusively on macabre and horror-themed art, quickly building a loyal client base among collectors.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2010/04/12",
+            "Event": "Margot hosted her first internationally acclaimed exhibition, featuring both established and emerging artists who explored themes of darkness and the supernatural.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2019/10/31",
+            "Event": "Organized an elaborate Halloween-themed gala at her gallery, with immersive installations and performances; it became a yearly tradition drawing art enthusiasts from across Europe.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2022/02/23",
+            "Event": "She acquired an original manuscript from a noted 19th-century occultist, adding it to her private collection of rare books.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers traditional French and Mediterranean cuisine with complex, layered flavors over minimalistic or modernist molecular gastronomy, finding the ritual and history of classic dishes more appealing."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Dislikes generic viral content and influencer-driven platforms, avoiding TikTok and similar formats in favor of deep-dive art history vlogs and academic YouTube channels."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Preference": "Prefers train travel across Europe over air travel; finds the slower pace and old-world charm of trains inspiring for reflection and sketching."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Preference": "Exclusively avoids overly processed or 'fast' foods, insisting on artisanal ingredients and slow-prepared meals even if it requires extra effort or time."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Has a strong aversion to rigid, early-morning work schedules; thrives in late afternoon and evening hours when curating or hosting events."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Prefers boutique, historic hotels or artist-run guesthouses over luxury international chains due to a desire for unique atmosphere and inspiration."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Deeply enjoys immersive readings of rare gothic literature, especially obscure 19th-century occult texts, relishing the sense of discovery."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Dislikes mainstream fashion trends, avoiding bright, contemporary athleisure in favor of a curated wardrobe inspired by vintage Victorian and Edwardian styles."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Preference": "Enjoys hosting elaborate, thematic gatherings centered on art or the supernatural, fueled by a love for creating atmospheric, memorable experiences."
+        },
+        {
+            "Type": "3",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Insists on decorating living and work spaces exclusively with dark, baroque, and theatrical elements, firmly rejecting minimalism or Scandinavian design."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers traditional French and Mediterranean cuisine with complex, layered flavors over minimalistic or modernist molecular gastronomy, finding the ritual and history of classic dishes more appealing.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "1991/10/13",
+            "Event": "During her university years in Paris, Margot attended a grand dinner hosted by a renowned chef specializing in classical French cuisine. Experiencing the intricate preparation and storytelling behind each dish inspired her lasting preference for traditional, historical food rituals."
+        },
+        "Pref_1": {
+            "Preference": "Deeply enjoys immersive readings of rare gothic literature, especially obscure 19th-century occult texts, relishing the sense of discovery.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "1992/11/03",
+            "Event": "While browsing a Parisian antiquarian bookshop, Margot discovered a tattered volume of occult poetry from the 1800s. Immersed in the atmospheric prose, she developed a passion for seeking out and reading obscure gothic literature."
+        },
+        "Pref_2": {
+            "Preference": "Has a strong aversion to rigid, early-morning work schedules; thrives in late afternoon and evening hours when curating or hosting events.",
+            "Type": "2",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "1997/10/11",
+            "Event": "Margot struggled during her first curator job, which required early morning hours. She found herself far more inspired and productive working late, resulting in a personal commitment to avoid rigid, early workdays wherever possible."
+        },
+        "Pref_3": {
+            "Preference": "Exclusively avoids overly processed or 'fast' foods, insisting on artisanal ingredients and slow-prepared meals even if it requires extra effort or time.",
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Date": "1998/05/19",
+            "Event": "A bout of illness after reluctantly eating fast food with colleagues cemented Margot's exclusive insistence on artisanal, slow-prepared meals. She vowed never to consume processed or fast foods again, prioritizing traditional cooking methods."
+        },
+        "Pref_4": {
+            "Preference": "Prefers train travel across Europe over air travel; finds the slower pace and old-world charm of trains inspiring for reflection and sketching.",
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Date": "1999/08/02",
+            "Event": "While journeying between European art capitals, Margot chose a scenic night train and spent the trip sketching landscapes through the window. The relaxed pace and nostalgia sparked a love for train travel that surpassed her interest in flying."
+        },
+        "Pref_5": {
+            "Preference": "Prefers boutique, historic hotels or artist-run guesthouses over luxury international chains due to a desire for unique atmosphere and inspiration.",
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Date": "2000/06/22",
+            "Event": "On a trip to Venice, Margot stayed in a centuries-old family-run guesthouse filled with antique decor and creative touches. This experience made her realize her preference for unique, historic lodgings over standardized chain hotels."
+        },
+        "Pref_6": {
+            "Preference": "Dislikes mainstream fashion trends, avoiding bright, contemporary athleisure in favor of a curated wardrobe inspired by vintage Victorian and Edwardian styles.",
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Date": "2001/03/17",
+            "Event": "A disappointing visit to a flashy fashion expo, overwhelmed by the sameness of vibrant, modern trends, solidified her aversion. Margot henceforth embraced a wardrobe inspired by vintage, gothic aesthetics."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys hosting elaborate, thematic gatherings centered on art or the supernatural, fueled by a love for creating atmospheric, memorable experiences.",
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Date": "2003/10/31",
+            "Event": "Margot organized her first themed gathering\u2014a Halloween soir\u00e9e with dramatic decor and performances. The enthusiastic response from guests made her realize how much she enjoyed crafting immersive, memorable social events."
+        },
+        "Pref_8": {
+            "Preference": "Insists on decorating living and work spaces exclusively with dark, baroque, and theatrical elements, firmly rejecting minimalism or Scandinavian design.",
+            "Type": "3",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2005/01/15",
+            "Event": "While setting up her new gallery, Margot briefly considered minimalist decor but felt uninspired. She decided to exclusively use baroque, dramatic styles, establishing a personal and professional environment that matched her love for the macabre."
+        },
+        "Pref_9": {
+            "Preference": "Dislikes generic viral content and influencer-driven platforms, avoiding TikTok and similar formats in favor of deep-dive art history vlogs and academic YouTube channels.",
+            "Type": "2",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2017/04/07",
+            "Event": "After attempting to use a new social media platform popular with influencers, Margot found herself overwhelmed by its repetitive viral challenges and lack of depth. She decided to avoid such platforms, instead curating a viewing list of long-form, art-focused content."
+        }
+    }
+}

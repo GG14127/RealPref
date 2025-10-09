@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "Kevin Harris",
+        "Birth": "1998",
+        "Gender": "Male",
+        "Education": "High School Diploma",
+        "Occupation": "Mover",
+        "Economic Status": "Working Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "a young newcomer to the moving industry",
+    "Extended Persona": "Kevin Harris, born in 1998, is a single male who recently started working in the moving industry after graduating high school. Eager to learn and build a solid career, Kevin prides himself on his reliability, strong work ethic, and friendly attitude with customers. Although he currently lives paycheck to paycheck, he\u2019s determined to save up for night classes to further his education. Kevin enjoys staying active, playing basketball with friends, and exploring new parts of the city on weekends. He values teamwork and finds satisfaction in helping clients transition smoothly to their new homes.",
+    "Events": [
+        {
+            "Date": "2016/06/15",
+            "Event": "Graduated from high school, being the first in his family to earn a diploma and making his parents proud. He started to consider his options for starting a career or continuing his education.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/08/01",
+            "Event": "Took a part-time job at a local grocery store, stocking shelves and helping customers while figuring out his next steps.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2018/03/01",
+            "Event": "Moved to the city on his own, renting a small apartment and gaining more independence after saving money from multiple part-time jobs.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/07/10",
+            "Event": "Started playing basketball weekly at the neighborhood park, joining a group of local players and building new friendships.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2021/10/04",
+            "Event": "Joined a moving company as a full-time mover, eager to learn the ropes and begin a stable career.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2022/11/27",
+            "Event": "Assisted his first big moving job for a family relocating across town, working closely with a team and receiving positive feedback from both customers and his boss.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/01/15",
+            "Event": "Started saving a portion of each paycheck with the goal of enrolling in night classes to further his education.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2023/05/21",
+            "Event": "Explored a new neighborhood with friends on the weekend, discovering a local food market and deciding to make these outings a monthly tradition.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2024/03/18",
+            "Event": "Received recognition from his manager for outstanding teamwork and reliability during a challenging moving contract.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Tends to avoid spending time or money on grooming products and hair styling, as he finds such routines unnecessary and feels more comfortable with a low-maintenance, practical appearance."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers physically active jobs with flexible hours over static desk jobs, as he enjoys staying on his feet and dislikes prolonged periods of sitting indoors."
+        },
+        {
+            "Type": "4",
+            "Topic": "Education: Learning Style",
+            "Preference": "Enjoys learning hands-on and through practical activities, finding in-person demonstrations and real-world examples much more engaging than online tutorials or theory-heavy materials."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Dislikes sweet or sugary snacks, as he finds them make him sluggish during workdays, preferring savory options if he has to snack at all."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Social Energy",
+            "Preference": "Prefers small group gatherings with close friends over large, crowded parties because he feels more relaxed and can engage in meaningful conversations."
+        },
+        {
+            "Type": "3",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Wears only comfortable athletic wear or work clothes and rejects formal or trendy attire entirely, as he finds them impractical and restrictive given his active lifestyle."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Friendship",
+            "Preference": "Enjoys forming friendships through shared activities like pickup basketball or team tasks, valuing trustworthy, easy-going companions over acquaintances made through social apps."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Preference": "Actively avoids dating apps or online matchmaking, finding them awkward and preferring to meet people casually through friends or during his daily routines."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Likes watching moving and storage hack channels on YouTube for inspiration and practical tips relevant to his job, even if he rarely watches other types of online content."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Dislikes staying in hotels during trips, finding them impersonal and preferring to crash on friends\u2019 couches or opt for short-term rentals with a lived-in feel."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Tends to avoid spending time or money on grooming products and hair styling, as he finds such routines unnecessary and feels more comfortable with a low-maintenance, practical appearance.",
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Date": "2017/05/13",
+            "Event": "After spending time and money on hair gel and styling products for his high school graduation photos, Kevin felt uncomfortable with the unfamiliar look and received teasing comments from friends. Since then, he decided that low-maintenance grooming suits him best."
+        },
+        "Pref_1": {
+            "Preference": "Prefers physically active jobs with flexible hours over static desk jobs, as he enjoys staying on his feet and dislikes prolonged periods of sitting indoors.",
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2017/09/18",
+            "Event": "Kevin briefly worked a temporary office job inputting data but found himself restless and frustrated by the sedentary routine. This experience made him realize he strongly prefers physically active work environments."
+        },
+        "Pref_2": {
+            "Preference": "Enjoys learning hands-on and through practical activities, finding in-person demonstrations and real-world examples much more engaging than online tutorials or theory-heavy materials.",
+            "Type": "4",
+            "Topic": "Education: Learning Style",
+            "Date": "2018/11/22",
+            "Event": "During a moving company orientation, Kevin noticed he quickly absorbed packing techniques when shown by a veteran coworker instead of watching online videos. The experience affirmed his preference for hands-on, face-to-face learning."
+        },
+        "Pref_3": {
+            "Preference": "Enjoys forming friendships through shared activities like pickup basketball or team tasks, valuing trustworthy, easy-going companions over acquaintances made through social apps.",
+            "Type": "4",
+            "Topic": "Social: Friendship",
+            "Date": "2019/08/09",
+            "Event": "Kevin bonded quickly with some locals after joining a neighborhood basketball game, leading to friendships that felt more genuine than previous attempts to meet people online."
+        },
+        "Pref_4": {
+            "Preference": "Prefers small group gatherings with close friends over large, crowded parties because he feels more relaxed and can engage in meaningful conversations.",
+            "Type": "1",
+            "Topic": "Social: Social Energy",
+            "Date": "2019/10/12",
+            "Event": "Kevin attended a crowded house party but felt overwhelmed and had difficulty connecting with anyone. He realized he much prefers spending time in smaller, more personal group settings."
+        },
+        "Pref_5": {
+            "Preference": "Wears only comfortable athletic wear or work clothes and rejects formal or trendy attire entirely, as he finds them impractical and restrictive given his active lifestyle.",
+            "Type": "3",
+            "Topic": "Lifestyle: Fashion",
+            "Date": "2020/02/29",
+            "Event": "Trying to dress up for a friend\u2019s birthday dinner, Kevin wore a formal shirt and shoes but found them uncomfortable and limiting. From that day, he decided to stick solely to athletic or work clothes."
+        },
+        "Pref_6": {
+            "Preference": "Actively avoids dating apps or online matchmaking, finding them awkward and preferring to meet people casually through friends or during his daily routines.",
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Date": "2020/06/05",
+            "Event": "After a series of awkward conversations on a dating app, Kevin felt uncomfortable and unenthused. He deleted the app and resolved to only meet potential partners through everyday encounters."
+        },
+        "Pref_7": {
+            "Preference": "Dislikes sweet or sugary snacks, as he finds them make him sluggish during workdays, preferring savory options if he has to snack at all.",
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2021/12/07",
+            "Event": "After eating donuts during an early morning team meeting, Kevin felt tired and unfocused throughout his shift. Since then, he avoids sugary snacks on workdays to maintain his energy."
+        },
+        "Pref_8": {
+            "Preference": "Likes watching moving and storage hack channels on YouTube for inspiration and practical tips relevant to his job, even if he rarely watches other types of online content.",
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2022/03/14",
+            "Event": "While browsing YouTube for work tips, Kevin stumbled upon a moving hack channel that made his job easier. He found the content practical and relatable, so it became a regular part of his routine."
+        },
+        "Pref_9": {
+            "Preference": "Dislikes staying in hotels during trips, finding them impersonal and preferring to crash on friends\u2019 couches or opt for short-term rentals with a lived-in feel.",
+            "Type": "2",
+            "Topic": "Travel: Accommodation",
+            "Date": "2023/02/18",
+            "Event": "During a brief out-of-town job, Kevin stayed at a budget hotel and felt isolated by the lack of personal connection and homey comforts. Since then, he seeks out more personal, lived-in places to stay."
+        }
+    }
+}

@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Priya Desai",
+        "Birth": "1985",
+        "Gender": "Female",
+        "Education": "Ph.D.",
+        "Occupation": "Cognitive Psychology Researcher",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "An academic researcher who studies the psychological and cognitive aspects of rhythm perception",
+    "Extended Persona": "Priya Desai, born in 1985, is a cognitive psychology researcher specializing in rhythm perception and its effects on the brain. She holds a Ph.D. and is dedicated to uncovering how humans process and respond to rhythmic patterns in music and language. Priya identifies as female and is currently single, devoting much of her time to academic writing, conferences, and leading lab experiments. She is passionate about dance and often volunteers to teach music theory at local community centers. Colleagues know her for her curiosity, attention to detail, and collaborative spirit.",
+    "Events": [
+        {
+            "Date": "2003/09/01",
+            "Event": "Enrolled in the undergraduate psychology program at the University of Mumbai, where she was first introduced to the concept of rhythm perception in cognitive neuroscience.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2007/05/15",
+            "Event": "Graduated with honors and received a scholarship to pursue a Master\u2019s degree in Cognitive Science in the UK.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2010/08/20",
+            "Event": "Commenced her Ph.D. in Cognitive Psychology, focusing her dissertation on rhythm perception and neural mechanisms.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/03/10",
+            "Event": "Joined a local salsa dance group; this regular participation inspired her to incorporate movement and music perception into her research design.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2013/07/01",
+            "Event": "Interned at a renowned neuroscience lab in Germany for a collaborative project on cross-cultural rhythm perception.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2016/11/15",
+            "Event": "Awarded her Ph.D. and published her first lead-author paper in a top cognitive psychology journal, gaining recognition in her field.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2018/04/05",
+            "Event": "Began a full-time researcher position at an Indian Institute of Science, setting up her own lab dedicated to rhythm perception studies.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2023/10/15",
+            "Event": "Started volunteering at a community center, teaching children the basics of music theory and introducing rhythm workshops.",
+            "Duration": "weeks"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Dislikes daily long commutes and actively avoids working in locations that require more than 30 minutes of travel, as she finds commuting time mentally draining and unproductive."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Generally avoids fast-paced video or mobile games, as she finds them overstimulating and distracting from her research-focused mindset."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Preference": "Prefers train travel over flights when possible, appreciating the opportunity to observe landscapes and quietly review research notes during the journey."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Family",
+            "Preference": "Enjoys deep, meaningful conversations with immediate family members during rare visits, but does not feel compelled to participate in frequent family gatherings."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Only accepts research roles that allow flexible working hours, as rigid schedules disrupt her creative flow and experimental productivity."
+        },
+        {
+            "Type": "4",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Likes sipping unsweetened herbal teas during lab work, finding the ritual soothes her focus, but is otherwise indifferent to most snacks."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Avoids high-protein 'power diets,' as she prefers lighter vegetarian meals that are less likely to cause post-lunch sluggishness during her lab sessions."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers attending small academic colloquia over large social mixers, valuing intellectually stimulating discussion rather than casual mingling."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Enjoys reading ethnographic case studies on music and movement from various cultures, seeing them as a source of research inspiration."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers using analog notebooks for initial brainstorming and experimental design over digital productivity apps, as physical note-taking helps her organize complex thoughts."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Generally avoids fast-paced video or mobile games, as she finds them overstimulating and distracting from her research-focused mindset.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2008/07/22",
+            "Event": "During a graduate program social, Priya joined friends in playing a popular action video game but soon felt overwhelmed by the sensory overload, leading her to steer clear of similar games in the future."
+        },
+        "Pref_1": {
+            "Preference": "Prefers using analog notebooks for initial brainstorming and experimental design over digital productivity apps, as physical note-taking helps her organize complex thoughts.",
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2009/09/16",
+            "Event": "Priya struggled to organize her research ideas using a digital note-taking app but found that jotting ideas in an old-fashioned notebook made her thinking clearer; ever since, she has favored analog methods for brainstorming."
+        },
+        "Pref_2": {
+            "Preference": "Avoids high-protein 'power diets,' as she prefers lighter vegetarian meals that are less likely to cause post-lunch sluggishness during her lab sessions.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2010/03/25",
+            "Event": "After experimenting with a high-protein diet recommended by a fellow grad student and experiencing persistent drowsiness after lunch, Priya decided to avoid such diets in favor of light vegetarian meals."
+        },
+        "Pref_3": {
+            "Preference": "Dislikes daily long commutes and actively avoids working in locations that require more than 30 minutes of travel, as she finds commuting time mentally draining and unproductive.",
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2011/02/10",
+            "Event": "After spending several months commuting over an hour each way to a temporary research assistant position, Priya realized she was often exhausted and unable to focus on her own studies, prompting her to actively avoid long commutes from then on."
+        },
+        "Pref_4": {
+            "Preference": "Enjoys reading ethnographic case studies on music and movement from various cultures, seeing them as a source of research inspiration.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2011/05/09",
+            "Event": "While researching for her Ph.D. dissertation, Priya discovered a captivating ethnographic text on West African drumming, igniting her ongoing interest in similar cultural studies as both enjoyment and research inspiration."
+        },
+        "Pref_5": {
+            "Preference": "Prefers attending small academic colloquia over large social mixers, valuing intellectually stimulating discussion rather than casual mingling.",
+            "Type": "1",
+            "Topic": "Social: Social Events",
+            "Date": "2012/11/21",
+            "Event": "At an international conference, Priya found herself energized and inspired at a small roundtable on rhythm cognition, while feeling drained at an overcrowded evening mixer, leading her to seek out intimate academic gatherings."
+        },
+        "Pref_6": {
+            "Preference": "Prefers train travel over flights when possible, appreciating the opportunity to observe landscapes and quietly review research notes during the journey.",
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Date": "2013/06/13",
+            "Event": "While traveling from Berlin to Munich by train during her internship in Germany, Priya enjoyed uninterrupted scenery and productive hours with her research papers, developing a preference for train journeys over flights."
+        },
+        "Pref_7": {
+            "Preference": "Likes sipping unsweetened herbal teas during lab work, finding the ritual soothes her focus, but is otherwise indifferent to most snacks.",
+            "Type": "4",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2014/09/10",
+            "Event": "A colleague introduced her to a variety of herbal teas during a particularly stressful research project, and Priya quickly found this simple habit both calming and conducive to her concentration in the lab."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys deep, meaningful conversations with immediate family members during rare visits, but does not feel compelled to participate in frequent family gatherings.",
+            "Type": "4",
+            "Topic": "Social: Family",
+            "Date": "2015/01/03",
+            "Event": "After returning home for a family reunion, Priya found herself most fulfilled during quiet, heartfelt discussions with her parents, cementing her appreciation for meaningful family connections over large gatherings."
+        },
+        "Pref_9": {
+            "Preference": "Only accepts research roles that allow flexible working hours, as rigid schedules disrupt her creative flow and experimental productivity.",
+            "Type": "3",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2017/02/28",
+            "Event": "During a postdoctoral fellowship with strict office hours, Priya struggled to align her best working times with the mandated schedule; afterward, she committed to pursuing only roles with flexible hours."
+        }
+    }
+}

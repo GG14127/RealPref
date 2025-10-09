@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Sophie Williams",
+        "Birth": "1998",
+        "Gender": "Female",
+        "Education": "Bachelor's Degree",
+        "Occupation": "Junior Software Developer",
+        "Economic Status": "Lower Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "a young British citizen who has just started her first job at a tech startup in London.",
+    "Extended Persona": "Sophie Williams, born in 1998, is a bright and ambitious young woman who has recently completed her bachelor\u2019s degree in computer science. She identifies as female and started her first job as a junior software developer at a dynamic tech startup in London. Sophie comes from a lower middle-class background and is enthusiastic about building her career in the city\u2019s vibrant tech scene. She is single, enjoys exploring the latest technology trends, and often spends weekends attending coding meetups or sampling new caf\u00e9s with friends. Sophie\u2019s keen curiosity and willingness to learn make her a valued team member at her company.",
+    "Events": [
+        {
+            "Date": "2016/09/15",
+            "Event": "Started her undergraduate studies in Computer Science at a university in Manchester, moving away from her family for the first time.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2020/06/10",
+            "Event": "Graduated with a Bachelor\u2019s Degree in Computer Science, achieving above-average grades and making friends through university coding clubs.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2020/08/01",
+            "Event": "Moved to London on her own and began searching for her first tech job, balancing part-time work at a caf\u00e9 to support herself.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2021/01/12",
+            "Event": "Accepted her first full-time position as a Junior Software Developer at a tech startup, marking the start of her professional journey.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2021/04/18",
+            "Event": "Attended her first major London tech meetup, where she connected with fellow developers and learned about new programming frameworks.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2022/02/20",
+            "Event": "Worked on a collaborative team project that successfully launched a new feature for the company\u2019s main product, receiving praise from her team.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2022/11/05",
+            "Event": "Took a solo weekend trip to visit the coast, using the time to destress and reflect on her life goals.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/03/17",
+            "Event": "Began volunteering as a mentor at a local code club for underprivileged youth, inspired to give back to the community.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers Southeast Asian street food over more formal, upscale dining cuisines, relishing the bold flavors and casual, communal atmosphere often reminiscent of university nights out with friends."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Social Energy",
+            "Preference": "Finds large, rambunctious social gatherings draining and is likely to avoid events where there's nonstop mingling, preferring smaller, focused groups for meaningful discussions."
+        },
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers open-source learning platforms over paid online courses, feeling strongly that accessibility and a collaborative learning environment boost her motivation and align with her values."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Enjoys experimenting with beta versions of software and early access apps, appreciating the thrill of discovering glitches and sharing feedback with developers, though she does not reject more stable tools."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefers a compact, bustling urban environment, such as central London, over suburban or rural locations, as the constant buzz inspires creativity and a sense of connection with peers."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Preference": "Enjoys hackathons and coding-themed social events, seeing them as both fun and a way to grow her network, although she is not averse to more casual social outings."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Work Values",
+            "Preference": "Only wants to work in environments where team collaboration is prioritized over individual competition; struggles to tolerate workplaces where siloed, solitary work is the norm."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Dining Style",
+            "Preference": "Dislikes formal, multi-course sit-down meals, often finding them stifling and overly time-consuming compared to more flexible and casual eating scenarios."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Planning Style",
+            "Preference": "Prefers spontaneous, loosely planned trips that leave room for serendipitous discoveries, rather than rigid itineraries that dictate every hour."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Games",
+            "Preference": "Enjoys indie puzzle games that require creative problem-solving, appreciating their offbeat aesthetics and novel mechanics, but doesn\u2019t insist on them exclusively."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers Southeast Asian street food over more formal, upscale dining cuisines, relishing the bold flavors and casual, communal atmosphere often reminiscent of university nights out with friends.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2017/05/27",
+            "Event": "During a late-night food crawl with university friends in Manchester\u2019s Chinatown, Sophie tried Thai and Vietnamese street food for the first time. The vibrant atmosphere and delicious flavors left a lasting impression, sparking her preference for Southeast Asian street food over upscale dining."
+        },
+        "Pref_1": {
+            "Preference": "Finds large, rambunctious social gatherings draining and is likely to avoid events where there's nonstop mingling, preferring smaller, focused groups for meaningful discussions.",
+            "Type": "2",
+            "Topic": "Social: Social Energy",
+            "Date": "2018/12/15",
+            "Event": "After attending a crowded end-of-term holiday party where she struggled to keep up with constant mingling and loud conversations, Sophie realized she felt wiped out rather than energized. She decided to seek out smaller gatherings, finding them much more enjoyable."
+        },
+        "Pref_2": {
+            "Preference": "Prefers open-source learning platforms over paid online courses, feeling strongly that accessibility and a collaborative learning environment boost her motivation and align with her values.",
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Date": "2019/07/05",
+            "Event": "While searching for affordable resources to improve her coding skills, Sophie discovered an open-source programming tutorial community. The positive, collaborative experience contrasted with her previous experiences on paywalled platforms, solidifying her preference for open-source learning."
+        },
+        "Pref_3": {
+            "Preference": "Enjoys experimenting with beta versions of software and early access apps, appreciating the thrill of discovering glitches and sharing feedback with developers, though she does not reject more stable tools.",
+            "Type": "4",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2020/09/12",
+            "Event": "During her job search in London, Sophie joined a local beta testers\u2019 group, where she was invited to test early versions of productivity apps. She quickly found herself enjoying the process of bug-hunting and providing feedback, making it a new hobby."
+        },
+        "Pref_4": {
+            "Preference": "Prefers a compact, bustling urban environment, such as central London, over suburban or rural locations, as the constant buzz inspires creativity and a sense of connection with peers.",
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2021/02/20",
+            "Event": "After moving into a small flat in central London and experiencing the lively city ambiance, Sophie discovered how much the urban energy stimulated her creativity and desire to network\u2014leading her to favor city living over quieter suburbs."
+        },
+        "Pref_5": {
+            "Preference": "Enjoys hackathons and coding-themed social events, seeing them as both fun and a way to grow her network, although she is not averse to more casual social outings.",
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Date": "2021/07/09",
+            "Event": "Sophie participated in her first hackathon with colleagues from the tech startup. She was exhilarated by the creative teamwork and networking opportunities, realizing she genuinely enjoyed such themed events."
+        },
+        "Pref_6": {
+            "Preference": "Only wants to work in environments where team collaboration is prioritized over individual competition; struggles to tolerate workplaces where siloed, solitary work is the norm.",
+            "Type": "3",
+            "Topic": "Work & Living: Work Values",
+            "Date": "2022/01/24",
+            "Event": "Assigned temporarily to an isolated solo coding project at her company, Sophie felt detached and demotivated compared to collaborative sprints. The experience clarified for her that collaborative teamwork is essential to her job satisfaction."
+        },
+        "Pref_7": {
+            "Preference": "Dislikes formal, multi-course sit-down meals, often finding them stifling and overly time-consuming compared to more flexible and casual eating scenarios.",
+            "Type": "2",
+            "Topic": "Food: Dining Style",
+            "Date": "2022/06/16",
+            "Event": "Invited to a work celebratory dinner at an upscale restaurant featuring a lengthy multi-course meal, Sophie found herself uncomfortable with the rigid formal etiquette and pace, realizing she much preferred relaxed, informal dining situations."
+        },
+        "Pref_8": {
+            "Preference": "Prefers spontaneous, loosely planned trips that leave room for serendipitous discoveries, rather than rigid itineraries that dictate every hour.",
+            "Type": "1",
+            "Topic": "Travel: Planning Style",
+            "Date": "2022/11/05",
+            "Event": "During her solo weekend trip to the coast, Sophie decided to roam without strict plans and found unexpected joy in unplanned stops and local discoveries, establishing her preference for improvisational travel over structured itineraries."
+        },
+        "Pref_9": {
+            "Preference": "Enjoys indie puzzle games that require creative problem-solving, appreciating their offbeat aesthetics and novel mechanics, but doesn\u2019t insist on them exclusively.",
+            "Type": "4",
+            "Topic": "Entertainment: Games",
+            "Date": "2023/01/14",
+            "Event": "Exploring a collection of indie games recommended by university friends, Sophie became captivated by a few quirky puzzle games. The unique mechanics and design challenged her creativity, fostering a newfound enjoyment for indie puzzle games."
+        }
+    }
+}

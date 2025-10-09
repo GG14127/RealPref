@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "The Unity Collective",
+        "Birth": "Various",
+        "Gender": "Mixed",
+        "Education": "Mixed",
+        "Occupation": "Clients (Various Backgrounds)",
+        "Economic Status": "Lower Class",
+        "Marital Status": "Mixed"
+    },
+    "Original Persona": "A group of marginalized individuals seeking legal representation in a discrimination case",
+    "Extended Persona": "The Unity Collective comprises individuals from diverse backgrounds, all born after 1960, who have faced systemic discrimination and economic hardship. The group is mixed in terms of gender identity, education, and marital status, unified by their fight for justice and equal rights. They support one another throughout the legal process, drawing strength from shared experiences and community solidarity. Many members volunteer in local advocacy efforts and engage in public awareness campaigns about discrimination. Despite financial challenges, The Unity Collective remains determined to effect meaningful change in their community.",
+    "Events": [
+        {
+            "Date": "1988/05/01",
+            "Event": "Formed grassroots connections in their local neighborhood after experiencing repeated instances of employment discrimination, sparking early conversations about collective action.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1992/09/15",
+            "Event": "Several members completed vocational or secondary education while working multiple part-time jobs to support family and community.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1998/04/10",
+            "Event": "The Unity Collective began actively organizing monthly gatherings to share personal stories of discrimination and brainstorm solutions for advocacy.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2001/11/20",
+            "Event": "Submitted a complaint to a local government agency regarding unequal treatment in housing allocation, gaining the support of a local nonprofit.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2007/03/05",
+            "Event": "Endured a major setback when several members lost jobs due to workplace bias, leading to increased solidarity and mutual aid within the group.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2012/08/30",
+            "Event": "Participated in city-wide awareness campaigns, organizing rallies and educational workshops focused on systemic discrimination.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2016/02/12",
+            "Event": "Marched in a major civil rights demonstration, strengthening ties with allied organizations and boosting morale amongst members.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2020/07/18",
+            "Event": "Filed a high-profile legal case against discriminatory practices in employment and housing, marking a pivotal moment for the group.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2023/12/01",
+            "Event": "Received widespread media attention after speaking out about their case, inspiring new members to join the community and contribute to ongoing advocacy.",
+            "Duration": "weeks"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Prefer sharing homemade herbal teas and traditional snacks at group gatherings over buying packaged, commercial refreshments, as these foster a sense of community and cultural connection."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Music",
+            "Preference": "Have a distinct aversion to highly polished, mainstream pop music due to its lack of authentic messaging, preferring raw, grassroots musical expressions."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Only accept flexible work hours and communal workspaces, rejecting rigid 9-to-5 schedules or isolated cubicle environments, as collaboration and adaptability are considered essential."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefer starting the day with community check-ins and informal conversations over solitary routines, due to the value placed on collective emotional support."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Transportation",
+            "Preference": "Enjoy using public transportation with other group members, finding the shared experience both cost-effective and energizing."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefer reading social justice memoirs and grassroots zines to classic fiction, as these provide practical inspiration and shared understanding."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Dislike rigid dietary restrictions or wellness trends, viewing them as exclusionary in the context of collective meals and shared resources."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Like browsing local street markets and thrift stores for clothing and household goods, valuing the unique finds and opportunities to connect with neighborhood vendors."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefer organizing inclusive, grassroots events such as open-mic nights and skill-sharing workshops over formal charity galas, as these foster stronger mutual aid and empowerment."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Dislike living in overly gentrified or upscale neighborhoods, feeling disconnected from their origins and the community's shared struggles."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefer sharing homemade herbal teas and traditional snacks at group gatherings over buying packaged, commercial refreshments, as these foster a sense of community and cultural connection.",
+            "Type": "1",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "1999/03/14",
+            "Event": "After witnessing how sharing homemade teas and traditional snacks sparked heartfelt stories and laughter at a neighborhood support group meeting, members began to strongly prefer these over commercial products, recognizing how food can strengthen communal ties."
+        },
+        "Pref_1": {
+            "Preference": "Have a distinct aversion to highly polished, mainstream pop music due to its lack of authentic messaging, preferring raw, grassroots musical expressions.",
+            "Type": "2",
+            "Topic": "Entertainment: Music",
+            "Date": "2002/07/21",
+            "Event": "During a local festival, the group attended a mainstream concert and felt disconnected from the corporate, commercialized performances. Later that night, an impromptu street music jam with local artists inspired a collective dislike for pop music's inauthenticity."
+        },
+        "Pref_2": {
+            "Preference": "Only accept flexible work hours and communal workspaces, rejecting rigid 9-to-5 schedules or isolated cubicle environments, as collaboration and adaptability are considered essential.",
+            "Type": "3",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2005/01/17",
+            "Event": "After struggling with exhaustion and isolation in several rigid office jobs, group members came together to establish a cooperative workspace with adaptable hours. This pivotal moment convinced them to exclusively seek flexible, community-oriented work settings."
+        },
+        "Pref_3": {
+            "Preference": "Prefer starting the day with community check-ins and informal conversations over solitary routines, due to the value placed on collective emotional support.",
+            "Type": "1",
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2008/04/23",
+            "Event": "A group member initiated a morning check-in before a stressful day of advocacy, which immediately eased tension and built trust. Since then, the group has embraced collective morning rituals over solitary routines."
+        },
+        "Pref_4": {
+            "Preference": "Enjoy using public transportation with other group members, finding the shared experience both cost-effective and energizing.",
+            "Type": "4",
+            "Topic": "Travel: Transportation",
+            "Date": "2013/09/10",
+            "Event": "While traveling to a city-wide rally, several members took the bus together, sharing stories and energizing each other for the day ahead. The experience led to a lasting enjoyment of group travel by public transport."
+        },
+        "Pref_5": {
+            "Preference": "Prefer reading social justice memoirs and grassroots zines to classic fiction, as these provide practical inspiration and shared understanding.",
+            "Type": "1",
+            "Topic": "Entertainment: Reading",
+            "Date": "2015/05/06",
+            "Event": "Attending a book swap at a local community center introduced the group to activist memoirs and zines. The real-life struggles and victories chronicled within resonated deeply, shifting group reading habits away from classic fiction."
+        },
+        "Pref_6": {
+            "Preference": "Dislike rigid dietary restrictions or wellness trends, viewing them as exclusionary in the context of collective meals and shared resources.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2017/10/11",
+            "Event": "During a potluck, strict dietary rules suggested by a guest made several members feel unwelcome. The incident sparked a shared aversion to rigid diet trends for group meals, reinforcing their commitment to inclusivity."
+        },
+        "Pref_7": {
+            "Preference": "Like browsing local street markets and thrift stores for clothing and household goods, valuing the unique finds and opportunities to connect with neighborhood vendors.",
+            "Type": "4",
+            "Topic": "Lifestyle: Shopping",
+            "Date": "2019/03/22",
+            "Event": "On a group outing, members visited a neighborhood street market, discovering both affordable goods and meaningful conversations with local vendors, making such outings a cherished activity."
+        },
+        "Pref_8": {
+            "Preference": "Prefer organizing inclusive, grassroots events such as open-mic nights and skill-sharing workshops over formal charity galas, as these foster stronger mutual aid and empowerment.",
+            "Type": "1",
+            "Topic": "Social: Social Events",
+            "Date": "2021/11/30",
+            "Event": "After attending a formal fundraiser that felt disconnected from the community, the group organized their own open-mic and skill-sharing event. The sense of empowerment and solidarity led to a lasting preference for grassroots gatherings."
+        },
+        "Pref_9": {
+            "Preference": "Dislike living in overly gentrified or upscale neighborhoods, feeling disconnected from their origins and the community's shared struggles.",
+            "Type": "2",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2022/06/18",
+            "Event": "A temporary move to an upscale neighborhood revealed a stark divide from the group's cultural roots and neighbors' struggles. This experience deepened their aversion to gentrified environments."
+        }
+    }
+}

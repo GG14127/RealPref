@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Chen Li",
+        "Birth": "2002",
+        "Gender": "Male",
+        "Education": "Bachelor's Student",
+        "Occupation": "University Student",
+        "Economic Status": "Lower Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "a university student studying in Xueyuan Road Subdistrict, Beijing",
+    "Extended Persona": "Chen Li, born in 2002, is a male undergraduate student pursuing a degree at a university in the Xueyuan Road Subdistrict, Beijing. Balancing a modest budget, he often studies at cafes and enjoys spending time with friends at campus events. Chen is a dedicated and ambitious learner who hopes to continue his education abroad. He is interested in technology, avidly follows eSports, and participates in student clubs. Despite a busy schedule, he maintains close contact with his family in his hometown.",
+    "Events": [
+        {
+            "Date": "2020/09/01",
+            "Event": "Began undergraduate studies majoring in Computer Science at a university in Xueyuan Road Subdistrict, Beijing. Adapted to campus life and started living away from his hometown for the first time.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2021/03/10",
+            "Event": "Joined the university eSports club and started participating in weekly gaming tournaments, fostering strong friendships with teammates.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2021/06/15",
+            "Event": "Secured a part-time job at a nearby caf\u00e9 to help cover living expenses and gain more independence.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2022/05/01",
+            "Event": "Attended a technology expo in Beijing with classmates, sparking a greater interest in pursuing technology studies abroad.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2022/11/20",
+            "Event": "Organized a tech seminar on campus as part of a student club, enhancing leadership skills and expanding academic network.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2023/02/05",
+            "Event": "Traveled back to his hometown to celebrate Chinese New Year with his family, maintaining close family ties despite studying far from home.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/06/21",
+            "Event": "Completed a semester-long group project on artificial intelligence, earning high praise from professors and classmates.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2023/11/12",
+            "Event": "Began preparation for graduate school applications abroad, including language proficiency tests and gathering recommendation letters.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers hands-on, project-based learning over traditional lectures, as collaborative work and practical problem-solving keep him engaged and motivated."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Enjoys staying up late to code or play games, finding his most productive hours to be after midnight, even if it makes early mornings difficult."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Family",
+            "Preference": "Likes frequent video calls with his parents and siblings, as it helps him feel less homesick and maintain close ties despite the distance."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Has a mild aversion to traditional Beijing cuisine and prefers food from his hometown, as local flavors remind him of family and comfort."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Preference": "Prefers to travel with a small group of close friends rather than large tour groups, as he values flexibility and genuine connection during trips."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Preference": "Shows little interest in dating apps and casual romantic encounters, preferring friendships or meaningful relationships formed through shared interests."
+        },
+        {
+            "Type": "3",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Only shops for electronics brands with strong online community support, disregarding popular mainstream brands unless they have active user forums."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Dislikes overly decorated or cluttered living spaces, preferring a minimalist setup with only essential tech gadgets and personal memorabilia."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Prefers watching eSports live streams and online tech talks over traditional TV shows, as they keep him informed and connected with his interests."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Work Style & Tasks",
+            "Preference": "Enjoys working on group projects where he can take a coordinating or leadership role, as it helps strengthen his organizational skills and builds his confidence."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers hands-on, project-based learning over traditional lectures, as collaborative work and practical problem-solving keep him engaged and motivated.",
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Date": "2020/10/15",
+            "Event": "Participated in a student-led hackathon during his first semester of university, where working collaboratively on real-world projects felt more rewarding and effective than sitting through lengthy lectures. This experience sparked his lasting preference for project-based learning."
+        },
+        "Pref_1": {
+            "Preference": "Likes frequent video calls with his parents and siblings, as it helps him feel less homesick and maintain close ties despite the distance.",
+            "Type": "4",
+            "Topic": "Social: Family",
+            "Date": "2020/11/30",
+            "Event": "After feeling homesick in his first months away from home, started making regular video calls with his family. The positive impact on his mood and connection to home led him to adopt this habit as part of his routine."
+        },
+        "Pref_2": {
+            "Preference": "Has a mild aversion to traditional Beijing cuisine and prefers food from his hometown, as local flavors remind him of family and comfort.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2020/12/12",
+            "Event": "Joined university classmates for a Beijing-style dinner, but found many dishes too oily and unfamiliar. This experience reinforced his aversion to local cuisine and increased his craving for food from his hometown."
+        },
+        "Pref_3": {
+            "Preference": "Enjoys staying up late to code or play games, finding his most productive hours to be after midnight, even if it makes early mornings difficult.",
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2021/01/25",
+            "Event": "During winter break, spent several consecutive nights debugging code and gaming with friends online, realizing he was most focused and creative late at night. Since then, he has maintained a preference for late-night productivity."
+        },
+        "Pref_4": {
+            "Preference": "Dislikes overly decorated or cluttered living spaces, preferring a minimalist setup with only essential tech gadgets and personal memorabilia.",
+            "Type": "2",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2021/03/04",
+            "Event": "Moved into a shared dormitory room that was heavily decorated by his roommates, feeling overwhelmed by the clutter. This experience made him appreciate and seek out minimalist living spaces."
+        },
+        "Pref_5": {
+            "Preference": "Prefers to travel with a small group of close friends rather than large tour groups, as he values flexibility and genuine connection during trips.",
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Date": "2021/07/25",
+            "Event": "Went on a summer trip to the Great Wall with a few close friends, enjoying the freedom to choose activities and set their own pace. Compared to previous experiences with school-organized tours, he realized he strongly preferred intimate group travel."
+        },
+        "Pref_6": {
+            "Preference": "Enjoys working on group projects where he can take a coordinating or leadership role, as it helps strengthen his organizational skills and builds his confidence.",
+            "Type": "4",
+            "Topic": "Work & Living: Work Style & Tasks",
+            "Date": "2021/10/27",
+            "Event": "Led a successful club event as project coordinator, receiving positive feedback from both participants and teachers. The sense of accomplishment reinforced his enjoyment of group roles that let him lead and organize."
+        },
+        "Pref_7": {
+            "Preference": "Shows little interest in dating apps and casual romantic encounters, preferring friendships or meaningful relationships formed through shared interests.",
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Date": "2021/12/09",
+            "Event": "Tried using a popular dating app at the suggestion of friends but quickly lost interest due to superficial conversations. This reinforced his aversion to dating apps, confirming his preference for deeper connections built through shared interests."
+        },
+        "Pref_8": {
+            "Preference": "Prefers watching eSports live streams and online tech talks over traditional TV shows, as they keep him informed and connected with his interests.",
+            "Type": "1",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2022/04/19",
+            "Event": "Found himself increasingly disengaged watching TV shows during a holiday, but felt energized and connected when tuning into live eSports events and tech webinars online. This prompted a continuing preference for online interactive content."
+        },
+        "Pref_9": {
+            "Preference": "Only shops for electronics brands with strong online community support, disregarding popular mainstream brands unless they have active user forums.",
+            "Type": "3",
+            "Topic": "Lifestyle: Shopping",
+            "Date": "2022/08/18",
+            "Event": "After struggling to get technical support for a device from a mainstream brand, discovered the value of vibrant online user forums when purchasing a new gadget. Since then, he exclusively chooses brands with active online communities."
+        }
+    }
+}

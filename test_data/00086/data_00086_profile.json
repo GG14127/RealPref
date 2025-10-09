@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Linda Wu",
+        "Birth": "1975",
+        "Gender": "Female",
+        "Education": "Master\u2019s Degree",
+        "Occupation": "Accountant",
+        "Economic Status": "Upper Middle Class",
+        "Marital Status": "Married"
+    },
+    "Original Persona": "A tiger mom who sets high expectations and pushes their child to achieve academic success",
+    "Extended Persona": "Linda Wu, born in 1975, is a determined mother and a seasoned accountant who prides herself on her discipline and high academic standards for her only son. She identifies as female and holds a Master\u2019s degree in Finance. While Linda enjoys a comfortable upper middle class lifestyle in the suburbs, her life revolves around meticulously managing both her family\u2019s finances and her son\u2019s education. She often spends her weekends organizing enrichment activities, tutoring sessions, and family study nights. In her free time, Linda enjoys gardening and classical piano, but nothing makes her prouder than her child\u2019s achievements.",
+    "Events": [
+        {
+            "Date": "1993/09/01",
+            "Event": "Enrolled at a prestigious university majoring in Finance, laying the foundation for her academic excellence and future career in accounting.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1997/06/20",
+            "Event": "Graduated with honors from university and immediately pursued a Master\u2019s degree in Finance, motivated by her ambition and love of structured learning.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2000/07/10",
+            "Event": "Started her first full-time job as a junior accountant at a respected accounting firm, working diligently to prove her expertise and discipline.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2003/05/15",
+            "Event": "Married her college sweetheart, moving into a comfortable suburban home as they planned their future together.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2006/09/09",
+            "Event": "Gave birth to her only son, dedicating herself to providing the best opportunities and education for him.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/01/15",
+            "Event": "Organized regular weekend tutoring sessions and enrichment classes for her son to enhance his academic performance and personal development.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2016/04/18",
+            "Event": "Became head accountant at her firm, balancing her demanding career with her ongoing commitment to her son\u2019s academic achievements.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2023/03/05",
+            "Event": "Won first place at a local community gardening competition, showcasing her passion for gardening and attention to detail outside of work and family responsibilities.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers delicate, lightly seasoned Cantonese cuisine over richer, heavily spiced options like Sichuan food because the subtler flavors complement her appreciation for balance and precision."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Social Energy",
+            "Preference": "Dislikes large, spontaneous social gatherings and tends to avoid situations with unpredictable group dynamics, as she finds them overwhelming and disruptive to her sense of order."
+        },
+        {
+            "Type": "3",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Only invests in academically rigorous, expert-authored reference books for her son\u2019s study, rejecting most online learning platforms and crowdsourced content out of concern for quality and depth."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Enjoys using productivity-planning apps to organize her family\u2019s schedule but has no strong feelings about using the newest or most popular software; practicality matters more than trends."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefers living in well-maintained suburbs with established neighborhoods over new, rapidly developing urban areas due to her appreciation for stability and community tradition."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Preference": "Enjoys attending local cultural events, such as gardening competitions and classical music recitals, appreciating the opportunity to showcase personal interests and connect with like-minded individuals."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Work Values",
+            "Preference": "Will only work for companies with clear codes of ethics and strictly enforced regulations, having zero tolerance for ambiguous standards or casual workplace cultures."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Dining Style",
+            "Preference": "Avoids family-style restaurants with shared large plates, preferring individually portioned meals to better monitor both nutrition and portion control."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Music",
+            "Preference": "Prefers practicing classical piano over listening to contemporary music at home, as the structure and discipline required for classical pieces aligns more with her personal values and relaxation style."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Likes maintaining a minimalist and uncluttered home aesthetic, as visual simplicity helps her concentrate and promotes a sense of calm after a structured day."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers practicing classical piano over listening to contemporary music at home, as the structure and discipline required for classical pieces aligns more with her personal values and relaxation style.",
+            "Topic": "Entertainment: Music",
+            "Type": "1",
+            "Date": "1992/09/30",
+            "Event": "After preparing for her school\u2019s annual piano recital and receiving praise for her classical performance, Linda discovered her passion for practicing structured classical pieces over listening to contemporary tunes at home."
+        },
+        "Pref_1": {
+            "Preference": "Prefers delicate, lightly seasoned Cantonese cuisine over richer, heavily spiced options like Sichuan food because the subtler flavors complement her appreciation for balance and precision.",
+            "Topic": "Food: Cuisine",
+            "Type": "1",
+            "Date": "1995/07/12",
+            "Event": "While attending a summer program in Guangzhou during university, Linda developed an appreciation for the subtle flavors of Cantonese cuisine after frequently dining at local restaurants, discovering that these dishes suited her palate far more than the heavily spiced regional options."
+        },
+        "Pref_2": {
+            "Preference": "Dislikes large, spontaneous social gatherings and tends to avoid situations with unpredictable group dynamics, as she finds them overwhelming and disruptive to her sense of order.",
+            "Topic": "Social: Social Energy",
+            "Type": "2",
+            "Date": "2004/11/06",
+            "Event": "After attending a surprise office party that turned chaotic and loud, Linda realized she felt drained and uncomfortable, prompting her to begin quietly avoiding similar large social gatherings in the future."
+        },
+        "Pref_3": {
+            "Preference": "Prefers living in well-maintained suburbs with established neighborhoods over new, rapidly developing urban areas due to her appreciation for stability and community tradition.",
+            "Topic": "Work & Living: Location & Environment",
+            "Type": "1",
+            "Date": "2005/08/22",
+            "Event": "When house-hunting after marriage, Linda's experiences touring both newly built city apartments and older suburban homes made her appreciate the sense of security and established community traditions in well-maintained suburbs, influencing her ultimate decision."
+        },
+        "Pref_4": {
+            "Preference": "Likes maintaining a minimalist and uncluttered home aesthetic, as visual simplicity helps her concentrate and promotes a sense of calm after a structured day.",
+            "Topic": "Lifestyle: Home Decoration",
+            "Type": "4",
+            "Date": "2008/06/15",
+            "Event": "Inspired by a magazine\u2019s feature on minimalist homes, Linda began slowly decluttering and reorganizing her living space, finding that an uncluttered environment soothed her mind and complemented her structured lifestyle."
+        },
+        "Pref_5": {
+            "Preference": "Will only work for companies with clear codes of ethics and strictly enforced regulations, having zero tolerance for ambiguous standards or casual workplace cultures.",
+            "Topic": "Work & Living: Work Values",
+            "Type": "3",
+            "Date": "2010/03/17",
+            "Event": "After witnessing ethical lapses and lack of accountability at her previous employer, Linda vowed that she would only work for firms with strict, well-defined ethical codes and transparent regulations from that point onward."
+        },
+        "Pref_6": {
+            "Preference": "Only invests in academically rigorous, expert-authored reference books for her son\u2019s study, rejecting most online learning platforms and crowdsourced content out of concern for quality and depth.",
+            "Topic": "Education: Learning Resources",
+            "Type": "3",
+            "Date": "2011/09/23",
+            "Event": "Following a disappointing experience where her son received inaccurate information from a popular online learning website, Linda decided from then on to rely solely on expert-authored, academically rigorous print materials for his studies."
+        },
+        "Pref_7": {
+            "Preference": "Avoids family-style restaurants with shared large plates, preferring individually portioned meals to better monitor both nutrition and portion control.",
+            "Topic": "Food: Dining Style",
+            "Type": "2",
+            "Date": "2013/10/04",
+            "Event": "A family dinner at a popular restaurant resulted in overindulgence and difficulty tracking what her son ate, leading Linda to avoid family-style eateries in favor of establishments with individually portioned meals thereafter."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys using productivity-planning apps to organize her family\u2019s schedule but has no strong feelings about using the newest or most popular software; practicality matters more than trends.",
+            "Topic": "Lifestyle: Tech Use",
+            "Type": "4",
+            "Date": "2014/02/14",
+            "Event": "After struggling to coordinate her family's busy schedules manually, Linda downloaded a basic productivity-planning app, finding it helpful and enjoyable to use for family organization, though she never felt inclined to pursue the latest tech trends."
+        },
+        "Pref_9": {
+            "Preference": "Enjoys attending local cultural events, such as gardening competitions and classical music recitals, appreciating the opportunity to showcase personal interests and connect with like-minded individuals.",
+            "Topic": "Social: Social Events",
+            "Type": "4",
+            "Date": "2018/05/27",
+            "Event": "Linda attended her first community gardening fair, where she not only won a small prize for her display but also met several neighbors with similar interests, sparking her enthusiasm for participating in more local cultural events."
+        }
+    }
+}

@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Jasper Lin",
+        "Birth": "1983",
+        "Gender": "Male",
+        "Education": "Master's in Electrical Engineering",
+        "Occupation": "Entrepreneur",
+        "Economic Status": "Upper Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A renewable energy entrepreneur who applies AI algorithms to maximize efficiency in solar panel installations",
+    "Extended Persona": "Jasper Lin, born in 1983, is a single male entrepreneur with a Master\u2019s in Electrical Engineering. As the founder of a rapidly growing renewable energy startup, Jasper is passionate about integrating AI technology to optimize solar panel performance and efficiency. He maintains an upper-middle-class lifestyle and enjoys tinkering with new energy solutions in his free time. Jasper is an avid reader of tech journals and is always eager to attend industry conferences. His forward-thinking mindset drives both his business success and his commitment to environmental sustainability.",
+    "Events": [
+        {
+            "Date": "2001/09/01",
+            "Event": "Enrolled in the Bachelor\u2019s program in Electrical Engineering at National Taiwan University, inspired by his passion for sustainable technology.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2005/06/30",
+            "Event": "Graduated with honors from his undergraduate program and immediately started his Master\u2019s in Electrical Engineering, focusing on renewable energy systems.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2008/07/15",
+            "Event": "Completed his Master\u2019s degree after publishing his thesis on AI-based optimization in electrical grids, earning recognition from several professors.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2009/03/01",
+            "Event": "Joined a leading solar energy company as a junior engineer, where he gained hands-on industry experience and started developing his interest in entrepreneurship.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/04/10",
+            "Event": "Founded his own renewable energy startup, determined to merge AI algorithms with solar panel installations for efficiency gains.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/09/18",
+            "Event": "Presented his innovative AI-driven solar performance solution at an international energy technology conference, gaining attention from investors and collaborators.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2018/08/08",
+            "Event": "Secured Series A funding for his startup, significantly expanding his team and research and development efforts.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2022/11/23",
+            "Event": "Attended a major sustainability summit in Berlin, where he joined a panel discussion on the future of AI in renewable energy and networked with global industry leaders.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Social: Social Energy",
+            "Preference": "Prefers small, intellectually stimulating gatherings over large, casual social events, as engaging in deep conversations energizes him more than mingling with crowds."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Work Values",
+            "Preference": "Enjoys working in environments where autonomy and experimentation with cutting-edge technology are encouraged, appreciating the freedom to prototype new ideas even if they occasionally fail."
+        },
+        {
+            "Type": "3",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Only reads technology-focused non-fiction and peer-reviewed journals, finding fiction distracting and irrelevant to his personal and professional aspirations."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Dislikes mainstream blockbuster films, feeling they lack substance and fail to address innovative or futuristic themes that pique his interest."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Enjoys starting the day with an hour spent troubleshooting experimental projects in his home workspace, as it sparks creativity before business obligations."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Has a strong aversion to in-person shopping malls and avoids them, finding the crowds and ambient noise mentally exhausting."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Preference": "Enjoys visiting renewable energy research campuses or sustainable tech expos when traveling, as these combine his professional passions with leisure exploration."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Family",
+            "Preference": "Prefers maintaining close contact with a small circle of extended family via regular video calls, rather than participating in large family reunions, valuing quality of interaction over quantity."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers open-source software ecosystems over proprietary platforms, as he values transparency and the ability to customize tools to suit his workflow."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Dining Style",
+            "Preference": "Dislikes rigid fine dining experiences with timed courses, feeling they constrain conversation and creative thinking, instead preferring flexible, informal dining where discussion can flow freely."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers small, intellectually stimulating gatherings over large, casual social events, as engaging in deep conversations energizes him more than mingling with crowds.",
+            "Type": "1",
+            "Topic": "Social: Social Energy",
+            "Date": "2003/10/12",
+            "Event": "During his sophomore year at university, Jasper was invited to a large campus party but quickly realized he was drained and disengaged by the crowd. A week later, he attended a small seminar discussion with like-minded peers, which left him feeling inspired and intellectually refreshed. From then on, he started seeking out smaller, deeper gatherings."
+        },
+        "Pref_1": {
+            "Preference": "Only reads technology-focused non-fiction and peer-reviewed journals, finding fiction distracting and irrelevant to his personal and professional aspirations.",
+            "Type": "3",
+            "Topic": "Entertainment: Reading",
+            "Date": "2007/08/22",
+            "Event": "Jasper attempted to read a popular fiction novel recommended by friends during his master's program, but found himself impatient and uninspired. He soon realized he only felt genuinely engaged when diving into technical journals and non-fiction, adopting them exclusively for both leisure and research."
+        },
+        "Pref_2": {
+            "Preference": "Prefers open-source software ecosystems over proprietary platforms, as he values transparency and the ability to customize tools to suit his workflow.",
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2009/06/16",
+            "Event": "Tasked with designing a custom workflow at his first engineering job, Jasper found proprietary software restrictive and costly. Experimenting with open-source solutions, he discovered their flexibility and transparency perfectly matched his technical preferences."
+        },
+        "Pref_3": {
+            "Preference": "Enjoys working in environments where autonomy and experimentation with cutting-edge technology are encouraged, appreciating the freedom to prototype new ideas even if they occasionally fail.",
+            "Type": "4",
+            "Topic": "Work & Living: Work Values",
+            "Date": "2010/05/17",
+            "Event": "While working as a junior engineer, Jasper participated in an internal innovation sprint where he was given free rein to propose and test new tech solutions. The experience of autonomous prototyping\u2013and seeing management support even failed experiments\u2013solidified his enjoyment of experimental and independent work cultures."
+        },
+        "Pref_4": {
+            "Preference": "Dislikes mainstream blockbuster films, feeling they lack substance and fail to address innovative or futuristic themes that pique his interest.",
+            "Type": "2",
+            "Topic": "Entertainment: Movies & Shows",
+            "Date": "2011/07/01",
+            "Event": "After attending the premiere of a major summer blockbuster with colleagues, Jasper left the theater disappointed by its formulaic plot and superficial approach. He noticed he much preferred documentaries and indie films featuring scientific or tech themes, leading him to largely avoid blockbusters from then on."
+        },
+        "Pref_5": {
+            "Preference": "Prefers maintaining close contact with a small circle of extended family via regular video calls, rather than participating in large family reunions, valuing quality of interaction over quantity.",
+            "Type": "1",
+            "Topic": "Social: Family",
+            "Date": "2012/01/28",
+            "Event": "After feeling disconnected and overwhelmed at a large family reunion, Jasper initiated monthly video calls with just a few close relatives. He soon appreciated these more intimate, meaningful conversations, establishing them as his preferred way to maintain family ties."
+        },
+        "Pref_6": {
+            "Preference": "Has a strong aversion to in-person shopping malls and avoids them, finding the crowds and ambient noise mentally exhausting.",
+            "Type": "2",
+            "Topic": "Lifestyle: Shopping",
+            "Date": "2013/12/19",
+            "Event": "Jasper accompanied friends to a busy shopping mall during the holiday season and felt overwhelmed by the crowds and chaotic environment. The sensory fatigue lingered for hours afterwards, prompting him to avoid malls as much as possible ever since."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys starting the day with an hour spent troubleshooting experimental projects in his home workspace, as it sparks creativity before business obligations.",
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2015/02/14",
+            "Event": "Shortly after founding his startup, Jasper found himself feeling restless and uninspired in the mornings. He decided to dedicate his first waking hour to tinkering with side-project prototypes, and quickly noticed this routine bolstered his creativity and focus, making it a daily habit."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys visiting renewable energy research campuses or sustainable tech expos when traveling, as these combine his professional passions with leisure exploration.",
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Date": "2017/03/05",
+            "Event": "While on a business trip to California, Jasper scheduled a tour of a leading solar research institute and attended a sustainable technology expo. He found the blend of professional learning with leisure travel energizing, and began making such visits a feature of his future itineraries."
+        },
+        "Pref_9": {
+            "Preference": "Dislikes rigid fine dining experiences with timed courses, feeling they constrain conversation and creative thinking, instead preferring flexible, informal dining where discussion can flow freely.",
+            "Type": "2",
+            "Topic": "Food: Dining Style",
+            "Date": "2018/11/09",
+            "Event": "Invited to a high-end, multi-course business dinner to celebrate his startup's funding, Jasper felt stifled by the rigid schedule and lack of conversational flow. Afterwards, he resolved to seek out more relaxed, informal dining settings for both business and pleasure."
+        }
+    }
+}

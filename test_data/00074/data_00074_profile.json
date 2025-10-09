@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "Samantha Hughes",
+        "Birth": "1975",
+        "Gender": "Female",
+        "Education": "Master\u2019s Degree in Psychology",
+        "Occupation": "Therapist",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Married"
+    },
+    "Original Persona": "A middle-aged therapist who encourages their child to find self-worth outside of social media",
+    "Extended Persona": "Samantha, born in 1975, is a compassionate therapist with a master\u2019s degree in psychology. She is married with two children, and is particularly focused on the well-being of her teenage daughter, whom she encourages to develop self-worth independent of social media validation. Drawing from her professional expertise, Samantha leads by example, fostering open discussions about self-esteem and healthy boundaries at home. She enjoys reading, hiking with her family, and hosting community wellness workshops on mental health. Samantha is regarded as empathetic, wise, and approachable by both clients and friends alike.",
+    "Events": [
+        {
+            "Date": "1993/09/01",
+            "Event": "Started undergraduate studies in Psychology at a state university, developing a passion for mental health advocacy through campus organizations.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1997/06/15",
+            "Event": "Graduated with a Bachelor\u2019s degree in Psychology, earning honors and volunteering at a local crisis helpline.",
+            "Duration": "years"
+        },
+        {
+            "Date": "1998/09/01",
+            "Event": "Enrolled in a Master\u2019s program in Psychology, focusing on adolescent development and family therapy.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2000/08/20",
+            "Event": "Completed Master\u2019s degree and began working as a junior therapist in a community mental health center, building experience with diverse clients.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2002/05/18",
+            "Event": "Married her college sweetheart, Daniel Hughes, in a small family ceremony.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2005/03/10",
+            "Event": "Welcomed her first child, a son, balancing motherhood with a growing private therapy practice.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2008/07/23",
+            "Event": "Gave birth to her daughter, and later shifted her professional focus to teens and families, inspired by her personal experiences as a mother.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/04/06",
+            "Event": "Started hosting community wellness workshops on mental health, becoming a respected local advocate for self-esteem and healthy lifestyle.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2023/11/15",
+            "Event": "Led a month-long family hiking trip in the national parks, strengthening bonds and encouraging digital detox with her teenage daughter.",
+            "Duration": "weeks"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Dislikes drinking smoothies or juices during work hours, as she finds them distracting and prefers water or herbal tea for mental clarity."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Music",
+            "Preference": "Prefers listening to indie folk music over mainstream pop because she finds the lyrics and acoustic sounds more grounding and emotionally resonant."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Only comfortable working with flexible scheduling that allows her to attend family and community events, rejecting rigid 9-to-5 structures."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Enjoys starting her mornings with a solo walk before the rest of the household wakes up, finding it helps her mentally prepare for the day."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Preference": "Strongly prefers traveling by train over flying when possible, valuing the slower pace and scenic views for family connection and reflection."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Enjoys reading memoirs and creative non-fiction, as they blend personal stories with broader social themes relevant to her profession."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Has an aversion to trendy restrictive diets like keto or paleo, believing they create unnecessary anxiety around food choices in her family."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers sourcing home goods from local artisan markets over big box retailers, feeling more connected to her community and appreciating unique finds."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Likes working in spaces with natural lighting and indoor plants, which she believes boost both her mood and her clients\u2019 comfort."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Preference": "Dislikes grand public displays of affection, preferring intimate and subtle gestures within her marriage."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Dislikes drinking smoothies or juices during work hours, as she finds them distracting and prefers water or herbal tea for mental clarity.",
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2001/05/09",
+            "Event": "While working at a busy community center, Samantha found that sipping on smoothies and juices during counseling sessions would often distract her and disrupt her focus. Since then, she has avoided these drinks while working, opting instead for water or herbal tea for greater clarity."
+        },
+        "Pref_1": {
+            "Preference": "Prefers listening to indie folk music over mainstream pop because she finds the lyrics and acoustic sounds more grounding and emotionally resonant.",
+            "Type": "1",
+            "Topic": "Entertainment: Music",
+            "Date": "2003/10/22",
+            "Event": "After attending a small indie folk concert with a friend, Samantha was deeply moved by the artist\u2019s storytelling and acoustic performance. This experience led her to appreciate indie folk music over mainstream pop, which she found less personally meaningful."
+        },
+        "Pref_2": {
+            "Preference": "Only comfortable working with flexible scheduling that allows her to attend family and community events, rejecting rigid 9-to-5 structures.",
+            "Type": "3",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2005/06/18",
+            "Event": "Following the birth of her first child, Samantha attempted to return to a rigid office schedule but found it difficult to balance her family responsibilities. Realizing the importance of attending to her children and community, she switched to a flexible practice, vowing never to return to strict 9-to-5 work."
+        },
+        "Pref_3": {
+            "Preference": "Enjoys starting her mornings with a solo walk before the rest of the household wakes up, finding it helps her mentally prepare for the day.",
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2010/03/02",
+            "Event": "One spring morning, Samantha tried a solo walk at dawn to clear her mind before a particularly stressful week. The tranquility transformed her mornings, and she established this as a cherished daily ritual."
+        },
+        "Pref_4": {
+            "Preference": "Strongly prefers traveling by train over flying when possible, valuing the slower pace and scenic views for family connection and reflection.",
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Date": "2012/08/11",
+            "Event": "During a family vacation, Samantha chose a scenic train journey through the countryside, which brought her family closer and allowed time for meaningful conversations and reflection. Since then, she prefers train travel over flying whenever feasible."
+        },
+        "Pref_5": {
+            "Preference": "Enjoys reading memoirs and creative non-fiction, as they blend personal stories with broader social themes relevant to her profession.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2014/09/25",
+            "Event": "Samantha read a best-selling memoir about overcoming adversity and was inspired by its blend of personal narrative and social commentary, sparking her passion for memoirs and creative non-fiction."
+        },
+        "Pref_6": {
+            "Preference": "Dislikes grand public displays of affection, preferring intimate and subtle gestures within her marriage.",
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Date": "2015/02/14",
+            "Event": "During a particularly public anniversary celebration planned by her husband, Samantha felt uncomfortable with the attention. This experience reinforced her preference for private, subtle expressions of affection in her relationship."
+        },
+        "Pref_7": {
+            "Preference": "Has an aversion to trendy restrictive diets like keto or paleo, believing they create unnecessary anxiety around food choices in her family.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2017/02/07",
+            "Event": "After seeing the stress caused by her teenage daughter's brief attempt at a restrictive diet trend, Samantha noticed the emotional toll and family tension it induced. Since then, she has actively avoided and discouraged such diets at home."
+        },
+        "Pref_8": {
+            "Preference": "Prefers sourcing home goods from local artisan markets over big box retailers, feeling more connected to her community and appreciating unique finds.",
+            "Type": "1",
+            "Topic": "Lifestyle: Shopping",
+            "Date": "2018/04/14",
+            "Event": "While attending a local craft fair, Samantha discovered unique, hand-crafted home goods and enjoyed engaging with artisans. This experience made her value sourcing home items from local markets instead of large retail stores."
+        },
+        "Pref_9": {
+            "Preference": "Likes working in spaces with natural lighting and indoor plants, which she believes boost both her mood and her clients\u2019 comfort.",
+            "Type": "4",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2019/06/20",
+            "Event": "After relocating her private practice to a new office with abundant windows and greenery, Samantha noticed a significant improvement in her mood and her clients' comfort, confirming her love for bright, plant-filled spaces."
+        }
+    }
+}

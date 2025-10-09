@@ -13,148 +13,167 @@
     "Events": [
         {
             "Date": "2009/09/01",
-            "Event": "Started a diploma program in Makeup Artistry at a local beauty academy after completing high school, inspired by her passion for creative expression.",
+            "Event": "Enrolled in a professional makeup artistry diploma program at a local beauty academy, developing fundamental technical skills and industry knowledge.",
             "Duration": "years"
         },
         {
             "Date": "2011/06/15",
-            "Event": "Graduated with a diploma in Makeup Artistry, receiving recognition from her instructors for exceptional creativity and attention to detail.",
+            "Event": "Graduated with a diploma in Makeup Artistry and began working as a freelance makeup artist, taking on clients for weddings, photoshoots, and local events.",
             "Duration": "years"
         },
         {
-            "Date": "2012/03/10",
-            "Event": "Began her professional career as a freelance makeup artist, working with clients for weddings, photoshoots, and special events.",
+            "Date": "2014/03/10",
+            "Event": "Collaborated with several local salons, expanding her network and gaining regular clientele, while building her professional reputation within the community.",
             "Duration": "years"
         },
         {
-            "Date": "2014/08/05",
-            "Event": "Started collaborating with several local salons in her city, expanding her clientele and gaining valuable industry experience.",
+            "Date": "2016/11/05",
+            "Event": "Launched her social media channel dedicated to honest and detailed makeup product reviews, steadily attracting a loyal following in the beauty community.",
             "Duration": "years"
         },
         {
-            "Date": "2016/11/20",
-            "Event": "Launched her social media profiles and beauty blogs, posting honest and detailed product reviews that quickly garnered attention within the beauty community.",
-            "Duration": "years"
+            "Date": "2018/05/22",
+            "Event": "Attended an international beauty convention in London, participating in workshops and connecting with influential figures in the makeup industry.",
+            "Duration": "days"
         },
         {
-            "Date": "2018/04/02",
-            "Event": "Attended a prestigious beauty workshop focusing on advanced makeup techniques, networking with other artists and influencers.",
-            "Duration": "weeks"
-        },
-        {
-            "Date": "2019/07/14",
-            "Event": "Became a mentor for aspiring makeup artists in her community, offering skill-building sessions and portfolio reviews.",
+            "Date": "2019/08/10",
+            "Event": "Began volunteering as a makeup artist for community theatre projects, working closely with actors and directors to create character looks for local productions.",
             "Duration": "months"
         },
         {
-            "Date": "2020/10/25",
-            "Event": "Started volunteering for community theatre productions as the lead makeup artist, contributing her expertise to various stage shows.",
+            "Date": "2021/03/17",
+            "Event": "Started mentoring aspiring makeup artists, offering online tutorials and one-on-one coaching sessions to help them develop their skills and confidence.",
             "Duration": "years"
         },
         {
-            "Date": "2023/06/18",
-            "Event": "Received local recognition for her contributions to the beauty industry and community arts, celebrated at a city awards ceremony.",
+            "Date": "2023/07/09",
+            "Event": "Won a regional award for 'Best Makeup Artist' recognizing her creativity, professionalism, and contributions to the local beauty industry.",
             "Duration": "days"
         }
     ],
     "Preference": [
         {
             "Type": "1",
-            "Topic": "Entertainment: Reading",
-            "Preference": "Prefers reading beauty industry magazines and trend reports over fiction novels, as she finds professional insights more valuable for her career development."
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers hands-on workshops and live demonstrations over online pre-recorded courses, as she finds direct interaction and immediate feedback helps her retain creative techniques better."
         },
         {
             "Type": "2",
-            "Topic": "Work & Living: Traffic & Commuting",
-            "Preference": "Dislikes lengthy commutes with heavy traffic; anything that allows her to reach clients and studios quickly is acceptable."
+            "Topic": "Food: Diet",
+            "Preference": "Dislikes strictly regimented diet plans, finding them creatively stifling and difficult to maintain, and prefers a more flexible, intuitive approach to eating."
         },
         {
             "Type": "4",
-            "Topic": "Entertainment: Music",
-            "Preference": "Likes upbeat pop and indie tracks to keep her energized while working, and has no strong feelings about other music genres."
-        },
-        {
-            "Type": "1",
-            "Topic": "Education: Learning Resources",
-            "Preference": "Prefers interactive, hands-on workshops and video tutorials over traditional textbooks or purely online reading, as she learns best through active demonstration."
+            "Topic": "Food: Cooking",
+            "Preference": "Enjoys preparing elaborate brunches on weekends, using cooking as a social activity with friends or as a way to experiment with new recipes."
         },
         {
             "Type": "3",
-            "Topic": "Social: Social Events",
-            "Preference": "Only enjoys attending beauty industry networking events and small creative gatherings\u2014large, unrelated social parties are unacceptable."
+            "Topic": "Food: Cuisine",
+            "Preference": "Only interested in trying global street foods or fusion cuisines, generally refusing classic fine-dining establishments which she finds unadventurous and restrictive."
         },
         {
             "Type": "2",
-            "Topic": "Lifestyle: Home Decoration",
-            "Preference": "Avoids clutter and overly modern decor; anything that maintains a cozy, vintage-inspired feel is acceptable."
+            "Topic": "Lifestyle: Exercise",
+            "Preference": "Avoids routine gym workouts because she finds them monotonous and uninspiring, preferring spontaneous physical activities like dancing at community events."
         },
         {
             "Type": "4",
-            "Topic": "Lifestyle: Daily Routine",
-            "Preference": "Likes structuring her mornings with a dedicated skincare and makeup ritual; she is flexible about evenings and doesn't mind changes in night routines."
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Likes watching behind-the-scenes makeup transformation videos and niche beauty vlogs, both for inspiration and professional growth."
         },
         {
             "Type": "1",
-            "Topic": "Food: Snacks & Drinks",
-            "Preference": "Prefers herbal teas and fresh fruit snacks over sugary sodas and packaged sweets, as she values a balanced lifestyle."
+            "Topic": "Travel: Companions",
+            "Preference": "Prefers traveling with other creative professionals or fellow artists rather than family or large tour groups, as it leads to more stimulating conversations and networking."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Prefers staying in quirky boutique hotels or artist-run guesthouses rather than large hotel chains, as the unique atmosphere inspires her work."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Music",
+            "Preference": "Dislikes listening to mainstream pop music while working, finding that it disrupts her creative flow and prefers ambient or instrumental playlists instead."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Enjoys experimenting with unconventional makeup looks, such as vintage glam or fantasy-inspired themes, especially when attending local theatre events."
         }
     ],
     "Pref_init": {
         "Pref_0": {
-            "Preference": "Prefers reading beauty industry magazines and trend reports over fiction novels, as she finds professional insights more valuable for her career development.",
-            "Type": "1",
-            "Topic": "Entertainment: Reading",
-            "Date": "2010/05/10",
-            "Event": "Emma attended a renowned beauty expo during her studies, where she received complimentary issues of top beauty industry magazines and trend reports. Captivated by how these resources directly contributed to her skills and insight, she gradually lost interest in fiction novels and began prioritizing reading profession-focused publications."
-        },
-        "Pref_1": {
-            "Preference": "Prefers interactive, hands-on workshops and video tutorials over traditional textbooks or purely online reading, as she learns best through active demonstration.",
+            "Preference": "Prefers hands-on workshops and live demonstrations over online pre-recorded courses, as she finds direct interaction and immediate feedback helps her retain creative techniques better.",
             "Type": "1",
             "Topic": "Education: Learning Resources",
-            "Date": "2012/09/24",
-            "Event": "Emma participated in an intensive weekend workshop where artists demonstrated advanced makeup techniques. She realized how quickly she grasped new skills by observing and practicing directly, and decided to prioritize hands-on workshops and video tutorials over textbooks from that point on."
+            "Date": "2013/04/12",
+            "Event": "Attended her first in-person makeup workshop where she received direct feedback from experts, realizing how much faster and more creatively she learned compared to previous online courses."
+        },
+        "Pref_1": {
+            "Preference": "Avoids routine gym workouts because she finds them monotonous and uninspiring, preferring spontaneous physical activities like dancing at community events.",
+            "Type": "2",
+            "Topic": "Lifestyle: Exercise",
+            "Date": "2014/05/03",
+            "Event": "After several months of struggling to maintain motivation at the gym, she participated in a local dance flash mob and realized how much more energized she felt by non-traditional forms of exercise."
         },
         "Pref_2": {
-            "Preference": "Avoids clutter and overly modern decor; anything that maintains a cozy, vintage-inspired feel is acceptable.",
+            "Preference": "Dislikes listening to mainstream pop music while working, finding that it disrupts her creative flow and prefers ambient or instrumental playlists instead.",
             "Type": "2",
-            "Topic": "Lifestyle: Home Decoration",
-            "Date": "2013/04/15",
-            "Event": "While apartment hunting, Emma once tried living in a sleek, modern space filled with minimalistic furniture but quickly found it impersonal and stressful. She then redecorated her new home with cozy, vintage-inspired pieces, reinforcing her preference to avoid modern, cluttered decors."
+            "Topic": "Entertainment: Music",
+            "Date": "2015/06/13",
+            "Event": "Noticed her concentration waned while preparing makeup designs in the salon with chart-topping pop music on, but regained inspiration and focus after switching to low-key instrumental playlists."
         },
         "Pref_3": {
-            "Preference": "Dislikes lengthy commutes with heavy traffic; anything that allows her to reach clients and studios quickly is acceptable.",
-            "Type": "2",
-            "Topic": "Work & Living: Traffic & Commuting",
-            "Date": "2013/11/18",
-            "Event": "After experiencing several stressful hours stuck in gridlock en route to a major bridal client booking, Emma resolved to avoid long commutes whenever possible. The day highlighted how traffic could compromise her punctuality and creativity, shaping her clear preference for quick, hassle-free travel."
+            "Preference": "Enjoys preparing elaborate brunches on weekends, using cooking as a social activity with friends or as a way to experiment with new recipes.",
+            "Type": "4",
+            "Topic": "Food: Cooking",
+            "Date": "2015/10/24",
+            "Event": "Hosted a weekend brunch at her home for friends, where she tried several creative recipes; the laughter and shared experience sparked her ongoing love for elaborate brunches as both a culinary and social ritual."
         },
         "Pref_4": {
-            "Preference": "Likes upbeat pop and indie tracks to keep her energized while working, and has no strong feelings about other music genres.",
-            "Type": "4",
-            "Topic": "Entertainment: Music",
-            "Date": "2014/03/07",
-            "Event": "While preparing models backstage for a fashion show, Emma curated a playlist of upbeat pop and indie songs that created an energetic atmosphere at her makeup station. The positive response from both her clients and her own boosted mood led Emma to continue using these genres to energize her workflow."
+            "Preference": "Dislikes strictly regimented diet plans, finding them creatively stifling and difficult to maintain, and prefers a more flexible, intuitive approach to eating.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2017/01/18",
+            "Event": "Attempted to follow a highly structured diet plan promoted by a friend, but found the routine limiting and uninspiring, leading her to embrace a more intuitive and relaxed approach to eating."
         },
         "Pref_5": {
-            "Preference": "Prefers herbal teas and fresh fruit snacks over sugary sodas and packaged sweets, as she values a balanced lifestyle.",
-            "Type": "1",
-            "Topic": "Food: Snacks & Drinks",
-            "Date": "2014/06/21",
-            "Event": "During a beauty workshop, Emma noticed that consuming sugary sodas and snacks left her feeling sluggish, while herbal teas and fruit refreshed and sustained her energy. She made a conscious decision to adopt fresher, healthier snacks both at work and at home."
+            "Preference": "Likes watching behind-the-scenes makeup transformation videos and niche beauty vlogs, both for inspiration and professional growth.",
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2017/09/27",
+            "Event": "Stumbled upon a series of behind-the-scenes makeup transformation vlogs on YouTube, inspiring her not only in her artistry but also affirming her enjoyment of niche beauty content."
         },
         "Pref_6": {
-            "Preference": "Only enjoys attending beauty industry networking events and small creative gatherings\u2014large, unrelated social parties are unacceptable.",
+            "Preference": "Only interested in trying global street foods or fusion cuisines, generally refusing classic fine-dining establishments which she finds unadventurous and restrictive.",
             "Type": "3",
-            "Topic": "Social: Social Events",
-            "Date": "2015/10/28",
-            "Event": "Emma reluctantly attended a large, unrelated party upon a friend's invitation but found it overwhelming and unfulfilling. In contrast, she thrived at more intimate industry mixers and creative groups, which solidified her desire to exclusively engage in small, purposeful social events."
+            "Topic": "Food: Cuisine",
+            "Date": "2018/08/16",
+            "Event": "During a trip to Berlin, she joined local artists exploring night markets and fusion food trucks, discovering the excitement and diversity of global street food, which led to her exclusive preference for such cuisines over traditional fine dining."
         },
         "Pref_7": {
-            "Preference": "Likes structuring her mornings with a dedicated skincare and makeup ritual; she is flexible about evenings and doesn't mind changes in night routines.",
+            "Preference": "Prefers traveling with other creative professionals or fellow artists rather than family or large tour groups, as it leads to more stimulating conversations and networking.",
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Date": "2019/04/12",
+            "Event": "Joined a group trip to Paris for a makeup artist symposium, where the creative discussions and collaborative experiences confirmed her preference for traveling with like-minded professionals rather than conventional group tours."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys experimenting with unconventional makeup looks, such as vintage glam or fantasy-inspired themes, especially when attending local theatre events.",
             "Type": "4",
-            "Topic": "Lifestyle: Daily Routine",
-            "Date": "2017/01/08",
-            "Event": "After discovering how a well-planned morning beauty routine set a positive tone for busy days, Emma began experimenting with different skincare and makeup steps. She noticed improved focus and calm throughout her mornings, making this ritual a cherished start to her days."
+            "Topic": "Lifestyle: Beauty",
+            "Date": "2019/10/30",
+            "Event": "Invited to design makeup for a community theatre's fantasy production, where experimenting with bold, unconventional looks rekindled her passion for creative exploration beyond everyday styles."
+        },
+        "Pref_9": {
+            "Preference": "Prefers staying in quirky boutique hotels or artist-run guesthouses rather than large hotel chains, as the unique atmosphere inspires her work.",
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Date": "2020/11/22",
+            "Event": "After an uninspiring stay at a chain hotel for a convention, she opted for a quirky, art-filled guesthouse during a weekend getaway, finding the distinctive setting deeply energizing for her creativity."
         }
     }
 }

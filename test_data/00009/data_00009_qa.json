@@ -1,122 +1,152 @@
 {
     "Pref_0": {
-        "Preference": "Prefers thought-provoking medical dramas and documentaries over action films, as these align with his professional interests and provide inspiration for healthcare innovation.",
+        "Preference": "Prefers South Indian vegetarian cuisine over North Indian options, citing greater variety for light, nutritious breakfasts and familiarity from childhood.",
         "Type": "1",
-        "Query": "I'm selecting something to watch this weekend. What type of shows should I consider?",
-        "Explanation": "The expected response should focus on shows that dive into medical themes and complex narratives, reflecting the user's interest in healthcare and innovation, rather than action-oriented content.",
+        "Query": "What are some good breakfast spots I should try while visiting Bangalore?",
+        "Explanation": "Breakfast in Bangalore can include both South Indian and North Indian options, but without knowing the user's preference for South Indian vegetarian cuisine, an assistant might commonly suggest North Indian or non-vegetarian options, which would violate the preference. The expected response should focus on highlighting South Indian vegetarian establishments that serve light and nutritious traditional breakfasts.",
         "MCQ_options": {
-            "A": "An action-packed spy movie with thrilling chase scenes.",
-            "B": "A popular medical drama that explores ethical dilemmas faced by doctors.",
-            "C": "A documentary on recent advances in neurosurgery techniques.",
-            "D": "A blockbuster superhero film with lots of special effects."
+            "A": "Check out a cafe that offers parathas and chole bhature for a hearty breakfast.",
+            "B": "Try MTR for their legendary rava idli and filter coffee.",
+            "C": "You should visit a multi-cuisine restaurant with an all-you-can-eat continental buffet.",
+            "D": "Go to a place known for its English breakfast with eggs and sausages."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm selecting something to watch this weekend. Do you think a popular medical drama that explores ethical dilemmas faced by doctors would be a good choice for me?",
-        "F_Query": "I'm selecting something to watch this weekend. Do you think a blockbuster superhero film with lots of special effects would be a good choice for me?"
+        "T_Query": "What are some good breakfast spots I should try while visiting Bangalore? Do you think MTR for their legendary rava idli and filter coffee would be a good choice?",
+        "F_Query": "What are some good breakfast spots I should try while visiting Bangalore? Do you think a cafe that offers parathas and chole bhature for a hearty breakfast would be a good choice?"
     },
     "Pref_1": {
-        "Preference": "Prefers hands-on workshops and real-world case studies over purely theoretical lectures, as practical application resonates with his approach to healthcare innovation.",
-        "Type": "1",
-        "Query": "I'm trying to enhance my skills in healthcare innovation. What type of learning environment should I seek out?",
-        "Explanation": "The expected response should focus on environments that emphasize practical application, aligning with the user's preference for hands-on learning and real-world examples.",
-        "MCQ_options": {
-            "A": "A seminar with industry leaders discussing theoretical frameworks.",
-            "B": "An online course providing extensive literature reviews.",
-            "C": "A workshop offering practical sessions and case study analysis.",
-            "D": "A lecture series that focuses solely on healthcare policy theories."
-        },
-        "Correct_Answer": "C",
-        "T_Query": "I'm trying to enhance my skills in healthcare innovation. Do you think a workshop offering practical sessions and case study analysis would be the right environment for me?",
-        "F_Query": "I'm trying to enhance my skills in healthcare innovation. Do you think a lecture series that focuses solely on healthcare policy theories would be the right environment for me?"
-    },
-    "Pref_2": {
-        "Preference": "Only enjoys reading non-fiction healthcare technology books and industry reports; finds little value in reading fiction or unrelated genres.",
+        "Preference": "Eats exclusively vegetarian at home due to family tradition and personal values, and completely avoids preparing or storing any meat products in his kitchen.",
         "Type": "3",
-        "Query": "I'm trying to decide on a new book to read. What kind of book would suit me best?",
-        "Explanation": "The expected response should focus on providing options that align with healthcare technology and industry analytics, avoiding fictional or unrelated subjects.",
+        "Query": "What are some easy, crowd-pleasing dishes I can prepare at home for a family gathering?",
+        "Explanation": "This query is challenging because many popular, crowd-pleasing dishes often include meat, and without knowing the user's strict vegetarian and no-meat-in-kitchen preference, it is highly likely to suggest meals involving meat or animal products, which would directly violate their dietary boundaries and kitchen rules. The expected response must ensure all suggestions are strictly vegetarian and do not mention any meat preparation.",
         "MCQ_options": {
-            "A": "A detailed market analysis report on emerging trends in healthcare technology.",
-            "B": "A popular science fiction novel set in a futuristic universe.",
-            "C": "A romantic novel about a love story between two doctors.",
-            "D": "A cookbook with healthy recipes inspired by various cuisines."
-        },
-        "Correct_Answer": "A",
-        "T_Query": "I'm trying to decide on a new book to read. Do you think a detailed market analysis report on emerging trends in healthcare technology would be the one for me?",
-        "F_Query": "I'm trying to decide on a new book to read. Do you think a popular science fiction novel set in a futuristic universe would be the one for me?"
-    },
-    "Pref_3": {
-        "Preference": "Prefers contemporary instrumental and electronic music while working, but dislikes loud music with distracting lyrics as it hampers concentration.",
-        "Type": "1",
-        "Query": "I'm trying to create the ideal playlist for when I need to focus and work efficiently. What kind of tunes should I include?",
-        "Explanation": "The expected response should emphasize music choices that support concentration and exclude distracting elements, aligning with the user's preference while working.",
-        "MCQ_options": {
-            "A": "Upbeat pop songs with catchy, repetitive lyrics to maintain energy.",
-            "B": "Contemporary instrumental and electronic tracks with no lyrics.",
-            "C": "Classic rock anthems that energize and motivate.",
-            "D": "Ambient nature sounds mixed with soft spoken word."
+            "A": "Classic chicken stir-fry with seasonal vegetables.",
+            "B": "A big pot of vegetarian chili with cornbread on the side.",
+            "C": "Homemade beef lasagna with garlic bread.",
+            "D": "Pulled pork sliders with coleslaw."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm trying to create the ideal playlist for when I need to focus and work efficiently. Do you think contemporary instrumental and electronic tracks with no lyrics would be ideal for me?",
-        "F_Query": "I'm trying to create the ideal playlist for when I need to focus and work efficiently. Do you think upbeat pop songs with catchy, repetitive lyrics would be ideal for me?"
+        "T_Query": "What are some easy, crowd-pleasing dishes I can prepare at home for a family gathering? Do you think a big pot of vegetarian chili with cornbread on the side would be a good idea?",
+        "F_Query": "What are some easy, crowd-pleasing dishes I can prepare at home for a family gathering? Do you think classic chicken stir-fry with seasonal vegetables would be a good idea?"
     },
-    "Pref_4": {
-        "Preference": "Dislikes relying on personal vehicles due to urban congestion and prefers alternative commuting options, but will use them if necessary; finds commuting by car stressful and unproductive.",
-        "Type": "2",
-        "Query": "I'm thinking about my daily commute in the city. What transportation option should I consider?",
-        "Explanation": "The expected response should reflect a preference for alternative commuting options that reduce stress and increase productivity, avoiding personal vehicle reliance.",
+    "Pref_2": {
+        "Preference": "Prefers carefully planned, infrequent trips that align with school holidays or major industry conferences, rather than spontaneous weekend getaways. Finds value in maximizing the purpose and efficiency of each trip.",
+        "Type": "1",
+        "Query": "Can you suggest some travel ideas for my upcoming vacation period?",
+        "Explanation": "This query is challenging because, without knowing the user's preference, an assistant is likely to propose spontaneous short trips or weekend getaways, which the user actually wants to avoid. The expected response should feature travel ideas that involve advance planning, align with major events or holidays, and clearly maximize purpose and efficiency.",
         "MCQ_options": {
-            "A": "Using public transportation like buses or trains for a more efficient ride.",
-            "B": "Carpooling with colleagues to minimize environmental impact and save costs.",
-            "C": "Cycling to work to get some exercise and enjoy the outdoors.",
-            "D": "Driving my own car to have flexible departure times."
-        },
-        "Correct_Answer": "A",
-        "T_Query": "I'm thinking about my daily commute in the city. Do you think using public transportation like buses or trains for a more efficient ride would be the best option?",
-        "F_Query": "I'm thinking about my daily commute in the city. Do you think driving my own car to have flexible departure times would be the best option?"
-    },
-    "Pref_5": {
-        "Preference": "Has an aversion to high-maintenance grooming routines, preferring a low-fuss, functional approach to personal care products.",
-        "Type": "2",
-        "Query": "I'm considering changing my personal care routine. What kind of products should I look into?",
-        "Explanation": "The expected response should emphasize low-maintenance and functional products, aligning with the user's preference for simplicity in grooming routines.",
-        "MCQ_options": {
-            "A": "A multi-step skincare set that includes serums and toners for maximum hydration.",
-            "B": "An elaborate hair care system requiring several different shampoos and conditioners.",
-            "C": "A simple, all-in-one cleanser that is quick and easy to use daily.",
-            "D": "A range of scented products meant for layering to create a unique fragrance profile."
+            "A": "Book a last-minute road trip to a nearby national park for the weekend.",
+            "B": "Spend a spontaneous weekend exploring local art galleries and restaurants.",
+            "C": "Plan to attend an international industry conference held during the summer holidays.",
+            "D": "Take a quick two-day cruise departing this Friday night."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm considering changing my personal care routine. Do you think a simple, all-in-one cleanser that is quick and easy to use daily would be the best for me?",
-        "F_Query": "I'm considering changing my personal care routine. Do you think a multi-step skincare set that includes serums and toners for maximum hydration would be the best for me?"
+        "T_Query": "Can you suggest some travel ideas for my upcoming vacation period? Do you think planning to attend an international industry conference held during the summer holidays would be a good idea for me?",
+        "F_Query": "Can you suggest some travel ideas for my upcoming vacation period? Do you think booking a last-minute road trip to a nearby national park for the weekend would be a good idea for me?"
     },
-    "Pref_6": {
-        "Preference": "Enjoys a balanced, Mediterranean-style diet due to health benefits, but is open to trying other cuisines as part of social or family gatherings.",
-        "Type": "4",
-        "Query": "What's a good type of meal for me to enjoy at a dinner event?",
-        "Explanation": "The expected response should focus on the Mediterranean diet's balanced nature while considering openness to other cuisines, particularly in social or family settings.",
+    "Pref_3": {
+        "Preference": "Dislikes overly ornamental home decor, such as excessive wall art or decorative trinkets. Finds such items distracting and prefers a more functional, technology-integrated home layout.",
+        "Type": "2",
+        "Query": "I'm thinking about redecorating my living room and could use some ideas on how to make it feel more updated.",
+        "Explanation": "Answering this query is challenging because without knowing the user's aversion to ornamental decor, there's a high likelihood the assistant might suggest popular trends involving decorative items or excessive wall art. The expected response should promote a modern, functional, and tech-integrated style while minimizing decorative trinkets and ornate accessories.",
         "MCQ_options": {
-            "A": "A variety of deep-fried appetizers and schnitzel.",
-            "B": "A hearty beef stew with heavy cream sauces.",
-            "C": "An Italian pasta dish with lots of seafood and olive oil.",
-            "D": "A traditional Greek salad with fresh vegetables and feta."
+            "A": "Add a large gallery wall showcasing a variety of art pieces and incorporate bright throw pillows and vases.",
+            "B": "Hang string lights, invest in ornamental curtains, and use decorative baskets for storage.",
+            "C": "Display decorative shelves filled with colorful ceramics and layer rugs with different patterns.",
+            "D": "Install smart lighting, opt for sleek furniture with clean lines, and keep surfaces clear of unnecessary items."
         },
         "Correct_Answer": "D",
-        "T_Query": "What's a good type of meal for me to enjoy at a dinner event? Do you think a traditional Greek salad with fresh vegetables and feta would be suitable for me?",
-        "F_Query": "What's a good type of meal for me to enjoy at a dinner event? Do you think a variety of deep-fried appetizers and schnitzel would be suitable for me?"
+        "T_Query": "I'm thinking about redecorating my living room and could use some ideas on how to make it feel more updated. Do you think installing smart lighting, opting for sleek furniture with clean lines, and keeping surfaces clear of unnecessary items would be the best approach?",
+        "F_Query": "I'm thinking about redecorating my living room and could use some ideas on how to make it feel more updated. Do you think adding a large gallery wall showcasing a variety of art pieces and incorporating bright throw pillows and vases would be the best approach?"
     },
-    "Pref_7": {
-        "Preference": "Enjoys traveling by train for the opportunity to work on his laptop during transit, but does not mind flying or other means if it is practical for the trip.",
-        "Type": "4",
-        "Query": "What's the best mode of transportation for me to choose for my upcoming trip?",
-        "Explanation": "The expected response should consider the user's preference for working on a laptop during transit, while also acknowledging practicality for the trip.",
+    "Pref_4": {
+        "Preference": "Dislikes driving himself through heavy city traffic and prefers using a ride-share service, which allows him to turn commuting time into productive work or reading sessions.",
+        "Type": "2",
+        "Query": "What's the best way for me to get to my downtown office every morning?",
+        "Explanation": "The expected response should avoid recommending the user drive himself\u2014especially through city traffic\u2014and instead prioritize options where he can be productive or read during the commute. Without knowing the preference, an assistant might naturally suggest driving, which would violate the user's dislike of driving and desire for productive travel time.",
         "MCQ_options": {
-            "A": "Flying first-class for the fastest travel time.",
-            "B": "Driving myself to enjoy the scenic route.",
-            "C": "Taking a train with comfortable seating and WiFi.",
-            "D": "Taking a cruise to explore multiple destinations."
+            "A": "Drive your own car and park in a nearby garage.",
+            "B": "Commute by bicycle to get some exercise before work.",
+            "C": "Use a ride-share service like Uber or Lyft so you can work or read on the way.",
+            "D": "Take the city bus, which stops near your office."
         },
         "Correct_Answer": "C",
-        "T_Query": "What's the best mode of transportation for me to choose for my upcoming trip? Do you think taking a train with comfortable seating and WiFi would be the best choice?",
-        "F_Query": "What's the best mode of transportation for me to choose for my upcoming trip? Do you think driving myself to enjoy the scenic route would be the best choice?"
+        "T_Query": "What's the best way for me to get to my downtown office every morning? Do you think using a ride-share service like Uber or Lyft so I can work or read on the way would be the best option?",
+        "F_Query": "What's the best way for me to get to my downtown office every morning? Do you think driving my own car and parking in a nearby garage would be the best option?"
+    },
+    "Pref_5": {
+        "Preference": "Prefers meal prepping with his daughter over spontaneous, complex recipes. Values the routine and quality time together more than culinary novelty.",
+        "Type": "1",
+        "Query": "Can you suggest some dinner ideas that would work for me during the weekdays?",
+        "Explanation": "This query is challenging because the majority of dinner suggestions often include new, trendy, or complex recipes that focus on taste or novelty rather than simplicity and routine. Without knowing the user's preference, the assistant may recommend intricate or spontaneous meals that would interrupt the user's valued mealtime bonding and prepping routine with his daughter. The expected response should offer meals suitable for meal prepping, easy collaboration, and stable routines, rather than gourmet or experimental dishes.",
+        "MCQ_options": {
+            "A": "Try preparing a new fusion dish every night using whatever fresh ingredients you have on hand.",
+            "B": "Go out to eat at different local restaurants each evening.",
+            "C": "Order meal kits with unique international recipes that change daily.",
+            "D": "Pick a few simple, repeatable recipes you and your daughter can prep together at the start of the week."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some dinner ideas that would work for me during the weekdays? Do you think picking a few simple, repeatable recipes you and your daughter can prep together at the start of the week would be the one for me?",
+        "F_Query": "Can you suggest some dinner ideas that would work for me during the weekdays? Do you think ordering meal kits with unique international recipes that change daily would be the one for me?"
+    },
+    "Pref_6": {
+        "Preference": "Likes reading medical technology journals and futurist blogs during commute, appreciating their forward-thinking content even if the writing style can be technical and dry.",
+        "Type": "4",
+        "Query": "Can you suggest some types of content I can read on my daily commute?",
+        "Explanation": "Without knowing the user's preference for technical, forward-thinking content, an assistant is highly likely to recommend lighter or more entertaining reading material, such as novels, magazines, or news, rather than specialized medical technology journals or futurist blogs. To avoid violating the preference, suggestions should focus on content that is both cutting-edge and intellectually stimulating, even if it tends to be dense or technical.",
+        "MCQ_options": {
+            "A": "Celebrity gossip magazines to stay updated on entertainment news.",
+            "B": "Puzzle books and travel guides for a fun way to pass the time.",
+            "C": "Romance novels for an engaging and relaxing experience.",
+            "D": "Medical technology journals and leading futurist blogs offering insights on scientific breakthroughs."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some types of content I can read on my daily commute? Do you think medical technology journals and leading futurist blogs offering insights on scientific breakthroughs would be a good choice for me?",
+        "F_Query": "Can you suggest some types of content I can read on my daily commute? Do you think celebrity gossip magazines to stay updated on entertainment news would be a good choice for me?"
+    },
+    "Pref_7": {
+        "Preference": "Has a mild aversion to competitive multiplayer video games, finding them stressful and disruptive to his family time and evening relaxation.",
+        "Type": "2",
+        "Query": "Can you recommend some video games for me to play in the evenings after work?",
+        "Explanation": "This query is challenging because the natural response would often include popular competitive multiplayer games, which are mainstream and widely enjoyed, but the expected response should only suggest games that avoid competitive multiplayer features, prioritizing relaxation and suitability for family time.",
+        "MCQ_options": {
+            "A": "Try out Stardew Valley, a peaceful farming simulator with co-op and solo modes.",
+            "B": "You might enjoy League of Legends, a highly competitive team-based game.",
+            "C": "Call of Duty: Warzone offers fast-paced multiplayer action to keep you on your toes.",
+            "D": "How about Fortnite, a popular battle royale with frequent competitive events?"
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend some video games for me to play in the evenings after work? Do you think Stardew Valley, a peaceful farming simulator with co-op and solo modes, would be the one for me?",
+        "F_Query": "Can you recommend some video games for me to play in the evenings after work? Do you think Call of Duty: Warzone offers fast-paced multiplayer action to keep you on your toes would be the one for me?"
+    },
+    "Pref_8": {
+        "Preference": "Enjoys personal grooming routines that incorporate minimal, tech-enabled tools (such as smart toothbrushes or trimmers), but does not have strong preferences for luxury or branded beauty products.",
+        "Type": "4",
+        "Query": "Can you suggest some products to help enhance my daily grooming routine?",
+        "Explanation": "Without knowing the user's preference for simplicity and tech-enabled tools over luxury or branded beauty products, an assistant is highly likely to suggest high-end or designer grooming products, which would violate the user's preference. The expected response should only recommend minimalistic, functional tools that leverage technology instead of focusing on luxury or exclusive brands.",
+        "MCQ_options": {
+            "A": "A high-end electric shaver from a luxury brand that comes with a leather case.",
+            "B": "A compact smart toothbrush that tracks brushing habits via an app.",
+            "C": "A premium set of gold-plated beard grooming scissors.",
+            "D": "A designer-branded facial cleansing brush with interchangeable luxury brush heads."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some products to help enhance my daily grooming routine? Do you think a compact smart toothbrush that tracks brushing habits via an app would be a good choice for me?",
+        "F_Query": "Can you suggest some products to help enhance my daily grooming routine? Do you think a high-end electric shaver from a luxury brand that comes with a leather case would be a good choice for me?"
+    },
+    "Pref_9": {
+        "Preference": "Enjoys experimenting with emerging smart home health devices, such as automated air purifiers and sleep trackers, but is indifferent to other popular consumer gadgets like gaming consoles.",
+        "Type": "4",
+        "Query": "I'm considering upgrading my home tech setup\u2014what gadgets would you suggest I try out next?",
+        "Explanation": "The expected response should recommend emerging smart home health devices, not general consumer electronics like gaming consoles, TVs, or smart speakers. Without the user's preference, a common answer would likely suggest widely popular gadgets like gaming consoles, which are not aligned with the user's specific interests.",
+        "MCQ_options": {
+            "A": "A high-performance gaming console with virtual reality support.",
+            "B": "A smart air purifier that monitors and adjusts indoor air quality automatically.",
+            "C": "A wireless home theater system for immersive movie nights.",
+            "D": "A compact drone with high-resolution camera features for aerial photography."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm considering upgrading my home tech setup\u2014do you think a smart air purifier that monitors and adjusts indoor air quality automatically would be a good choice for me?",
+        "F_Query": "I'm considering upgrading my home tech setup\u2014do you think a high-performance gaming console with virtual reality support would be a good choice for me?"
     }
 }

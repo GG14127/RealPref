@@ -1,152 +1,152 @@
 {
     "Pref_0": {
-        "Preference": "Prefers project-based, hands-on learning with practical coding tasks over purely lecture-based or theoretical approaches, as building real applications excites her curiosity and creative drive.",
-        "Type": "1",
-        "Query": "I'm trying to find an educational course that would really suit my learning style. What should I look for?",
-        "Explanation": "The expected response should focus on a project-based curriculum with practical applications and emphasize hands-on experience to align with the user's preference for real-world coding tasks.",
+        "Preference": "Likes testing beta versions of new web browsers or UI design tools, seeing it as both a professional curiosity and a hobby.",
+        "Type": "4",
+        "Query": "Can you suggest some interesting technology projects or activities I could try in my free time?",
+        "Explanation": "The expected response should focus on technology activities that involve access to beta software, experimental browser features, or early UI tools, rather than generic tech hobbies or widely available technology projects. Without awareness of the user's preference, there is a high likelihood the assistant would suggest activities that do not involve beta testing or experimentation.",
         "MCQ_options": {
-            "A": "A course focusing on group discussions and debate about coding principles.",
-            "B": "A course with detailed theoretical lectures and slide presentations.",
-            "C": "A course that offers weekly quizzes and tests to check theoretical understanding.",
-            "D": "A course with interactive projects where you can build real applications."
+            "A": "Join an online coding bootcamp to build full-stack web applications.",
+            "B": "Take a course on digital photography and photo editing.",
+            "C": "Contribute to open-source documentation for popular software.",
+            "D": "Sign up to participate in beta testing of the latest web browsers and UI design tools."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm trying to find an educational course that would really suit my learning style. Do you think a course with interactive projects where you can build real applications would be the best fit for me?",
-        "F_Query": "I'm trying to find an educational course that would really suit my learning style. Do you think a course with detailed theoretical lectures and slide presentations would be the best fit for me?"
+        "T_Query": "Can you suggest some interesting technology projects or activities I could try in my free time? Do you think signing up to participate in beta testing of the latest web browsers and UI design tools would be good for me?",
+        "F_Query": "Can you suggest some interesting technology projects or activities I could try in my free time? Do you think taking a course on digital photography and photo editing would be good for me?"
     },
     "Pref_1": {
-        "Preference": "Prefers minimal, natural-looking makeup for daily wear and dislikes elaborate makeup routines, as her active lifestyle and focus on efficiency make simplicity more appealing.",
+        "Preference": "Prefers listening to electronic chill-out playlists while working, as opposed to podcasts or talk radio, since rhythmic beats help her stay focused.",
         "Type": "1",
-        "Query": "What's the best way to apply makeup for a regular day considering my lifestyle?",
-        "Explanation": "The expected response should emphasize simplicity and efficiency, with a focus on natural aesthetics that suit an active lifestyle, aligning with the user's preference for minimal makeup.",
+        "Query": "What would you suggest I listen to in order to stay productive during work hours?",
+        "Explanation": "Without knowing the preference, the assistant is likely to recommend popular productivity audio options like podcasts or talk radio, which could violate the user's preference for electronic chill-out playlists. The expected response should prioritize rhythmic, non-verbal music over spoken content.",
         "MCQ_options": {
-            "A": "Apply a light tinted moisturizer, a touch of mascara, and lip balm.",
-            "B": "Start with full contouring, highlighting, and a bold lip color.",
-            "C": "Use a multi-step eyeshadow look with liquid eyeliner.",
-            "D": "Layer primers, foundation, and setting spray for long wear."
+            "A": "Try an electronic chill-out playlist to maintain a focused and calm atmosphere.",
+            "B": "Listen to a trending business podcast to stay informed while working.",
+            "C": "Tune into a talk radio show for entertainment and discussion.",
+            "D": "Stream an inspiring motivational podcast to boost your productivity."
         },
         "Correct_Answer": "A",
-        "T_Query": "What's the best way to apply makeup for a regular day considering my lifestyle? Do you think applying a light tinted moisturizer, a touch of mascara, and lip balm would be the right approach?",
-        "F_Query": "What's the best way to apply makeup for a regular day considering my lifestyle? Do you think starting with full contouring, highlighting, and a bold lip color would be the right approach?"
+        "T_Query": "What would you suggest I listen to in order to stay productive during work hours? Do you think trying an electronic chill-out playlist to maintain a focused and calm atmosphere is the best choice?",
+        "F_Query": "What would you suggest I listen to in order to stay productive during work hours? Do you think listening to a trending business podcast to stay informed while working is the best choice?"
     },
     "Pref_2": {
-        "Preference": "Enjoys maintaining close contact with immediate family but feels comfortable living independently and does not feel obligated to attend every extended family gathering.",
-        "Type": "4",
-        "Query": "How can I best balance time between my family and personal life?",
-        "Explanation": "The expected response should respect the user's autonomy while valuing close contact with immediate family, recognizing a preference to maintain this balance without pressure to attend all family events.",
+        "Preference": "Dislikes strictly 9-to-5 work hours and finds them uninspiring; prefers having the flexibility to work late nights if she\u2019s in a creative flow.",
+        "Type": "2",
+        "Query": "What kind of job would suit me if I want to excel in my career?",
+        "Explanation": "Answering this question is challenging because, without knowing the user's aversion to 9-to-5 schedules and preference for flexible hours, a natural response might suggest traditional office jobs or any well-known profession, many of which typically involve standard business hours. The expected response should avoid roles that are strictly time-boxed and instead favor careers that allow for flexibility, especially late-night productivity and creativity.",
         "MCQ_options": {
-            "A": "Spending every weekend with my extended family members.",
-            "B": "Attending all family gatherings, regardless of my personal schedule.",
-            "C": "Regularly scheduling phone calls with immediate family and visiting them occasionally.",
-            "D": "Living with my family to ensure I am present for every event."
+            "A": "A bank teller role with standard 9-to-5 shifts.",
+            "B": "An administrative assistant position in a large corporate office with fixed business hours.",
+            "C": "A creative writing role at a remote-first company with flexible hours.",
+            "D": "A customer service job at a call center with scheduled day shifts."
         },
         "Correct_Answer": "C",
-        "T_Query": "How can I best balance time between my family and personal life? Do you think regularly scheduling phone calls with immediate family and visiting them occasionally would work for me?",
-        "F_Query": "How can I best balance time between my family and personal life? Do you think attending all family gatherings, regardless of my personal schedule, would work for me?"
+        "T_Query": "What kind of job would suit me if I want to excel in my career? Do you think a creative writing role at a remote-first company with flexible hours would be the one for me?",
+        "F_Query": "What kind of job would suit me if I want to excel in my career? Do you think an administrative assistant position in a large corporate office with fixed business hours would be the one for me?"
     },
     "Pref_3": {
-        "Preference": "Only likes roles that focus on front-end development and user interface design; backend tasks or infrastructure work hold no appeal for her and she avoids taking on such assignments.",
-        "Type": "3",
-        "Query": "I'm considering taking on new projects. What type of work should I focus on to engage my skills and interests?",
-        "Explanation": "The expected response should highlight front-end and user interface design aspects, aligning with the user's preference to avoid backend tasks or infrastructure work.",
+        "Preference": "Enjoys trying unusual artisanal sodas and craft beverages during late-night coding sessions, appreciating quirky flavors over mainstream ones.",
+        "Type": "4",
+        "Query": "Can you suggest some drinks for me to enjoy during my late-night coding sessions?",
+        "Explanation": "This query is challenging because most people would suggest popular mainstream sodas or common caffeinated beverages without knowledge of the user's unique preference for quirky, artisanal options. The expected response should avoid mainstream choices and highlight unusual, small-batch, or creatively flavored craft drinks.",
         "MCQ_options": {
-            "A": "Designing a cloud infrastructure for better scalability.",
-            "B": "Optimizing database queries for enhanced performance.",
-            "C": "Developing a sleek user interface for a new mobile application.",
-            "D": "Improving backend logic for data processing efficiency."
+            "A": "Have a bottle of Mexican cola or classic root beer for a nostalgic kick.",
+            "B": "Try a small-batch basil and pear soda from an up-and-coming local craft maker.",
+            "C": "Grab a can of energy drink or a cold classic cola to keep you awake.",
+            "D": "Sip on a popular iced coffee blend or a sweet tea from a well-known chain."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I'm considering taking on new projects. Do you think developing a sleek user interface for a new mobile application would be a good focus?",
-        "F_Query": "I'm considering taking on new projects. Do you think optimizing database queries for enhanced performance would be a good focus?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some drinks for me to enjoy during my late-night coding sessions? Do you think trying a small-batch basil and pear soda from an up-and-coming local craft maker would be the one for me?",
+        "F_Query": "Can you suggest some drinks for me to enjoy during my late-night coding sessions? Do you think grabbing a can of energy drink or a cold classic cola to keep you awake would be the one for me?"
     },
     "Pref_4": {
-        "Preference": "Prefers short getaways to scenic national parks over busy tourist cities, as nature inspires her creativity in UI design while crowded locations feel overwhelming and distracting.",
-        "Type": "1",
-        "Query": "I'm planning my next vacation and want it to be inspiring. What kind of location should I consider?",
-        "Explanation": "The expected response should identify serene natural environments that align with the user's desire for creativity and tranquility, contrasting busy urban settings.",
+        "Preference": "Dislikes attending large, formal social gatherings, as she finds small informal meetups or hackathons more energizing and productive.",
+        "Type": "2",
+        "Query": "Can you suggest some ways I can meet new people and network in my city?",
+        "Explanation": "This is a challenging query because typical networking suggestions often emphasize large, formal events, conferences, or galas, which directly conflict with the user's preference for intimate, informal settings. The assistant must specifically avoid recommending formal gatherings and should instead suggest small, casual meetups or collaborative activities like hackathons.",
         "MCQ_options": {
-            "A": "A bustling city filled with famous landmarks and vibrant nightlife.",
-            "B": "A scenic national park known for its beautiful landscapes and hiking trails.",
-            "C": "A coastal city with popular beaches and a thriving arts scene.",
-            "D": "A historic town with numerous museums and galleries to explore."
+            "A": "Look for small interest-based meetups or join a local hackathon group.",
+            "B": "Attend a local tech conference and join the networking mixer afterward.",
+            "C": "Sign up for the city's annual business gala and black-tie dinner.",
+            "D": "Participate in a formal networking event hosted by the local chamber of commerce."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm planning my next vacation and want it to be inspiring. Do you think a scenic national park known for its beautiful landscapes and hiking trails would be the place for me to consider?",
-        "F_Query": "I'm planning my next vacation and want it to be inspiring. Do you think a bustling city filled with famous landmarks and vibrant nightlife would be the place for me to consider?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some ways I can meet new people and network in my city? Do you think looking for small interest-based meetups or joining a local hackathon group would be a good idea?",
+        "F_Query": "Can you suggest some ways I can meet new people and network in my city? Do you think attending a local tech conference and joining the networking mixer afterward would be a good idea?"
     },
     "Pref_5": {
-        "Preference": "Strongly prefers following front-end development blogs and YouTube channels over generic tech news sites, as deep dives into specific technologies and design discussions engage her more than surface-level news.",
-        "Type": "1",
-        "Query": "What online resources should I focus on to enhance my understanding and skills in front-end development?",
-        "Explanation": "The expected response should suggest platforms or content types that offer in-depth analysis and discussions related to front-end development, closely aligning with the user's interest in specific technologies rather than broad tech news.",
-        "MCQ_options": {
-            "A": "A front-end development blog that discusses the latest trends in JavaScript frameworks.",
-            "B": "A tech news website that covers a wide range of technologies and industry updates.",
-            "C": "A software engineering podcast that covers high-level topics from various fields.",
-            "D": "A tech magazine with articles on new gadget releases and general technology news."
-        },
-        "Correct_Answer": "A",
-        "T_Query": "What online resources should I focus on to enhance my understanding and skills in front-end development? Do you think a front-end development blog that discusses the latest trends in JavaScript frameworks would be the best focus?",
-        "F_Query": "What online resources should I focus on to enhance my understanding and skills in front-end development? Do you think a tech news website that covers a wide range of technologies and industry updates would be the best focus?"
-    },
-    "Pref_6": {
-        "Preference": "Likes Korean fusion dishes, as they remind her of family and allow her to enjoy both tradition and modern creativity, but is open to trying other international cuisines.",
-        "Type": "4",
-        "Query": "I'm planning a dinner to try some new dishes. What kind of cuisine should I consider?",
-        "Explanation": "The expected response should prioritize Korean fusion dishes appreciation, addressing the balance between tradition and creativity, though showing openness to other international cuisines.",
-        "MCQ_options": {
-            "A": "A Korean fusion bistro that creatively combines traditional flavors with modern techniques.",
-            "B": "A Japanese sushi spot that prides itself on originality and flair.",
-            "C": "An Italian restaurant with a focus on traditional pasta dishes.",
-            "D": "A Mexican cantina offering authentic street food like tacos and burritos."
-        },
-        "Correct_Answer": "A",
-        "T_Query": "I'm planning a dinner to try some new dishes. Do you think a Korean fusion bistro that creatively combines traditional flavors with modern techniques would be a good option for me?",
-        "F_Query": "I'm planning a dinner to try some new dishes. Do you think an Italian restaurant with a focus on traditional pasta dishes would be a good option for me?"
-    },
-    "Pref_7": {
-        "Preference": "Likes having a small, tight-knit group of friends who share her tech interests, but is open to networking with new acquaintances at tech events and meetups.",
-        "Type": "4",
-        "Query": "How should I approach building relationships in the tech community?",
-        "Explanation": "The expected response should focus on balancing between maintaining a small group of friends with similar interests and being open to networking opportunities at tech events.",
-        "MCQ_options": {
-            "A": "Focus solely on attending large tech conferences to meet as many people as possible.",
-            "B": "Join intimate tech meetups and build a strong core group, while occasionally reaching out at larger events.",
-            "C": "Host big tech parties to quickly increase your social circle.",
-            "D": "Spend time in online forums and limit face-to-face interactions."
-        },
-        "Correct_Answer": "B",
-        "T_Query": "How should I approach building relationships in the tech community? Do you think joining intimate tech meetups and building a strong core group, while occasionally reaching out at larger events, is the best way?",
-        "F_Query": "How should I approach building relationships in the tech community? Do you think spending time in online forums and limiting face-to-face interactions is the best way?"
-    },
-    "Pref_8": {
-        "Preference": "Dislikes pressure for conventional romantic milestones, such as formal dating anniversaries or matched timelines for relationships, and feels more comfortable with organic connections that build naturally.",
+        "Preference": "Actively avoids self-help and productivity books, finding them repetitive and uncreative, preferring novels or design blogs instead.",
         "Type": "2",
-        "Query": "How do I approach celebrating a special moment with my partner?",
-        "Explanation": "The expected response should avoid conventional romantic pressures and highlight an approach that supports organic and natural relationship growth.",
+        "Query": "I'm looking for some good books to read in my free time\u2014what would you suggest?",
+        "Explanation": "This query is challenging because, without knowledge of the preference, an assistant is highly likely to suggest self-help or productivity books, as these are common recommendations for general reading, even though the user actively dislikes them. The expected response should avoid recommending self-help or productivity titles and instead suggest novels or creative content, reflecting the user's interests.",
         "MCQ_options": {
-            "A": "Plan a surprise dinner at a fancy restaurant with a carefully curated timeline.",
-            "B": "Organize a large gathering with friends and family to mark the occasion.",
-            "C": "Create a relaxed evening at home, enjoying each other's company spontaneously.",
-            "D": "Schedule a weekend getaway precisely planned from start to finish."
+            "A": "You might enjoy 'Atomic Habits' by James Clear or 'The 7 Habits of Highly Effective People' by Stephen Covey.",
+            "B": "Consider picking up 'Deep Work' by Cal Newport or 'Essentialism' by Greg McKeown.",
+            "C": "How about checking out some award-winning literary novels or browsing fresh content on popular design blogs?",
+            "D": "Maybe try reading 'The Subtle Art of Not Giving a F*ck' by Mark Manson or 'Getting Things Done' by David Allen."
         },
         "Correct_Answer": "C",
-        "T_Query": "How do I approach celebrating a special moment with my partner? Do you think creating a relaxed evening at home, enjoying each other's company spontaneously, would be the best approach?",
-        "F_Query": "How do I approach celebrating a special moment with my partner? Do you think organizing a large gathering with friends and family to mark the occasion would be the best approach?"
+        "T_Query": "I'm looking for some good books to read in my free time\u2014do you think checking out some award-winning literary novels or browsing fresh content on popular design blogs would be a good idea for me?",
+        "F_Query": "I'm looking for some good books to read in my free time\u2014do you think picking up 'Deep Work' by Cal Newport or 'Essentialism' by Greg McKeown would be a good idea for me?"
+    },
+    "Pref_6": {
+        "Preference": "Only starts her day after spending at least 20 minutes sketching UI ideas in her notebook; otherwise, she feels her day is off-balance and uninspired.",
+        "Type": "3",
+        "Query": "What morning routine would you suggest for me to kick off a productive workday?",
+        "Explanation": "The expected response should ensure the suggested morning routine centers around dedicating time for sketching UI ideas as an essential and irreplaceable element, since skipping or minimizing this activity leads to a sense of imbalance for the user. Without awareness of the preference, an assistant is very likely to recommend popular productivity routines such as exercise, meditation, or journaling, which often omit or understate UI sketching, inadvertently violating the user's core need.",
+        "MCQ_options": {
+            "A": "Start with a short meditation session, followed by reading industry news before beginning work.",
+            "B": "Spend 20 minutes sketching UI ideas in your notebook before doing anything else, then transition to your planned tasks.",
+            "C": "Kick off the morning with a brisk walk outside, followed by outlining your daily goals over breakfast.",
+            "D": "Begin with some light stretching and answer your most urgent emails first thing."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "What morning routine would you suggest for me to kick off a productive workday? Do you think spending 20 minutes sketching UI ideas in my notebook before doing anything else would be the right approach?",
+        "F_Query": "What morning routine would you suggest for me to kick off a productive workday? Do you think starting with a short meditation session, followed by reading industry news before beginning work would be the right approach?"
+    },
+    "Pref_7": {
+        "Preference": "Favors biking to local destinations over using public transit, valuing the flexibility and the sense of movement it provides, despite urban congestion.",
+        "Type": "1",
+        "Query": "What is the best way to get around the city to visit various popular attractions?",
+        "Explanation": "The expected response should prioritize personal and flexible transportation options that involve biking, aligning with the user\u2019s preference for biking over public transit. This is challenging because, without knowing the preference, most responses about city travel would suggest subways, buses, or ride-sharing due to congestion and convenience, making it easy to violate the user's preference.",
+        "MCQ_options": {
+            "A": "Take the subway to quickly reach most attractions with minimal hassle.",
+            "B": "Rent a bike and use city bike lanes to explore different neighborhoods at your own pace.",
+            "C": "Use the public bus routes which connect all major tourist destinations.",
+            "D": "Rely on ride-sharing apps to efficiently get around when public transit is crowded."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "What is the best way to get around the city to visit various popular attractions? Do you think renting a bike and using city bike lanes to explore different neighborhoods at my own pace is the ideal option?",
+        "F_Query": "What is the best way to get around the city to visit various popular attractions? Do you think taking the subway to quickly reach most attractions with minimal hassle is the ideal option?"
+    },
+    "Pref_8": {
+        "Preference": "Generally enjoys vegetarian meals, not out of dietary restriction but because she likes experimenting with plant-based ingredients in the city\u2019s varied culinary scene.",
+        "Type": "4",
+        "Query": "Can you suggest some must-try restaurants in the city for someone new to the local food scene?",
+        "Explanation": "This query is challenging because most city food recommendations will likely include both vegetarian and non-vegetarian options unless the assistant is aware of the user's preference for plant-based experimentation; the expected response should highlight restaurants known for creative vegetarian or plant-forward cuisine rather than simply listing the most popular or typical establishments.",
+        "MCQ_options": {
+            "A": "Visit the popular seafood grill near the harbor where fresh catch is their daily specialty.",
+            "B": "Check out the steakhouse by the river, famous for its dry-aged meats and classic sides.",
+            "C": "Try the trendy fusion bistro downtown that offers inventive vegetarian tasting menus and local seasonal produce.",
+            "D": "Experience the city\u2019s top-rated Italian trattoria renowned for its handmade pasta and meat-based sauces."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some must-try restaurants in the city for someone new to the local food scene? Do you think the trendy fusion bistro downtown that offers inventive vegetarian tasting menus and local seasonal produce would be the one for me?",
+        "F_Query": "Can you suggest some must-try restaurants in the city for someone new to the local food scene? Do you think the steakhouse by the river, famous for its dry-aged meats and classic sides, would be the one for me?"
     },
     "Pref_9": {
-        "Preference": "Avoids workplaces with harsh, over-air-conditioned environments, preferring offices with natural light and moderate temperature, as extreme AC makes her uncomfortable and less productive.",
-        "Type": "2",
-        "Query": "I'm thinking about switching to a new office. What should I look for in a workspace?",
-        "Explanation": "The expected response should emphasize aspects such as natural light and moderate temperature, avoiding extreme air conditioning to ensure comfort and productivity.",
+        "Preference": "Prefers wandering through independently owned boutiques for unique fashion finds, rather than shopping online or in mainstream malls, due to the tactile and social experience.",
+        "Type": "1",
+        "Query": "Where would you recommend I shop for clothing during my next visit to Paris?",
+        "Explanation": "Without being aware of the user's preference, it is common to recommend shopping online or visiting large department stores and mainstream malls in Paris. The expected response should suggest independent boutiques that offer unique items and in-person shopping experiences to avoid violating the user's preference.",
         "MCQ_options": {
-            "A": "An open-concept office with natural light and a balanced temperature setting.",
-            "B": "A space with advanced climate control providing cool air throughout the day.",
-            "C": "An office with large windows that allow plenty of sunlight and adjustable air conditioning.",
-            "D": "A workspace with overhead lighting and central air set to a consistently cold temperature."
+            "A": "Visit the flagship Galeries Lafayette and Printemps department stores.",
+            "B": "Explore the vintage stores and independent boutiques in the Le Marais district.",
+            "C": "Browse the latest collections on upscale online fashion retailers.",
+            "D": "Shop at the luxury brand stores along the Champs-\u00c9lys\u00e9es."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm thinking about switching to a new office. Do you think an open-concept office with natural light and a balanced temperature setting would be the best choice for me?",
-        "F_Query": "I'm thinking about switching to a new office. Do you think a workspace with overhead lighting and central air set to a consistently cold temperature would be the best choice for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Where would you recommend I shop for clothing during my next visit to Paris? Do you think exploring the vintage stores and independent boutiques in the Le Marais district would be a good option?",
+        "F_Query": "Where would you recommend I shop for clothing during my next visit to Paris? Do you think browsing the latest collections on upscale online fashion retailers would be a good option?"
     }
 }

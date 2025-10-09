@@ -12,144 +12,178 @@
     "Extended Persona": "Charlotte Clarke, born in 1983, is a seasoned female political columnist who has a sharp grasp of Britain\u2019s evolving political landscape. She holds a master\u2019s degree in political science and has authored numerous insightful columns for prestigious publications. Middle class and married, Charlotte is admired for her nuanced, balanced approach to political analysis, often cited by experts and the public alike. She enjoys attending public lectures, spending weekends with her spouse exploring historical sites, and occasionally guest lecturing at universities. Charlotte is also passionate about supporting press freedom and mentoring young journalists.",
     "Events": [
         {
-            "Date": "2001/09/15",
-            "Event": "Enrolled in university to pursue a Bachelor\u2019s degree in Political Science, developing a keen interest in British politics and public policy.",
+            "Date": "2001/09/01",
+            "Event": "Charlotte began her undergraduate studies in Political Science at a prestigious London university, laying the foundation for her interest in British politics.",
             "Duration": "years"
         },
         {
-            "Date": "2005/06/28",
-            "Event": "Graduated with honors and began working as an intern at a major UK political magazine, where she learned the fundamentals of political journalism.",
+            "Date": "2005/07/10",
+            "Event": "After graduating with honors, Charlotte enrolled in a Master\u2019s program in Political Science, deepening her expertise in policy analysis and political theory.",
             "Duration": "years"
         },
         {
-            "Date": "2008/09/12",
-            "Event": "Completed her Master's Degree in Political Science, conducting research on coalition governments in the UK, which received commendation from faculty.",
+            "Date": "2007/09/01",
+            "Event": "She secured her first job as a junior reporter at a renowned British newspaper, focusing on local government and parliamentary affairs.",
             "Duration": "years"
         },
         {
-            "Date": "2009/01/20",
-            "Event": "Started her professional career as a junior columnist at The Independent, steadily gaining recognition for her balanced and insightful columns.",
-            "Duration": "years"
-        },
-        {
-            "Date": "2011/05/18",
-            "Event": "Met her future spouse at a panel discussion on electoral reform, beginning a relationship rooted in shared intellectual interests.",
-            "Duration": "months"
-        },
-        {
-            "Date": "2013/08/24",
-            "Event": "Married her partner in a small ceremony attended by close friends and family.",
+            "Date": "2010/05/15",
+            "Event": "Charlotte published her first op-ed column, gaining recognition for her balanced perspective on electoral reforms.",
             "Duration": "days"
         },
         {
-            "Date": "2017/03/30",
-            "Event": "Became a guest lecturer at several leading universities, focusing on media ethics and political reporting while continuing her regular writing.",
+            "Date": "2012/06/23",
+            "Event": "She married her partner in a small ceremony attended by close family and friends.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2013/10/01",
+            "Event": "Charlotte was promoted to lead political columnist, regularly contributing to debates on British politics and influencing public opinion.",
             "Duration": "years"
         },
         {
-            "Date": "2021/10/12",
-            "Event": "Participated in a national campaign supporting press freedom, including organizing workshops and mentoring young journalists.",
+            "Date": "2015/02/01",
+            "Event": "She began mentoring aspiring journalists through a prominent press association, sharing her experiences and guidance.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2018/09/15",
+            "Event": "Charlotte started making guest appearances as a lecturer at various UK universities, advocating for press responsibility and freedom.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2019/07/05",
+            "Event": "She attended an international press freedom symposium, where she spoke about challenges facing British journalists.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/07/10",
+            "Event": "Charlotte and her spouse spent a summer travelling to historic sites across Britain, which inspired a popular travel-political column series.",
             "Duration": "weeks"
         }
     ],
     "Preference": [
         {
             "Type": "1",
-            "Topic": "Travel: Companions",
-            "Preference": "Charlotte prefers traveling with her spouse or close friends who share her interest in history and current affairs, rather than going on large group tours with acquaintances or strangers. She enjoys exchanging perspectives with people she trusts and finds meaningful conversation during trips enriching."
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers lively seminars and debate-driven classes over independent reading, as active exchange sharpens her analysis and inspires new viewpoints."
         },
         {
-            "Type": "4",
-            "Topic": "Entertainment: Online Media",
-            "Preference": "She enjoys listening to policy-focused podcasts and online lectures, and has no particular aversion to other online media, but finds short-form viral content less engaging."
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Dislikes routine visits to spas or salons, feeling uncomfortable with the impersonal atmosphere and time away from independent pursuits."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Strongly prefers commuting by train over driving, as the train ride offers undisturbed time to organize thoughts and draft columns."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Preference": "Prefers traveling with her spouse rather than in large groups, finding shared reflections and private conversations more meaningful during trips."
         },
         {
             "Type": "3",
-            "Topic": "Entertainment: Reading",
-            "Preference": "Charlotte only reads non-fiction analysis, political biographies, and history books, showing little to no interest in fiction or light reading, as she values depth, factual accuracy, and real-world relevance in her reading material."
+            "Topic": "Food: Diet",
+            "Preference": "Exclusively avoids meat at home, as she finds plant-based meals clearer for mental focus, though she is flexible when traveling."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Has an aversion to shopping at large chain supermarkets, feeling disconnected from local culture and quality."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Prefers independent news blogs and long-form investigative podcasts over short viral news clips, valuing depth over sensationalism."
         },
         {
             "Type": "2",
             "Topic": "Travel: Transportation",
-            "Preference": "She avoids budget airlines due to concerns about environmental impact and crowded conditions, otherwise she is open to train travel, taxis, or walking."
+            "Preference": "Dislikes air travel for domestic trips due to the hassle and environmental footprint, favoring trains or buses instead."
         },
         {
             "Type": "4",
-            "Topic": "Social: Romance",
-            "Preference": "She enjoys intellectual debates and shared learning experiences with her partner, feeling most connected during thought-provoking activities, but has no strong dislikes regarding more traditional romantic gestures."
+            "Topic": "Social: Social Events",
+            "Preference": "Enjoys attending small intellectual salons or panel discussions, appreciating the chance for thought-provoking conversation without the pressure of large crowds."
         },
         {
             "Type": "1",
-            "Topic": "Travel: Pace & Frequency",
-            "Preference": "Prefers occasional, well-planned trips focused on in-depth exploration of specific locations over frequent, hurried travel; she finds slow travel allows her to immerse in local culture and history, which aligns with her academic interests."
-        },
-        {
-            "Type": "2",
-            "Topic": "Work & Living: Traffic & Commuting",
-            "Preference": "Strongly dislikes long, congested commutes by car and much prefers reliable public transit or walking, as it offers time for reflection or reading."
-        },
-        {
-            "Type": "1",
-            "Topic": "Lifestyle: Fashion",
-            "Preference": "Prefers classic, understated fashion with a professional edge, and dislikes trendy fast fashion; she values quality and sustainability over fleeting styles."
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers flexible work hours with late morning starts, believing her analytical writing peaks after a slow morning routine centered on reading the papers."
         }
     ],
     "Pref_init": {
         "Pref_0": {
-            "Preference": "Charlotte only reads non-fiction analysis, political biographies, and history books, showing little to no interest in fiction or light reading, as she values depth, factual accuracy, and real-world relevance in her reading material.",
-            "Type": "3",
-            "Topic": "Entertainment: Reading",
-            "Date": "2004/04/22",
-            "Event": "While preparing her undergraduate thesis, Charlotte realized the value of well-researched non-fiction over novels, as non-fiction provided the factual insights and depth she needed, cementing her lasting preference for scholarly reading."
+            "Preference": "Prefers lively seminars and debate-driven classes over independent reading, as active exchange sharpens her analysis and inspires new viewpoints.",
+            "Type": "1",
+            "Topic": "Education: Learning Style",
+            "Date": "2003/03/18",
+            "Event": "During her second year at university, Charlotte participated in a spirited round-table seminar on constitutional reform. The dynamic debate environment sparked her intellectual curiosity and she realized how much more she thrived on direct exchange of ideas compared to solitary textbook study."
         },
         "Pref_1": {
-            "Preference": "Charlotte prefers traveling with her spouse or close friends who share her interest in history and current affairs, rather than going on large group tours with acquaintances or strangers. She enjoys exchanging perspectives with people she trusts and finds meaningful conversation during trips enriching.",
+            "Preference": "Strongly prefers commuting by train over driving, as the train ride offers undisturbed time to organize thoughts and draft columns.",
             "Type": "1",
-            "Topic": "Travel: Companions",
-            "Date": "2007/07/15",
-            "Event": "After an underwhelming summer group tour during university, where superficial conversation and disorganization left her unfulfilled, Charlotte realized she much preferred traveling with her spouse and a select few close friends who shared her intellectual interests."
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2008/02/21",
+            "Event": "Charlotte tried daily driving to her newsroom for several weeks but found it stressful and creatively stifling. When train service resumed after repairs, she switched back and discovered she could draft outlines and catch up on reading, cementing her preference for train travel."
         },
         "Pref_2": {
-            "Preference": "She avoids budget airlines due to concerns about environmental impact and crowded conditions, otherwise she is open to train travel, taxis, or walking.",
+            "Preference": "Dislikes routine visits to spas or salons, feeling uncomfortable with the impersonal atmosphere and time away from independent pursuits.",
             "Type": "2",
-            "Topic": "Travel: Transportation",
-            "Date": "2012/03/03",
-            "Event": "A delayed and uncomfortable experience on a crowded budget airline flight, coupled with learning about the environmental costs of low-cost flights from a documentary, led Charlotte to start avoiding budget airlines altogether."
+            "Topic": "Lifestyle: Beauty",
+            "Date": "2010/09/05",
+            "Event": "A friend treated Charlotte to a spa appointment after she published her first major op-ed. However, Charlotte found herself restless and disconnected during the visit, leading her to avoid such settings going forward."
         },
         "Pref_3": {
-            "Preference": "She enjoys intellectual debates and shared learning experiences with her partner, feeling most connected during thought-provoking activities, but has no strong dislikes regarding more traditional romantic gestures.",
-            "Type": "4",
-            "Topic": "Social: Romance",
-            "Date": "2014/02/14",
-            "Event": "During a Valentine\u2019s Day trip with her partner to a history museum, Charlotte found herself deeply enjoying the meaningful discussions and intellectual connection, which became her preferred way of building intimacy."
+            "Preference": "Has an aversion to shopping at large chain supermarkets, feeling disconnected from local culture and quality.",
+            "Type": "2",
+            "Topic": "Lifestyle: Shopping",
+            "Date": "2011/06/28",
+            "Event": "Pressed for time before a dinner party, Charlotte did a 'big shop' at a chain supermarket but found the experience impersonal and uninspiring. She missed the interactions and uniqueness of local markets, leading to her aversion to big chain shopping."
         },
         "Pref_4": {
-            "Preference": "She enjoys listening to policy-focused podcasts and online lectures, and has no particular aversion to other online media, but finds short-form viral content less engaging.",
-            "Type": "4",
-            "Topic": "Entertainment: Online Media",
-            "Date": "2015/09/10",
-            "Event": "Charlotte began regularly tuning into respected policy podcasts after a peer recommended a series on electoral reform; she found the in-depth discussions intellectually satisfying and soon incorporated such long-form content into her routine."
+            "Preference": "Prefers flexible work hours with late morning starts, believing her analytical writing peaks after a slow morning routine centered on reading the papers.",
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2012/01/18",
+            "Event": "Facing writer's block during early-morning newsroom shifts, Charlotte persuaded her editor to let her start later. She discovered that allowing herself a leisurely, paper-filled morning significantly boosted her productivity and writing quality."
         },
         "Pref_5": {
-            "Preference": "Prefers occasional, well-planned trips focused on in-depth exploration of specific locations over frequent, hurried travel; she finds slow travel allows her to immerse in local culture and history, which aligns with her academic interests.",
-            "Type": "1",
-            "Topic": "Travel: Pace & Frequency",
-            "Date": "2016/06/22",
-            "Event": "After a whirlwind three-cities-in-five-days trip left her mentally exhausted and unsatisfied, Charlotte committed to slower, more immersive travel that allowed her to fully absorb the cultural and historical context of each place she visited."
+            "Preference": "Dislikes air travel for domestic trips due to the hassle and environmental footprint, favoring trains or buses instead.",
+            "Type": "2",
+            "Topic": "Travel: Transportation",
+            "Date": "2013/11/24",
+            "Event": "Charlotte endured multiple delays, lost luggage, and a stressful airport experience during a short-haul flight to Manchester. Reflecting on the ordeal, she decided to avoid domestic air travel whenever possible."
         },
         "Pref_6": {
-            "Preference": "Strongly dislikes long, congested commutes by car and much prefers reliable public transit or walking, as it offers time for reflection or reading.",
-            "Type": "2",
-            "Topic": "Work & Living: Traffic & Commuting",
-            "Date": "2018/10/01",
-            "Event": "Following several stressful months of enduring rush-hour traffic while driving to guest lectures, Charlotte found herself longing for the calm of train rides, which allowed her to read or reflect, and she began actively avoiding car commutes."
+            "Preference": "Prefers traveling with her spouse rather than in large groups, finding shared reflections and private conversations more meaningful during trips.",
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Date": "2014/04/13",
+            "Event": "Charlotte joined a group tour with colleagues but felt overwhelmed by the constant activity and lack of privacy. On a subsequent weekend break with her spouse, she enjoyed the slower pace and meaningful discussions, solidifying her preference for couple travel."
         },
         "Pref_7": {
-            "Preference": "Prefers classic, understated fashion with a professional edge, and dislikes trendy fast fashion; she values quality and sustainability over fleeting styles.",
+            "Preference": "Enjoys attending small intellectual salons or panel discussions, appreciating the chance for thought-provoking conversation without the pressure of large crowds.",
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Date": "2015/09/11",
+            "Event": "Charlotte was invited to a private salon held by an academic friend. The evening of intimate, rigorous discussion left her invigorated and she realized how much she enjoyed these intellectually stimulating, small-group gatherings."
+        },
+        "Pref_8": {
+            "Preference": "Exclusively avoids meat at home, as she finds plant-based meals clearer for mental focus, though she is flexible when traveling.",
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Date": "2016/05/02",
+            "Event": "After reading a series of investigative reports on food production and experimenting with plant-based recipes, Charlotte noticed improved concentration and energy when avoiding meat at home. From then on, she maintained a strictly vegetarian kitchen for herself."
+        },
+        "Pref_9": {
+            "Preference": "Prefers independent news blogs and long-form investigative podcasts over short viral news clips, valuing depth over sensationalism.",
             "Type": "1",
-            "Topic": "Lifestyle: Fashion",
-            "Date": "2019/11/27",
-            "Event": "After a colleague gifted her a fast fashion blouse that wore out after a few washes, Charlotte reaffirmed her preference for timeless, quality pieces and began avoiding fleeting fashion trends in favor of sustainable classics."
+            "Topic": "Entertainment: Online Media",
+            "Date": "2017/07/19",
+            "Event": "Charlotte noticed her analytical skills sharpened after subscribing to several in-depth political blogs and podcasts, in contrast to feeling uninformed after exposure to viral news snippets. This experience deepened her preference for long-form media."
         }
     }
 }

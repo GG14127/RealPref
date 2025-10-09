@@ -12,173 +12,168 @@
     "Extended Persona": "Liam O'Neill, born in 1978, is a dedicated male sports bar owner in Offaly renowned for organizing lively watch parties for every match. He holds a high school diploma and is considered upper middle class, having built a successful business that serves as a focal point for the local community. His charm and hospitality make everyone feel welcome at his bar, whether they're avid sports fans or casual visitors. Passionate about Gaelic football and hurling, Liam regularly supports local teams and charities. Outside of work, he enjoys golfing and spending time with his two daughters.",
     "Events": [
         {
-            "Date": "1995/09/01",
-            "Event": "Started working at his uncle\u2019s pub after finishing high school, learning the ins and outs of bar management and developing a passion for hospitality.",
+            "Date": "1994/09/01",
+            "Event": "Started working part-time at his uncle\u2019s small pub in Offaly after finishing school, which sparked his interest in the hospitality industry.",
             "Duration": "years"
         },
         {
-            "Date": "1999/05/15",
-            "Event": "Married his childhood sweetheart in a small ceremony attended by close friends and family.",
+            "Date": "1998/06/20",
+            "Event": "Graduated from high school and decided not to pursue further academic study, opting instead to gain hands-on experience in the bar business.",
             "Duration": "years"
         },
         {
-            "Date": "2001/03/10",
-            "Event": "Welcomed his first daughter, becoming a proud father and embracing new responsibilities.",
+            "Date": "2002/08/15",
+            "Event": "Opened his own sports bar in Offaly, focusing on creating a welcoming atmosphere for sports enthusiasts and families alike.",
             "Duration": "years"
         },
         {
-            "Date": "2003/07/23",
-            "Event": "Saved enough to purchase and renovate an old, rundown bar in Offaly, launching his sports bar business.",
+            "Date": "2005/04/09",
+            "Event": "Married his childhood sweetheart in a well-attended ceremony, celebrating with family and friends from the local community.",
             "Duration": "years"
         },
         {
-            "Date": "2005/11/17",
-            "Event": "Organized his first major Offaly GAA match watch party, establishing his bar as a community hotspot for sports fans.",
+            "Date": "2007/11/02",
+            "Event": "Became a father with the birth of his first daughter, bringing even greater joy to his family life.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/02/25",
+            "Event": "Organized the first official Offaly Gaelic football watch party at his bar, leading to a tradition that would unite the community.",
             "Duration": "days"
         },
         {
-            "Date": "2007/09/05",
-            "Event": "His second daughter was born, bringing more joy and activity to his family life.",
+            "Date": "2015/09/28",
+            "Event": "Went through a divorce, a difficult period that he managed by focusing on his business and spending quality time with his daughters.",
             "Duration": "years"
         },
         {
-            "Date": "2011/01/30",
-            "Event": "Divorced amicably, leading to a period of personal reflection and focusing on strengthening his relationship with his daughters.",
-            "Duration": "years"
-        },
-        {
-            "Date": "2016/06/18",
-            "Event": "Began hosting annual charity golf tournaments with the help of bar patrons to raise funds for local youth sports teams.",
-            "Duration": "weeks"
-        },
-        {
-            "Date": "2023/08/06",
-            "Event": "Renovated the bar to include a new outdoor area and upgraded screens, drawing record crowds for the GAA finals watch party.",
-            "Duration": "months"
+            "Date": "2021/07/14",
+            "Event": "Hosted a successful fundraising event at the bar for a local charity, strengthening his role as a community leader and supporter.",
+            "Duration": "days"
         }
     ],
     "Preference": [
         {
-            "Type": "1",
-            "Topic": "Lifestyle: Daily Routine",
-            "Preference": "Prefers starting the day with a quiet cup of strong tea and catching up on sports news before bar preparations begin, rather than immediately diving into work or chores. This ritual helps him mentally prepare for the busy day ahead."
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Dislikes commuting to city centers, finding the unpredictability of urban traffic and parking a source of stress, and prefers to handle all business matters locally or remotely whenever possible."
         },
         {
-            "Type": "4",
+            "Type": "1",
+            "Topic": "Entertainment: Music",
+            "Preference": "Prefers live traditional Irish music sessions in the bar over recorded pop playlists, believing they bring more authenticity and create a warm, communal atmosphere."
+        },
+        {
+            "Type": "1",
             "Topic": "Education: Learning Resources",
-            "Preference": "Enjoys picking up practical tips and new ideas from informal conversations with other bar owners and longtime patrons, rather than attending formal seminars or reading business books."
+            "Preference": "Prefers getting practical advice and tips from seasoned bar owners in person or through informal discussions, rather than relying on online courses or formal manuals."
         },
         {
             "Type": "2",
-            "Topic": "Food: Diet",
-            "Preference": "Has a mild aversion to plant-based meat substitutes, preferring traditional Irish cuts and pub fare, believing they lack the authenticity he values in both his menu and personal meals."
-        },
-        {
-            "Type": "1",
-            "Topic": "Food: Cooking",
-            "Preference": "Prefers grilling and slow-cooking hearty meats over quick, light meals, as the process ties into both his bar\u2019s menu and his enjoyment of social, time-intensive gatherings."
+            "Topic": "Entertainment: Reading",
+            "Preference": "Has little patience for motivational business books, finding them contrived and preferring memoirs or biographies of real people connected to sport or local culture."
         },
         {
             "Type": "4",
-            "Topic": "Food: Cuisine",
-            "Preference": "Enjoys exploring classic Mediterranean dishes, especially tapas and mezze, for their communal sharing style, which he occasionally features as specials at his bar."
-        },
-        {
-            "Type": "2",
-            "Topic": "Lifestyle: Exercise",
-            "Preference": "Does not enjoy jogging or running, finding it monotonous and hard on his knees; instead, he prefers the social and skill-based aspects of golf or a friendly game of five-a-side soccer."
-        },
-        {
-            "Type": "1",
-            "Topic": "Travel: Accommodation",
-            "Preference": "Prefers small, locally run guesthouses with a personal touch over chain hotels, valuing the unique character and the chance to support independent businesses."
-        },
-        {
-            "Type": "2",
-            "Topic": "Entertainment: Movies & Shows",
-            "Preference": "Dislikes period dramas, finding them slow and unrelatable; he would rather watch contemporary comedies or sports documentaries."
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Enjoys incorporating vintage sports memorabilia and local artisan crafts into his home d\u00e9cor, seeing them as a way to reflect both his personal journey and Offaly's identity, but is otherwise open-minded about design styles."
         },
         {
             "Type": "3",
-            "Topic": "Social: Social Events",
-            "Preference": "Will only host or attend events where there is a clear opportunity for community engagement and friendly banter\u2014formality or rigid structure makes him uncomfortable and uninterested."
+            "Topic": "Food: Cuisine",
+            "Preference": "Exclusively enjoys traditional Irish pub fare, such as stews and soda bread, and feels no enjoyment or interest in gourmet fusion or avant-garde cuisines."
         },
         {
             "Type": "4",
-            "Topic": "Work & Living: Work Values",
-            "Preference": "Genuinely enjoys mentoring younger staff and regulars interested in the bar business, viewing it as a way to give back and keep the local pub culture thriving."
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Likes serving and sampling a rotating selection of locally brewed craft beers and crisps in his bar, finding it sparks conversation and customer loyalty."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Destinations",
+            "Preference": "Avoids big, crowded tourist cities for travel, preferring smaller towns or countryside destinations where he can relax and meet locals."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers using old-school cash registers and chalk boards in his bar over digital POS systems, believing they foster more personable and less rushed customer relationships."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Family",
+            "Preference": "Enjoys weekly Sunday outings with his daughters, often taking them to local matches or fishing spots, valuing this dedicated time regardless of other social invitations."
         }
     ],
     "Pref_init": {
         "Pref_0": {
-            "Preference": "Prefers starting the day with a quiet cup of strong tea and catching up on sports news before bar preparations begin, rather than immediately diving into work or chores. This ritual helps him mentally prepare for the busy day ahead.",
+            "Preference": "Prefers getting practical advice and tips from seasoned bar owners in person or through informal discussions, rather than relying on online courses or formal manuals.",
             "Type": "1",
-            "Topic": "Lifestyle: Daily Routine",
-            "Date": "2003/04/10",
-            "Event": "Shortly after acquiring his own bar, Liam found himself overwhelmed by the morning rush of tasks. On a particularly hectic day, he sat down for a cup of tea and a quick read of the sports news, which left him feeling much more centered. From then on, he preferred this quiet ritual to launching into chores immediately."
+            "Topic": "Education: Learning Resources",
+            "Date": "2001/07/05",
+            "Event": "While preparing to open his own bar, Liam spent a summer visiting established Offaly bar owners for coffee and informal chats, finding their hands-on advice invaluable\u2014much more so than the generic online courses he\u2019d previously tried."
         },
         "Pref_1": {
-            "Preference": "Enjoys picking up practical tips and new ideas from informal conversations with other bar owners and longtime patrons, rather than attending formal seminars or reading business books.",
-            "Type": "4",
-            "Topic": "Education: Learning Resources",
-            "Date": "2004/10/12",
-            "Event": "While attending his first and only business seminar, Liam found the content overly theoretical and disconnected from real-life issues. Later that week, a casual pint with an older pub owner led him to a great money-saving tip, reinforcing his enjoyment of practical, face-to-face learning."
+            "Preference": "Prefers live traditional Irish music sessions in the bar over recorded pop playlists, believing they bring more authenticity and create a warm, communal atmosphere.",
+            "Type": "1",
+            "Topic": "Entertainment: Music",
+            "Date": "2002/11/17",
+            "Event": "During a slow winter evening shortly after opening his bar, Liam hosted his first live traditional Irish music session. The enthusiastic response from regulars and the vibrant, communal atmosphere convinced him to prioritize live music over recorded playlists."
         },
         "Pref_2": {
-            "Preference": "Prefers grilling and slow-cooking hearty meats over quick, light meals, as the process ties into both his bar\u2019s menu and his enjoyment of social, time-intensive gatherings.",
-            "Type": "1",
-            "Topic": "Food: Cooking",
-            "Date": "2007/05/27",
-            "Event": "For his daughter's birthday, Liam prepared a slow-cooked Irish stew and grilled steaks for a group of friends and family, enjoying the camaraderie that came from the drawn-out cooking process. Ever since, he has preferred this style over quicker, lighter meals."
+            "Preference": "Dislikes commuting to city centers, finding the unpredictability of urban traffic and parking a source of stress, and prefers to handle all business matters locally or remotely whenever possible.",
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2003/04/23",
+            "Event": "After a particularly frustrating afternoon spent stuck in city traffic while attending a supplier meeting in Dublin, Liam decided he would avoid unnecessary city commutes and prioritize local business dealings from then on."
         },
         "Pref_3": {
-            "Preference": "Prefers small, locally run guesthouses with a personal touch over chain hotels, valuing the unique character and the chance to support independent businesses.",
-            "Type": "1",
-            "Topic": "Travel: Accommodation",
-            "Date": "2009/06/07",
-            "Event": "On a family trip to the west of Ireland, Liam stayed in a small guesthouse where the owner made breakfast and shared local stories. He found the personal attention far exceeded his experiences at larger hotels, which led him to prefer local guesthouses."
+            "Preference": "Exclusively enjoys traditional Irish pub fare, such as stews and soda bread, and feels no enjoyment or interest in gourmet fusion or avant-garde cuisines.",
+            "Type": "3",
+            "Topic": "Food: Cuisine",
+            "Date": "2010/02/16",
+            "Event": "Invited to a trendy fusion restaurant in Galway, Liam found himself unimpressed by the complex dishes and realized he truly only found satisfaction in traditional Irish pub fare, reinforcing his exclusive preference."
         },
         "Pref_4": {
-            "Preference": "Does not enjoy jogging or running, finding it monotonous and hard on his knees; instead, he prefers the social and skill-based aspects of golf or a friendly game of five-a-side soccer.",
+            "Preference": "Has little patience for motivational business books, finding them contrived and preferring memoirs or biographies of real people connected to sport or local culture.",
             "Type": "2",
-            "Topic": "Lifestyle: Exercise",
-            "Date": "2012/09/17",
-            "Event": "After joining a local jogging group for several weeks, Liam grew bored with the repetitive motion and began experiencing persistent knee pain. Deciding it wasn't for him, he returned to playing golf and soccer for enjoyment and physical activity."
+            "Topic": "Entertainment: Reading",
+            "Date": "2011/03/13",
+            "Event": "One rainy evening, a friend gifted Liam a stack of popular motivational business books. After leafing through a few chapters and feeling disconnected from their generic tone, he resolved to stick to memoirs and biographies that felt more grounded and relatable."
         },
         "Pref_5": {
-            "Preference": "Dislikes period dramas, finding them slow and unrelatable; he would rather watch contemporary comedies or sports documentaries.",
+            "Preference": "Avoids big, crowded tourist cities for travel, preferring smaller towns or countryside destinations where he can relax and meet locals.",
             "Type": "2",
-            "Topic": "Entertainment: Movies & Shows",
-            "Date": "2013/02/02",
-            "Event": "After sitting through a much-hyped period drama series with friends, Liam found himself completely uninterested and struggled to connect with the storyline. From that point, he avoided the genre and gravitated toward sports documentaries and comedies instead."
+            "Topic": "Travel: Destinations",
+            "Date": "2013/08/02",
+            "Event": "After an overwhelming family holiday in London, complete with endless queues and crowded streets, Liam vowed to avoid large tourist cities in the future and seek out the tranquility of smaller, rural destinations."
         },
         "Pref_6": {
-            "Preference": "Enjoys exploring classic Mediterranean dishes, especially tapas and mezze, for their communal sharing style, which he occasionally features as specials at his bar.",
+            "Preference": "Enjoys weekly Sunday outings with his daughters, often taking them to local matches or fishing spots, valuing this dedicated time regardless of other social invitations.",
             "Type": "4",
-            "Topic": "Food: Cuisine",
-            "Date": "2015/04/14",
-            "Event": "During a visit to a friend\u2019s restaurant in Dublin, Liam was introduced to Mediterranean shared-plate traditions. The lively, communal atmosphere and variety of flavors inspired him to experiment with similar dishes at his own bar, sparking a new culinary interest."
+            "Topic": "Social: Family",
+            "Date": "2015/10/18",
+            "Event": "Shortly after his divorce, Liam began the tradition of weekly Sunday outings with his daughters, discovering these moments strengthened their bond and became the highlight of his week."
         },
         "Pref_7": {
-            "Preference": "Genuinely enjoys mentoring younger staff and regulars interested in the bar business, viewing it as a way to give back and keep the local pub culture thriving.",
+            "Preference": "Enjoys incorporating vintage sports memorabilia and local artisan crafts into his home d\u00e9cor, seeing them as a way to reflect both his personal journey and Offaly's identity, but is otherwise open-minded about design styles.",
             "Type": "4",
-            "Topic": "Work & Living: Work Values",
-            "Date": "2017/11/03",
-            "Event": "When a young regular expressed interest in learning about bar management, Liam took him under his wing. He found real fulfillment in sharing his experience and watching his prot\u00e9g\u00e9 grow, igniting his ongoing passion for mentorship."
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2016/12/10",
+            "Event": "After acquiring a rare Offaly GAA jersey at an auction, Liam began decorating his home with vintage sports memorabilia and crafts from local artisans, enjoying how these pieces infused his space with stories and local pride."
         },
         "Pref_8": {
-            "Preference": "Has a mild aversion to plant-based meat substitutes, preferring traditional Irish cuts and pub fare, believing they lack the authenticity he values in both his menu and personal meals.",
-            "Type": "2",
-            "Topic": "Food: Diet",
-            "Date": "2018/03/22",
-            "Event": "Liam hosted a 'new trends' tasting night at his bar and included several plant-based meat dishes. After tasting them and overhearing regulars' lukewarm reactions, he developed a mild aversion, feeling the offerings lacked the authenticity he cherished."
+            "Preference": "Likes serving and sampling a rotating selection of locally brewed craft beers and crisps in his bar, finding it sparks conversation and customer loyalty.",
+            "Type": "4",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2017/09/09",
+            "Event": "Following a local beer festival, Liam decided to start collaborating with nearby breweries, introducing a rotating lineup of craft beers and unique crisps at his bar, which quickly became a hit with patrons."
         },
         "Pref_9": {
-            "Preference": "Will only host or attend events where there is a clear opportunity for community engagement and friendly banter\u2014formality or rigid structure makes him uncomfortable and uninterested.",
-            "Type": "3",
-            "Topic": "Social: Social Events",
-            "Date": "2021/09/16",
-            "Event": "Liam once attended a highly formal networking event for local business owners, but felt stifled by the rigid schedule and lack of real conversation. The experience confirmed he would only participate in gatherings with genuine community spirit and informal banter."
+            "Preference": "Prefers using old-school cash registers and chalk boards in his bar over digital POS systems, believing they foster more personable and less rushed customer relationships.",
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2018/05/28",
+            "Event": "When advised to upgrade to a digital POS system, Liam trialed the technology but felt it made interactions with customers less genuine. He promptly reverted to cash registers and chalk boards, much to the delight of both staff and patrons."
         }
     }
 }

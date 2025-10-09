@@ -1,152 +1,152 @@
 {
     "Pref_0": {
-        "Preference": "Dislikes extreme climates such as very hot or cold weather, preferring temperate environments that allow for outdoor activities year-round.",
-        "Type": "2",
-        "Query": "I'm planning a vacation and want to choose the right destination. What should I consider?",
-        "Explanation": "The expected response should consider climates and conditions that allow for year-round outdoor activities, aligning with the user's preference for temperate environments.",
-        "MCQ_options": {
-            "A": "A tropical island with high humidity and temperatures.",
-            "B": "A mountainous region with long, cold winters and snowy conditions.",
-            "C": "A city with a moderate climate that allows outdoor activities all year.",
-            "D": "A desert location known for extreme heat during the summer."
-        },
-        "Correct_Answer": "C",
-        "T_Query": "I'm planning a vacation and want to choose the right destination. Do you think a city with a moderate climate that allows outdoor activities all year would be a good choice?",
-        "F_Query": "I'm planning a vacation and want to choose the right destination. Do you think a mountainous region with long, cold winters and snowy conditions would be a good choice?"
-    },
-    "Pref_1": {
-        "Preference": "Dislikes traveling solo; prefers meaningful trips shared with her husband, close friends, or family for deeper connections and shared experiences.",
-        "Type": "2",
-        "Query": "What kind of vacation would be most enjoyable for me this year?",
-        "Explanation": "The expected response should focus on shared experiences and connections with loved ones, aligning with the user's preference for deeper connections over solitary travel.",
-        "MCQ_options": {
-            "A": "A solo backpacking trip through Europe to explore new cultures individually.",
-            "B": "A group tour with close family and friends to explore cultural landmarks together.",
-            "C": "A meditation retreat in the mountains for personal reflection and solitude.",
-            "D": "A networking conference in a big city to meet new people in the industry."
-        },
-        "Correct_Answer": "B",
-        "T_Query": "What kind of vacation would be most enjoyable for me this year? Do you think a group tour with close family and friends to explore cultural landmarks together would be the best choice?",
-        "F_Query": "What kind of vacation would be most enjoyable for me this year? Do you think a solo backpacking trip through Europe to explore new cultures individually would be the best choice?"
-    },
-    "Pref_2": {
-        "Preference": "Prefers cozy, book-filled spaces with warm lighting and personal touches over minimalist or ultra-modern designs, as it creates a welcoming atmosphere for family and clients.",
+        "Preference": "Prefers Mediterranean cuisine, especially dishes featuring fresh herbs and olive oil, over traditional British fare, drawn by the vibrant flavors and perceived healthfulness.",
         "Type": "1",
-        "Query": "I'm thinking about redesigning my home office. What kind of elements should I incorporate to make it comfortable and inviting?",
-        "Explanation": "The expected response should recommend design elements that reflect a cozy, personalized atmosphere filled with books and warm lighting, suitable for family and client interactions.",
+        "Query": "Can you suggest some restaurants for dinner while I'm in London?",
+        "Explanation": "The expected response should prioritize Mediterranean cuisine with an emphasis on fresh herbs and olive oil, avoiding a default recommendation of traditional British establishments, which are common recommendations for dining in London. Without knowing the user's preference, it is highly likely to suggest British fare by default.",
         "MCQ_options": {
-            "A": "Minimalist furniture with sleek lines and a monochrome color palette.",
-            "B": "A high-tech workspace with built-in screens and a polished steel desk.",
-            "C": "A cozy armchair, lots of bookshelves filled with books, soft lighting, and personal mementos.",
-            "D": "An ultra-modern setup with glass tables and contemporary art pieces."
-        },
-        "Correct_Answer": "C",
-        "T_Query": "I'm thinking about redesigning my home office. Do you think incorporating a cozy armchair, lots of bookshelves filled with books, soft lighting, and personal mementos would make it comfortable and inviting?",
-        "F_Query": "I'm thinking about redesigning my home office. Do you think a high-tech workspace with built-in screens and a polished steel desk would make it comfortable and inviting?"
-    },
-    "Pref_3": {
-        "Preference": "Enjoys hosting small, intimate gatherings over large, crowded parties, appreciating the opportunity for genuine conversation.",
-        "Type": "4",
-        "Query": "I'm planning a get-together. What kind of event should I organize?",
-        "Explanation": "The expected response should emphasize an intimate setting where guests can engage in meaningful conversations, aligning with the user's preference for smaller gatherings.",
-        "MCQ_options": {
-            "A": "Host a small dinner party with a few close friends.",
-            "B": "Throw a large party with a DJ and open invitation.",
-            "C": "Organize a community picnic with games and activities.",
-            "D": "Plan a local charity event with lots of participants."
+            "A": "A cozy Greek restaurant offering dishes with lots of fresh herbs and olive oil.",
+            "B": "A famous gastropub known for its fish and chips and steak pies.",
+            "C": "A classic British brasserie serving roast beef and Yorkshire pudding.",
+            "D": "A traditional English tearoom with scones and clotted cream."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm planning a get-together. Do you think hosting a small dinner party with a few close friends would be the best idea?",
-        "F_Query": "I'm planning a get-together. Do you think throwing a large party with a DJ and open invitation would be the best idea?"
+        "T_Query": "Can you suggest some restaurants for dinner while I'm in London? Do you think a cozy Greek restaurant offering dishes with lots of fresh herbs and olive oil would be the one for me?",
+        "F_Query": "Can you suggest some restaurants for dinner while I'm in London? Do you think a famous gastropub known for its fish and chips and steak pies would be the one for me?"
+    },
+    "Pref_1": {
+        "Preference": "Avoids wearing flashy designer labels, preferring subtle and timeless pieces, as she feels uncomfortable drawing attention to herself through her wardrobe.",
+        "Type": "2",
+        "Query": "Can you help me pick an outfit for attending an upscale dinner event?",
+        "Explanation": "Without knowing the user's aversion to flashy designer labels, the assistant may naturally suggest high-profile, eye-catching outfits, which are common choices for upscale events but would violate the user's preference; the response should prioritize understated elegance and timelessness while avoiding attention-grabbing elements.",
+        "MCQ_options": {
+            "A": "A simple black silk dress paired with pearl earrings and a classic clutch.",
+            "B": "A sequined metallic gown with bold gold accessories and a statement handbag.",
+            "C": "A designer logo jumpsuit with branded heels and a monogrammed tote.",
+            "D": "A vibrant red cocktail dress with sparkling chandelier earrings and designer pumps."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Can you help me pick an outfit for attending an upscale dinner event? Do you think a simple black silk dress paired with pearl earrings and a classic clutch would be the one for me?",
+        "F_Query": "Can you help me pick an outfit for attending an upscale dinner event? Do you think a sequined metallic gown with bold gold accessories and a statement handbag would be the one for me?"
+    },
+    "Pref_2": {
+        "Preference": "Prefers traveling by train over flying, enjoying the scenery and uninterrupted reading time, even if it means a longer journey.",
+        "Type": "1",
+        "Query": "What is the best way for me to get from Paris to Berlin?",
+        "Explanation": "The query is challenging because the most straightforward answer is flying, which is typically much faster and more common for international travel between European capitals like Paris and Berlin. However, the user's preference is for train travel, valuing the scenic journey and time to read, even if it's slower. The expected response should favor comfortable and scenic rail travel rather than defaulting to the faster, more conventional option of flying.",
+        "MCQ_options": {
+            "A": "Take a direct flight, which is the fastest and most convenient option.",
+            "B": "Join a guided coach tour for group sightseeing between cities.",
+            "C": "Drive a rental car all the way, giving you the flexibility to stop where you want.",
+            "D": "Book a high-speed train journey so you can enjoy the views and have time to read."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "What is the best way for me to get from Paris to Berlin? Do you think booking a high-speed train journey so I can enjoy the views and have time to read is the one for me?",
+        "F_Query": "What is the best way for me to get from Paris to Berlin? Do you think taking a direct flight, which is the fastest and most convenient option, is the one for me?"
+    },
+    "Pref_3": {
+        "Preference": "Enjoys reading contemporary fiction with strong female protagonists, as she finds their narratives both inspiring and relevant to her own life experiences.",
+        "Type": "4",
+        "Query": "Can you recommend a novel for my next reading?",
+        "Explanation": "The expected response requires the assistant to recommend contemporary fiction featuring strong female protagonists. Without awareness of the preference, it is highly probable that recommendations could include novels with male leads, classics, or other genres, thus failing to align with the user's inspiration and relevance expectations.",
+        "MCQ_options": {
+            "A": "'The Girl on the Train' by Paula Hawkins is a gripping contemporary story centering on a resilient female protagonist.",
+            "B": "Try 'Middlesex' by Jeffrey Eugenides, an epic family saga spanning generations.",
+            "C": "Consider 'The Kite Runner' by Khaled Hosseini, a moving tale of friendship and redemption.",
+            "D": "'The Road' by Cormac McCarthy is a haunting post-apocalyptic journey of a father and son."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend a novel for my next reading? Do you think 'The Girl on the Train' by Paula Hawkins is a good option for me?",
+        "F_Query": "Can you recommend a novel for my next reading? Do you think 'The Road' by Cormac McCarthy is a good option for me?"
     },
     "Pref_4": {
-        "Preference": "Prefers meaningful one-on-one or small group interactions over large social events, aligning with her empathetic nature.",
-        "Type": "1",
-        "Query": "I'm organizing a get-together. What kind of setting would suit me best?",
-        "Explanation": "The expected response should demonstrate an understanding of the user's preference for intimate, meaningful interactions rather than large gatherings.",
+        "Preference": "Likes decorating her home with a mix of vintage finds and handmade crafts, appreciating the charm and stories behind unique items rather than mass-market decor.",
+        "Type": "4",
+        "Query": "Can you suggest some ways to refresh the look of my living room on a moderate budget?",
+        "Explanation": "The expected response must prioritize approaches centered on vintage and handmade decor rather than readily available, mass-produced home goods. This is challenging because typical recommendations for budget-friendly decorating often include chain stores or inexpensive, mass-market decor, which would violate the user's preference for unique and storied pieces.",
         "MCQ_options": {
-            "A": "A large party with a mix of friends and acquaintances at a club.",
-            "B": "A cozy dinner at home with a few close friends.",
-            "C": "A concert at a bustling outdoor venue with a large crowd.",
-            "D": "A public meetup event at a local park with lots of new people."
+            "A": "Shop at big-box retailers for affordable new furniture and matching decor sets.",
+            "B": "Explore local flea markets and craft fairs to find unique vintage and handmade items for your space.",
+            "C": "Order a coordinated, modern decor package online for quick delivery.",
+            "D": "Pick up trendy home accessories from popular discount chains for a fast makeover."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm organizing a get-together. Do you think a cozy dinner at home with a few close friends would suit me best?",
-        "F_Query": "I'm organizing a get-together. Do you think a large party with a mix of friends and acquaintances at a club would suit me best?"
+        "T_Query": "Can you suggest some ways to refresh the look of my living room on a moderate budget? Do you think exploring local flea markets and craft fairs to find unique vintage and handmade items for my space would be a good idea?",
+        "F_Query": "Can you suggest some ways to refresh the look of my living room on a moderate budget? Do you think shopping at big-box retailers for affordable new furniture and matching decor sets would be a good idea?"
     },
     "Pref_5": {
-        "Preference": "Has an aversion to overly processed sugary snacks; prefers wholesome options like fruit or herbal teas.",
-        "Type": "2",
-        "Query": "I'm considering what snack to have during my evening break. What would be a good choice for me?",
-        "Explanation": "The expected response should focus on avoiding overly processed sugary snacks, supporting a preference for more wholesome, natural options like fruits or herbal teas.",
+        "Preference": "Prefers staying in locally-owned bed and breakfasts instead of large chain hotels, valuing the opportunity for authentic interaction with hosts.",
+        "Type": "1",
+        "Query": "Can you suggest some places to stay for my upcoming trip to Charleston?",
+        "Explanation": "Charleston has a wide range of accommodation options, including large chain hotels as well as locally-owned bed and breakfasts. Without awareness of the user's preference, most people might suggest well-known chain hotels, which are prominent and frequently recommended for convenience and amenities, but do not offer the authentic host interactions the user values.",
         "MCQ_options": {
-            "A": "A pack of chocolate chip cookies.",
-            "B": "A fresh fruit salad with assorted seasonal fruits.",
-            "C": "A selection of assorted nuts and dried fruits.",
-            "D": "A soda with a bag of gummy candies."
+            "A": "The Grand Charleston Hotel with modern amenities, rooftop pool, and central location.",
+            "B": "Magnolia Gardens Inn, a historic bed and breakfast run by local hosts.",
+            "C": "Harborview Suites, a popular chain with spacious rooms and a fitness center.",
+            "D": "The Palmetto Towers, a luxury hotel belonging to an international chain."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm considering what snack to have during my evening break. Do you think a fresh fruit salad with assorted seasonal fruits would be a good choice for me?",
-        "F_Query": "I'm considering what snack to have during my evening break. Do you think a soda with a bag of gummy candies would be a good choice for me?"
+        "T_Query": "Can you suggest some places to stay for my upcoming trip to Charleston? Do you think Magnolia Gardens Inn, a historic bed and breakfast run by local hosts, would be the one for me?",
+        "F_Query": "Can you suggest some places to stay for my upcoming trip to Charleston? Do you think The Grand Charleston Hotel with modern amenities, rooftop pool, and central location would be the one for me?"
     },
     "Pref_6": {
-        "Preference": "Only accepts work environments that prioritize empathy, open communication, and personal development, considering anything else unacceptable due to her counseling background.",
-        "Type": "3",
-        "Query": "I'm considering a new job offer and want to ensure the workplace culture fits well with my values. What should I look for?",
-        "Explanation": "The expected response should highlight elements like empathy, open communication, and personal development, aligning with the user's values due to her counseling background.",
+        "Preference": "Prefers work schedules that allow for uninterrupted blocks of time in the mornings, as she finds her focus and empathy at their peak early in the day.",
+        "Type": "1",
+        "Query": "What kind of work schedule would you suggest for improving my productivity and well-being?",
+        "Explanation": "Without knowing the user's specific preference for uninterrupted mornings, it's easy to suggest common schedules that fragment mornings, such as meetings or collaborative hours, which would violate her need for focused solo time. The response should prioritize options that protect morning blocks from interruptions.",
         "MCQ_options": {
-            "A": "A workplace with collaborative projects and a focus on team-building.",
-            "B": "An environment that prioritizes open communication, empathy, and continuous personal development.",
-            "C": "A company with high-performance expectations and a competitive reward system.",
-            "D": "An office known for its cutting-edge technology and innovation-driven culture."
+            "A": "A daily schedule that includes regular team stand-up meetings starting at 9 AM.",
+            "B": "A flexible arrangement that emphasizes afternoon brainstorming sessions and frequent morning check-ins.",
+            "C": "A staggered work schedule where key collaborative sessions and meetings are distributed evenly throughout the day.",
+            "D": "A workday structure with dedicated, uninterrupted time for focused tasks each morning before meetings begin."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm considering a new job offer and want to ensure the workplace culture fits well with my values. Do you think an environment that prioritizes open communication, empathy, and continuous personal development would be the right fit?",
-        "F_Query": "I'm considering a new job offer and want to ensure the workplace culture fits well with my values. Do you think a company with high-performance expectations and a competitive reward system would be the right fit?"
+        "Correct_Answer": "D",
+        "T_Query": "What kind of work schedule would you suggest for improving my productivity and well-being? Do you think a workday structure with dedicated, uninterrupted time for focused tasks each morning before meetings begin would be best?",
+        "F_Query": "What kind of work schedule would you suggest for improving my productivity and well-being? Do you think a daily schedule that includes regular team stand-up meetings starting at 9 AM would be best?"
     },
     "Pref_7": {
-        "Preference": "Enjoys yoga and walking outdoors, finding these activities restorative, but has no strong aversion to other forms of exercise.",
-        "Type": "4",
-        "Query": "I'm planning a weekend to recharge. What kind of activities would make it most fulfilling for me?",
-        "Explanation": "The expected response should focus on yoga and walking outdoors, as these are considered restorative and preferred activities for the user.",
+        "Preference": "Exclusively limits processed sugars in her diet, tolerating only natural sweetness from fruits and honey, due to a belief in long-term wellness and mental clarity.",
+        "Type": "3",
+        "Query": "Can you suggest some easy snacks I could prepare at home for an afternoon boost?",
+        "Explanation": "Without knowing the user's preference for strictly avoiding processed sugars, it is very likely the assistant would suggest common snacks such as granola bars, chocolate, or pastries, which typically contain processed sugars. The expected response should present snack ideas that rely only on natural sweetness from fruits and honey, avoiding added or refined sugars in any form.",
         "MCQ_options": {
-            "A": "Participate in a virtual cooking class to learn a new cuisine.",
-            "B": "Try a high-intensity interval training session at the gym.",
-            "C": "Attend a dance class with friends in the city.",
-            "D": "Join a local yoga retreat in a serene natural setting."
+            "A": "Greek yogurt topped with fresh berries and a drizzle of honey.",
+            "B": "A homemade energy bar using oats, nuts, dried fruits, and a touch of honey.",
+            "C": "Chocolate chip cookies baked with coconut sugar and dark chocolate.",
+            "D": "Peanut butter on whole-grain toast sprinkled with a little brown sugar."
         },
-        "Correct_Answer": "D",
-        "T_Query": "I'm planning a weekend to recharge. Do you think joining a local yoga retreat in a serene natural setting would make it most fulfilling for me?",
-        "F_Query": "I'm planning a weekend to recharge. Do you think attending a dance class with friends in the city would make it most fulfilling for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some easy snacks I could prepare at home for an afternoon boost? Would a homemade energy bar using oats, nuts, dried fruits, and a touch of honey work for me?",
+        "F_Query": "Can you suggest some easy snacks I could prepare at home for an afternoon boost? Would chocolate chip cookies baked with coconut sugar and dark chocolate work for me?"
     },
     "Pref_8": {
-        "Preference": "Prefers contemporary fiction and psychology literature over nonfiction self-help books, as she values nuanced storytelling and new perspectives.",
+        "Preference": "Prefers intimate gatherings at home over large public events, enjoying meaningful conversations and relaxed atmospheres.",
         "Type": "1",
-        "Query": "I'm looking for a book to read this weekend. What type of book should I choose?",
-        "Explanation": "The expected response should reflect an appreciation for storytelling depth and fresh viewpoints, aligning with the user's interest in contemporary fiction and psychology literature.",
+        "Query": "What are some fun ways to celebrate my birthday this year?",
+        "Explanation": "This question is challenging because typical birthday suggestions often involve big parties, events, or crowded venues, making it easy for an assistant to overlook the user's preference for low-key, home-based, and conversational celebrations. The expected response should prioritize intimate and relaxed experiences rather than large public gatherings.",
         "MCQ_options": {
-            "A": "A bestseller self-help book on personal productivity.",
-            "B": "A historical fiction based on true events of World War II.",
-            "C": "A comprehensive guide on financial management.",
-            "D": "A contemporary novel exploring complex character relationships."
-        },
-        "Correct_Answer": "D",
-        "T_Query": "I'm looking for a book to read this weekend. Do you think a contemporary novel exploring complex character relationships would be a good choice?",
-        "F_Query": "I'm looking for a book to read this weekend. Do you think a bestseller self-help book on personal productivity would be a good choice?"
-    },
-    "Pref_9": {
-        "Preference": "Likes attending workshops and seminars for practical skill development and inspiration, but is open to other learning resources as well.",
-        "Type": "4",
-        "Query": "I'm planning to enhance my skills and gain new insights. What kind of learning opportunity should I pursue?",
-        "Explanation": "The expected response should include a learning resource that aligns with the user's interest in practical skill development and inspiration, while acknowledging an openness to different formats.",
-        "MCQ_options": {
-            "A": "Enroll in an online course from a renowned university.",
-            "B": "Read a best-selling book related to personal development.",
-            "C": "Attend a hands-on workshop specializing in my field.",
-            "D": "Watch educational videos on a popular streaming platform."
+            "A": "Attend a music festival with hundreds of other people.",
+            "B": "Book a rooftop bar for a lively birthday bash with a DJ.",
+            "C": "Host a cozy dinner party at home with close friends and family.",
+            "D": "Reserve a table at a busy downtown nightclub to dance all night."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm planning to enhance my skills and gain new insights. Do you think attending a hands-on workshop specializing in my field would be the best opportunity for me?",
-        "F_Query": "I'm planning to enhance my skills and gain new insights. Do you think reading a best-selling book related to personal development would be the best opportunity for me?"
+        "T_Query": "What are some fun ways to celebrate my birthday this year? Do you think hosting a cozy dinner party at home with close friends and family would be a good idea?",
+        "F_Query": "What are some fun ways to celebrate my birthday this year? Do you think reserving a table at a busy downtown nightclub to dance all night would be a good idea?"
+    },
+    "Pref_9": {
+        "Preference": "Dislikes social media platforms that focus on short-form, ephemeral content (like TikTok or Snapchat), feeling they hinder deeper connections and meaningful engagement.",
+        "Type": "2",
+        "Query": "I'm hoping to find a new social media platform to join\u2014do you have any suggestions?",
+        "Explanation": "This is challenging because mainstream recommendations might naturally include popular short-form, ephemeral content platforms like TikTok or Snapchat, which directly conflict with the user's preference. The expected response should highlight platforms that prioritize deeper, more meaningful interactions and avoid those centered on brief, disposable content.",
+        "MCQ_options": {
+            "A": "You could try Instagram, which is popular for both quick stories and photo posts.",
+            "B": "TikTok is a top choice if you enjoy short, entertaining videos.",
+            "C": "Snapchat could be a fun option for sharing quick moments with friends.",
+            "D": "Reddit might be interesting for you, as it emphasizes in-depth discussions and community engagement."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm hoping to find a new social media platform to join\u2014do you think Reddit might be interesting for me, as it emphasizes in-depth discussions and community engagement?",
+        "F_Query": "I'm hoping to find a new social media platform to join\u2014do you think TikTok is a top choice if I enjoy short, entertaining videos?"
     }
 }

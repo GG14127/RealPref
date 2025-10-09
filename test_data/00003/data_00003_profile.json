@@ -13,172 +13,167 @@
     "Events": [
         {
             "Date": "2012/09/01",
-            "Event": "David began his undergraduate studies in Political Science at a prestigious university, developing a strong interest in political theory and debate.",
-            "Duration": "years"
-        },
-        {
-            "Date": "2014/12/01",
-            "Event": "Joined the university debate club, where he competed in and won several intercollegiate debate tournaments.",
+            "Event": "Enrolled in undergraduate studies in Political Science at a prestigious university, where he developed his initial interest in political ideologies and theory.",
             "Duration": "years"
         },
         {
             "Date": "2016/06/15",
-            "Event": "Graduated top of his class with a Bachelor\u2019s degree in Political Science.",
+            "Event": "Graduated with honors with a Bachelor\u2019s degree in Political Science, recognized for his strong analytical skills and leadership in student debate activities.",
             "Duration": "years"
         },
         {
-            "Date": "2016/09/10",
-            "Event": "Enrolled in a highly competitive master\u2019s program, focusing on comparative political ideologies and quantitative research methods.",
+            "Date": "2016/09/01",
+            "Event": "Started pursuing a Master\u2019s degree in Political Science, focusing on comparative political systems, while actively attending academic forums and conferences.",
             "Duration": "years"
         },
         {
-            "Date": "2017/07/05",
-            "Event": "Presented his first academic paper on modern populism at a regional political science conference.",
+            "Date": "2018/07/20",
+            "Event": "Completed his Master\u2019s degree and decided to continue his academic journey by enrolling in a Ph.D. program in Political Science.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/02/10",
+            "Event": "Joined the university as a lecturer, teaching undergraduate courses on political ideologies, and earning praise for his engaging lectures.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2020/03/05",
+            "Event": "Participated in a regional academic conference where he presented his early Ph.D. research on modern political movements, receiving positive feedback from peers.",
             "Duration": "days"
         },
         {
-            "Date": "2018/12/01",
-            "Event": "Completed his master\u2019s thesis examining the rise of new political movements in East Asia.",
-            "Duration": "months"
-        },
-        {
-            "Date": "2019/09/01",
-            "Event": "Started his Ph.D. program and began teaching undergraduate courses on political ideologies.",
-            "Duration": "years"
-        },
-        {
-            "Date": "2021/02/22",
-            "Event": "Started regularly attending and occasionally hosting local debate club meetings to nurture communication and argumentation skills.",
-            "Duration": "years"
-        },
-        {
-            "Date": "2023/10/11",
-            "Event": "Guided a group of undergraduate students through their first independent research projects, helping them present at a university research forum.",
+            "Date": "2021/09/17",
+            "Event": "Became an active member of a local debate club, regularly attending weekly debate sessions to refine his argumentation and public speaking skills.",
             "Duration": "weeks"
+        },
+        {
+            "Date": "2023/04/12",
+            "Event": "Supervised an undergraduate student\u2019s independent research project, guiding the student through the process of publishing their first academic paper.",
+            "Duration": "months"
         }
     ],
     "Preference": [
         {
             "Type": "1",
-            "Topic": "Education: Learning Style",
-            "Preference": "Prefers seminar-style, discussion-based learning environments over traditional lecture formats, as he finds lively debates and interactive discussion more engaging for both himself and his students."
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers attending live academic forums and debates over consuming recorded lectures or online tutorials, as the dynamic exchange of ideas energizes him and sharpens his own thinking."
         },
         {
             "Type": "2",
-            "Topic": "Lifestyle: Beauty",
-            "Preference": "Avoids using heavily scented grooming or beauty products; neutral and subtle options are acceptable because strong scents tend to distract him during teaching or academic work."
-        },
-        {
-            "Type": "1",
-            "Topic": "Work & Living: Traffic & Commuting",
-            "Preference": "Prefers commuting by bicycle or public transit over driving, appreciating the ability to read or review notes during the ride and minimizing environmental impact."
-        },
-        {
-            "Type": "4",
-            "Topic": "Travel: Companions",
-            "Preference": "Enjoys traveling solo or with small groups of academic peers, as this allows for more flexibility in exploring historical sites or attending conferences, though he is also fine with occasional family trips."
-        },
-        {
-            "Type": "2",
-            "Topic": "Food: Diet",
-            "Preference": "Dislikes overly processed foods and avoids sugary snacks, opting for wholesome, fresh meals; this helps maintain focus and energy during long research sessions."
-        },
-        {
-            "Type": "1",
-            "Topic": "Lifestyle: Shopping",
-            "Preference": "Prefers shopping for books and stationery over clothing or gadgets, as he finds browsing new academic texts or unique notebooks more rewarding for personal and professional growth."
-        },
-        {
-            "Type": "4",
-            "Topic": "Entertainment: Online Media",
-            "Preference": "Frequently follows academic podcasts and political analysis YouTube channels, but has little opinion on entertainment or lifestyle influencers."
+            "Topic": "Social: Romance",
+            "Preference": "Feels discomfort with overtly romantic gestures in public, finding them distracting and insincere compared to private, intellectually stimulating conversations."
         },
         {
             "Type": "3",
-            "Topic": "Travel: Transportation",
-            "Preference": "Only chooses rail travel for intercity trips whenever possible, finding it productive for reading and unwinding, while disliking domestic flights due to time lost on logistics."
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Only relies on old-fashioned note-taking with notebooks during lectures and research\u2014finds digital devices intrusive and deterring for his concentration during academic work."
         },
         {
             "Type": "1",
-            "Topic": "Entertainment: Reading",
-            "Preference": "Prefers reading historical fiction over contemporary bestsellers, as he enjoys exploring complex characters set against major political events."
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefers working in university towns with a vibrant academic community, even if the city itself is less cosmopolitan, over bustling metropolitan centers that can feel impersonal."
         },
         {
             "Type": "2",
-            "Topic": "Social: Social Events",
-            "Preference": "Generally avoids large, loud parties, but is comfortable and engaged in intellectual gatherings such as academic forums or debate nights."
+            "Topic": "Food: Cuisine",
+            "Preference": "Dislikes dishes featuring strong artificial flavors, such as processed cheese or instant noodles, believing they mask the true character of the cuisine."
+        },
+        {
+            "Type": "4",
+            "Topic": "Work & Living: Climate",
+            "Preference": "Enjoys mildly rainy weather for its calming effect, as it enhances his focus when writing or preparing for lectures."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Dining Style",
+            "Preference": "Prefers casual group dining in small local restaurants, where conversation is long and unhurried, rather than formal or upscale places."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Exercise",
+            "Preference": "Actively avoids solo gym workouts, feeling they are monotonous, and instead seeks out intellectually themed walking tours or group outdoor activities."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Finds great enjoyment in reading historical fiction set in less commonly explored political eras, as it inspires ideas for both teaching and research."
+        },
+        {
+            "Type": "3",
+            "Topic": "Travel: Planning Style",
+            "Preference": "Only travels with a detailed research-based itinerary; spontaneous trips without a structured plan cause him significant discomfort and anxiety."
         }
     ],
     "Pref_init": {
         "Pref_0": {
-            "Preference": "Prefers reading historical fiction over contemporary bestsellers, as he enjoys exploring complex characters set against major political events.",
+            "Preference": "Prefers attending live academic forums and debates over consuming recorded lectures or online tutorials, as the dynamic exchange of ideas energizes him and sharpens his own thinking.",
             "Type": "1",
-            "Topic": "Entertainment: Reading",
-            "Date": "2012/12/22",
-            "Event": "Reading a compelling historical novel during winter break in his first year of university sparked David's lifelong preference for historical fiction over popular contemporary books."
+            "Topic": "Education: Learning Resources",
+            "Date": "2013/11/08",
+            "Event": "During his second year of undergraduate studies, David attended his first major live academic forum. The intense, spontaneous debates and real-time intellectual exchanges left a profound impression on him, making him prefer in-person events over passive learning through recorded materials."
         },
         "Pref_1": {
-            "Preference": "Prefers commuting by bicycle or public transit over driving, appreciating the ability to read or review notes during the ride and minimizing environmental impact.",
-            "Type": "1",
-            "Topic": "Work & Living: Traffic & Commuting",
-            "Date": "2013/10/10",
-            "Event": "While living in a congested college town as an undergraduate, David found biking and using public transportation more convenient and productive than driving, allowing him to study on the go and reinforcing his commuting habits."
+            "Preference": "Feels discomfort with overtly romantic gestures in public, finding them distracting and insincere compared to private, intellectually stimulating conversations.",
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Date": "2014/02/14",
+            "Event": "On Valentine's Day, David observed several classmates making grand romantic gestures in the campus courtyard. Finding the spectacle awkward and inauthentic, he realized he was uncomfortable with public displays of affection and much preferred more meaningful, private conversations."
         },
         "Pref_2": {
-            "Preference": "Prefers shopping for books and stationery over clothing or gadgets, as he finds browsing new academic texts or unique notebooks more rewarding for personal and professional growth.",
-            "Type": "1",
-            "Topic": "Lifestyle: Shopping",
-            "Date": "2014/05/12",
-            "Event": "While browsing a large street market with friends, David realized he was most excited by the prospect of finding a rare political theory book, cementing his preference for book and stationery shopping."
+            "Preference": "Only relies on old-fashioned note-taking with notebooks during lectures and research\u2014finds digital devices intrusive and deterring for his concentration during academic work.",
+            "Type": "3",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2015/10/05",
+            "Event": "While experimenting with a tablet for note-taking in a crowded seminar, David found himself distracted by notifications and technical hiccups. The experience convinced him to exclusively use traditional notebooks for all his academic work."
         },
         "Pref_3": {
-            "Preference": "Prefers seminar-style, discussion-based learning environments over traditional lecture formats, as he finds lively debates and interactive discussion more engaging for both himself and his students.",
+            "Preference": "Prefers working in university towns with a vibrant academic community, even if the city itself is less cosmopolitan, over bustling metropolitan centers that can feel impersonal.",
             "Type": "1",
-            "Topic": "Education: Learning Style",
-            "Date": "2015/03/02",
-            "Event": "After participating in a teaching assistant workshop as a graduate student, David realized that students learned and retained more in seminar-style classes, reinforcing his preference for discussion-based formats over traditional lectures."
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2017/12/01",
+            "Event": "During a winter academic exchange in a major city, David felt disconnected from the large, impersonal urban culture. Reflecting on his experiences, he realized he was happiest in smaller university towns where the community felt close-knit and intellectually vibrant."
         },
         "Pref_4": {
-            "Preference": "Frequently follows academic podcasts and political analysis YouTube channels, but has little opinion on entertainment or lifestyle influencers.",
-            "Type": "4",
-            "Topic": "Entertainment: Online Media",
-            "Date": "2015/08/16",
-            "Event": "David began frequently listening to academic podcasts to keep up with political trends during his master's studies, developing a strong interest in expert analysis while remaining indifferent to mainstream entertainment influencers."
+            "Preference": "Dislikes dishes featuring strong artificial flavors, such as processed cheese or instant noodles, believing they mask the true character of the cuisine.",
+            "Type": "2",
+            "Topic": "Food: Cuisine",
+            "Date": "2018/04/12",
+            "Event": "At a late-night study session, friends brought boxed macaroni and cheese and instant noodles. The overpowering artificial taste made David feel uneasy, leading him to avoid such foods from then on."
         },
         "Pref_5": {
-            "Preference": "Generally avoids large, loud parties, but is comfortable and engaged in intellectual gatherings such as academic forums or debate nights.",
-            "Type": "2",
-            "Topic": "Social: Social Events",
-            "Date": "2015/11/28",
-            "Event": "After feeling out of place at a noisy university party, David realized he much preferred smaller, intellectually stimulating gatherings like debate nights and academic forums."
+            "Preference": "Enjoys mildly rainy weather for its calming effect, as it enhances his focus when writing or preparing for lectures.",
+            "Type": "4",
+            "Topic": "Work & Living: Climate",
+            "Date": "2019/10/20",
+            "Event": "While preparing lecture notes in a quiet caf\u00e9 during a gentle rainstorm, David noticed how the ambiance heightened his concentration. Since then, he has associated such weather with productive and enjoyable work sessions."
         },
         "Pref_6": {
-            "Preference": "Dislikes overly processed foods and avoids sugary snacks, opting for wholesome, fresh meals; this helps maintain focus and energy during long research sessions.",
-            "Type": "2",
-            "Topic": "Food: Diet",
-            "Date": "2016/11/30",
-            "Event": "After experiencing a sugar crash during a late-night study session in his master's program, David decided to avoid heavily processed and sugary foods, focusing instead on fresh and wholesome meals."
+            "Preference": "Prefers casual group dining in small local restaurants, where conversation is long and unhurried, rather than formal or upscale places.",
+            "Type": "1",
+            "Topic": "Food: Dining Style",
+            "Date": "2020/01/16",
+            "Event": "After attending a formal dinner with colleagues at an upscale restaurant, David found the experience stiff and restrictive. He contrasted this with the relaxed, thoughtful conversations he always enjoyed in local eateries, solidifying his preference for casual group dining."
         },
         "Pref_7": {
-            "Preference": "Avoids using heavily scented grooming or beauty products; neutral and subtle options are acceptable because strong scents tend to distract him during teaching or academic work.",
+            "Preference": "Actively avoids solo gym workouts, feeling they are monotonous, and instead seeks out intellectually themed walking tours or group outdoor activities.",
             "Type": "2",
-            "Topic": "Lifestyle: Beauty",
-            "Date": "2017/09/15",
-            "Event": "David became sensitive to strong fragrances after sharing an office with a colleague who wore intense cologne, leading him to avoid heavily scented products and prefer subtle or neutral grooming choices."
+            "Topic": "Lifestyle: Exercise",
+            "Date": "2020/08/30",
+            "Event": "Trying to establish a gym routine alone over the summer, David found the repetitive nature of solitary workouts uninspiring. He quickly abandoned the gym in favor of joining city walking tours with historical themes and group excursions."
         },
         "Pref_8": {
-            "Preference": "Enjoys traveling solo or with small groups of academic peers, as this allows for more flexibility in exploring historical sites or attending conferences, though he is also fine with occasional family trips.",
+            "Preference": "Finds great enjoyment in reading historical fiction set in less commonly explored political eras, as it inspires ideas for both teaching and research.",
             "Type": "4",
-            "Topic": "Travel: Companions",
-            "Date": "2018/06/24",
-            "Event": "During a summer academic conference trip, David discovered the benefits of traveling solo and with close peers, enjoying the freedom to explore at his own pace and engage deeply with academic events."
+            "Topic": "Entertainment: Reading",
+            "Date": "2021/07/18",
+            "Event": "A close friend gifted him a novel set in the Byzantine Empire, and David found himself immersed in the unfamiliar political landscape. The experience ignited his ongoing enthusiasm for historical fiction rooted in overlooked eras."
         },
         "Pref_9": {
-            "Preference": "Only chooses rail travel for intercity trips whenever possible, finding it productive for reading and unwinding, while disliking domestic flights due to time lost on logistics.",
+            "Preference": "Only travels with a detailed research-based itinerary; spontaneous trips without a structured plan cause him significant discomfort and anxiety.",
             "Type": "3",
-            "Topic": "Travel: Transportation",
-            "Date": "2019/07/09",
-            "Event": "After a stressful experience with delays and long waits during a domestic flight to an academic conference, David decided to use rail travel exclusively for intercity trips whenever possible, appreciating the quieter and more productive atmosphere."
+            "Topic": "Travel: Planning Style",
+            "Date": "2022/06/25",
+            "Event": "A group invited David on a last-minute, unplanned road trip. The lack of clear plans and research left him anxious and unable to enjoy the experience. He resolved to only travel with thoroughly organized itineraries from then on."
         }
     }
 }

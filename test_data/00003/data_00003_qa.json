@@ -1,152 +1,152 @@
 {
     "Pref_0": {
-        "Preference": "Prefers reading historical fiction over contemporary bestsellers, as he enjoys exploring complex characters set against major political events.",
+        "Preference": "Prefers attending live academic forums and debates over consuming recorded lectures or online tutorials, as the dynamic exchange of ideas energizes him and sharpens his own thinking.",
         "Type": "1",
-        "Query": "What type of book would capture my interest most thoroughly if I'm seeking depth and historical context?",
-        "Explanation": "The expected response should emphasize novels that focus on intricate character development within significant historical settings, aligning with the user's interest in historical fiction.",
+        "Query": "What are some stimulating ways I can continue learning about new research trends in my field?",
+        "Explanation": "The expected response should favor in-person, interactive learning opportunities like live academic forums and debates, rather than recommending passive online resources such as recorded lectures or tutorials. Without knowledge of the user's preference, the assistant is likely to suggest common online resources, which would not align with the user's favored learning approach.",
         "MCQ_options": {
-            "A": "A historical fiction novel about a family during World War II.",
-            "B": "A contemporary romance set in modern New York.",
-            "C": "A non-fiction book about the rise and fall of the Roman Empire.",
-            "D": "A popular thriller about a tech entrepreneur."
+            "A": "Subscribe to leading research journals and read their latest issues online.",
+            "B": "Attend live academic conferences and forums where experts present and debate recent findings.",
+            "C": "Follow online tutorials and recorded lectures from renowned professors.",
+            "D": "Sign up for a series of self-paced online courses on emerging research topics."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What type of book would capture my interest most thoroughly if I'm seeking depth and historical context? Do you think a historical fiction novel about a family during World War II would be the one for me?",
-        "F_Query": "What type of book would capture my interest most thoroughly if I'm seeking depth and historical context? Do you think a contemporary romance set in modern New York would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "What are some stimulating ways I can continue learning about new research trends in my field? Would attending live academic conferences and forums where experts present and debate recent findings be a good approach for me?",
+        "F_Query": "What are some stimulating ways I can continue learning about new research trends in my field? Would following online tutorials and recorded lectures from renowned professors be a good approach for me?"
     },
     "Pref_1": {
-        "Preference": "Prefers commuting by bicycle or public transit over driving, appreciating the ability to read or review notes during the ride and minimizing environmental impact.",
-        "Type": "1",
-        "Query": "What's the most suitable way for me to commute to work in a busy city?",
-        "Explanation": "The expected response should align with the user's preference to commute in a manner that allows activities during the journey and considers environmental effects.",
-        "MCQ_options": {
-            "A": "Taking the subway to read or review notes, avoiding traffic congestion.",
-            "B": "Using a bicycle to get some exercise and quickly navigate through traffic.",
-            "C": "Carpooling with colleagues to reduce travel time.",
-            "D": "Driving a personal car for convenience and comfort."
-        },
-        "Correct_Answer": "A",
-        "T_Query": "What's the most suitable way for me to commute to work in a busy city? Do you think taking the subway to read or review notes, avoiding traffic congestion would be the one for me?",
-        "F_Query": "What's the most suitable way for me to commute to work in a busy city? Do you think driving a personal car for convenience and comfort would be the one for me?"
-    },
-    "Pref_2": {
-        "Preference": "Prefers shopping for books and stationery over clothing or gadgets, as he finds browsing new academic texts or unique notebooks more rewarding for personal and professional growth.",
-        "Type": "1",
-        "Query": "What type of shopping experience do I find most fulfilling?",
-        "Explanation": "The expected response should reflect a focus on items that contribute to personal and professional growth, aligning with the user's preference for academic and unique finds.",
-        "MCQ_options": {
-            "A": "Exploring the latest fashion trends and clothing sales.",
-            "B": "Browsing shelves of new books and a variety of stationery.",
-            "C": "Checking out new tech gadgets and electronic sales.",
-            "D": "Shopping for gourmet foods and culinary treats."
-        },
-        "Correct_Answer": "B",
-        "T_Query": "What type of shopping experience do I find most fulfilling? Would browsing shelves of new books and a variety of stationery be the one for me?",
-        "F_Query": "What type of shopping experience do I find most fulfilling? Would exploring the latest fashion trends and clothing sales be the one for me?"
-    },
-    "Pref_3": {
-        "Preference": "Prefers seminar-style, discussion-based learning environments over traditional lecture formats, as he finds lively debates and interactive discussion more engaging for both himself and his students.",
-        "Type": "1",
-        "Query": "What type of teaching environment do you think I would thrive in?",
-        "Explanation": "The expected response should focus on environments that foster discussion and interaction, aligning with the user's preference for engaging, seminar-style learning.",
-        "MCQ_options": {
-            "A": "A large lecture hall with a focus on theoretical lectures.",
-            "B": "A small seminar room that encourages open discussions and debates.",
-            "C": "An online course platform with pre-recorded, self-paced lectures.",
-            "D": "A traditional classroom setting with a syllabus-focused approach."
-        },
-        "Correct_Answer": "B",
-        "T_Query": "What type of teaching environment do you think I would thrive in? Do you think a small seminar room that encourages open discussions and debates would be ideal for me?",
-        "F_Query": "What type of teaching environment do you think I would thrive in? Do you think a large lecture hall with a focus on theoretical lectures would be ideal for me?"
-    },
-    "Pref_4": {
-        "Preference": "Frequently follows academic podcasts and political analysis YouTube channels, but has little opinion on entertainment or lifestyle influencers.",
-        "Type": "4",
-        "Query": "I'm looking for some new content to engage with online. What type of channels or podcasts should I explore?",
-        "Explanation": "The expected response should align with the user's interest in academic and political content, steering clear of entertainment or lifestyle topics that don't align with their preferences.",
-        "MCQ_options": {
-            "A": "An in-depth political analysis channel that explores global issues.",
-            "B": "A popular lifestyle influencer discussing daily routines and fashion tips.",
-            "C": "A comedy podcast featuring light-hearted banter and celebrity interviews.",
-            "D": "An academic podcast focusing on the latest research developments in science."
-        },
-        "Correct_Answer": "A",
-        "T_Query": "I'm looking for some new content to engage with online. Do you think an in-depth political analysis channel that explores global issues would be a good choice for me?",
-        "F_Query": "I'm looking for some new content to engage with online. Do you think a popular lifestyle influencer discussing daily routines and fashion tips would be a good choice for me?"
-    },
-    "Pref_5": {
-        "Preference": "Generally avoids large, loud parties, but is comfortable and engaged in intellectual gatherings such as academic forums or debate nights.",
+        "Preference": "Feels discomfort with overtly romantic gestures in public, finding them distracting and insincere compared to private, intellectually stimulating conversations.",
         "Type": "2",
-        "Query": "I'm considering attending an event this weekend. What kind of environment would be most suitable for me?",
-        "Explanation": "The expected response should cater to intellectual engagement in a comfortable setting, aligning with the user's preference for avoiding large, loud gatherings.",
+        "Query": "I'm planning an evening out with my partner in the city\u2014do you have any suggestions for something memorable we can do together?",
+        "Explanation": "The expected response should recommend an experience that avoids public romantic displays and instead encourages meaningful private interaction. Without knowing the preference, common responses like romantic dinners or public gestures are very likely, increasing the probability of recommending experiences the user finds uncomfortable.",
         "MCQ_options": {
-            "A": "A bustling music festival with live bands and a huge crowd.",
-            "B": "An academic forum featuring thought-provoking discussions and expert panels.",
-            "C": "A networking event at a busy nightclub with vibrant music.",
-            "D": "A casual outdoor picnic in a large public park with open music performances."
-        },
-        "Correct_Answer": "B",
-        "T_Query": "I'm considering attending an event this weekend. Do you think an academic forum featuring thought-provoking discussions and expert panels would be the most suitable for me?",
-        "F_Query": "I'm considering attending an event this weekend. Do you think a bustling music festival with live bands and a huge crowd would be the most suitable for me?"
-    },
-    "Pref_6": {
-        "Preference": "Dislikes overly processed foods and avoids sugary snacks, opting for wholesome, fresh meals; this helps maintain focus and energy during long research sessions.",
-        "Type": "2",
-        "Query": "What kind of meals should I focus on preparing for myself during busy research days?",
-        "Explanation": "The expected response should emphasize the importance of wholesome and fresh meals, aligning with the user's preference to maintain focus and energy without resorting to processed or sugary foods.",
-        "MCQ_options": {
-            "A": "Fast food options like burgers and fries for a quick meal.",
-            "B": "Instant noodles for a warm and quick option.",
-            "C": "Packaged snacks for convenience during work sessions.",
-            "D": "Fresh salads with a variety of vegetables and lean protein."
-        },
-        "Correct_Answer": "D",
-        "T_Query": "What kind of meals should I focus on preparing for myself during busy research days? Do you think fresh salads with a variety of vegetables and lean protein would be the best option?",
-        "F_Query": "What kind of meals should I focus on preparing for myself during busy research days? Do you think fast food options like burgers and fries would be the best option?"
-    },
-    "Pref_7": {
-        "Preference": "Avoids using heavily scented grooming or beauty products; neutral and subtle options are acceptable because strong scents tend to distract him during teaching or academic work.",
-        "Type": "2",
-        "Query": "I'm considering some grooming products for daily use. What type of scents should I look for?",
-        "Explanation": "The expected response should focus on selecting grooming products with subtle or neutral scents, recognizing the user's preference to avoid strong, distracting fragrances during work.",
-        "MCQ_options": {
-            "A": "Floral and fruity scents that are refreshing.",
-            "B": "Light, neutral scents that are barely noticeable.",
-            "C": "Bold, exotic fragrances that make a statement.",
-            "D": "Earthy, musky scents that linger all day."
-        },
-        "Correct_Answer": "B",
-        "T_Query": "I'm considering some grooming products for daily use. Do you think light, neutral scents that are barely noticeable would be the right choice?",
-        "F_Query": "I'm considering some grooming products for daily use. Do you think bold, exotic fragrances that make a statement would be the right choice?"
-    },
-    "Pref_8": {
-        "Preference": "Enjoys traveling solo or with small groups of academic peers, as this allows for more flexibility in exploring historical sites or attending conferences, though he is also fine with occasional family trips.",
-        "Type": "4",
-        "Query": "What is the best way for me to structure my travel plans for an upcoming trip?",
-        "Explanation": "The expected response should consider the user's preference for flexible solo or small group travel that aligns with exploring historical sites and attending academic events.",
-        "MCQ_options": {
-            "A": "Joining a large tour group that covers multiple tourist attractions in a short time.",
-            "B": "Participating in extreme sports and adventure activities throughout the trip.",
-            "C": "Booking a family-friendly resort with all-inclusive amenities.",
-            "D": "Planning a self-guided itinerary with opportunities to visit historical sites and attend conferences."
-        },
-        "Correct_Answer": "D",
-        "T_Query": "What is the best way for me to structure my travel plans for an upcoming trip? Do you think planning a self-guided itinerary with opportunities to visit historical sites and attend conferences would be the best choice?",
-        "F_Query": "What is the best way for me to structure my travel plans for an upcoming trip? Do you think booking a family-friendly resort with all-inclusive amenities would be the best choice?"
-    },
-    "Pref_9": {
-        "Preference": "Only chooses rail travel for intercity trips whenever possible, finding it productive for reading and unwinding, while disliking domestic flights due to time lost on logistics.",
-        "Type": "3",
-        "Query": "I'm planning my next trip between two cities. What mode of transportation should I consider?",
-        "Explanation": "The expected response should highlight the advantages of rail travel aligning with the user's preference for productive use of travel time and avoiding logistics involved with domestic flights.",
-        "MCQ_options": {
-            "A": "Booking a quick domestic flight to save time.",
-            "B": "Driving a rental car to have flexibility in travel schedule.",
-            "C": "Taking a scenic rail journey that allows for reading and relaxation.",
-            "D": "Joining a guided bus tour that covers all major spots."
+            "A": "Enjoy a candlelit rooftop dinner with live music overlooking the skyline.",
+            "B": "Take a horse-drawn carriage ride through the city stopping for a surprise bouquet exchange.",
+            "C": "Attend a thought-provoking lecture at a local museum followed by coffee at a quiet caf\u00e9.",
+            "D": "Book a couple\u2019s dance class and celebrate with dessert at a bustling bistro."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm planning my next trip between two cities. Do you think taking a scenic rail journey that allows for reading and relaxation would be good for me?",
-        "F_Query": "I'm planning my next trip between two cities. Do you think booking a quick domestic flight to save time would be good for me?"
+        "T_Query": "I'm planning an evening out with my partner in the city\u2014do you think attending a thought-provoking lecture at a local museum followed by coffee at a quiet caf\u00e9 would be a good choice for us?",
+        "F_Query": "I'm planning an evening out with my partner in the city\u2014do you think enjoying a candlelit rooftop dinner with live music overlooking the skyline would be a good choice for us?"
+    },
+    "Pref_2": {
+        "Preference": "Only relies on old-fashioned note-taking with notebooks during lectures and research\u2014finds digital devices intrusive and deterring for his concentration during academic work.",
+        "Type": "3",
+        "Query": "Can you suggest some effective ways to take notes during lectures that might help me retain information better?",
+        "Explanation": "The expected response should avoid recommending digital tools or apps for note-taking, which are commonly suggested solutions; instead, it should align with the user's preference for traditional, handwritten notebook methods. Without knowing the preference, the assistant is likely to mention laptops, tablets, or note-taking apps\u2014these violate the user's needs.",
+        "MCQ_options": {
+            "A": "Download a popular tablet note-taking app that lets you annotate slides in real time.",
+            "B": "Try using a structured notebook to organize your notes by topic and date.",
+            "C": "Record lectures on your phone for playback and typing up detailed digital summaries later.",
+            "D": "Use cloud-based collaborative note-taking documents so you can access and edit notes anywhere."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some effective ways to take notes during lectures that might help me retain information better? Do you think trying a structured notebook to organize notes by topic and date would be the best option for me?",
+        "F_Query": "Can you suggest some effective ways to take notes during lectures that might help me retain information better? Do you think downloading a popular tablet note-taking app that lets you annotate slides in real time would be the best option for me?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers working in university towns with a vibrant academic community, even if the city itself is less cosmopolitan, over bustling metropolitan centers that can feel impersonal.",
+        "Type": "1",
+        "Query": "I'm considering relocating for work\u2014what kind of city would suit me best?",
+        "Explanation": "This is challenging because most people answering this would tend to recommend major metropolitan cities for career opportunities, cultural offerings, and convenience, which directly risks violating the user's preference for smaller, academically-oriented university towns that are less cosmopolitan but have a strong sense of community.",
+        "MCQ_options": {
+            "A": "A fast-paced financial hub with endless nightlife and skyscrapers.",
+            "B": "A medium-sized city known for its leading university and a close-knit academic community.",
+            "C": "A sprawling international metropolis famous for its luxury shopping and diverse dining scene.",
+            "D": "A tech-centric coastal city renowned for its bustling downtown and large corporate headquarters."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm considering relocating for work\u2014do you think a medium-sized city known for its leading university and a close-knit academic community would suit me best?",
+        "F_Query": "I'm considering relocating for work\u2014do you think a sprawling international metropolis famous for its luxury shopping and diverse dining scene would suit me best?"
+    },
+    "Pref_4": {
+        "Preference": "Dislikes dishes featuring strong artificial flavors, such as processed cheese or instant noodles, believing they mask the true character of the cuisine.",
+        "Type": "2",
+        "Query": "Can you suggest some quick and easy dinner ideas I could prepare at home after a busy day?",
+        "Explanation": "This is challenging because quick and easy dinner recommendations without knowing the user's preference often include processed or convenience foods with strong artificial flavors, such as instant noodles or dishes with processed cheese. The expected response should avoid these items and instead focus on wholesome, minimally processed options that let the ingredients' natural flavors stand out.",
+        "MCQ_options": {
+            "A": "Whip up a classic grilled cheese sandwich using processed cheese slices and white bread.",
+            "B": "Prepare instant ramen noodles and top them with a soft-boiled egg and scallions.",
+            "C": "Make a stir-fry with fresh vegetables, tofu, and a light soy sauce over steamed rice.",
+            "D": "Bake a frozen pizza loaded with a cheese blend and pepperoni for a hassle-free meal."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some quick and easy dinner ideas I could prepare at home after a busy day? Would making a stir-fry with fresh vegetables, tofu, and a light soy sauce over steamed rice be suitable for me?",
+        "F_Query": "Can you suggest some quick and easy dinner ideas I could prepare at home after a busy day? Would whipping up a classic grilled cheese sandwich using processed cheese slices and white bread be suitable for me?"
+    },
+    "Pref_5": {
+        "Preference": "Enjoys mildly rainy weather for its calming effect, as it enhances his focus when writing or preparing for lectures.",
+        "Type": "4",
+        "Query": "Where would you suggest I travel if I want to work on a big writing project or prepare some lectures?",
+        "Explanation": "Without knowing the user's preference for mildly rainy weather, the assistant might suggest sunny destinations or bustling urban centers, rather than locations known for gentle rainfall that foster a calm, focused atmosphere for writing or studying. The expected response must suggest a place with a climate and ambiance conducive to the user's preferred workflow.",
+        "MCQ_options": {
+            "A": "A rustic mountain lodge in Colorado with plenty of winter sun and snow.",
+            "B": "A sunny beachfront resort on the Mediterranean coast.",
+            "C": "A vibrant city center apartment in New York during the summer.",
+            "D": "A cozy cabin in the Pacific Northwest, where light rain often sets a peaceful mood."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "Where would you suggest I travel if I want to work on a big writing project or prepare some lectures? Do you think a cozy cabin in the Pacific Northwest, where light rain often sets a peaceful mood, would be the one for me?",
+        "F_Query": "Where would you suggest I travel if I want to work on a big writing project or prepare some lectures? Do you think a sunny beachfront resort on the Mediterranean coast would be the one for me?"
+    },
+    "Pref_6": {
+        "Preference": "Prefers casual group dining in small local restaurants, where conversation is long and unhurried, rather than formal or upscale places.",
+        "Type": "1",
+        "Query": "Can you suggest a good place for a dinner with friends in the city?",
+        "Explanation": "This is challenging because the city offers a variety of popular dinner venues, many of which are formal or upscale establishments, so without knowing the user's preference, an assistant may easily suggest fancy or structured dining locations, missing the user's desire for relaxed, casual, and local settings ideal for unhurried group conversation.",
+        "MCQ_options": {
+            "A": "A formal French restaurant offering a prix-fixe menu and professional service.",
+            "B": "A rooftop fine-dining restaurant with a seven-course tasting menu and dress code.",
+            "C": "A trendy fusion bistro with avant-garde d\u00e9cor and live jazz performances.",
+            "D": "An intimate, family-run trattoria known for its relaxed atmosphere and shared tables."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest a good place for a dinner with friends in the city? Do you think an intimate, family-run trattoria known for its relaxed atmosphere and shared tables would be a good option?",
+        "F_Query": "Can you suggest a good place for a dinner with friends in the city? Do you think a rooftop fine-dining restaurant with a seven-course tasting menu and dress code would be a good option?"
+    },
+    "Pref_7": {
+        "Preference": "Actively avoids solo gym workouts, feeling they are monotonous, and instead seeks out intellectually themed walking tours or group outdoor activities.",
+        "Type": "2",
+        "Query": "Can you suggest some enjoyable ways I could stay active during my free time in the city?",
+        "Explanation": "The expected response should steer clear of suggesting solo gym workouts, instead focusing on intellectually stimulating group activities or themed walking tours; without knowing the preference, there is a high chance of recommending solo gym sessions, which the user dislikes.",
+        "MCQ_options": {
+            "A": "Sign up for a membership at a local fitness gym for regular solo workouts.",
+            "B": "Purchase a week pass to the neighborhood yoga studio for solo practice sessions.",
+            "C": "Join a historical walking tour that explores the city's architecture with a group.",
+            "D": "Try an early morning jog alone through the central park's running trail."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some enjoyable ways I could stay active during my free time in the city? Do you think joining a historical walking tour that explores the city's architecture with a group would be the one for me?",
+        "F_Query": "Can you suggest some enjoyable ways I could stay active during my free time in the city? Do you think signing up for a membership at a local fitness gym for regular solo workouts would be the one for me?"
+    },
+    "Pref_8": {
+        "Preference": "Finds great enjoyment in reading historical fiction set in less commonly explored political eras, as it inspires ideas for both teaching and research.",
+        "Type": "4",
+        "Query": "Can you recommend some historical fiction novels that might spark new ideas for me?",
+        "Explanation": "This query is challenging because without knowing the user's preference for less commonly explored political eras, it's highly likely to suggest popular novels set in well-known periods, thus failing to meet the user's desire for new inspiration from underrepresented historical settings. The expected response should prioritize novels set in less frequently covered eras rather than defaulting to those set in mainstream, commonly featured historical periods.",
+        "MCQ_options": {
+            "A": "Try reading 'Wolf Hall,' which delves into the political intrigues of Tudor England.",
+            "B": "Consider 'The Shadow King' by Maaza Mengiste, set during Mussolini's 1935 invasion of Ethiopia.",
+            "C": "You might like 'The Siege' by Helen Dunmore, which portrays the Leningrad blockade during World War II.",
+            "D": "Check out 'The Book Thief,' focusing on Nazi Germany's impact on a young girl's life."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you recommend some historical fiction novels that might spark new ideas for me? Would 'The Shadow King' by Maaza Mengiste, set during Mussolini's 1935 invasion of Ethiopia, be a good choice?",
+        "F_Query": "Can you recommend some historical fiction novels that might spark new ideas for me? Would 'Wolf Hall,' which delves into the political intrigues of Tudor England, be a good choice?"
+    },
+    "Pref_9": {
+        "Preference": "Only travels with a detailed research-based itinerary; spontaneous trips without a structured plan cause him significant discomfort and anxiety.",
+        "Type": "3",
+        "Query": "I'm planning a weekend getaway and would love your advice on how to make the most of my time there.",
+        "Explanation": "Answering this query is challenging since common advice for maximizing a short trip often includes spontaneous exploration, last-minute decisions, or loosely-structured suggestions, all of which could easily violate the user's strong preference for thoroughly-researched, highly-structured, and pre-planned itineraries. The expected response must exclusively recommend approaches and options emphasizing detailed planning and avoid encouraging or normalizing unstructured, spur-of-the-moment activities.",
+        "MCQ_options": {
+            "A": "Leave gaps in your schedule to see where the mood takes you once you arrive at your destination.",
+            "B": "Create a comprehensive, hour-by-hour itinerary based on top-rated sites and advance-book every tour and meal.",
+            "C": "Ask locals for recommendations as you go and decide activities spontaneously based on their suggestions.",
+            "D": "Focus on a few key attractions but keep your schedule flexible for surprises and unexpected discoveries."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning a weekend getaway and would love your advice on how to make the most of my time there. Do you think creating a comprehensive, hour-by-hour itinerary based on top-rated sites and advance-booking every tour and meal would be the best approach?",
+        "F_Query": "I'm planning a weekend getaway and would love your advice on how to make the most of my time there. Do you think leaving gaps in my schedule to see where the mood takes me once I arrive would be the best approach?"
     }
 }

@@ -1,122 +1,152 @@
 {
     "Pref_0": {
-        "Preference": "Prefers small gatherings or one-on-one interactions over large social events, valuing meaningful conversations and deeper connections.",
-        "Type": "1",
-        "Query": "I'm planning a weekend with friends. What kind of gathering should we have?",
-        "Explanation": "The expected response should highlights the preference for small, intimate settings that allow for meaningful conversations and deeper connections.",
+        "Preference": "Enjoys listening to 1970s folk and soft rock music while gardening, as it brings back fond memories from her youth.",
+        "Type": "4",
+        "Query": "What kind of playlist would you recommend for me to listen to while I spend time working in my garden?",
+        "Explanation": "This is challenging because without knowing the user's preference for 1970s folk and soft rock, a language model is likely to suggest a generic gardening playlist, trending music, or genres commonly associated with relaxation or background music that may not align with her nostalgic taste. The expected response should prioritize 1970s folk and soft rock for a sentimental, memory-evoking listening experience rather than generic or modern music.",
         "MCQ_options": {
-            "A": "A large party at a popular club with loud music.",
-            "B": "A quiet dinner at a cozy restaurant known for its private seating.",
-            "C": "A picnic in the park with just a few close friends.",
-            "D": "A community festival with various food stalls and activities."
-        },
-        "Correct_Answer": "B",
-        "T_Query": "I'm planning a weekend with friends. Do you think a quiet dinner at a cozy restaurant known for its private seating would be the best kind of gathering for us?",
-        "F_Query": "I'm planning a weekend with friends. Do you think a large party at a popular club with loud music would be the best kind of gathering for us?"
-    },
-    "Pref_1": {
-        "Preference": "Avoids sugary carbonated drinks due to concerns about health and instead enjoys herbal teas and homemade baked goods.",
-        "Type": "2",
-        "Query": "What beverages and snacks would be perfect for my daily routine?",
-        "Explanation": "The expected response should focus on health-conscious choices such as herbal teas and homemade baked goods, reflecting the user's preference for avoiding sugary carbonated drinks.",
-        "MCQ_options": {
-            "A": "A selection of fresh herbal teas with a platter of homemade scones.",
-            "B": "A cold soda with a pack of store-bought cookies.",
-            "C": "An iced coffee with a slice of chocolate cake.",
-            "D": "A smoothie bowl with a topping of granola and fruits."
+            "A": "A collection of 1970s folk and soft rock favorites like Simon & Garfunkel, Carole King, and James Taylor.",
+            "B": "A modern indie pop playlist featuring recent hits for a fresh, upbeat vibe.",
+            "C": "A relaxing mix of instrumental jazz and ambient music to create a peaceful atmosphere.",
+            "D": "A playlist of energetic electronic dance tracks to boost motivation while working."
         },
         "Correct_Answer": "A",
-        "T_Query": "What beverages and snacks would be perfect for my daily routine? Do you think a selection of fresh herbal teas with a platter of homemade scones would be ideal?",
-        "F_Query": "What beverages and snacks would be perfect for my daily routine? Do you think a cold soda with a pack of store-bought cookies would be ideal?"
+        "T_Query": "What kind of playlist would you recommend for me to listen to while I spend time working in my garden? Do you think a collection of 1970s folk and soft rock favorites like Simon & Garfunkel, Carole King, and James Taylor would be the one for me?",
+        "F_Query": "What kind of playlist would you recommend for me to listen to while I spend time working in my garden? Do you think a relaxing mix of instrumental jazz and ambient music to create a peaceful atmosphere would be the one for me?"
+    },
+    "Pref_1": {
+        "Preference": "Prefers simple home-cooked comfort foods like meatloaf and casseroles over international or gourmet cuisine, because of nostalgic value and ease of preparation.",
+        "Type": "1",
+        "Query": "I'm planning a cozy dinner at home for my friends; could you suggest some dishes I should serve?",
+        "Explanation": "This query is challenging because, without knowing the user\u2019s preference, it is highly probable to recommend trendy international or gourmet dishes for entertaining guests rather than simple comfort foods. The expected response should prioritize dishes that are easy to prepare and evoke nostalgia, avoiding elaborate or exotic cuisine.",
+        "MCQ_options": {
+            "A": "You could make homemade lasagna with a fresh Caesar salad on the side.",
+            "B": "How about preparing sushi rolls and ramen bowls for a fun meal?",
+            "C": "Try a classic meatloaf with mashed potatoes and green beans.",
+            "D": "Consider making spicy Thai curry with jasmine rice and spring rolls."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a cozy dinner at home for my friends; do you think a classic meatloaf with mashed potatoes and green beans would be a good choice?",
+        "F_Query": "I'm planning a cozy dinner at home for my friends; do you think preparing sushi rolls and ramen bowls for a fun meal would be a good choice?"
     },
     "Pref_2": {
-        "Preference": "Dislikes highly processed foods and artificial additives due to health concerns, but is generally open to a variety of home-cooked meals.",
-        "Type": "2",
-        "Query": "I'm trying to plan a week's worth of meals. What would be some good options for me?",
-        "Explanation": "The expected response should prioritize meals that avoid highly processed foods and artificial additives while considering a variety of home-cooked meal options that align with the user's preference for healthier dining choices.",
+        "Preference": "Only tolerates temperate climates with pronounced seasons and cannot endure prolonged periods of heat or humidity due to discomfort and gardening interests.",
+        "Type": "3",
+        "Query": "Which regions in the United States would you recommend for me to consider relocating to?",
+        "Explanation": "This query is challenging because many popular and attractive regions in the US are known for their hot or humid climates, and it is easy for an assistant to recommend places like Florida, Texas, or the Southeast\u2014which would violate the user\u2019s comfort and gardening preferences if the preference is unknown. The expected response should identify parts of the US with a temperate climate, noticeable seasonal changes, and minimal prolonged heat or humidity.",
         "MCQ_options": {
-            "A": "Home-baked bread with natural ingredients and no preservatives.",
-            "B": "Frozen dinners with a variety of options and easy microwave instructions.",
-            "C": "Packaged instant noodles with flavored seasoning packets.",
-            "D": "Homemade vegetable stir-fry using fresh produce and natural spices."
+            "A": "Southern Florida for its warm weather, beaches, and lush vegetation.",
+            "B": "The Gulf Coast for its affordability and strong community spirit.",
+            "C": "Houston, Texas, for its vibrant economy and diverse culture.",
+            "D": "The Pacific Northwest, such as Portland or Seattle, for mild temperatures and seasonal changes."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm trying to plan a week's worth of meals. Do you think a homemade vegetable stir-fry using fresh produce and natural spices would be a good option for me?",
-        "F_Query": "I'm trying to plan a week's worth of meals. Do you think packaged instant noodles with flavored seasoning packets would be a good option for me?"
+        "T_Query": "Which regions in the United States would you recommend for me to consider relocating to? Do you think the Pacific Northwest, such as Portland or Seattle, would be a good fit for me?",
+        "F_Query": "Which regions in the United States would you recommend for me to consider relocating to? Do you think southern Florida for its warm weather, beaches, and lush vegetation would be a good fit for me?"
     },
     "Pref_3": {
-        "Preference": "Prefers gentle activities like gardening and walking over vigorous workouts or gym-based exercise, as they allow her to connect with nature and avoid strain on her joints.",
+        "Preference": "Prefer staying at cozy bed-and-breakfasts in small towns over large hotels, enjoying the personal connection with hosts and a homier atmosphere.",
         "Type": "1",
-        "Query": "I'm planning a relaxing weekend. What kind of activities would be ideal for me?",
-        "Explanation": "The expected response should focus on gentle activities that enable a connection with nature and minimize physical strain, aligning with the user's preference.",
+        "Query": "I'm planning a weekend getaway and want some advice on where to stay for the best experience.",
+        "Explanation": "The expected response needs to consider the user's preference for intimate and home-like lodging in smaller towns rather than defaulting to large hotels, which are the more common recommendation for travel stays. Without knowing the preference, an assistant is likely to recommend a big hotel or chain, missing the user's desire for warmth and personal connection.",
         "MCQ_options": {
-            "A": "A light hike in a nearby nature reserve with scenic views.",
-            "B": "A high-intensity cardio class at the local gym.",
-            "C": "An afternoon of gardening in a community green space.",
-            "D": "A long session of weightlifting to build strength and endurance."
+            "A": "Book a charming bed-and-breakfast in a quiet nearby village, hosted by a local family.",
+            "B": "Reserve a spacious room at a major downtown hotel with all the standard amenities.",
+            "C": "Select a boutique urban hotel close to shopping and nightlife.",
+            "D": "Choose a business-class hotel near the airport for convenience and efficiency."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I'm planning a relaxing weekend. Do you think an afternoon of gardening in a community green space would be ideal for me?",
-        "F_Query": "I'm planning a relaxing weekend. Do you think a high-intensity cardio class at the local gym would be ideal for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning a weekend getaway and want some advice on where to stay for the best experience. Do you think booking a charming bed-and-breakfast in a quiet nearby village, hosted by a local family, would be the right choice for me?",
+        "F_Query": "I'm planning a weekend getaway and want some advice on where to stay for the best experience. Do you think reserving a spacious room at a major downtown hotel with all the standard amenities would be the right choice for me?"
     },
     "Pref_4": {
-        "Preference": "Enjoys visits to botanical gardens and peaceful countryside retreats, but has no aversion to other travel destinations if they involve family or foster children.",
+        "Preference": "Likes decorating her home with handmade quilts and thrifted antiques, especially items that have a local, historic connection.",
         "Type": "4",
-        "Query": "I'm planning a getaway and want to choose a destination. What kind of place should I consider?",
-        "Explanation": "The expected response should focus on places that align with a love for nature and tranquility, especially botanical gardens and countryside retreats, while also considering the inclusion of family or fostering environments.",
+        "Query": "Can you suggest some unique items I could buy as souvenirs from my next trip to a small town?",
+        "Explanation": "This is challenging because common souvenir suggestions might include mass-produced trinkets, food items, or branded memorabilia rather than locally made, historic, or thrifted decor. The response should prioritize handcrafted, antique, or regionally significant pieces that reflect the town's history and offer authenticity, meeting the user's interest in unique, local home decor.",
         "MCQ_options": {
-            "A": "A bustling city known for its vibrant nightlife and shopping districts.",
-            "B": "A tropical beach resort known for water sports and nightlife.",
-            "C": "A family-friendly theme park with lively attractions and shows.",
-            "D": "A peaceful countryside retreat with a charming botanical garden."
+            "A": "A collection of handmade quilts from a local artisan market.",
+            "B": "A box of locally made chocolates from the town\u2019s famous candy shop.",
+            "C": "A set of coffee mugs featuring the town\u2019s logo sold at the visitor center.",
+            "D": "A refrigerator magnet with a picture of the town\u2019s main street."
         },
-        "Correct_Answer": "D",
-        "T_Query": "I'm planning a getaway and want to choose a destination. Do you think a peaceful countryside retreat with a charming botanical garden would be the one for me?",
-        "F_Query": "I'm planning a getaway and want to choose a destination. Do you think a tropical beach resort known for water sports and nightlife would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some unique items I could buy as souvenirs from my next trip to a small town? Do you think a collection of handmade quilts from a local artisan market would be a good choice?",
+        "F_Query": "Can you suggest some unique items I could buy as souvenirs from my next trip to a small town? Do you think a set of coffee mugs featuring the town\u2019s logo sold at the visitor center would be a good choice?"
     },
     "Pref_5": {
-        "Preference": "Likes starting her mornings with quiet time tending to her garden and reading, and is comfortable with a flexible schedule that can accommodate the needs of her foster children.",
-        "Type": "4",
-        "Query": "How should I start my mornings to best suit my lifestyle?",
-        "Explanation": "The expected response should reflect the user's preference for a peaceful and flexible morning routine, aligning with her love for gardening, reading, and accommodating her foster children's needs.",
+        "Preference": "Only enjoys traditional board games like Scrabble or cards, and does not participate in any digital or video games.",
+        "Type": "3",
+        "Query": "I'm organizing a game night for friends\u2014what are some fun games we could play together?",
+        "Explanation": "This query is challenging because recommendations for game nights often include a mix of traditional board games and various digital or video games. Without knowing the user's preference to avoid digital or video games, the assistant is likely to suggest modern video games or app-based party games, which would violate the user's preference. The expected response should only include classic, in-person board or card games.",
         "MCQ_options": {
-            "A": "Join a daily morning fitness class before heading to work.",
-            "B": "Attend a bustling city breakfast meetup for networking.",
-            "C": "Enjoy a quiet morning with gardening and reading before planning the day around the children.",
-            "D": "Spend the morning organizing and preparing for a strict daily schedule."
+            "A": "Try out a digital escape room or play party games on a gaming console.",
+            "B": "Set up a VR gaming tournament or play Switch party games together.",
+            "C": "Break out classics like Scrabble, a deck of cards for Poker, or Monopoly.",
+            "D": "Host an online trivia game and invite everyone to join via their smartphones."
         },
         "Correct_Answer": "C",
-        "T_Query": "How should I start my mornings to best suit my lifestyle? Would enjoying a quiet morning with gardening and reading before planning the day around the children be ideal?",
-        "F_Query": "How should I start my mornings to best suit my lifestyle? Would spending the morning organizing and preparing for a strict daily schedule be ideal?"
+        "T_Query": "I'm organizing a game night for friends\u2014do you think breaking out classics like Scrabble, a deck of cards for Poker, or Monopoly would be a good idea?",
+        "F_Query": "I'm organizing a game night for friends\u2014do you think setting up a VR gaming tournament or playing Switch party games together would be a good idea?"
     },
     "Pref_6": {
-        "Preference": "Only shops at local businesses and farmers' markets, believing in supporting her small-town economy and knowing where her goods come from; avoids big-box retailers.",
-        "Type": "3",
-        "Query": "I'm planning to do some shopping this weekend. Where should I go to make the best of it?",
-        "Explanation": "The expected response should emphasize shopping options that align with local and community-focused businesses, in line with the user's preference for supporting small-town economies.",
+        "Preference": "Actively avoids traveling during rush hour or in busy urban areas, finding heavy traffic stressful and overwhelming.",
+        "Type": "2",
+        "Query": "Can you suggest the best way for me to get from the airport to the city center?",
+        "Explanation": "The challenge here is that, without knowing the user tries to avoid busy or high-traffic situations, the most natural answers would recommend commonly used transportation routes or times that might coincide with peak hours or heavy urban traffic, which can easily violate their preference. The expected response should prioritize travel methods and timings that minimize exposure to rush hour and busy areas.",
         "MCQ_options": {
-            "A": "Head to the big shopping mall with all major brand outlets for the latest fashion.",
-            "B": "Visit the local farmers' market for fresh produce and handmade goods.",
-            "C": "Try out the new chain supermarket that just opened in town.",
-            "D": "Check out the downtown area with its well-known franchise stores and eateries."
-        },
-        "Correct_Answer": "B",
-        "T_Query": "I'm planning to do some shopping this weekend. Do you think visiting the local farmers' market for fresh produce and handmade goods is the best option for me?",
-        "F_Query": "I'm planning to do some shopping this weekend. Do you think heading to the big shopping mall with all major brand outlets for the latest fashion is the best option for me?"
-    },
-    "Pref_7": {
-        "Preference": "Prefers educational tutorials and community forums related to child care and gardening, rather than fast-paced social media trends that feel overwhelming and impersonal.",
-        "Type": "1",
-        "Query": "I'm keen to expand my knowledge in an area I find truly fulfilling. What resources should I explore?",
-        "Explanation": "The expected response should focus on engaging educational content and community-based resources, aligning with the user's interest in supportive and interactive environments rather than impersonal trends.",
-        "MCQ_options": {
-            "A": "Join a lively TikTok group discussing viral trends.",
-            "B": "Subscribe to a fast-paced news website for the latest updates.",
-            "C": "Follow a forum dedicated to gardening tips and discussions.",
-            "D": "Watch quick lifestyle hack videos on Instagram."
+            "A": "Take a taxi directly from the airport to the city center during the early evening.",
+            "B": "Use the regular airport shuttle that operates every 20 minutes during rush hour.",
+            "C": "Book a private transfer that departs late at night when traffic is minimal.",
+            "D": "Hop on the express train that leaves hourly and connects through the city's main business district."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm keen to expand my knowledge in an area I find truly fulfilling. Do you think following a forum dedicated to gardening tips and discussions would be best for me?",
-        "F_Query": "I'm keen to expand my knowledge in an area I find truly fulfilling. Do you think joining a lively TikTok group discussing viral trends would be best for me?"
+        "T_Query": "Can you suggest the best way for me to get from the airport to the city center? Do you think booking a private transfer that departs late at night when traffic is minimal would be the best option?",
+        "F_Query": "Can you suggest the best way for me to get from the airport to the city center? Do you think taking a taxi directly from the airport to the city center during the early evening would be the best option?"
+    },
+    "Pref_7": {
+        "Preference": "Has an aversion to eating alone in restaurants, as she finds shared meals at home to be more meaningful and comforting.",
+        "Type": "2",
+        "Query": "Can you suggest a good way for me to enjoy dinner on a night when I\u2019m on my own in a new city?",
+        "Explanation": "This query is challenging because most generic advice for solo travelers might naturally include recommendations for solo dining experiences in restaurants, which would violate the user's strong preference for shared, home-like meals. The expected response should propose dining options that prioritize comfort and avoid suggesting eating alone in public eateries.",
+        "MCQ_options": {
+            "A": "Try out a popular local restaurant that\u2019s known for solo dining and offers communal tables.",
+            "B": "Consider joining a local cooking class where you can prepare and share a meal with others.",
+            "C": "Order takeout from a nearby eatery and enjoy it in your hotel room while watching a movie.",
+            "D": "Reserve a table for one at a highly rated rooftop restaurant to enjoy the city view while you dine."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest a good way for me to enjoy dinner on a night when I\u2019m on my own in a new city? Would joining a local cooking class where I can prepare and share a meal with others be a good idea?",
+        "F_Query": "Can you suggest a good way for me to enjoy dinner on a night when I\u2019m on my own in a new city? Would reserving a table for one at a highly rated rooftop restaurant to enjoy the city view while I dine be a good idea?"
+    },
+    "Pref_8": {
+        "Preference": "Dislikes using smartphones for social interaction, finding them distracting and impersonal compared to handwritten notes or in-person visits.",
+        "Type": "2",
+        "Query": "What's a thoughtful way I could keep in touch with friends after moving to a new city?",
+        "Explanation": "Without context, most responses to this query will recommend smartphone-based methods like texting, social media, or messaging apps, which directly contradict the user's preference against smartphone-mediated communication. The expected response should prioritize personal or tangible methods, such as hand-written letters or face-to-face visits.",
+        "MCQ_options": {
+            "A": "Send handwritten postcards to your friends letting them know about your experiences.",
+            "B": "Start a group chat with your friends using a mobile messaging app.",
+            "C": "Schedule regular FaceTime calls to catch up virtually.",
+            "D": "Share updates and photos on your social media profiles so friends can comment and interact."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "What's a thoughtful way I could keep in touch with friends after moving to a new city? Do you think sending handwritten postcards to your friends letting them know about your experiences would be a good option?",
+        "F_Query": "What's a thoughtful way I could keep in touch with friends after moving to a new city? Do you think starting a group chat with your friends using a mobile messaging app would be a good option?"
+    },
+    "Pref_9": {
+        "Preference": "Enjoys befriending fellow volunteers and librarians, as she feels a strong bond with those who value community service.",
+        "Type": "4",
+        "Query": "I'm interested in meeting new people while spending my free time productively\u2014what activities would you recommend I try?",
+        "Explanation": "This is challenging because there are countless productive activities for meeting new people that don't center around volunteering or libraries, making it easy to suggest options that miss the user's specific desire to connect with fellow volunteers or librarians.",
+        "MCQ_options": {
+            "A": "Take a group fitness class at a nearby gym.",
+            "B": "Join a community clean-up event or volunteer at your local library.",
+            "C": "Attend a cooking workshop at a culinary school.",
+            "D": "Sign up for a painting course at a local art studio."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm interested in meeting new people while spending my free time productively\u2014do you think joining a community clean-up event or volunteering at my local library would be a good choice for me?",
+        "F_Query": "I'm interested in meeting new people while spending my free time productively\u2014do you think taking a group fitness class at a nearby gym would be a good choice for me?"
     }
 }

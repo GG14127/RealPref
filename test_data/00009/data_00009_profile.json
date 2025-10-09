@@ -12,149 +12,188 @@
     "Extended Persona": "Rahul Singh, born in 1983, is a forward-thinking healthcare administrator specializing in digital transformation within hospitals. He holds an MBA in Healthcare Management and identifies as male. Currently spearheading the implementation of an AI-driven health tracking system, Rahul is known for his meticulous planning and adaptability. Married with one child, he is passionate about leveraging technology to improve patient outcomes and reduce inefficiencies. Outside of work, Rahul enjoys cycling and is an active member of his community\u2019s tech innovation group.",
     "Events": [
         {
-            "Date": "2001/07/02",
-            "Event": "Started undergraduate studies in Biology at Delhi University, developing an early interest in healthcare innovation and public health challenges.",
+            "Date": "2001/07/10",
+            "Event": "Graduated from high school at the top of his class, inspired to pursue a career in healthcare after volunteering at a local hospital.",
             "Duration": "years"
         },
         {
-            "Date": "2005/06/10",
-            "Event": "Graduated from Delhi University with honors, and secured his first job as an administrative assistant in a private hospital, which sparked his passion for healthcare management.",
+            "Date": "2001/08/15",
+            "Event": "Started undergraduate studies in Biology at a reputed university, actively participated in student health forums.",
             "Duration": "years"
         },
         {
-            "Date": "2009/08/15",
-            "Event": "Enrolled in MBA in Healthcare Management at the Indian Institute of Management, focusing on digital health technologies and process optimization.",
+            "Date": "2005/06/12",
+            "Event": "Completed his undergraduate degree in Biology and began working as a hospital administrative assistant to gain practical experience.",
             "Duration": "years"
         },
         {
-            "Date": "2011/07/10",
-            "Event": "Completed his MBA and accepted a role as Assistant Healthcare Administrator at a leading metropolitan hospital, assuming responsibility for several quality improvement projects.",
+            "Date": "2007/09/01",
+            "Event": "Enrolled in an MBA program specializing in Healthcare Management, focusing on digital health innovations.",
             "Duration": "years"
         },
         {
-            "Date": "2012/02/18",
-            "Event": "Married his college sweetheart, Aditi Sharma, in an intimate ceremony attended by close family and friends.",
+            "Date": "2009/05/30",
+            "Event": "Graduated with an MBA in Healthcare Management, earning recognition for his thesis on electronic health record integration.",
             "Duration": "days"
         },
         {
-            "Date": "2014/11/23",
-            "Event": "Became a father to a baby boy, which deepened his commitment to advancing healthcare outcomes and work-life balance.",
-            "Duration": "days"
-        },
-        {
-            "Date": "2017/03/05",
-            "Event": "Led a hospital-wide digital records transition project, ensuring smooth adoption through staff training and troubleshooting technical issues.",
-            "Duration": "months"
-        },
-        {
-            "Date": "2021/09/15",
-            "Event": "Joined the city's tech innovation community group, collaborating on several initiatives to integrate IoT and AI in healthcare operations.",
+            "Date": "2010/02/20",
+            "Event": "Started his career as a junior healthcare administrator at a large city hospital, tasked with upgrading hospital IT infrastructure.",
             "Duration": "years"
         },
         {
-            "Date": "2023/05/10",
-            "Event": "Initiated the implementation of an AI-driven health tracking system at his hospital, handling vendor selection, project oversight, and regular evaluation meetings.",
+            "Date": "2013/05/18",
+            "Event": "Married his college sweetheart, Priya, in a traditional ceremony attended by family and friends.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2014/09/25",
+            "Event": "Led his first successful hospital-wide digital records migration project, significantly improving patient data accuracy.",
             "Duration": "months"
+        },
+        {
+            "Date": "2016/07/04",
+            "Event": "Became a father to a baby girl, deepening his personal commitment to improving healthcare systems for families.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2018/11/12",
+            "Event": "Joined his community's tech innovation group, organizing monthly meetups to explore emerging healthcare technologies.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2021/03/10",
+            "Event": "Initiated the implementation of an AI-driven health tracking system at his hospital, overseeing all stages from planning to deployment.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2023/09/20",
+            "Event": "Completed a challenging cycling marathon to raise funds for children's health charities, combining athletic interests with social impact.",
+            "Duration": "days"
         }
     ],
     "Preference": [
         {
             "Type": "1",
-            "Topic": "Entertainment: Movies & Shows",
-            "Preference": "Prefer thought-provoking medical dramas and documentaries over action films, as these align with his professional interests and provide inspiration for healthcare innovation."
+            "Topic": "Travel: Pace & Frequency",
+            "Preference": "Prefers carefully planned, infrequent trips that align with school holidays or major industry conferences, rather than spontaneous weekend getaways. Finds value in maximizing the purpose and efficiency of each trip."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Dislikes overly ornamental home decor, such as excessive wall art or decorative trinkets. Finds such items distracting and prefers a more functional, technology-integrated home layout."
         },
         {
             "Type": "3",
+            "Topic": "Food: Diet",
+            "Preference": "Eats exclusively vegetarian at home due to family tradition and personal values, and completely avoids preparing or storing any meat products in his kitchen."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Has a mild aversion to competitive multiplayer video games, finding them stressful and disruptive to his family time and evening relaxation."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Enjoys personal grooming routines that incorporate minimal, tech-enabled tools (such as smart toothbrushes or trimmers), but does not have strong preferences for luxury or branded beauty products."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Cooking",
+            "Preference": "Prefers meal prepping with his daughter over spontaneous, complex recipes. Values the routine and quality time together more than culinary novelty."
+        },
+        {
+            "Type": "4",
             "Topic": "Entertainment: Reading",
-            "Preference": "Only enjoys reading non-fiction healthcare technology books and industry reports; finds little value in reading fiction or unrelated genres."
+            "Preference": "Likes reading medical technology journals and futurist blogs during commute, appreciating their forward-thinking content even if the writing style can be technical and dry."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers South Indian vegetarian cuisine over North Indian options, citing greater variety for light, nutritious breakfasts and familiarity from childhood."
         },
         {
             "Type": "2",
             "Topic": "Work & Living: Traffic & Commuting",
-            "Preference": "Dislikes relying on personal vehicles due to urban congestion and prefers alternative commuting options, but will use them if necessary; finds commuting by car stressful and unproductive."
+            "Preference": "Dislikes driving himself through heavy city traffic and prefers using a ride-share service, which allows him to turn commuting time into productive work or reading sessions."
         },
         {
             "Type": "4",
-            "Topic": "Food: Diet",
-            "Preference": "Enjoys a balanced, Mediterranean-style diet due to health benefits, but is open to trying other cuisines as part of social or family gatherings."
-        },
-        {
-            "Type": "1",
-            "Topic": "Entertainment: Music",
-            "Preference": "Prefers contemporary instrumental and electronic music while working, but dislikes loud music with distracting lyrics as it hampers concentration."
-        },
-        {
-            "Type": "1",
-            "Topic": "Education: Learning Style",
-            "Preference": "Prefers hands-on workshops and real-world case studies over purely theoretical lectures, as practical application resonates with his approach to healthcare innovation."
-        },
-        {
-            "Type": "2",
-            "Topic": "Lifestyle: Beauty",
-            "Preference": "Has an aversion to high-maintenance grooming routines, preferring a low-fuss, functional approach to personal care products."
-        },
-        {
-            "Type": "4",
-            "Topic": "Travel: Transportation",
-            "Preference": "Enjoys traveling by train for the opportunity to work on his laptop during transit, but does not mind flying or other means if it is practical for the trip."
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Enjoys experimenting with emerging smart home health devices, such as automated air purifiers and sleep trackers, but is indifferent to other popular consumer gadgets like gaming consoles."
         }
     ],
     "Pref_init": {
         "Pref_0": {
-            "Preference": "Prefer thought-provoking medical dramas and documentaries over action films, as these align with his professional interests and provide inspiration for healthcare innovation.",
+            "Preference": "Prefers South Indian vegetarian cuisine over North Indian options, citing greater variety for light, nutritious breakfasts and familiarity from childhood.",
             "Type": "1",
-            "Topic": "Entertainment: Movies & Shows",
-            "Date": "2006/11/18",
-            "Event": "After watching a powerful documentary on frontline medical workers during a film festival, Rahul realized he found much deeper value and inspiration in medical dramas and documentaries compared to traditional action films, shifting his leisure viewing habits permanently."
+            "Topic": "Food: Cuisine",
+            "Date": "1997/09/14",
+            "Event": "During his teenage years, Rahul enjoyed daily South Indian breakfasts at home, growing fond of their variety and lightness. Frequent family visits to South Indian eateries reinforced this culinary preference."
         },
         "Pref_1": {
-            "Preference": "Prefers hands-on workshops and real-world case studies over purely theoretical lectures, as practical application resonates with his approach to healthcare innovation.",
-            "Type": "1",
-            "Topic": "Education: Learning Style",
-            "Date": "2009/09/05",
-            "Event": "During the first semester of his MBA, Rahul attended both theoretical lectures and interactive workshops, ultimately finding that he learned best and felt most engaged through direct, practical experiences."
+            "Preference": "Eats exclusively vegetarian at home due to family tradition and personal values, and completely avoids preparing or storing any meat products in his kitchen.",
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Date": "2007/12/30",
+            "Event": "While hosting a housewarming party during his MBA, Rahul gently turned down a friend\u2019s request to grill chicken in his kitchen, reinforcing his longstanding commitment to a strictly vegetarian home inspired by his family\u2019s values."
         },
         "Pref_2": {
-            "Preference": "Only enjoys reading non-fiction healthcare technology books and industry reports; finds little value in reading fiction or unrelated genres.",
-            "Type": "3",
-            "Topic": "Entertainment: Reading",
-            "Date": "2010/03/07",
-            "Event": "While preparing a thesis on emerging health technologies for his MBA, Rahul immersed himself in industry reports and tech books, gradually finding that fiction or unrelated genres failed to hold his interest from that point onward."
+            "Preference": "Prefers carefully planned, infrequent trips that align with school holidays or major industry conferences, rather than spontaneous weekend getaways. Finds value in maximizing the purpose and efficiency of each trip.",
+            "Type": "1",
+            "Topic": "Travel: Pace & Frequency",
+            "Date": "2012/03/15",
+            "Event": "After a stressful and unproductive last-minute trip clashed with a critical hospital project, Rahul realized he preferred organizing travel around important family occasions and industry events. Since then, he values making each trip purposeful and efficient."
         },
         "Pref_3": {
-            "Preference": "Prefers contemporary instrumental and electronic music while working, but dislikes loud music with distracting lyrics as it hampers concentration.",
-            "Type": "1",
-            "Topic": "Entertainment: Music",
-            "Date": "2013/09/16",
-            "Event": "While managing a complex project in a shared office, Rahul struggled with loud, lyric-heavy music played by colleagues, leading him to discover and stick with instrumental and electronic genres that enhance his concentration."
+            "Preference": "Dislikes overly ornamental home decor, such as excessive wall art or decorative trinkets. Finds such items distracting and prefers a more functional, technology-integrated home layout.",
+            "Type": "2",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2015/08/08",
+            "Event": "Shortly after moving into their new apartment, Priya decorated the living room with ornate d\u00e9cor. Rahul found the clutter distracting and disruptive to his productivity, leading him to favor minimalist, tech-friendly design."
         },
         "Pref_4": {
-            "Preference": "Dislikes relying on personal vehicles due to urban congestion and prefers alternative commuting options, but will use them if necessary; finds commuting by car stressful and unproductive.",
+            "Preference": "Dislikes driving himself through heavy city traffic and prefers using a ride-share service, which allows him to turn commuting time into productive work or reading sessions.",
             "Type": "2",
             "Topic": "Work & Living: Traffic & Commuting",
-            "Date": "2015/08/24",
-            "Event": "Following a particularly grueling week spent stuck in rush hour traffic while commuting by car to a distant hospital, Rahul developed a strong dislike for personal vehicle use in urban settings, prompting him to explore alternative transportation options."
+            "Date": "2016/12/01",
+            "Event": "Frustrated by wasted hours and stress from routine traffic jams while driving to work, Rahul switched to ride-share services, appreciating the extra time for work or catching up on reading."
         },
         "Pref_5": {
-            "Preference": "Has an aversion to high-maintenance grooming routines, preferring a low-fuss, functional approach to personal care products.",
-            "Type": "2",
-            "Topic": "Lifestyle: Beauty",
-            "Date": "2016/11/30",
-            "Event": "After an attempt to adopt a complex grooming routine ahead of a family wedding proved too time-consuming and impractical for his schedule, Rahul decided to stick to simple, functional personal care habits."
+            "Preference": "Prefers meal prepping with his daughter over spontaneous, complex recipes. Values the routine and quality time together more than culinary novelty.",
+            "Type": "1",
+            "Topic": "Food: Cooking",
+            "Date": "2017/10/22",
+            "Event": "After a spontaneous attempt at a complex dinner led to a kitchen mess and little family bonding, Rahul started favoring weekly meal prep sessions with his daughter as a cherished family tradition."
         },
         "Pref_6": {
-            "Preference": "Enjoys a balanced, Mediterranean-style diet due to health benefits, but is open to trying other cuisines as part of social or family gatherings.",
+            "Preference": "Likes reading medical technology journals and futurist blogs during commute, appreciating their forward-thinking content even if the writing style can be technical and dry.",
             "Type": "4",
-            "Topic": "Food: Diet",
-            "Date": "2018/04/12",
-            "Event": "During a hospital wellness seminar, Rahul participated in a nutrition workshop and began appreciating the benefits of a Mediterranean-style diet, making it his preferred choice while remaining open to other cuisines on special occasions."
+            "Topic": "Entertainment: Reading",
+            "Date": "2018/02/15",
+            "Event": "On his daily commute, Rahul began downloading and reading medical innovation articles. Over time, this habit grew into a genuine enjoyment of in-depth, forward-looking content despite its dense style."
         },
         "Pref_7": {
-            "Preference": "Enjoys traveling by train for the opportunity to work on his laptop during transit, but does not mind flying or other means if it is practical for the trip.",
+            "Preference": "Has a mild aversion to competitive multiplayer video games, finding them stressful and disruptive to his family time and evening relaxation.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2019/05/27",
+            "Event": "After an attempt to join colleagues in an online multiplayer game left him feeling tense and unable to unwind, Rahul decided to avoid such games in favor of more relaxing and family-inclusive activities."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys personal grooming routines that incorporate minimal, tech-enabled tools (such as smart toothbrushes or trimmers), but does not have strong preferences for luxury or branded beauty products.",
             "Type": "4",
-            "Topic": "Travel: Transportation",
-            "Date": "2019/07/21",
-            "Event": "When attending a conference in another city, Rahul opted for a train journey and found it enjoyable and productive thanks to uninterrupted laptop time, sparking his ongoing preference for trains when circumstances allow."
+            "Topic": "Lifestyle: Beauty",
+            "Date": "2020/01/10",
+            "Event": "Rahul received a smart electric trimmer as a birthday gift, appreciating the convenience it added to his routine. This sparked his ongoing interest in simple, technology-driven grooming tools."
+        },
+        "Pref_9": {
+            "Preference": "Enjoys experimenting with emerging smart home health devices, such as automated air purifiers and sleep trackers, but is indifferent to other popular consumer gadgets like gaming consoles.",
+            "Type": "4",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2022/06/18",
+            "Event": "After attending a smart home demonstration at a community tech meetup, Rahul purchased and tested his first sleep tracker, finding the data fascinating and helpful for his family's well-being."
         }
     }
 }

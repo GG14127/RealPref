@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "John Miller",
+        "Birth": "2001",
+        "Gender": "Male",
+        "Education": "Bachelor's (History, ongoing)",
+        "Occupation": "University Student",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "a student majoring in History named John who is passionate about WWII history.",
+    "Extended Persona": "John Miller, born in 2001, is a male university student pursuing his bachelor\u2019s degree in History. His main academic interest is WWII history, and he\u2019s well known for his deep knowledge of this era among peers and professors alike. Coming from a middle-class family, John is single and enjoys spending much of his free time reading war memoirs, watching documentaries, and engaging in online history forums. He participates in university clubs focused on historical research and often attends reenactment events. John\u2019s passion is matched by his curiosity and attention to detail, always striving to uncover lesser-known stories from the past.",
+    "Events": [
+        {
+            "Date": "2001/03/15",
+            "Event": "John Miller was born in a small town to a middle-class family. From an early age, he was surrounded by books and stories shared by his grandparents, sparking his curiosity about the past.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2007/09/01",
+            "Event": "John began elementary school and quickly developed a reputation as an inquisitive student, particularly drawn to history classes and reading historical fiction.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2013/09/06",
+            "Event": "As a middle school student, John participated in his first history fair, presenting a project on WWII battles; his work received commendation from his teachers and inspired him to explore history in more depth.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2016/09/01",
+            "Event": "John entered high school and joined the History Club, eventually becoming its president for his junior and senior years. He organized several WWII documentary screenings and debate nights.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2018/05/20",
+            "Event": "John visited a local WWII museum with his family, an experience he found deeply moving and which solidified his decision to specialize in WWII history.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2019/09/01",
+            "Event": "He was admitted to university as a History major, focusing his coursework on 20th-century European history, and began participating in historical research clubs on campus.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2020/11/14",
+            "Event": "During a university-organized trip, John attended a WWII battlefield reenactment, where he networked with historians and joined a local reenactment society.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2022/02/01",
+            "Event": "John started volunteering to moderate discussions about WWII in online history forums. He became well-respected in several communities for his detailed research and thoughtful summaries.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2023/07/10",
+            "Event": "John received a university research grant to investigate lesser-known civilian experiences during WWII. He spent the summer visiting archives, interviewing families, and compiling findings for publication.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Prefers historical inns or guesthouses over standard hotels, as he enjoys the sense of authenticity and the chance to uncover local stories."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Enjoys using digital archives and specialized research tools but isn't passionate about having the latest personal gadgets or smart home devices."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Dislikes fast-paced, action-heavy video games, finding them distracting from his interest in strategy and historical accuracy."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Preference": "Likes listening to period music from the WWII era, especially big band and swing, as it helps him immerse himself in historical research."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers traditional European dishes, particularly those with historical significance, over trendy modern fusion cuisine."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Dining Style",
+            "Preference": "Has an aversion to informal fast-food dining; finds it too chaotic and lacking the environment for thoughtful conversation."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Friendship",
+            "Preference": "Values deep, one-on-one historical discussions with friends over larger, casual group hangouts, as these conversations are more intellectually stimulating for him."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Strongly dislikes daily commuting in heavy traffic, seeing it as wasted time he could otherwise dedicate to research or reading."
+        },
+        {
+            "Type": "4",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Enjoys primary sources such as memoirs, letters, and archival footage, feeling that they offer a more vivid and personal understanding of history."
+        },
+        {
+            "Type": "3",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Exclusively reads non-fiction and historical fiction related to the World Wars, finding it hard to stay interested in other genres."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Has an aversion to informal fast-food dining; finds it too chaotic and lacking the environment for thoughtful conversation.",
+            "Type": "2",
+            "Topic": "Food: Dining Style",
+            "Date": "2012/06/10",
+            "Event": "After a noisy, rushed lunch at a crowded fast-food restaurant following a school field trip, John felt uncomfortable and out of place, developing a strong dislike for such dining environments."
+        },
+        "Pref_1": {
+            "Preference": "Dislikes fast-paced, action-heavy video games, finding them distracting from his interest in strategy and historical accuracy.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2013/11/17",
+            "Event": "After trying a popular action video game at a friend's house, John quickly lost interest due to the frantic pace and unrealistic scenarios, solidifying his dislike for such games and reinforcing his interest in historically themed, slower-paced strategy games."
+        },
+        "Pref_2": {
+            "Preference": "Exclusively reads non-fiction and historical fiction related to the World Wars, finding it hard to stay interested in other genres.",
+            "Type": "3",
+            "Topic": "Entertainment: Reading",
+            "Date": "2014/07/25",
+            "Event": "After struggling to finish a popular fantasy novel during a summer reading challenge, John returned instead to his favorite WWII memoirs and realized that books outside the historical genre simply didn't hold his attention."
+        },
+        "Pref_3": {
+            "Preference": "Prefers traditional European dishes, particularly those with historical significance, over trendy modern fusion cuisine.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2014/12/29",
+            "Event": "During a family holiday dinner, John tasted homemade recipes passed down from his grandparents. The stories behind each dish fascinated him, and he realized he far preferred these traditional meals to the newer fusion foods he'd tried at restaurants."
+        },
+        "Pref_4": {
+            "Preference": "Prefers historical inns or guesthouses over standard hotels, as he enjoys the sense of authenticity and the chance to uncover local stories.",
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Date": "2015/08/12",
+            "Event": "During a family trip to Europe, John stayed at a centuries-old guesthouse in Normandy. The owner shared stories about the building's past and WWII anecdotes, deeply impressing John and making him realize he much preferred such authentic experiences over impersonal, modern hotels."
+        },
+        "Pref_5": {
+            "Preference": "Enjoys primary sources such as memoirs, letters, and archival footage, feeling that they offer a more vivid and personal understanding of history.",
+            "Type": "4",
+            "Topic": "Education: Learning Resources",
+            "Date": "2016/02/08",
+            "Event": "For a middle school project, John's teacher introduced him to WWII soldiers' diaries and letters. He was captivated by the firsthand accounts, leading to a lasting appreciation for primary historical sources."
+        },
+        "Pref_6": {
+            "Preference": "Likes listening to period music from the WWII era, especially big band and swing, as it helps him immerse himself in historical research.",
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Date": "2016/04/22",
+            "Event": "While helping his grandmother organize her attic, John found an old collection of WWII-era records. After listening to the vibrant swing and big band tracks, he became enamored with the genre and began using it to set the mood during his study sessions."
+        },
+        "Pref_7": {
+            "Preference": "Values deep, one-on-one historical discussions with friends over larger, casual group hangouts, as these conversations are more intellectually stimulating for him.",
+            "Type": "1",
+            "Topic": "Social: Friendship",
+            "Date": "2017/03/18",
+            "Event": "During his sophomore year, John attended both a big school party and a quiet coffeehouse chat with a history club friend. He found the one-on-one discussion far more rewarding, leading him to favor deeper, personal conversations."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys using digital archives and specialized research tools but isn't passionate about having the latest personal gadgets or smart home devices.",
+            "Type": "4",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2017/10/05",
+            "Event": "For a high school history project, John discovered the usefulness of an online WWII document repository, which ignited his appreciation for digital research tools. However, when his friends discussed the newest smartphones, he realized he had little interest in keeping up with the latest tech for personal use."
+        },
+        "Pref_9": {
+            "Preference": "Strongly dislikes daily commuting in heavy traffic, seeing it as wasted time he could otherwise dedicate to research or reading.",
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2021/09/15",
+            "Event": "When John moved off campus and faced lengthy daily commutes to university during his second year, he became frustrated by the time lost in traffic and began to resent regular heavy commuting."
+        }
+    }
+}

@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "Jordan Lee",
+        "Birth": "1996",
+        "Gender": "Non-binary",
+        "Education": "Bachelor's Degree in Art History",
+        "Occupation": "Graduate Student",
+        "Economic Status": "Lower Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "An art history major always looking for hidden meanings behind the architecture",
+    "Extended Persona": "Jordan Lee, born in 1996, is a non-binary art history graduate student driven by a deep curiosity for the symbolism in architecture. Pursuing a bachelor\u2019s degree in Art History before advancing to graduate studies, Jordan is single and lives modestly on a student budget. They spend weekends exploring local buildings, sketching architectural details, and debating hidden artistic meanings with academic peers. Jordan is known for their thoughtful interpretations and frequent visits to museums and heritage sites. Passionate about integrating history, culture, and art, Jordan also blogs about their discoveries, hoping to inspire others to look deeper at the world around them.",
+    "Events": [
+        {
+            "Date": "2014/09/01",
+            "Event": "Started undergraduate studies in Art History at a local university, quickly developing a fascination with architectural styles and their cultural meanings.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/05/15",
+            "Event": "Began volunteering as a guide at a city museum, leading tours focused on symbolic elements in art and architecture.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2017/07/10",
+            "Event": "Took a summer study trip across Europe, visiting notable heritage sites and sketching famous buildings for a personal art project.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2018/04/02",
+            "Event": "Joined an academic debate group that explores historical and architectural theories, sharpening critical thinking and interpretation skills.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2019/06/20",
+            "Event": "Graduated with a Bachelor\u2019s Degree in Art History, defending a thesis on the hidden symbolism of Renaissance architecture.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/09/05",
+            "Event": "Enrolled in a graduate program for advanced studies in art history, specializing in architectural symbolism.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2020/01/15",
+            "Event": "Launched a personal blog to document insights and discoveries related to art and architecture, gaining a small but passionate following.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2021/10/08",
+            "Event": "Curated a student exhibition on 'The Invisible Language of Buildings,' showcasing their research and original sketches.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2023/03/12",
+            "Event": "Participated in a local preservation campaign, advocating for the protection of historical architecture alongside academic peers.",
+            "Duration": "weeks"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Preference": "Prefer traveling solo or with one close academic peer, as larger groups make it difficult to focus on architectural details and independent exploration."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Enjoy watching long-form architectural analysis videos and livestreamed museum tours online, but without a strong aversion to other forms of media."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Like reading essays or blogs about the symbolism in urban spaces and art, especially quirky or unconventional interpretations."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Transportation",
+            "Preference": "Dislike traveling by airplane due to the lack of scenic connection to the changing landscape; finds overland travel by train or bus more inspiring."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Preference": "Feel uncomfortable with overt romantic gestures and avoid traditional dating rituals, finding them distracting from personal passions."
+        },
+        {
+            "Type": "3",
+            "Topic": "Travel: Pace & Frequency",
+            "Preference": "Will only travel at a slow pace, prioritizing deep, extended stays in a single place; rapid sightseeing is intolerable."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Prefer walking or cycling to destinations over taking public transport, as these modes allow for spontaneous observations of city architecture."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Actively avoid mainstream fashion trends, choosing instead vintage or thrifted pieces that reflect historical eras of interest."
+        },
+        {
+            "Type": "4",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Enjoy sampling traditional snacks from different cultural backgrounds while visiting museums or heritage sites, appreciating their link to local history."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefer living in older neighborhoods with diverse architectural styles over modern planned communities, valuing the historical texture and visual narrative."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefer traveling solo or with one close academic peer, as larger groups make it difficult to focus on architectural details and independent exploration.",
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Date": "2015/07/21",
+            "Event": "After joining a university group excursion to explore historic city centers, Jordan became frustrated by the distractions of group dynamics. During this trip, they realized they gleaned far deeper insights into architecture when traveling alone or with one trusted friend, sparking their preference for small-group or solo journeys."
+        },
+        "Pref_1": {
+            "Preference": "Actively avoid mainstream fashion trends, choosing instead vintage or thrifted pieces that reflect historical eras of interest.",
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Date": "2015/10/23",
+            "Event": "After attending a university event where most peers wore trendy, identical outfits, Jordan felt uninspired. Soon after, they began visiting thrift stores, finding vintage clothing that resonated with their love of art history, and have since avoided mainstream trends."
+        },
+        "Pref_2": {
+            "Preference": "Like reading essays or blogs about the symbolism in urban spaces and art, especially quirky or unconventional interpretations.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2016/02/04",
+            "Event": "While researching for a class project, Jordan stumbled upon a blog with imaginative takes on hidden meanings in city design. The engaging and unconventional perspectives sparked their enduring enthusiasm for reading similar essays and blogs."
+        },
+        "Pref_3": {
+            "Preference": "Prefer walking or cycling to destinations over taking public transport, as these modes allow for spontaneous observations of city architecture.",
+            "Type": "1",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2016/09/18",
+            "Event": "While commuting daily by bus to volunteer at the museum, Jordan would occasionally walk or cycle instead. The rewarding discoveries made during these walks\u2014unexpected architectural details and hidden murals\u2014led them to prefer traveling by foot or bike whenever possible."
+        },
+        "Pref_4": {
+            "Preference": "Dislike traveling by airplane due to the lack of scenic connection to the changing landscape; finds overland travel by train or bus more inspiring.",
+            "Type": "2",
+            "Topic": "Travel: Transportation",
+            "Date": "2017/06/25",
+            "Event": "During their summer study trip to Europe, a rushed flight between cities left Jordan feeling disconnected from the journey. In contrast, later traveling by train through the countryside offered compelling views and a sense of historical continuity, marking the moment they began to dislike air travel."
+        },
+        "Pref_5": {
+            "Preference": "Enjoy sampling traditional snacks from different cultural backgrounds while visiting museums or heritage sites, appreciating their link to local history.",
+            "Type": "4",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2017/07/18",
+            "Event": "During their summer European study trip, Jordan tried local pastries each time they visited a museum or site, delighting in how these foods were connected to cultural stories and regional history. This started their habit of sampling traditional snacks on excursions."
+        },
+        "Pref_6": {
+            "Preference": "Will only travel at a slow pace, prioritizing deep, extended stays in a single place; rapid sightseeing is intolerable.",
+            "Type": "3",
+            "Topic": "Travel: Pace & Frequency",
+            "Date": "2017/08/05",
+            "Event": "Midway through their European art project, Jordan was rushed through several cities over a short period and found the experience unsatisfying. This reinforced their resolve to only travel slowly, allowing extensive time to study local architecture."
+        },
+        "Pref_7": {
+            "Preference": "Enjoy watching long-form architectural analysis videos and livestreamed museum tours online, but without a strong aversion to other forms of media.",
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2017/11/10",
+            "Event": "On a quiet evening during their undergraduate studies, Jordan discovered a YouTube channel streaming in-depth architectural lectures and virtual museum walkthroughs. Captivated by the detailed visual analysis, they began regularly seeking out similar online content to supplement their academic learning."
+        },
+        "Pref_8": {
+            "Preference": "Feel uncomfortable with overt romantic gestures and avoid traditional dating rituals, finding them distracting from personal passions.",
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Date": "2018/02/14",
+            "Event": "After an awkward Valentine\u2019s Day dinner where elaborate romantic routines made them uneasy, Jordan realized they preferred to avoid traditional dating customs, choosing instead to focus on friendships and intellectual connections."
+        },
+        "Pref_9": {
+            "Preference": "Prefer living in older neighborhoods with diverse architectural styles over modern planned communities, valuing the historical texture and visual narrative.",
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2018/11/12",
+            "Event": "When searching for off-campus housing, Jordan toured both a modern apartment complex and an older district filled with a mix of historic buildings. The latter\u2019s unique character and textured history instantly appealed to them, initiating their preference for living in neighborhoods with visible architectural diversity."
+        }
+    }
+}

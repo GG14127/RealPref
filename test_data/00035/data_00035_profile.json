@@ -1,0 +1,199 @@
+{
+    "Demographics": {
+        "Name": "Sophia Lin",
+        "Birth": "2003",
+        "Gender": "Female",
+        "Education": "High School Student",
+        "Occupation": "Debate Club Captain",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "The captain of the school's debate club who admires the Model United Nations club's ability to rally students around global issues",
+    "Extended Persona": "Sophia Lin, born in 2003, is the passionate captain of her school's debate club, admired for her articulate arguments and commitment to global issues. She identifies as female and is deeply inspired by the Model United Nations club, often collaborating on initiatives to engage students in worldwide debates. Sophia is a middle-class high school student who balances academics with extracurricular activities. Outside of debates, she enjoys reading political biographies, practicing public speaking, and volunteering in local community events. Sophia is single, driven, and known for fostering a supportive and inclusive environment for her team.",
+    "Events": [
+        {
+            "Date": "2003/06/12",
+            "Event": "Sophia Lin was born in a middle-class neighborhood, the only child to two supportive parents who encouraged her curiosity about the world.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2009/09/01",
+            "Event": "Started elementary school, where she quickly developed an interest in reading, particularly non-fiction and biographies of historical figures.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2013/04/15",
+            "Event": "Participated in her first public speaking contest in fifth grade, earning second place and sparking her passion for debate and persuasive communication.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2016/09/01",
+            "Event": "Joined her middle school's junior debate team, steadily gaining recognition for her analytical skills and ability to frame complex issues.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2018/09/01",
+            "Event": "Began high school and was accepted into the school's debate club, quickly rising through the ranks due to her dedication.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/11/22",
+            "Event": "Attended a Model United Nations (MUN) conference as an observer, deeply inspired by the global awareness and diplomacy skills on display.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2020/03/01",
+            "Event": "Appointed as the captain of the high school debate club, taking on leadership responsibilities and mentoring younger members.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2020/05/10",
+            "Event": "Collaborated with the MUN club to organize a campus-wide debate initiative focusing on climate change and youth activism.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2021/02/15",
+            "Event": "Volunteered at a local community center to teach public speaking skills to elementary students, emphasizing the importance of communication in civic engagement.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2021/09/10",
+            "Event": "Awarded Best Speaker at a regional high school debate competition, further establishing her reputation as an articulate and persuasive debater.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2022/04/01",
+            "Event": "Initiated a club partnership with a local library to host monthly roundtables discussing current global issues, attracting a diverse group of students.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2022/12/20",
+            "Event": "Accepted into the National Honor Society, recognizing her academic achievements, leadership, and community service efforts.",
+            "Duration": "years"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Travel: Activities",
+            "Preference": "Prefers attending international conferences or student summits during travel rather than typical sightseeing tours, as she finds intellectual engagement while traveling more fulfilling."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Planning Style",
+            "Preference": "Dislikes last-minute or spontaneous travel planning, feeling anxious unless her trips are thoroughly organized and scheduled in advance."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Preference": "Only willingly accepts vegetarian meals when dining out, both for environmental reasons and personal taste, and will reject any menu lacking plant-based main dishes."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Strongly avoids competitive online games, finding their fast-paced, aggressive environment overwhelming and counterproductive to her stress management."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Enjoys decorating her room with quotes from famous diplomats and activists written on colorful posters, creating an inspiring, dialogue-centered space."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers smaller, theme-based discussion meetups with a clear agenda over general large-scale parties, believing focused conversation is more rewarding."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Likes watching recorded debates, educational YouTube channels, and public policy podcasts online as a way to unwind and stay informed."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Work Values",
+            "Preference": "Prefers collaborative projects over solitary assignments, valuing teamwork and shared progress in her roles and tasks."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Dislikes following mainstream skincare and makeup trends, seeing them as time-consuming and diverting focus from her priorities."
+        },
+        {
+            "Type": "4",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Enjoys borrowing books from libraries over purchasing them, appreciating the sense of shared community and variety they offer."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Enjoys borrowing books from libraries over purchasing them, appreciating the sense of shared community and variety they offer.",
+            "Type": "4",
+            "Topic": "Education: Learning Resources",
+            "Date": "2012/11/17",
+            "Event": "As a child, Sophia accompanied her mother to the public library and discovered the joy of exploring a wide range of books without needing to buy them. This fostered a lifelong appreciation for borrowing books and the community feel of libraries."
+        },
+        "Pref_1": {
+            "Preference": "Prefers collaborative projects over solitary assignments, valuing teamwork and shared progress in her roles and tasks.",
+            "Type": "1",
+            "Topic": "Work & Living: Work Values",
+            "Date": "2015/10/25",
+            "Event": "In seventh grade, Sophia experienced her first group project and found the collective brainstorming and support more rewarding than working alone on assignments. She started actively seeking out opportunities for collaboration."
+        },
+        "Pref_2": {
+            "Preference": "Prefers smaller, theme-based discussion meetups with a clear agenda over general large-scale parties, believing focused conversation is more rewarding.",
+            "Type": "1",
+            "Topic": "Social: Social Events",
+            "Date": "2016/11/04",
+            "Event": "After feeling lost and disengaged at a large school party, Sophia attended a book club meeting the following week and found the structured, theme-based discussion much more fulfilling. She has preferred such meetups ever since."
+        },
+        "Pref_3": {
+            "Preference": "Prefers attending international conferences or student summits during travel rather than typical sightseeing tours, as she finds intellectual engagement while traveling more fulfilling.",
+            "Type": "1",
+            "Topic": "Travel: Activities",
+            "Date": "2017/08/05",
+            "Event": "During a family trip to Singapore, Sophia attended a student leadership forum instead of joining her parents for city tours. The experience of engaging in global discussions with peers left a lasting impact, making her realize she prefers intellectual exchanges over regular sightseeing."
+        },
+        "Pref_4": {
+            "Preference": "Strongly avoids competitive online games, finding their fast-paced, aggressive environment overwhelming and counterproductive to her stress management.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2017/12/28",
+            "Event": "One winter break, Sophia joined friends in playing a popular competitive online game. The high pace and aggressive interactions left her feeling drained and anxious, prompting her to avoid such games entirely afterward."
+        },
+        "Pref_5": {
+            "Preference": "Dislikes last-minute or spontaneous travel planning, feeling anxious unless her trips are thoroughly organized and scheduled in advance.",
+            "Type": "2",
+            "Topic": "Travel: Planning Style",
+            "Date": "2018/06/12",
+            "Event": "In ninth grade, Sophia's family planned a sudden weekend getaway. The lack of itinerary made her uneasy and stressed throughout the trip, leading her to avoid spontaneous travel arrangements ever since."
+        },
+        "Pref_6": {
+            "Preference": "Likes watching recorded debates, educational YouTube channels, and public policy podcasts online as a way to unwind and stay informed.",
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2018/08/18",
+            "Event": "While exploring ways to both relax and learn, Sophia discovered a series of YouTube debate recordings on global issues. She quickly became fond of using these and similar educational media as her primary sources of relaxation."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys decorating her room with quotes from famous diplomats and activists written on colorful posters, creating an inspiring, dialogue-centered space.",
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2019/03/10",
+            "Event": "Inspired by a speech at a youth leadership event, Sophia began writing out her favorite quotes and displaying them around her room. This became her go-to way of personalizing her space with motivational messages."
+        },
+        "Pref_8": {
+            "Preference": "Dislikes following mainstream skincare and makeup trends, seeing them as time-consuming and diverting focus from her priorities.",
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Date": "2020/01/13",
+            "Event": "Sophia tried following a popular skincare routine suggested by classmates but found it tedious and distracting from her academic and extracurricular priorities. Since then, she has avoided such trends."
+        },
+        "Pref_9": {
+            "Preference": "Only willingly accepts vegetarian meals when dining out, both for environmental reasons and personal taste, and will reject any menu lacking plant-based main dishes.",
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Date": "2020/10/19",
+            "Event": "After watching a school documentary on the environmental impact of meat consumption and reflecting on her own values, Sophia decided to exclusively choose vegetarian options whenever dining out, firmly refusing all non-vegetarian menus."
+        }
+    }
+}

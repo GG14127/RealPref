@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Peter Collins",
+        "Birth": "1993",
+        "Gender": "Male",
+        "Education": "Bachelor's Degree",
+        "Occupation": "Automotive Engineer",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A passionate fan of racecar driver Brian Vickers.",
+    "Extended Persona": "Peter Collins is a devoted Brian Vickers fan, born in 1993, who channels his love for motorsports into his career as an automotive engineer. A single male with a bachelor\u2019s degree, Peter spends weekends at racetracks or watching races at home, always wearing his favorite team cap. He actively participates in online motorsport forums and enjoys collecting model racecars. While he maintains a steady middle-class lifestyle, much of his leisure budget goes toward attending races and upgrading his own car. In addition to his job, Peter likes to volunteer at local auto clubs, sharing his knowledge and enthusiasm with aspiring mechanics.",
+    "Events": [
+        {
+            "Date": "2011/09/01",
+            "Event": "Started his undergraduate studies in mechanical engineering at a state university, where he joined the campus automotive club and became passionate about motorsports.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2013/06/18",
+            "Event": "Attended his first professional race event and saw Brian Vickers race in person, solidifying his fandom and inspiring him to learn more about automotive engineering.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2015/05/20",
+            "Event": "Completed a summer internship at a local car manufacturer, gaining practical experience and making connections that would help launch his career.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2016/07/10",
+            "Event": "Graduated with a Bachelor's Degree in Mechanical Engineering and started working as an automotive engineer at a mid-sized engineering firm.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2018/04/27",
+            "Event": "Began volunteering at a local auto club, mentoring young enthusiasts and organizing weekend events for aspiring mechanics.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/10/12",
+            "Event": "Purchased his first project car, dedicating nights and weekends to restoring and upgrading it for amateur track days.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2021/08/22",
+            "Event": "Organized a fan meetup at a major race event, connecting with fellow Brian Vickers fans he met online and deepening his involvement in the motorsport community.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/02/13",
+            "Event": "Promoted to lead engineer on an electric vehicle project, blending his passion for automotive innovation with his professional career.",
+            "Duration": "years"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers hands-on workshops and tinkering with actual components over online video tutorials, finding physical experimentation more satisfying and memorable."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Romance",
+            "Preference": "Dislikes formal dating apps and avoids using them, feeling that they lack the spontaneity and shared interests he values in organic, hobby-related encounters."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Enjoys retro automotive gadgets and analog tools, like classic torque wrenches or vintage car radios, appreciating the tactile connection to automotive history."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Only feels comfortable living in mid-sized cities with active car scenes and nearby racetracks, unwilling to move to large metropolises or remote rural areas."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers hearty American diner food, such as burgers and chili fries, over health-focused or upscale international cuisines, associating them with race day experiences."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Climate",
+            "Preference": "Dislikes extremely hot climates due to their negative impact on engine performance and personal comfort during outdoor race events."
+        },
+        {
+            "Type": "4",
+            "Topic": "Food: Dining Style",
+            "Preference": "Enjoys casual communal meals at car meets or club gatherings, valuing the camaraderie over formal dining experiences."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Exercise",
+            "Preference": "Prefers physical activities related to motorsports, like karting or pit crew challenges, over conventional gym routines, as it keeps him engaged and motivated."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Games",
+            "Preference": "Enjoys collecting and playing detailed motorsport simulation video games, appreciating the realism and technical depth they offer."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Avoids luxury hotels during trips, considering them impersonal, and instead favors staying at budget motels or campgrounds near racetracks to be closer to the action."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers hands-on workshops and tinkering with actual components over online video tutorials, finding physical experimentation more satisfying and memorable.",
+            "Topic": "Education: Learning Resources",
+            "Type": "1",
+            "Date": "2012/11/03",
+            "Event": "After attending an on-campus engine teardown workshop, Peter realized he retained much more knowledge through hands-on activities than by watching online lessons, sparking his ongoing preference for physical experimentation."
+        },
+        "Pref_1": {
+            "Preference": "Enjoys collecting and playing detailed motorsport simulation video games, appreciating the realism and technical depth they offer.",
+            "Topic": "Entertainment: Games",
+            "Type": "4",
+            "Date": "2012/12/12",
+            "Event": "After receiving a motorsport simulation game as a holiday gift, Peter became fascinated by the technical depth and realism, fueling his ongoing enjoyment of collecting and playing such games."
+        },
+        "Pref_2": {
+            "Preference": "Prefers hearty American diner food, such as burgers and chili fries, over health-focused or upscale international cuisines, associating them with race day experiences.",
+            "Topic": "Food: Cuisine",
+            "Type": "1",
+            "Date": "2013/10/20",
+            "Event": "During his first professional race weekend, Peter enjoyed classic diner meals with friends and bonded over their shared love for motorsports, cementing his preference for hearty American fare."
+        },
+        "Pref_3": {
+            "Preference": "Enjoys retro automotive gadgets and analog tools, like classic torque wrenches or vintage car radios, appreciating the tactile connection to automotive history.",
+            "Topic": "Lifestyle: Tech Use",
+            "Type": "4",
+            "Date": "2014/09/28",
+            "Event": "While helping restore a vintage car at his university club, Peter discovered the unique charm and durability of analog tools, which sparked his appreciation for retro automotive gadgets."
+        },
+        "Pref_4": {
+            "Preference": "Dislikes extremely hot climates due to their negative impact on engine performance and personal comfort during outdoor race events.",
+            "Topic": "Work & Living: Climate",
+            "Type": "2",
+            "Date": "2015/07/25",
+            "Event": "While attending an outdoor summer race in sweltering temperatures, Peter experienced frequent engine overheating and personal discomfort, leading him to develop a dislike for extremely hot climates."
+        },
+        "Pref_5": {
+            "Preference": "Avoids luxury hotels during trips, considering them impersonal, and instead favors staying at budget motels or campgrounds near racetracks to be closer to the action.",
+            "Topic": "Travel: Accommodation",
+            "Type": "2",
+            "Date": "2016/04/09",
+            "Event": "During a race weekend trip, Peter stayed at a luxury hotel far from the racetrack and found the experience detached from the event atmosphere, prompting him to seek accommodations that kept him near the action in the future."
+        },
+        "Pref_6": {
+            "Preference": "Only feels comfortable living in mid-sized cities with active car scenes and nearby racetracks, unwilling to move to large metropolises or remote rural areas.",
+            "Topic": "Work & Living: Location & Environment",
+            "Type": "3",
+            "Date": "2016/08/18",
+            "Event": "After a brief work assignment in a major metropolitan city, Peter felt isolated from motorsport events and car culture, realizing he could only thrive in mid-sized cities with vibrant car communities."
+        },
+        "Pref_7": {
+            "Preference": "Dislikes formal dating apps and avoids using them, feeling that they lack the spontaneity and shared interests he values in organic, hobby-related encounters.",
+            "Topic": "Social: Romance",
+            "Type": "2",
+            "Date": "2017/06/15",
+            "Event": "Peter reluctantly tried a popular dating app after encouragement from friends but found the experience impersonal and unfulfilling, reinforcing his dislike for online dating platforms."
+        },
+        "Pref_8": {
+            "Preference": "Prefers physical activities related to motorsports, like karting or pit crew challenges, over conventional gym routines, as it keeps him engaged and motivated.",
+            "Topic": "Lifestyle: Exercise",
+            "Type": "1",
+            "Date": "2017/09/02",
+            "Event": "Peter joined a local karting league and found the physical demands and excitement far more enjoyable and motivating than any standard gym workout, leading to a lasting preference for motorsport-related activities."
+        },
+        "Pref_9": {
+            "Preference": "Enjoys casual communal meals at car meets or club gatherings, valuing the camaraderie over formal dining experiences.",
+            "Topic": "Food: Dining Style",
+            "Type": "4",
+            "Date": "2018/05/13",
+            "Event": "At a relaxed weekend car meet, Peter shared a communal barbecue with fellow enthusiasts, discovering the enjoyment of informal group dining over more formal restaurant settings."
+        }
+    }
+}

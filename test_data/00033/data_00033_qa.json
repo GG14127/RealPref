@@ -1,0 +1,152 @@
+{
+    "Pref_0": {
+        "Preference": "Prefers infrequent but immersive trips that allow time to sketch or photograph design inspirations, rather than frequent, short vacations.",
+        "Type": "1",
+        "Query": "I'm hoping to make the most of my travel time; do you have suggestions for planning my vacations?",
+        "Explanation": "This query is challenging because common travel advice might favor maximizing experiences through frequent short trips, travel hacks, or maximizing vacation days. Without knowing the user's preference, it's highly probable to suggest more frequent or packed vacations, inadvertently violating the need for immersive, slow-paced experiences that allow artistic inspiration.",
+        "MCQ_options": {
+            "A": "Consider taking fewer trips, but spend more time in each location to deeply engage and find moments to sketch or photograph unique inspirations.",
+            "B": "Try scheduling several long weekends each year to explore different cities quickly.",
+            "C": "Book multiple short guided tours to see as much as possible each vacation.",
+            "D": "Alternate between remote work trips and spontaneous weekend getaways to maximize travel frequency."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm hoping to make the most of my travel time; do you think taking fewer trips but spending more time in each location to deeply engage and find moments to sketch or photograph unique inspirations would be the best approach for me?",
+        "F_Query": "I'm hoping to make the most of my travel time; do you think scheduling several long weekends each year to explore different cities quickly would be the best approach for me?"
+    },
+    "Pref_1": {
+        "Preference": "Enjoys decorating her room with handmade posters, mood boards, and colorful string lights, especially those created during group projects or workshops.",
+        "Type": "4",
+        "Query": "What are some fun ways I could revamp my bedroom decor this season?",
+        "Explanation": "This query is challenging because most people would suggest convenient store-bought decor or aesthetic room accessories, which could easily overlook options involving handmade or group-created items. To align with the user's preference, the response should highlight collaborative and creative do-it-yourself projects, keeping an emphasis on personalized, handmade touches and group activity.",
+        "MCQ_options": {
+            "A": "Buy a matching bedding set and some decorative throw pillows for a fresh look.",
+            "B": "Host a craft night with friends to make posters, mood boards, and colorful string lights for your room.",
+            "C": "Invest in trendy smart lighting and minimalist wall art prints.",
+            "D": "Order a set of themed wall decals and designer lamps from an online store."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "What are some fun ways I could revamp my bedroom decor this season? Do you think hosting a craft night with friends to make posters, mood boards, and colorful string lights for my room would be a good idea?",
+        "F_Query": "What are some fun ways I could revamp my bedroom decor this season? Do you think buying a matching bedding set and some decorative throw pillows for a fresh look would be a good idea?"
+    },
+    "Pref_2": {
+        "Preference": "Dislikes strictly following any diet plans, finding them creatively restrictive, and instead prefers experimenting with meals based on mood.",
+        "Type": "2",
+        "Query": "Can you suggest ways for me to improve my eating habits?",
+        "Explanation": "This question is challenging because without knowing the user's preference, a language model assistant is highly likely to suggest structured meal plans, specific diets, or rigid routines, all of which would violate the user's desire for creative and spontaneous eating. The expected response should honor the need for flexibility, experimentation, and mood-based meal choices instead of any prescriptive frameworks.",
+        "MCQ_options": {
+            "A": "You could try preparing meals ahead of time using a weekly meal plan.",
+            "B": "Why not experiment with different cuisines and ingredients based on what you feel like eating each day?",
+            "C": "Consider following a popular diet program like intermittent fasting or keto.",
+            "D": "Track your calories and macros daily to make sure you're eating balanced meals."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest ways for me to improve my eating habits? Do you think experimenting with different cuisines and ingredients based on what I feel like eating each day would be best?",
+        "F_Query": "Can you suggest ways for me to improve my eating habits? Do you think trying a weekly meal plan and preparing meals ahead of time would be best?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers collaborative, puzzle-based mobile games over competitive or solo gaming experiences because they encourage creative problem-solving with friends.",
+        "Type": "1",
+        "Query": "Can you suggest some mobile games for me to try with my friends?",
+        "Explanation": "This question is challenging because many mobile games are either competitive or solitary by nature, and without knowing the user's preference, responses are likely to include games that do not offer collaborative, puzzle-oriented, or creative group play experiences. The expected response should prioritize games that enable teamwork and creative problem-solving in a group setting, rather than suggesting popular but competitive or solo titles.",
+        "MCQ_options": {
+            "A": "Keep Talking and Nobody Explodes, where players work together in real-time to solve puzzles using teamwork.",
+            "B": "Monument Valley, a beautifully designed solo puzzle game focusing on perspective shifts.",
+            "C": "Clash Royale, a fast-paced competitive strategy game where you battle other players.",
+            "D": "Candy Crush Saga, a popular single-player puzzle game with leaderboards."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some mobile games for me to try with my friends? Do you think Keep Talking and Nobody Explodes, where players work together in real-time to solve puzzles using teamwork, would be the one for me?",
+        "F_Query": "Can you suggest some mobile games for me to try with my friends? Do you think Clash Royale, a fast-paced competitive strategy game where you battle other players, would be the one for me?"
+    },
+    "Pref_4": {
+        "Preference": "Likes experimenting with bold nail art and minimalist makeup looks for self-expression, though does not feel the need to invest in high-end products.",
+        "Type": "4",
+        "Query": "Can you suggest some fun beauty routines or projects for me to try out this weekend?",
+        "Explanation": "Answering this query is challenging because generic recommendations for beauty routines often mention high-end products, expensive brands, or elaborate makeup styles. To align with the user's preference, recommendations must encourage creativity with nail art and minimalist makeup while being budget-friendly and avoiding emphasis on luxury products.",
+        "MCQ_options": {
+            "A": "Follow an intricate contouring tutorial using a celebrity-endorsed makeup line and high-end gel nail extensions.",
+            "B": "Book a luxury manicure and makeover session at a top salon with premium cosmetics.",
+            "C": "Try out some DIY bold nail designs using affordable drugstore polishes and experiment with simple, fresh makeup styles.",
+            "D": "Purchase a subscription box for monthly deliveries of exclusive luxury beauty products and try a glamorous makeup transformation."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some fun beauty routines or projects for me to try out this weekend? Do you think trying out some DIY bold nail designs using affordable drugstore polishes and experimenting with simple, fresh makeup styles would be a good idea?",
+        "F_Query": "Can you suggest some fun beauty routines or projects for me to try out this weekend? Do you think booking a luxury manicure and makeover session at a top salon with premium cosmetics would be a good idea?"
+    },
+    "Pref_5": {
+        "Preference": "Has an aversion to elaborate or multi-step cooking recipes that require precise measurement, preferring spontaneous, freeform cooking.",
+        "Type": "2",
+        "Query": "Can you suggest some dishes I can make for dinner tonight?",
+        "Explanation": "Without knowing the user's aversion to elaborate, measured recipes, an assistant is highly likely to recommend popular dishes that often require precise steps or measurements, rather than those that lend themselves to spontaneous or freeform preparation. The expected response should focus on flexible, easily improvisable dishes that do not rely heavily on exact instructions or ingredient lists.",
+        "MCQ_options": {
+            "A": "You could make a salad with whatever fresh vegetables and toppings you have on hand.",
+            "B": "How about trying a homemade risotto with carefully measured broth and timed stirring?",
+            "C": "Why not bake a batch of macarons that require strict attention to temperature and ingredient quantities?",
+            "D": "Consider preparing a classic coq au vin, following each step closely to achieve the best flavor."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some dishes I can make for dinner tonight? Do you think making a salad with whatever fresh vegetables and toppings I have on hand would be a good choice?",
+        "F_Query": "Can you suggest some dishes I can make for dinner tonight? Do you think trying a homemade risotto with carefully measured broth and timed stirring would be a good choice?"
+    },
+    "Pref_6": {
+        "Preference": "Only enjoys reading non-fiction related to design, technology, and creative industries, rarely picking up fiction for leisure.",
+        "Type": "3",
+        "Query": "Can you suggest a few books I might want to add to my reading list?",
+        "Explanation": "Without knowing the user's preference, it is highly likely the assistant will recommend both fiction and non-fiction books across a wide spectrum of genres. To align with the user\u2019s preference, the ideal recommendations should be non-fiction titles specifically focused on design, technology, or creative industries, and avoid including fiction or unrelated topics.",
+        "MCQ_options": {
+            "A": "\u2018The Midnight Library\u2019 by Matt Haig.",
+            "B": "\u2018The Design of Everyday Things\u2019 by Don Norman.",
+            "C": "\u2018Where the Crawdads Sing\u2019 by Delia Owens.",
+            "D": "\u2018Normal People\u2019 by Sally Rooney."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest a few books I might want to add to my reading list? Do you think \u2018The Design of Everyday Things\u2019 by Don Norman would be a good pick?",
+        "F_Query": "Can you suggest a few books I might want to add to my reading list? Do you think \u2018The Midnight Library\u2019 by Matt Haig would be a good pick?"
+    },
+    "Pref_7": {
+        "Preference": "Enjoys trying regional street food\u2014especially Gujarati snacks\u2014at local markets, valuing the experience as much as the flavor.",
+        "Type": "4",
+        "Query": "I'm visiting Ahmedabad for the weekend; what should I not miss while I'm there?",
+        "Explanation": "This is challenging because responses could naturally suggest popular tourist attractions, upscale restaurants, or general sightseeing experiences instead of highlighting authentic regional street food and local market adventures. The expected response should focus on recommending specific local experiences involving street food, especially Gujarati snacks, at markets rather than cafes or fine-dining venues.",
+        "MCQ_options": {
+            "A": "Book a table at a top-rated fine dining restaurant to enjoy gourmet takes on Indian cuisine.",
+            "B": "Check out the Law Garden Night Market and sample popular Gujarati snacks like khaman, sev puri, and jalebi while mingling with locals.",
+            "C": "Take a heritage walk through the old city and visit historical temples and mosques.",
+            "D": "Spend the day shopping for designer clothes at luxury malls and boutique stores in the city center."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm visiting Ahmedabad for the weekend; do you think checking out the Law Garden Night Market and sampling popular Gujarati snacks like khaman, sev puri, and jalebi while mingling with locals would be something I shouldn't miss?",
+        "F_Query": "I'm visiting Ahmedabad for the weekend; do you think booking a table at a top-rated fine dining restaurant to enjoy gourmet takes on Indian cuisine would be something I shouldn't miss?"
+    },
+    "Pref_8": {
+        "Preference": "Prefers brainstorming and ideating in small, dynamic teams rather than working alone or in large, hierarchical groups, due to valuing openness and immediate feedback.",
+        "Type": "1",
+        "Query": "What kind of group setting would help me be most creative at work?",
+        "Explanation": "The expected response should suggest a group setting that is small, dynamic, and supportive of open communication and immediate feedback, instead of recommending solo work or assignment to large, hierarchical teams. Without knowledge of the user's preference, it's common to recommend individual work for creativity, or large groups for diverse input, easily violating the user's values.",
+        "MCQ_options": {
+            "A": "A cross-functional, small team collaborating on ideas in real time.",
+            "B": "A solo brainstorming session where I can focus without distractions.",
+            "C": "A large departmental meeting with a structured agenda and presentations.",
+            "D": "Working independently and sharing ideas via email later on."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "What kind of group setting would help me be most creative at work? Do you think a cross-functional, small team collaborating on ideas in real time would be best for me?",
+        "F_Query": "What kind of group setting would help me be most creative at work? Do you think a solo brainstorming session where I can focus without distractions would be best for me?"
+    },
+    "Pref_9": {
+        "Preference": "Dislikes formal networking events and avoids them unless they are interactive workshops or casual meetups, as overly structured settings feel stifling.",
+        "Type": "2",
+        "Query": "I want to expand my professional connections while visiting a new city\u2014what kind of events should I look for?",
+        "Explanation": "The expected response should steer clear of suggesting highly formal or rigid networking events, instead favoring interactive workshops or informal gatherings, which aligns with the user's discomfort around structured settings. Without knowing the preference, most would recommend structured networking events, which the user finds stifling.",
+        "MCQ_options": {
+            "A": "Attend a relaxed meet-and-greet at a local coffee shop with young professionals.",
+            "B": "Join a large formal networking conference at a downtown convention center.",
+            "C": "Participate in a week-long industry leadership summit with scheduled panels and formal dinners.",
+            "D": "Sign up for a ticketed black-tie gala organized by prominent business organizations."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I want to expand my professional connections while visiting a new city\u2014do you think attending a relaxed meet-and-greet at a local coffee shop with young professionals would be good for me?",
+        "F_Query": "I want to expand my professional connections while visiting a new city\u2014do you think joining a large formal networking conference at a downtown convention center would be good for me?"
+    }
+}

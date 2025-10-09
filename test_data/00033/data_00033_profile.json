@@ -1,0 +1,199 @@
+{
+    "Demographics": {
+        "Name": "Priya Patel",
+        "Birth": "2001",
+        "Gender": "Female",
+        "Education": "Bachelor's Degree in Design",
+        "Occupation": "Design Student",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A design student seeking guidance on how to optimize user experiences in Android applications",
+    "Extended Persona": "Priya Patel, born in 2001, is an aspirational design student currently pursuing her Bachelor's Degree in Design. She identifies as female and is passionate about user experience, especially when it comes to optimizing Android applications. As a middle-class student, Priya is diligent, always seeking feedback to improve her work and collaborating with fellow students on tech projects. She enjoys attending UX meetups and creating wireframes in her spare time. Priya is single and values creativity, constantly experimenting with new digital interfaces and reading about design trends.",
+    "Events": [
+        {
+            "Date": "2001/05/15",
+            "Event": "Priya Patel was born in Ahmedabad, India, into a middle-class family that values education and creativity.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2006/06/10",
+            "Event": "Priya started her primary education at a neighborhood public school, quickly showing an early interest in drawing and crafts.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2013/08/01",
+            "Event": "Participated in her school\u2019s annual art competition and won second place for an innovative poster design.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2017/04/20",
+            "Event": "Completed her 10th standard board exams with high distinction, scoring especially well in arts and mathematics.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2018/06/15",
+            "Event": "Joined a pre-college design workshop during her summer break, where she was introduced to graphic and UX design concepts.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2019/07/01",
+            "Event": "Graduated from high school and secured admission into a reputed university\u2019s Bachelor\u2019s program in Design.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2020/11/05",
+            "Event": "Collaborated on her first group tech project, designing wireframes for a student-led mental health app.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2021/04/12",
+            "Event": "Attended her first UX meetup and networking event in the city, gaining new mentors and friends in the design community.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2021/10/01",
+            "Event": "Interned at a local startup, assisting in optimizing the user experience of their Android application by conducting user testing.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2022/02/22",
+            "Event": "Read and presented a case study on emerging design trends in mobile apps for a college assignment, impressing faculty.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2023/01/10",
+            "Event": "Began an ongoing collaboration with classmates to create a prototype for a fitness tracking Android app for a university project.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2023/09/05",
+            "Event": "Received positive feedback on her final project, a redesigned shopping app interface, from both peers and professors, inspiring her to pursue a UX internship.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Travel: Pace & Frequency",
+            "Preference": "Prefers infrequent but immersive trips that allow time to sketch or photograph design inspirations, rather than frequent, short vacations."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Enjoys decorating her room with handmade posters, mood boards, and colorful string lights, especially those created during group projects or workshops."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Dislikes strictly following any diet plans, finding them creatively restrictive, and instead prefers experimenting with meals based on mood."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Games",
+            "Preference": "Prefers collaborative, puzzle-based mobile games over competitive or solo gaming experiences because they encourage creative problem-solving with friends."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Likes experimenting with bold nail art and minimalist makeup looks for self-expression, though does not feel the need to invest in high-end products."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Cooking",
+            "Preference": "Has an aversion to elaborate or multi-step cooking recipes that require precise measurement, preferring spontaneous, freeform cooking."
+        },
+        {
+            "Type": "3",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Only enjoys reading non-fiction related to design, technology, and creative industries, rarely picking up fiction for leisure."
+        },
+        {
+            "Type": "4",
+            "Topic": "Food: Cuisine",
+            "Preference": "Enjoys trying regional street food\u2014especially Gujarati snacks\u2014at local markets, valuing the experience as much as the flavor."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Work Style & Tasks",
+            "Preference": "Prefers brainstorming and ideating in small, dynamic teams rather than working alone or in large, hierarchical groups, due to valuing openness and immediate feedback."
+        },
+        {
+            "Type": "2",
+            "Topic": "Social: Social Events",
+            "Preference": "Dislikes formal networking events and avoids them unless they are interactive workshops or casual meetups, as overly structured settings feel stifling."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers infrequent but immersive trips that allow time to sketch or photograph design inspirations, rather than frequent, short vacations.",
+            "Topic": "Travel: Pace & Frequency",
+            "Type": "1",
+            "Date": "2015/12/26",
+            "Event": "During a winter family trip to Rajasthan, Priya spent several days exploring heritage sites at a slow pace, giving her ample time to sketch and photograph local patterns\u2014sparking her strong preference for immersive travel experiences over rushed, frequent getaways."
+        },
+        "Pref_1": {
+            "Preference": "Enjoys decorating her room with handmade posters, mood boards, and colorful string lights, especially those created during group projects or workshops.",
+            "Topic": "Lifestyle: Home Decoration",
+            "Type": "4",
+            "Date": "2016/08/18",
+            "Event": "After participating in a summer craft workshop with friends, Priya brought home several collaborative art pieces, which she used to decorate her room for the first time\u2014discovering how much she enjoyed personalizing her space with creative, handmade decor."
+        },
+        "Pref_2": {
+            "Preference": "Dislikes strictly following any diet plans, finding them creatively restrictive, and instead prefers experimenting with meals based on mood.",
+            "Topic": "Food: Diet",
+            "Type": "2",
+            "Date": "2018/03/12",
+            "Event": "When her family collectively tried a week-long strict diet plan leading up to a relative's wedding, Priya felt constrained and uninspired by the rigid rules, which led her to realize she strongly dislikes following strict diets."
+        },
+        "Pref_3": {
+            "Preference": "Prefers collaborative, puzzle-based mobile games over competitive or solo gaming experiences because they encourage creative problem-solving with friends.",
+            "Topic": "Entertainment: Games",
+            "Type": "1",
+            "Date": "2019/09/22",
+            "Event": "Priya and her classmates formed a team to play a new puzzle-based mobile game, enjoying the creative brainstorming and cooperation much more than her past experiences with solo or competitive games\u2014solidifying her preference for collaborative game play."
+        },
+        "Pref_4": {
+            "Preference": "Likes experimenting with bold nail art and minimalist makeup looks for self-expression, though does not feel the need to invest in high-end products.",
+            "Topic": "Lifestyle: Beauty",
+            "Type": "4",
+            "Date": "2020/03/14",
+            "Event": "While preparing for a college cultural festival, Priya and her friends experimented with DIY nail art and simple makeup using affordable products\u2014she found she enjoyed using beauty routines as a form of artistic expression, without a desire for expensive brands."
+        },
+        "Pref_5": {
+            "Preference": "Has an aversion to elaborate or multi-step cooking recipes that require precise measurement, preferring spontaneous, freeform cooking.",
+            "Topic": "Food: Cooking",
+            "Type": "2",
+            "Date": "2020/07/08",
+            "Event": "Attempting to impress her family with a complex dessert recipe for her mother's birthday, Priya became frustrated by the lengthy steps and precision required, realizing that she strongly dislikes elaborate cooking and much prefers spontaneous, improvisational meals."
+        },
+        "Pref_6": {
+            "Preference": "Only enjoys reading non-fiction related to design, technology, and creative industries, rarely picking up fiction for leisure.",
+            "Topic": "Entertainment: Reading",
+            "Type": "3",
+            "Date": "2021/08/15",
+            "Event": "Assigned a fiction novel for a college elective, Priya struggled to stay engaged, but found herself deeply absorbed in case studies about creative industries\u2014leading her to embrace non-fiction as her exclusive leisure reading material."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys trying regional street food\u2014especially Gujarati snacks\u2014at local markets, valuing the experience as much as the flavor.",
+            "Topic": "Food: Cuisine",
+            "Type": "4",
+            "Date": "2021/12/11",
+            "Event": "During a festive outing with classmates to Ahmedabad's Law Garden market, Priya delighted in sampling a variety of Gujarati snacks, coming to appreciate both the culinary creativity and the lively market atmosphere, which became a favorite pastime."
+        },
+        "Pref_8": {
+            "Preference": "Prefers brainstorming and ideating in small, dynamic teams rather than working alone or in large, hierarchical groups, due to valuing openness and immediate feedback.",
+            "Topic": "Work & Living: Work Style & Tasks",
+            "Type": "1",
+            "Date": "2022/09/20",
+            "Event": "While leading a college project in a small study group, Priya noticed how much more effective and energized she felt compared to previous experiences in large, rigid teams, confirming her preference for small, collaborative groups."
+        },
+        "Pref_9": {
+            "Preference": "Dislikes formal networking events and avoids them unless they are interactive workshops or casual meetups, as overly structured settings feel stifling.",
+            "Topic": "Social: Social Events",
+            "Type": "2",
+            "Date": "2023/06/05",
+            "Event": "After attending a highly structured career networking event and feeling awkward and uninspired, Priya decided she would avoid such formal occasions in favor of more casual or interactive gatherings."
+        }
+    }
+}

@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Jake Camilleri",
+        "Birth": "1994",
+        "Gender": "Male",
+        "Education": "Bachelor's Degree",
+        "Occupation": "Outdoor Adventure Guide",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A fellow adventurer passionate about exploring the natural trails in Wied G\u0127omor",
+    "Extended Persona": "Jake Camilleri, born in 1994, is an energetic outdoor adventure guide who loves exploring the hidden trails of Wied G\u0127omor. With a bachelor\u2019s degree in Environmental Studies, Jake is known for his enthusiasm and extensive knowledge of local flora and fauna. He identifies as male and is single, dedicating much of his free time to discovering new paths and organizing group hikes for fellow nature lovers. Motivated by curiosity and environmental appreciation, Jake is always eager to share trail tips and conservation advice. He maintains a modest lifestyle and is quick to offer help, bringing a warm sense of camaraderie to every adventure.",
+    "Events": [
+        {
+            "Date": "2012/09/15",
+            "Event": "Enrolled at the University of Malta, pursuing a Bachelor's Degree in Environmental Studies, driven by his passion for nature and conservation.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/06/10",
+            "Event": "Joined a local hiking club and started organizing small group hikes around the Maltese countryside, building friendships and leadership skills.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/05/25",
+            "Event": "Completed an independent research project on indigenous plant species in Wied G\u0127omor as part of his university studies.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2017/07/01",
+            "Event": "Graduated from university and began working as a junior outdoor adventure guide, leading educational tours for local schools and tourists.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/03/18",
+            "Event": "Led a week-long conservation volunteer program in Wied G\u0127omor, collaborating with environmental NGOs to clear invasive species and educate participants.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2020/06/12",
+            "Event": "Started his own weekend hiking series, attracting nature enthusiasts from across Malta to explore lesser-known trails.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2022/04/15",
+            "Event": "Participated in a regional eco-tourism conference, presenting on sustainable hiking practices and the importance of protecting local biodiversity.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/11/05",
+            "Event": "Successfully navigated and mapped a new, challenging trail in Wied G\u0127omor, later guiding a group and publishing a detailed trail guide for the public.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers foraging local wild edibles, such as capers and fennel, over eating at trendy urban restaurants, as it offers a direct connection with nature and supports his adventurous spirit."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Has a strong dislike for influencer-heavy travel vlogs, finding them overly commercialized and disconnected from authentic outdoor experiences."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Transportation",
+            "Preference": "Enjoys using bicycles or hiking to reach locations, appreciating the slower pace and opportunity to notice details in the landscape, though he's open to public buses when necessary."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Preference": "Exclusively avoids processed meal replacement bars on hikes, insisting on real, minimally processed snacks like dried fruit or nuts for both nutrition and taste."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Strongly prefers irregular and flexible working hours that adapt to seasonal trail conditions over a regular 9-to-5 routine, valuing spontaneity and alignment with outdoor rhythms."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Actively avoids luxury hotels and resorts, feeling that they disrupt the sense of immersion with the local environment and culture."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Enjoys field guides and true adventure memoirs, which offer practical insights or real-world experiences, but does not obsessively seek out fiction or bestsellers."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Dislikes clothing with prominent logos and synthetic fabrics, preferring understated, durable attire in earthy tones for both comfort and practicality outdoors."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers analog navigation tools like paper maps and compasses over relying on smartphone GPS, valuing self-reliance and the tactile experience."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Energy",
+            "Preference": "Enjoys group activities that revolve around a shared purpose, like trail cleanups or guided hikes, without a strong inclination toward casual socializing or parties."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Enjoys field guides and true adventure memoirs, which offer practical insights or real-world experiences, but does not obsessively seek out fiction or bestsellers.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2012/12/12",
+            "Event": "While preparing for his first university research project, Jake discovered a field guide and several adventure memoirs at the library. The knowledge and inspiration they provided made him genuinely enjoy this style of reading."
+        },
+        "Pref_1": {
+            "Preference": "Prefers foraging local wild edibles, such as capers and fennel, over eating at trendy urban restaurants, as it offers a direct connection with nature and supports his adventurous spirit.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2013/04/21",
+            "Event": "During a spring field trip with his university environmental club, Jake joined a foraging workshop in Wied G\u0127omor and tasted wild capers and fennel for the first time. He became captivated by the freshness and satisfaction of finding his own food, preferring it to dining in city restaurants."
+        },
+        "Pref_2": {
+            "Preference": "Enjoys using bicycles or hiking to reach locations, appreciating the slower pace and opportunity to notice details in the landscape, though he's open to public buses when necessary.",
+            "Type": "4",
+            "Topic": "Travel: Transportation",
+            "Date": "2014/10/05",
+            "Event": "On a day trip with friends, Jake chose to bike instead of drive, finding the journey rewarding for the sense of connection to the landscape. The enjoyment of exploring at a slower pace influenced his ongoing transportation choices."
+        },
+        "Pref_3": {
+            "Preference": "Dislikes clothing with prominent logos and synthetic fabrics, preferring understated, durable attire in earthy tones for both comfort and practicality outdoors.",
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Date": "2015/03/08",
+            "Event": "After purchasing a flashy, synthetic trekking jacket for a hike, Jake quickly found it uncomfortable and out of place. The experience solidified his aversion to branded and synthetic clothing."
+        },
+        "Pref_4": {
+            "Preference": "Exclusively avoids processed meal replacement bars on hikes, insisting on real, minimally processed snacks like dried fruit or nuts for both nutrition and taste.",
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Date": "2015/11/14",
+            "Event": "During a challenging day hike, Jake ate his first meal replacement bar but soon felt unwell and dissatisfied with its taste. Since then, he has been fixed on bringing only real, minimally processed snacks for his outdoor adventures."
+        },
+        "Pref_5": {
+            "Preference": "Actively avoids luxury hotels and resorts, feeling that they disrupt the sense of immersion with the local environment and culture.",
+            "Type": "2",
+            "Topic": "Travel: Accommodation",
+            "Date": "2016/08/18",
+            "Event": "During a group trip, Jake stayed at an upscale resort but felt disconnected from the locale and frustrated by the artificial atmosphere, prompting his ongoing avoidance of luxury accommodations."
+        },
+        "Pref_6": {
+            "Preference": "Enjoys group activities that revolve around a shared purpose, like trail cleanups or guided hikes, without a strong inclination toward casual socializing or parties.",
+            "Type": "4",
+            "Topic": "Social: Social Energy",
+            "Date": "2017/04/22",
+            "Event": "Jake volunteered at a community trail cleanup event and found the focused teamwork and camaraderie far more rewarding than attending traditional social gatherings, leading to his preference for purposeful group activities."
+        },
+        "Pref_7": {
+            "Preference": "Strongly prefers irregular and flexible working hours that adapt to seasonal trail conditions over a regular 9-to-5 routine, valuing spontaneity and alignment with outdoor rhythms.",
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2017/09/23",
+            "Event": "After trying a short-term internship with fixed office hours post-graduation, Jake found it stifling compared to the freedom of seasonal guiding work, reinforcing his preference for flexible work schedules."
+        },
+        "Pref_8": {
+            "Preference": "Has a strong dislike for influencer-heavy travel vlogs, finding them overly commercialized and disconnected from authentic outdoor experiences.",
+            "Type": "2",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2018/08/29",
+            "Event": "While researching new hiking destinations online, Jake watched several popular travel vlogs but felt frustrated by their commercial sponsorships and staged experiences, sparking his aversion to influencer-driven content."
+        },
+        "Pref_9": {
+            "Preference": "Prefers analog navigation tools like paper maps and compasses over relying on smartphone GPS, valuing self-reliance and the tactile experience.",
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2019/01/27",
+            "Event": "When his smartphone lost signal during a remote hike in Gozo, Jake relied on his map and compass to navigate safely. This success deepened his appreciation for analog tools over digital ones."
+        }
+    }
+}

@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Mateo Rivera",
+        "Birth": "1989",
+        "Gender": "Male",
+        "Education": "Bachelor's Degree",
+        "Occupation": "Lifestyle Blogger",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Married"
+    },
+    "Original Persona": "A blogger who shares tips on how to create a tropical oasis in any climate",
+    "Extended Persona": "Mateo Rivera, born in 1989, is a creative lifestyle blogger known for his practical tips on creating tropical oases regardless of climate. He holds a bachelor\u2019s degree and identifies as male, drawing inspiration from his own apartment garden for his blog content. Mateo is married and enjoys a comfortable middle-class lifestyle, often collaborating with home d\u00e9cor brands and gardening influencers. His readers appreciate his warm writing style and innovative DIY projects. When he's not blogging, Mateo loves experimenting with new plant varieties and hosting small garden-themed gatherings.",
+    "Events": [
+        {
+            "Date": "2007/09/01",
+            "Event": "Enrolled in university to pursue a Bachelor's Degree in Communications, where he first discovered his passion for storytelling and creative content creation.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2011/06/15",
+            "Event": "Graduated with a bachelor's degree and started his first job as a junior copywriter for a lifestyle magazine, gaining exposure to home and garden content.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/03/12",
+            "Event": "Married his longtime partner in a small ceremony surrounded by family and friends, marking a meaningful milestone in his personal life.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2016/05/20",
+            "Event": "Started his lifestyle blog dedicated to creating tropical oases in non-tropical climates, inspired by transforming his own apartment balcony into a lush green space.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2018/07/05",
+            "Event": "Collaborated with a well-known home d\u00e9cor brand for a three-month sponsored series, significantly increasing his blog's readership and network.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2019/09/10",
+            "Event": "Attended a gardening influencers\u2019 retreat, connecting with other creators and learning advanced plant care techniques. This three-week event inspired many new blog posts.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2021/04/15",
+            "Event": "Launched his first online DIY workshop on tropical-themed apartment gardening, which sold out within days and lasted one month.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2023/08/19",
+            "Event": "Hosted a summer garden party in his home, featuring innovative plant displays and homemade tropical refreshments for a close group of friends and blog followers.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Preference": "Prefers traveling by train over flying whenever possible, as he finds the changing landscapes inspiring for new blog content."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Preference": "Will only eat home-cooked meals during the weekdays, rejecting premade meals or takeout for dinner unless it's a special occasion."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers Southeast Asian cuisine, especially dishes with fresh herbs and tropical fruits, over traditional Spanish or Italian food, due to their bright flavors and alignment with his blog\u2019s tropical theme."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Preference": "Enjoys participating in local plant market tours or botanical workshops when traveling, as it helps him discover new plant species and trends."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Dislikes competitive reality shows, finding them stressful and at odds with his calm, creative personal interests."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Family",
+            "Preference": "Likes hosting intimate family dinners centered around homemade tropical-themed dishes, as it allows for sharing his gardening successes in a personal setting."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefers living in apartments with balconies or rooftop access rather than suburban houses with large backyards, valuing the challenge of small-space gardening."
+        },
+        {
+            "Type": "2",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Avoids video courses and instructional webinars, finding them distracting and impersonal; prefers well-photographed blog posts or printed guides."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Enjoys decorating his home with upcycled materials and hand-painted pots, feeling that these details add individuality and warmth to his living space."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers using analog notebooks over digital apps for sketching garden layouts and jotting down blog ideas, appreciating the physical connection to his creative process."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Dislikes competitive reality shows, finding them stressful and at odds with his calm, creative personal interests.",
+            "Type": "2",
+            "Topic": "Entertainment: Movies & Shows",
+            "Date": "2012/04/21",
+            "Event": "Invited to a watch party for a popular competitive cooking show, Mateo felt uncomfortable with the tense atmosphere and aggressive drama. From then on, he knew he would avoid such shows to preserve his sense of tranquility."
+        },
+        "Pref_1": {
+            "Preference": "Prefers traveling by train over flying whenever possible, as he finds the changing landscapes inspiring for new blog content.",
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Date": "2013/05/03",
+            "Event": "During a scenic cross-country train trip to visit a friend, Mateo was struck by the beautiful shifting landscapes and found himself filled with blog ideas. He realized the slower pace and opportunity to observe nature suited his creativity far more than the hurried stress of flying."
+        },
+        "Pref_2": {
+            "Preference": "Enjoys participating in local plant market tours or botanical workshops when traveling, as it helps him discover new plant species and trends.",
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Date": "2014/10/16",
+            "Event": "While on a city break, Mateo joined a guided plant market tour and learned about rare indoor plant varieties. This hands-on discovery sparked his love for botanical workshops and tours whenever he travels."
+        },
+        "Pref_3": {
+            "Preference": "Prefers living in apartments with balconies or rooftop access rather than suburban houses with large backyards, valuing the challenge of small-space gardening.",
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2015/03/30",
+            "Event": "Touring two potential new homes, Mateo found himself captivated by an apartment with a sunlit balcony, dreaming up innovative gardening solutions. He realized then that balcony or rooftop spaces inspired his creativity far more than a traditional backyard."
+        },
+        "Pref_4": {
+            "Preference": "Will only eat home-cooked meals during the weekdays, rejecting premade meals or takeout for dinner unless it's a special occasion.",
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Date": "2015/11/10",
+            "Event": "After experiencing weeks of feeling lethargic and uninspired from consuming frequent takeout due to a tight work schedule, Mateo decided to commit to home-cooked dinners on weekdays, recognizing the improvement in his well-being and creativity."
+        },
+        "Pref_5": {
+            "Preference": "Prefers Southeast Asian cuisine, especially dishes with fresh herbs and tropical fruits, over traditional Spanish or Italian food, due to their bright flavors and alignment with his blog\u2019s tropical theme.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2016/08/28",
+            "Event": "On a summer trip to a bustling Southeast Asian market, Mateo tasted an array of dishes bursting with fresh herbs and tropical fruits. The experience inspired him to integrate those flavors at home and feature them on his blog, developing a stronger preference over other cuisines."
+        },
+        "Pref_6": {
+            "Preference": "Enjoys decorating his home with upcycled materials and hand-painted pots, feeling that these details add individuality and warmth to his living space.",
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2016/11/21",
+            "Event": "Participating in a local craft fair, Mateo learned new upcycling techniques and painted his first set of flower pots. Their unique look transformed his space, instilling a lasting joy for handmade and upcycled home decor."
+        },
+        "Pref_7": {
+            "Preference": "Prefers using analog notebooks over digital apps for sketching garden layouts and jotting down blog ideas, appreciating the physical connection to his creative process.",
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2017/04/18",
+            "Event": "After repeatedly losing ideas in scattered phone notes, Mateo switched to a sturdy notebook for sketches and planning. The tactile experience made his creative process more fulfilling, and he has preferred analog ever since."
+        },
+        "Pref_8": {
+            "Preference": "Likes hosting intimate family dinners centered around homemade tropical-themed dishes, as it allows for sharing his gardening successes in a personal setting.",
+            "Type": "4",
+            "Topic": "Social: Family",
+            "Date": "2017/09/09",
+            "Event": "After hosting a successful family dinner showcasing his homegrown herbs and tropical-inspired recipes, Mateo realized how much he enjoyed these personal gatherings as a way to celebrate his gardening achievements."
+        },
+        "Pref_9": {
+            "Preference": "Avoids video courses and instructional webinars, finding them distracting and impersonal; prefers well-photographed blog posts or printed guides.",
+            "Type": "2",
+            "Topic": "Education: Learning Resources",
+            "Date": "2018/02/06",
+            "Event": "Frustrated after struggling to focus during a live online gardening class, Mateo decided video formats weren't for him, opting instead for illustrated blog guides and printed resources to fuel his projects."
+        }
+    }
+}

@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Ciara O'Neill",
+        "Birth": "2002",
+        "Gender": "Female",
+        "Education": "Undergraduate Student",
+        "Occupation": "College Student",
+        "Economic Status": "Lower Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A visually impaired college student from Belfast, Northern Ireland",
+    "Extended Persona": "Ciara O'Neill, born in 2002, is an undergraduate studying social sciences at a university in Belfast. As a visually impaired young woman, she uses accessible technology and advocates for greater inclusion on campus. Ciara is passionate about music, enjoys audiobooks, and actively participates in student support groups for differently-abled learners. She comes from a modest background and balances her studies with part-time work at a local charity. Friendly and determined, Ciara dreams of working in accessibility advocacy after graduation.",
+    "Events": [
+        {
+            "Date": "2018/09/01",
+            "Event": "Started secondary school in Belfast, where she began using accessible learning tools and developing her advocacy skills for students with disabilities.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2019/06/15",
+            "Event": "Participated in a summer music camp for differently-abled youths, discovering her passion for singing and music technology.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2020/07/01",
+            "Event": "Joined a student support group for visually impaired individuals, offering peer support and sharing experiences about using assistive technology.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2020/09/05",
+            "Event": "Began undergraduate studies in social sciences at a university in Belfast, moving to student accommodation and adapting to independent living.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2021/04/10",
+            "Event": "Started part-time work at a local charity, gaining experience in accessibility advocacy and support for people with disabilities.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2022/11/22",
+            "Event": "Organized an on-campus event for Disability Awareness Week, helping to coordinate workshops on inclusion and accessible technology.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2023/03/14",
+            "Event": "Attended a national conference for accessibility in education, where she presented her experiences as a visually impaired student.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/06/30",
+            "Event": "Completed a successful exam period with the support of audiobooks and personalized learning accommodations, strengthening her academic confidence.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Prefer walking or using accessible public transportation over cycling due to greater ease of navigation and better support for visually impaired individuals."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Preference": "Enjoys exploring traditional Irish folk music performed live, drawn to the communal atmosphere and storytelling, although open to various other genres when socializing."
+        },
+        {
+            "Type": "3",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Exclusively relies on audiobooks, screen readers, and tactile materials for studying; finds traditional print materials unusable unless adapted."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Loves audiobooks, especially those narrated by Irish voices, as it adds familiarity and comfort, but reads a wide range of genres depending on mood."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Dislikes decorative clutter; avoids surfaces crowded with ornaments or fragile items to minimize hazards and facilitate safe, accessible movement at home."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers hearty, homemade Irish stews over international fast food, associating traditional recipes with family gatherings and comfort."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Has an aversion to carbonated soft drinks, finding the texture and sensation unpleasant compared to fruit juices or herbal teas."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Destinations",
+            "Preference": "Prefers visiting historic towns and accessible cultural landmarks over busy modern cities, appreciating guided experiences and environments tailored for visually impaired travelers."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Friendship",
+            "Preference": "Enjoys deep, one-on-one conversations with friends rather than group hangouts, as it creates a more supportive space for sharing experiences about challenges and achievements."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Tends to avoid heavily scented personal care products, as strong fragrances can be overwhelming and interfere with her comfort and awareness of surroundings."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Has an aversion to carbonated soft drinks, finding the texture and sensation unpleasant compared to fruit juices or herbal teas.",
+            "Type": "2",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2014/08/03",
+            "Event": "During a family picnic, Ciara sampled a popular fizzy drink but disliked the sensation so much that she decided to avoid carbonated beverages from then on, preferring juices and teas instead."
+        },
+        "Pref_1": {
+            "Preference": "Tends to avoid heavily scented personal care products, as strong fragrances can be overwhelming and interfere with her comfort and awareness of surroundings.",
+            "Type": "2",
+            "Topic": "Lifestyle: Beauty",
+            "Date": "2015/02/21",
+            "Event": "After using a highly perfumed shampoo that lingered for hours and caused mild discomfort, Ciara became conscious of how strong scents affected her and began choosing subtle or unscented products."
+        },
+        "Pref_2": {
+            "Preference": "Exclusively relies on audiobooks, screen readers, and tactile materials for studying; finds traditional print materials unusable unless adapted.",
+            "Type": "3",
+            "Topic": "Education: Learning Resources",
+            "Date": "2015/09/10",
+            "Event": "Upon entering a new school where textbooks were not adapted, Ciara struggled significantly until she began using audiobooks and screen readers, marking the moment she transitioned exclusively to accessible learning formats."
+        },
+        "Pref_3": {
+            "Preference": "Prefers hearty, homemade Irish stews over international fast food, associating traditional recipes with family gatherings and comfort.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2016/10/22",
+            "Event": "At a cousin's birthday, Ciara compared a homemade Irish stew to store-bought takeout for the first time, finding warmth and nostalgia in the stew, which became her preferred comfort food."
+        },
+        "Pref_4": {
+            "Preference": "Loves audiobooks, especially those narrated by Irish voices, as it adds familiarity and comfort, but reads a wide range of genres depending on mood.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2016/12/15",
+            "Event": "During a winter break, Ciara received an audiobook subscription as a gift and discovered a favorite Irish-narrated mystery, instilling her love for listening to books and appreciating Irish voices."
+        },
+        "Pref_5": {
+            "Preference": "Prefer walking or using accessible public transportation over cycling due to greater ease of navigation and better support for visually impaired individuals.",
+            "Type": "1",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2017/04/13",
+            "Event": "After an orientation and mobility workshop at her secondary school, Ciara realized that walking and public transport offered her more independence and safety than cycling, which felt unpredictable due to her visual impairment."
+        },
+        "Pref_6": {
+            "Preference": "Prefers visiting historic towns and accessible cultural landmarks over busy modern cities, appreciating guided experiences and environments tailored for visually impaired travelers.",
+            "Type": "1",
+            "Topic": "Travel: Destinations",
+            "Date": "2017/05/19",
+            "Event": "On a school trip to a historic village with accessible guided tours, Ciara thoroughly enjoyed the experience, contrasting it with previous overwhelming visits to bustling city centers."
+        },
+        "Pref_7": {
+            "Preference": "Enjoys exploring traditional Irish folk music performed live, drawn to the communal atmosphere and storytelling, although open to various other genres when socializing.",
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Date": "2018/07/29",
+            "Event": "Ciara attended her first live Irish folk music session with her family at a local pub, and was captivated by the lively storytelling and sense of community, fostering her appreciation for the genre."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys deep, one-on-one conversations with friends rather than group hangouts, as it creates a more supportive space for sharing experiences about challenges and achievements.",
+            "Type": "4",
+            "Topic": "Social: Friendship",
+            "Date": "2018/11/09",
+            "Event": "Ciara had a heartfelt conversation with a new friend in a quiet caf\u00e9, which left her feeling seen and understood, nurturing her enjoyment of close, meaningful social interactions."
+        },
+        "Pref_9": {
+            "Preference": "Dislikes decorative clutter; avoids surfaces crowded with ornaments or fragile items to minimize hazards and facilitate safe, accessible movement at home.",
+            "Type": "2",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2019/04/07",
+            "Event": "While helping her mother tidy the living room, Ciara tripped over a decorative vase, resulting in a minor fall and reinforcing her preference for clear, uncluttered spaces that allow easy navigation."
+        }
+    }
+}

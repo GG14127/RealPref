@@ -1,0 +1,179 @@
+{
+    "Demographics": {
+        "Name": "Rachel Kim",
+        "Birth": "1998",
+        "Gender": "Female",
+        "Education": "Bachelor's",
+        "Occupation": "Engineering Student",
+        "Economic Status": "Upper Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A fellow robotics club member who specializes in designing and building game controllers",
+    "Extended Persona": "Rachel Kim, born in 1998, is an upper middle-class female undergraduate student specializing in engineering. She\u2019s an active member of the campus robotics club and has a knack for building innovative game controllers. Her technical skills and enthusiasm make her a go-to expert during competitions and club meetings. Apart from robotics, Rachel enjoys attending local gaming tournaments and volunteering at STEM workshops for high school students. She is single, sociable, and always eager to collaborate on creative technology projects.",
+    "Events": [
+        {
+            "Date": "2016/09/01",
+            "Event": "Rachel began her undergraduate studies in engineering at a well-known university, moving away from her hometown and joining the campus community.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2017/10/10",
+            "Event": "Joined the university robotics club, quickly becoming recognized for her inventive approach to designing game controllers for the team\u2019s competitive entries.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2018/04/17",
+            "Event": "Competed in her first regional robotics competition as part of the club, helping the team place third overall with her innovative controller design.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2019/06/05",
+            "Event": "Volunteered at a week-long STEM workshop for local high school students, leading sessions on hands-on electronics and mechanical design.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2020/02/22",
+            "Event": "Organized and hosted a campus-wide gaming tournament, drawing participants from different faculties and clubs, and showcasing custom-built controllers.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2021/03/26",
+            "Event": "Started an internship with a tech company specializing in interactive hardware, working in a team that developed adaptive gaming peripherals.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2022/09/10",
+            "Event": "Served as a mentor in the robotics club, guiding new members through technical projects and fostering a collaborative club culture.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2023/05/15",
+            "Event": "Received a campus award for student leadership and innovation for her contributions to the robotics club and STEM outreach activities.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers Korean fusion cuisine over traditional Korean food, as she enjoys experimenting with new flavor combinations that relate to her love for innovation in engineering and technology."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Dislikes following highly edited influencer vlogs and avoids channels that focus on luxury lifestyles, finding them unauthentic compared to grassroots tech content and DIY communities."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Preference": "Prefers trains over buses or cars for longer journeys, appreciating the ability to work on projects and the steady, reliable environment during travel."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Preference": "Will only consider plant-based protein snacks when working on late-night projects, as she finds animal-based snacks make her feel sluggish and distract from her focus."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Strongly prefers collaborative, project-focused work with flexible hours over a standard fixed schedule, as it supports her creativity and team-oriented outlook from club activities."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Actively avoids boutique hotels with rigid check-in policies, preferring accommodations that offer shared spaces where she can meet and collaborate with other travelers."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Enjoys reading speculative fiction and alternate history novels, especially those that blend advanced technology with plausible real-world scenarios, but is neutral toward traditional fantasy."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Dislikes overly formal or traditionally feminine clothing, finding such styles impractical and incompatible with her hands-on engineering lifestyle."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefers living in suburban tech hubs over dense urban centers, valuing a balance between access to tech communities and quieter, more spacious environments."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Preference": "Likes participating in hackathons and open innovation meetups, as they provide a platform for creative collaboration, but is ambivalent about traditional networking gatherings."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers Korean fusion cuisine over traditional Korean food, as she enjoys experimenting with new flavor combinations that relate to her love for innovation in engineering and technology.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2017/06/14",
+            "Event": "After attending a campus food festival featuring student-created fusion dishes, Rachel became fascinated with how traditional Korean recipes could be reimagined, and she found herself seeking out fusion spots instead of classic restaurants."
+        },
+        "Pref_1": {
+            "Preference": "Dislikes overly formal or traditionally feminine clothing, finding such styles impractical and incompatible with her hands-on engineering lifestyle.",
+            "Type": "2",
+            "Topic": "Lifestyle: Fashion",
+            "Date": "2017/12/17",
+            "Event": "After being required to wear formal attire for a student awards dinner and finding it uncomfortable during post-event networking, Rachel decided to avoid such clothing whenever possible."
+        },
+        "Pref_2": {
+            "Preference": "Dislikes following highly edited influencer vlogs and avoids channels that focus on luxury lifestyles, finding them unauthentic compared to grassroots tech content and DIY communities.",
+            "Type": "2",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2018/03/03",
+            "Event": "Rachel unsubscribed from several popular influencer channels after noticing their focus had shifted to promoting luxury goods, solidifying her preference for authentic, community-driven tech content."
+        },
+        "Pref_3": {
+            "Preference": "Likes participating in hackathons and open innovation meetups, as they provide a platform for creative collaboration, but is ambivalent about traditional networking gatherings.",
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Date": "2018/07/21",
+            "Event": "After her first hackathon, where she and her team developed a novel gaming controller prototype, Rachel discovered a passion for these events and sought out similar opportunities while remaining indifferent toward standard networking mixers."
+        },
+        "Pref_4": {
+            "Preference": "Enjoys reading speculative fiction and alternate history novels, especially those that blend advanced technology with plausible real-world scenarios, but is neutral toward traditional fantasy.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2019/02/24",
+            "Event": "After borrowing a speculative fiction novel from a friend featuring futuristic robotics in a realistic setting, Rachel became enthralled with the genre and started actively seeking out similar books."
+        },
+        "Pref_5": {
+            "Preference": "Prefers trains over buses or cars for longer journeys, appreciating the ability to work on projects and the steady, reliable environment during travel.",
+            "Type": "1",
+            "Topic": "Travel: Transportation",
+            "Date": "2019/12/28",
+            "Event": "During a winter break trip to a neighboring city via train, Rachel enjoyed the steady ride and productive workspace, finishing a club project mid-journey and realizing how much more she prefers trains over other transportation methods."
+        },
+        "Pref_6": {
+            "Preference": "Will only consider plant-based protein snacks when working on late-night projects, as she finds animal-based snacks make her feel sluggish and distract from her focus.",
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Date": "2020/04/06",
+            "Event": "After a particularly late-night hackathon where she felt groggy from eating meat-based snacks, Rachel experimented with plant-based alternatives and found her focus and energy improved, leading her to exclusively choose these snacks during late project sessions."
+        },
+        "Pref_7": {
+            "Preference": "Strongly prefers collaborative, project-focused work with flexible hours over a standard fixed schedule, as it supports her creativity and team-oriented outlook from club activities.",
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2021/01/11",
+            "Event": "While interning at a tech company, Rachel thrived in a team with flexible hours, finding she was able to contribute more creatively than during previous experiences with rigid schedules."
+        },
+        "Pref_8": {
+            "Preference": "Actively avoids boutique hotels with rigid check-in policies, preferring accommodations that offer shared spaces where she can meet and collaborate with other travelers.",
+            "Type": "2",
+            "Topic": "Travel: Accommodation",
+            "Date": "2021/08/18",
+            "Event": "On a summer trip, Rachel's poor experience with a boutique hotel\u2019s strict policies motivated her to seek out hostels and communal living options for future travels, valuing flexible check-ins and the opportunity to connect with like-minded guests."
+        },
+        "Pref_9": {
+            "Preference": "Prefers living in suburban tech hubs over dense urban centers, valuing a balance between access to tech communities and quieter, more spacious environments.",
+            "Type": "1",
+            "Topic": "Work & Living: Location & Environment",
+            "Date": "2022/11/09",
+            "Event": "During a brief internship in a metropolitan city, Rachel found herself missing the greener, more spacious suburban university town where she felt both creative and connected to tech activities."
+        }
+    }
+}

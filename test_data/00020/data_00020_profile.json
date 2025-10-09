@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "Tom Foster",
+        "Birth": "1991",
+        "Gender": "Male",
+        "Education": "Bachelor's Degree",
+        "Occupation": "IT Specialist",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A die-hard fan of James Bond who doesn't want Richard Madden to play his beloved character.",
+    "Extended Persona": "Tom Foster, born in 1991, is a single male IT specialist with a bachelor\u2019s degree and a long-standing devotion to the James Bond franchise. Living a comfortable middle-class life, Tom is particularly passionate about classic Bond actors and has strong opinions on casting. He hosts Bond movie marathons with friends, collects memorabilia, and actively reads and participates in fan forums. Tom\u2019s witty debates about Bond lore are well-known in his online community. When not troubleshooting computers at work, he enjoys reading spy novels and has a flair for trivia nights.",
+    "Events": [
+        {
+            "Date": "2009/09/01",
+            "Event": "Began computer science studies at a local university, where he quickly gravitated towards the campus film club and started hosting themed Bond movie nights for fellow students.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/07/15",
+            "Event": "Graduated with a Bachelor's Degree in Computer Science, celebrating with a James Bond-themed party with friends and family.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2012/10/01",
+            "Event": "Started his first full-time job as an IT support specialist at a midsize tech company in the city.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2013/11/10",
+            "Event": "Attended his first major comic con, where he met several other Bond fans and started collecting rare memorabilia, including autographed photos of classic Bond actors.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2015/06/01",
+            "Event": "Joined a popular James Bond online forum, quickly becoming known for his enthusiastic participation in debates about the franchise and strong opinions on future casting choices.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2017/02/18",
+            "Event": "Took a solo vacation to the UK, including a special tour of iconic James Bond filming locations and the official Bond exhibition in London.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2018/09/01",
+            "Event": "Promoted to IT specialist, a role that allowed him to further develop his skills and gave him flexibility to pursue his hobby, including hosting monthly Bond trivia nights at a local pub.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2021/04/03",
+            "Event": "Organized a large online event for the premiere of a new Bond film, featuring live chats and trivia with hundreds of international fans.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/10/20",
+            "Event": "Led a heated community debate on the online forum regarding rumors of Richard Madden being cast as James Bond, where he outlined his rationale and engaged with opposing views.",
+            "Duration": "days"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "4",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Enjoys sipping strong black coffee during late-night movie marathons, associating its bitterness with the mood of classic spy films."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Music",
+            "Preference": "Dislikes mainstream pop music, finding it disruptive to the immersive atmosphere when preparing for Bond-themed trivia nights; prefers thematic soundtracks instead."
+        },
+        {
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers working evening shifts to standard 9-5 hours, as it allows more flexibility for hosting fan events and participating in international online forums."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Likes to begin weekdays by browsing Bond fan forums and catching up on tech news before heading to work, integrating his interests with his morning tech routine."
+        },
+        {
+            "Type": "2",
+            "Topic": "Travel: Transportation",
+            "Preference": "Has a distinct aversion to domestic flights, feeling they lack the cinematic adventure associated with train or long-distance drives\u2014his preferred modes for UK Bond-site pilgrimages."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Enjoys reading vintage espionage novels, especially lesser-known Cold War-era authors, for their unique take on the spy genre."
+        },
+        {
+            "Type": "1",
+            "Topic": "Food: Diet",
+            "Preference": "Prefers classic British pub fare over fine dining, citing the nostalgic Bond pub scenes and the camaraderie at trivia nights."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Avoids department store sales and big retail chains, perceiving their mass-production approach as a detractor from his interest in rare, collectible memorabilia."
+        },
+        {
+            "Type": "3",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Only participates in online fan communities that enforce strict moderation standards and detailed discussions; avoids casual or meme-heavy groups."
+        },
+        {
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Preference": "Genuinely enjoys hosting and organizing trivia nights and themed events for fellow fans, valuing the lively debates and social banter."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Enjoys sipping strong black coffee during late-night movie marathons, associating its bitterness with the mood of classic spy films.",
+            "Type": "4",
+            "Topic": "Food: Snacks & Drinks",
+            "Date": "2010/11/05",
+            "Event": "During his sophomore year, Tom pulled his first all-night Bond movie marathon with friends at the film club, discovering that strong black coffee helped him stay alert and enhanced the moody atmosphere of the films. This experience sparked his enduring association between coffee and spy movie nights."
+        },
+        "Pref_1": {
+            "Preference": "Enjoys reading vintage espionage novels, especially lesser-known Cold War-era authors, for their unique take on the spy genre.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2011/06/18",
+            "Event": "After stumbling upon a dusty copy of a lesser-known Cold War espionage novel at a used bookstore, Tom found himself captivated by its unique perspective, sparking a lasting interest in vintage spy fiction."
+        },
+        "Pref_2": {
+            "Preference": "Dislikes mainstream pop music, finding it disruptive to the immersive atmosphere when preparing for Bond-themed trivia nights; prefers thematic soundtracks instead.",
+            "Type": "2",
+            "Topic": "Entertainment: Music",
+            "Date": "2013/03/14",
+            "Event": "While preparing a Bond trivia night in his apartment, Tom found the neighbor\u2019s loud pop music broke his concentration and ruined the Bond ambiance, prompting him to develop a dislike for mainstream pop during fan events, opting for classic soundtracks instead."
+        },
+        "Pref_3": {
+            "Preference": "Likes to begin weekdays by browsing Bond fan forums and catching up on tech news before heading to work, integrating his interests with his morning tech routine.",
+            "Type": "4",
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2014/01/06",
+            "Event": "On a cold Monday morning, Tom started his day by checking Bond forums and tech blogs while having breakfast. The routine left him feeling energized and connected with both hobbies, becoming his go-to way to start the day."
+        },
+        "Pref_4": {
+            "Preference": "Avoids department store sales and big retail chains, perceiving their mass-production approach as a detractor from his interest in rare, collectible memorabilia.",
+            "Type": "2",
+            "Topic": "Lifestyle: Shopping",
+            "Date": "2014/12/15",
+            "Event": "Frustrated after an unsuccessful holiday shopping trip to a crowded department store, where all Bond-themed merchandise felt generic and mass-produced, Tom decided to avoid big retail chains and instead focus on hunting for rare collectibles."
+        },
+        "Pref_5": {
+            "Preference": "Genuinely enjoys hosting and organizing trivia nights and themed events for fellow fans, valuing the lively debates and social banter.",
+            "Type": "4",
+            "Topic": "Social: Social Events",
+            "Date": "2015/11/28",
+            "Event": "Tom organized his first Bond trivia night at his favorite local pub, finding immense satisfaction in the enthusiastic debates and camaraderie. The event reinforced his love for hosting themed gatherings."
+        },
+        "Pref_6": {
+            "Preference": "Prefers working evening shifts to standard 9-5 hours, as it allows more flexibility for hosting fan events and participating in international online forums.",
+            "Type": "1",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Date": "2016/08/22",
+            "Event": "After covering an evening shift to accommodate a team member, Tom realized it enabled him to join live discussions with international Bond fans and organize post-work marathon nights, leading him to arrange his schedule for more evening shifts."
+        },
+        "Pref_7": {
+            "Preference": "Only participates in online fan communities that enforce strict moderation standards and detailed discussions; avoids casual or meme-heavy groups.",
+            "Type": "3",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2016/10/02",
+            "Event": "After joining a popular yet chaotic Bond meme group, Tom became disillusioned by the lack of meaningful discussion and rampant spam. He left the group and now only engages in forums with strict moderation and in-depth debates."
+        },
+        "Pref_8": {
+            "Preference": "Has a distinct aversion to domestic flights, feeling they lack the cinematic adventure associated with train or long-distance drives\u2014his preferred modes for UK Bond-site pilgrimages.",
+            "Type": "2",
+            "Topic": "Travel: Transportation",
+            "Date": "2017/02/20",
+            "Event": "During his UK Bond pilgrimage, Tom booked a domestic flight that turned out to be underwhelming and routine, lacking the scenic excitement found in train rides or long drives. This experience cemented his aversion to domestic air travel for future pilgrimages."
+        },
+        "Pref_9": {
+            "Preference": "Prefers classic British pub fare over fine dining, citing the nostalgic Bond pub scenes and the camaraderie at trivia nights.",
+            "Type": "1",
+            "Topic": "Food: Diet",
+            "Date": "2019/03/09",
+            "Event": "While dining at a high-end restaurant before a trivia night, Tom found the experience stiff compared to the vibrant atmosphere of his local pub. He realized that classic pub fare better matched his love for Bond and community gatherings."
+        }
+    }
+}

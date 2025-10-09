@@ -1,0 +1,184 @@
+{
+    "Demographics": {
+        "Name": "Dr. Naomi Clarke",
+        "Birth": "1982",
+        "Gender": "Female",
+        "Education": "PhD in Environmental Science",
+        "Occupation": "Climate Change Scientist",
+        "Economic Status": "Upper Middle Class",
+        "Marital Status": "Married"
+    },
+    "Original Persona": "A climate change scientist working closely with the UN to provide scientific evidence and support for environmental causes",
+    "Extended Persona": "Dr. Naomi Clarke, born in 1982, is an accomplished climate change scientist who collaborates extensively with the UN. With a PhD in Environmental Science, she is passionate about leveraging robust scientific evidence to drive environmental policy and sustainable solutions. Naomi, who identifies as female, is well-known for her dedication to advocacy and regularly speaks at international conferences. In her spare time, she enjoys hiking and photography, often documenting the natural world she\u2019s working to protect. She is married and maintains an upper middle class lifestyle, frequently traveling for her research and consulting engagements.",
+    "Events": [
+        {
+            "Date": "2000/09/01",
+            "Event": "Started undergraduate studies in Environmental Science at the University of Edinburgh, inspired by growing up near the Scottish Highlands and a deep admiration for nature.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2004/06/15",
+            "Event": "Graduated with a Bachelor of Science in Environmental Science, receiving first-class honors and a departmental award for her research on local climate patterns.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2006/09/01",
+            "Event": "Began PhD program in Environmental Science at the University of Cambridge, focusing research on the impact of ocean temperatures on global weather patterns.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2010/10/20",
+            "Event": "Completed her PhD dissertation and was awarded her degree after defending her thesis in a panel with internationally renowned climate scientists.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2011/03/02",
+            "Event": "Joined the UN Climate Change Programme as a research scientist, contributing to major international reports and collaborating with policymakers.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/07/17",
+            "Event": "Married longtime partner in a small outdoor ceremony in the Lake District, surrounded by family and friends deeply engaged in conservation work.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2018/04/10",
+            "Event": "Led a multi-nation research team for a UN project in the Arctic Circle, documenting glacial retreat; published widely-cited findings in a top scientific journal.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2021/11/05",
+            "Event": "Invited as keynote speaker at COP26 in Glasgow, delivering a prominent speech advocating for scientific evidence in policymaking and nature-based climate solutions.",
+            "Duration": "days"
+        },
+        {
+            "Date": "2023/06/19",
+            "Event": "Started a personal photography project capturing endangered landscapes, incorporating her passion for hiking and photography into advocacy materials for environmental NGOs.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Prefers eco-lodges or sustainable accommodations over luxury hotels, valuing environmentally-friendly practices even at the expense of comfort or convenience."
+        },
+        {
+            "Type": "2",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Dislikes using wearable fitness trackers despite her active lifestyle, finding them distracting from her immersion in nature during hikes."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Games",
+            "Preference": "Enjoys complex strategy board games at small gatherings but doesn't feel strongly about video or mobile games."
+        },
+        {
+            "Type": "1",
+            "Topic": "Entertainment: Music",
+            "Preference": "Would rather listen to instrumental folk music or ambient soundscapes than mainstream pop, appreciating natural and calming auditory environments."
+        },
+        {
+            "Type": "3",
+            "Topic": "Food: Cuisine",
+            "Preference": "Only eats locally-sourced seafood when available, refusing imported fish or mass-produced alternatives regardless of convenience or price."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Dining Style",
+            "Preference": "Actively avoids formal fine-dining restaurants, finding them unnecessarily wasteful and preferring casual communal meals."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Friendship",
+            "Preference": "Prefers deep, intellectually engaging friendships over large, casual social circles, seeking stimulating conversations over small talk."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Has a strong dislike for daily car commutes, feeling they contribute to urban pollution and take away time from meaningful work or outdoor activities."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Preference": "Enjoys photographing remote, endangered landscapes during fieldwork trips, combining professional and personal interests in her travels."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers decorating her home with scientific botanical prints and natural specimens over mass-market art, valuing the personal and educational connection."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers deep, intellectually engaging friendships over large, casual social circles, seeking stimulating conversations over small talk.",
+            "Type": "1",
+            "Topic": "Social: Friendship",
+            "Date": "2005/11/11",
+            "Event": "While attending a postgraduate mixer at Cambridge, Naomi realized she felt most fulfilled in intimate one-on-one discussions rather than mingling with large groups. This insight led her to cultivate close, thought-provoking friendships."
+        },
+        "Pref_1": {
+            "Preference": "Prefers eco-lodges or sustainable accommodations over luxury hotels, valuing environmentally-friendly practices even at the expense of comfort or convenience.",
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Date": "2007/06/12",
+            "Event": "During a research trip to Costa Rica, Naomi stayed at an eco-lodge that used solar energy and locally sourced materials. The experience deeply impressed her, prompting her to prioritize such environmentally conscious alternatives in all her future travels."
+        },
+        "Pref_2": {
+            "Preference": "Would rather listen to instrumental folk music or ambient soundscapes than mainstream pop, appreciating natural and calming auditory environments.",
+            "Type": "1",
+            "Topic": "Entertainment: Music",
+            "Date": "2009/03/28",
+            "Event": "While working on her PhD dissertation in a noisy student flat, Naomi discovered she could focus much better when listening to instrumental folk and natural soundscapes. Since then, she has chosen these calming genres over mainstream pop music."
+        },
+        "Pref_3": {
+            "Preference": "Enjoys photographing remote, endangered landscapes during fieldwork trips, combining professional and personal interests in her travels.",
+            "Type": "4",
+            "Topic": "Travel: Activities",
+            "Date": "2010/06/19",
+            "Event": "During her first independent field expedition to Iceland, Naomi brought along her camera and found immense joy in capturing the region\u2019s threatened glaciers. This experience fostered her passion for landscape photography during research travels."
+        },
+        "Pref_4": {
+            "Preference": "Actively avoids formal fine-dining restaurants, finding them unnecessarily wasteful and preferring casual communal meals.",
+            "Type": "2",
+            "Topic": "Food: Dining Style",
+            "Date": "2012/10/21",
+            "Event": "After an obligatory dinner at a prestigious city restaurant following a conference, Naomi was unsettled by the excessive use of resources and waste she observed. She resolved to avoid formal fine-dining establishments whenever possible."
+        },
+        "Pref_5": {
+            "Preference": "Dislikes using wearable fitness trackers despite her active lifestyle, finding them distracting from her immersion in nature during hikes.",
+            "Type": "2",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2013/08/15",
+            "Event": "After attempting to use a fitness tracker during a multi-day hiking expedition in the Scottish Highlands, Naomi found herself distracted by notifications and constant data tracking. She decided afterwards to forgo wearable tech in favor of a more mindful connection with nature."
+        },
+        "Pref_6": {
+            "Preference": "Enjoys complex strategy board games at small gatherings but doesn't feel strongly about video or mobile games.",
+            "Type": "4",
+            "Topic": "Entertainment: Games",
+            "Date": "2015/12/05",
+            "Event": "Invited to a holiday gathering by a close friend, Naomi participated in a night of strategy board games. She found the challenging nature of the games and the engaging group discussions thoroughly enjoyable, sparking a sustained interest in board games at intimate gatherings."
+        },
+        "Pref_7": {
+            "Preference": "Has a strong dislike for daily car commutes, feeling they contribute to urban pollution and take away time from meaningful work or outdoor activities.",
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2016/09/07",
+            "Event": "For several weeks, Naomi had to commute by car to a temporary office due to a public transport strike. Frustrated by the time lost and the environmental toll, she developed a strong aversion to daily car commutes."
+        },
+        "Pref_8": {
+            "Preference": "Only eats locally-sourced seafood when available, refusing imported fish or mass-produced alternatives regardless of convenience or price.",
+            "Type": "3",
+            "Topic": "Food: Cuisine",
+            "Date": "2017/06/03",
+            "Event": "During a work trip in Southeast Asia, Naomi attended a seminar on overfishing and the environmental consequences of global seafood trade. Moved by the evidence, she decided to exclusively consume locally-sourced seafood from that point forward."
+        },
+        "Pref_9": {
+            "Preference": "Prefers decorating her home with scientific botanical prints and natural specimens over mass-market art, valuing the personal and educational connection.",
+            "Type": "1",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2019/02/13",
+            "Event": "After moving into her new home, Naomi visited a botanical museum and purchased several scientific prints and natural specimens. She realized that these thoughtful decorations added both meaning and warmth to her living space, far surpassing commercial d\u00e9cor."
+        }
+    }
+}

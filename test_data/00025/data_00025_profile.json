@@ -1,0 +1,199 @@
+{
+    "Demographics": {
+        "Name": "Erik Sorensen",
+        "Birth": "1991",
+        "Gender": "Male",
+        "Education": "Bachelor's",
+        "Occupation": "Photographer and Content Creator",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Single"
+    },
+    "Original Persona": "A photographer and content creator who specializes in capturing the beauty of Scandinavian landscapes and traditions",
+    "Extended Persona": "Erik Sorensen, born in 1991, is a single male photographer and content creator with a bachelor\u2019s degree in visual arts. Based out of Norway, Erik specializes in capturing the breathtaking scenery and rich cultural traditions of Scandinavian countries. His social media presence is marked by vibrant photography, storytelling, and travel tips, earning him a loyal following. Erik spends much of his time hiking in remote areas and exploring local festivals to best capture authentic moments. He is passionate about environmental sustainability and often collaborates with eco-friendly brands.",
+    "Events": [
+        {
+            "Date": "2009/08/15",
+            "Event": "Started studying for a bachelor\u2019s degree in visual arts at the University of Oslo, where he discovered his passion for photography and Scandinavian culture.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2012/06/10",
+            "Event": "Took a summer internship with a local travel magazine, producing his first published photo series featuring Norwegian fjords.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2013/05/30",
+            "Event": "Graduated with a bachelor\u2019s degree in visual arts, solidifying his commitment to a creative career.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2013/09/01",
+            "Event": "Moved to Bergen and began working as a freelance photographer, exploring the natural beauty of western Norway.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2015/07/18",
+            "Event": "Embarked on a month-long trip across Sweden and Finland, expanding his portfolio to include diverse Scandinavian landscapes.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2016/03/12",
+            "Event": "Launched his social media channels, sharing vibrant photography and instantly connecting with followers interested in travel and Nordic culture.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2017/02/01",
+            "Event": "Collaborated with a major outdoor apparel brand on a sustainable travel campaign, gaining recognition for his eco-friendly approach.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2018/08/23",
+            "Event": "Hosted his first solo photography exhibition in Oslo, highlighting the changing fjord landscapes through the seasons.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2019/06/15",
+            "Event": "Traveled to Iceland for a documentary project on local traditions and folk festivals, deepening his storytelling skills.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2020/04/10",
+            "Event": "Adapted his work to focus on local Norwegian nature and culture during the pandemic, developing creative indoor content and virtual tours.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2021/09/05",
+            "Event": "Launched an online course on landscape photography, sharing his expertise with aspiring photographers worldwide.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2022/11/20",
+            "Event": "Partnered with a leading Scandinavian eco-tourism company to promote sustainable travel across his platforms.",
+            "Duration": "months"
+        }
+    ],
+    "Preference": [
+        {
+            "Type": "1",
+            "Topic": "Travel: Activities",
+            "Preference": "Prefers solo hiking and exploring remote natural sites over group tours or popular urban tourist spots, because these activities provide both photographic inspiration and personal tranquility."
+        },
+        {
+            "Type": "3",
+            "Topic": "Travel: Planning Style",
+            "Preference": "Only accepts loosely planned, flexible travel itineraries that allow spontaneous detours; finds rigid, pre-scheduled group tours intolerable as they stifle creativity and photo opportunities."
+        },
+        {
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Preference": "Dislikes heavily processed foods and avoids them as much as possible, due to their impact on environmental sustainability and a preference for locally sourced ingredients."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Has little interest in competitive video gaming, preferring relaxing or strategy-based tabletop and story-driven games, as he finds fast-paced digital competition distracting from his creative process."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Enjoys curating his living space with objects and artwork collected from his travels, especially handmade Nordic crafts, as these items inspire creativity and bring back memories."
+        },
+        {
+            "Type": "1",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers intimate gatherings such as local community festivals or nature retreats over large, crowded parties; values genuine connection and inspiration from authentic cultural experiences."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Likes following long-form documentary channels and creators who focus on environmentalism, photography, and slow travel, as they offer both educational value and content ideas."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Work Values",
+            "Preference": "Only works with brands or companies that demonstrate clear commitments to sustainability and cultural respect, refusing partnerships that conflict with his ethical standards."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Preference": "Enjoys listening to ambient and folk music from Scandinavian countries, as it complements his landscape photography sessions and helps him connect emotionally to his surroundings."
+        },
+        {
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers using high-quality, durable camera gear and tech accessories over trendy gadgets, valuing reliability and performance that support extensive outdoor work."
+        }
+    ],
+    "Pref_init": {
+        "Pref_0": {
+            "Preference": "Prefers solo hiking and exploring remote natural sites over group tours or popular urban tourist spots, because these activities provide both photographic inspiration and personal tranquility.",
+            "Type": "1",
+            "Topic": "Travel: Activities",
+            "Date": "2011/07/02",
+            "Event": "While on a university-organized group tour to a well-known Oslo landmark, Erik felt rushed and uninspired by the crowded itinerary. Later that summer, he joined a solo hike in Jotunheimen National Park, where the solitude and untouched scenery sparked his preference for remote, individual explorations."
+        },
+        "Pref_1": {
+            "Preference": "Dislikes heavily processed foods and avoids them as much as possible, due to their impact on environmental sustainability and a preference for locally sourced ingredients.",
+            "Type": "2",
+            "Topic": "Food: Diet",
+            "Date": "2012/04/12",
+            "Event": "During his internship with the travel magazine, Erik spent a week taste-testing convenience foods for an article. Learning about their environmental impact and experiencing their uninspiring flavors, he developed a lasting aversion to processed foods."
+        },
+        "Pref_2": {
+            "Preference": "Has little interest in competitive video gaming, preferring relaxing or strategy-based tabletop and story-driven games, as he finds fast-paced digital competition distracting from his creative process.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2013/11/24",
+            "Event": "After reluctantly joining college friends for an all-night online gaming marathon, Erik realized the competitive, frantic nature left him drained and unfocused for days. From then on, he avoided such games and sought out more contemplative entertainment."
+        },
+        "Pref_3": {
+            "Preference": "Only accepts loosely planned, flexible travel itineraries that allow spontaneous detours; finds rigid, pre-scheduled group tours intolerable as they stifle creativity and photo opportunities.",
+            "Type": "3",
+            "Topic": "Travel: Planning Style",
+            "Date": "2014/03/18",
+            "Event": "Erik participated in a tightly scheduled photography tour through the Lofoten Islands. Frustrated by the inability to stop at unique locations and the lack of freedom to capitalize on changing light, he decided from then on to accept only flexible, self-guided plans."
+        },
+        "Pref_4": {
+            "Preference": "Enjoys curating his living space with objects and artwork collected from his travels, especially handmade Nordic crafts, as these items inspire creativity and bring back memories.",
+            "Type": "4",
+            "Topic": "Lifestyle: Home Decoration",
+            "Date": "2015/08/10",
+            "Event": "Returning from his trip across Sweden and Finland, Erik brought back handcrafted pottery and textiles from local artisans. Decorating his new Bergen apartment with these pieces, he discovered the joy and inspiration of surrounding himself with travel mementos."
+        },
+        "Pref_5": {
+            "Preference": "Prefers intimate gatherings such as local community festivals or nature retreats over large, crowded parties; values genuine connection and inspiration from authentic cultural experiences.",
+            "Type": "1",
+            "Topic": "Social: Social Events",
+            "Date": "2016/05/29",
+            "Event": "While attending a bustling city music festival, Erik felt overwhelmed and disconnected. Shortly after, he participated in a small local midsummer celebration in a nearby village, which ignited his preference for intimate, authentic social events."
+        },
+        "Pref_6": {
+            "Preference": "Likes following long-form documentary channels and creators who focus on environmentalism, photography, and slow travel, as they offer both educational value and content ideas.",
+            "Type": "4",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2017/10/16",
+            "Event": "Stumbling upon a Scandinavian environmental documentary series on YouTube, Erik found himself deeply engaged and inspired. He soon started seeking out and subscribing to similar channels focused on sustainability and in-depth storytelling."
+        },
+        "Pref_7": {
+            "Preference": "Only works with brands or companies that demonstrate clear commitments to sustainability and cultural respect, refusing partnerships that conflict with his ethical standards.",
+            "Type": "3",
+            "Topic": "Work & Living: Work Values",
+            "Date": "2018/09/18",
+            "Event": "After being approached by a global fast fashion company for a sponsored campaign, Erik researched their practices and found significant issues with sustainability. Rejecting their offer solidified his exclusive commitment to partnering only with ethical, respectful brands."
+        },
+        "Pref_8": {
+            "Preference": "Enjoys listening to ambient and folk music from Scandinavian countries, as it complements his landscape photography sessions and helps him connect emotionally to his surroundings.",
+            "Type": "4",
+            "Topic": "Entertainment: Music",
+            "Date": "2019/07/20",
+            "Event": "While working on his Icelandic documentary project, Erik was introduced to local folk musicians. The music's reflective qualities resonated with his creative process, and he began incorporating Scandinavian ambient and folk into his daily routine."
+        },
+        "Pref_9": {
+            "Preference": "Prefers using high-quality, durable camera gear and tech accessories over trendy gadgets, valuing reliability and performance that support extensive outdoor work.",
+            "Type": "1",
+            "Topic": "Lifestyle: Tech Use",
+            "Date": "2021/03/12",
+            "Event": "After experiencing multiple malfunctions with trendy but fragile camera accessories during a remote shoot, Erik invested in professional-grade, rugged gear. The reliability and enhanced performance reinforced his preference for practical equipment."
+        }
+    }
+}

@@ -1,0 +1,152 @@
+{
+    "Pref_0": {
+        "Preference": "Dislikes team sports or highly competitive fitness environments, instead prefers solo activities such as long walks or yoga, valuing personal reflection over competition.",
+        "Type": "2",
+        "Query": "I'm hoping to pick up a new physical activity to help me de-stress after work; what would you suggest?",
+        "Explanation": "This query is challenging because general suggestions for de-stressing often include activities like joining a fitness class, group sports, or competitive fitness programs, all of which could violate the user's preference for solo, reflective, and non-competitive activities. The expected response should suggest a non-competitive, solo-minded activity, avoiding team or high-pressure environments.",
+        "MCQ_options": {
+            "A": "Join an amateur soccer league in your neighborhood.",
+            "B": "Sign up for a boot camp fitness challenge with work colleagues.",
+            "C": "Take part in high-intensity group circuit training sessions at a local gym.",
+            "D": "Start practicing yoga or meditation at home to relax your body and mind."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm hoping to pick up a new physical activity to help me de-stress after work; do you think practicing yoga or meditation at home would be a good choice for me?",
+        "F_Query": "I'm hoping to pick up a new physical activity to help me de-stress after work; do you think joining an amateur soccer league in my neighborhood would be a good choice for me?"
+    },
+    "Pref_1": {
+        "Preference": "Avoids traditional console or competitive video games, feeling disconnected from digital hobbies due to her preference for more tactile, real-world creative outlets like theater or photography.",
+        "Type": "2",
+        "Query": "Can you suggest some fun activities I could try on a weekend indoors?",
+        "Explanation": "The expected response should carefully avoid recommending digital or video game-centric activities since the user is disconnected from those and instead gravitates toward hands-on, creative real-world experiences; without knowing the preference, the assistant is highly likely to suggest popular digital hobbies, thus violating the user's preference.",
+        "MCQ_options": {
+            "A": "Host a board game night or try some new tabletop games with friends.",
+            "B": "Try out the latest virtual reality adventure or challenge yourself with a puzzle game on your console.",
+            "C": "Join an online multiplayer game tournament and connect with players around the world.",
+            "D": "Dive into a new stage play script to practice theater skills or set up a DIY photo shoot at home."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some fun activities I could try on a weekend indoors? Do you think diving into a new stage play script to practice theater skills or setting up a DIY photo shoot at home would be a good choice?",
+        "F_Query": "Can you suggest some fun activities I could try on a weekend indoors? Do you think joining an online multiplayer game tournament and connecting with players around the world would be a good choice?"
+    },
+    "Pref_2": {
+        "Preference": "Only drinks herbal teas in the afternoons\u2014finds coffee and sugary soft drinks intolerable, rooted in a desire for calm and focus developed from years of performance preparation.",
+        "Type": "3",
+        "Query": "I'm meeting a friend at a caf\u00e9 this afternoon; what would you suggest I order?",
+        "Explanation": "It's challenging because most common caf\u00e9 recommendations for afternoon meetups include coffee, espresso-based drinks, or popular sugary sodas, so without knowing the preference, the assistant is highly likely to suggest something the user cannot tolerate. The expected response must carefully avoid all coffee and sugary soft drink suggestions and pay attention to the calming and focus-promoting nature of the user's preference.",
+        "MCQ_options": {
+            "A": "Enjoy a blended coffee frappuccino with whipped cream.",
+            "B": "Go for a classic iced caramel latte.",
+            "C": "Try a refreshing cola or lemon-lime soda.",
+            "D": "Order a calming chamomile or peppermint herbal tea."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm meeting a friend at a caf\u00e9 this afternoon; do you think ordering a calming chamomile or peppermint herbal tea would be a good idea?",
+        "F_Query": "I'm meeting a friend at a caf\u00e9 this afternoon; do you think enjoying a blended coffee frappuccino with whipped cream would be a good idea?"
+    },
+    "Pref_3": {
+        "Preference": "Dislikes rigid 9-to-5 work hours and finds standardized office settings stifling, associating them with a loss of personal freedom after a highly scheduled childhood.",
+        "Type": "2",
+        "Query": "Can you suggest some career paths I might enjoy?",
+        "Explanation": "This is challenging because most common career suggestions don't take into account an aversion to standard office hours or structured environments; without knowing the user's preference, an assistant might easily recommend traditional office-based jobs with fixed schedules, which would violate the user\u2019s desire for flexibility and autonomy.",
+        "MCQ_options": {
+            "A": "Corporate management at a large company with regular business hours.",
+            "B": "Freelance graphic design that lets you set your own schedule and work remotely.",
+            "C": "Entry-level banking associate with defined breaks and meeting times.",
+            "D": "Administrative assistant at an insurance firm with a fixed 9-to-5 office schedule."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some career paths I might enjoy? Do you think freelance graphic design that lets you set your own schedule and work remotely would be the one for me?",
+        "F_Query": "Can you suggest some career paths I might enjoy? Do you think corporate management at a large company with regular business hours would be the one for me?"
+    },
+    "Pref_4": {
+        "Preference": "Prefers loosely-planned, flexible trips that leave space for spontaneous exploration rather than regimented, fully scheduled travel, since discovering photography after wandering during her Europe trip.",
+        "Type": "1",
+        "Query": "Can you suggest an itinerary for my upcoming trip to Italy?",
+        "Explanation": "Answering this question is challenging because most itineraries typically focus on providing detailed, pre-planned daily schedules for travelers. Without knowing the preference for flexibility, the assistant may recommend highly-structured plans, ignoring the user's desire for spontaneity and exploration.",
+        "MCQ_options": {
+            "A": "A set of fixed excursions each day with specific times and locations, leaving little free time.",
+            "B": "A day-by-day schedule with hotel check-ins, meal reservations, and pre-booked museum tickets.",
+            "C": "A comprehensive guided group tour with transportation and all activities arranged in advance.",
+            "D": "A flexible outline suggesting highlights in each city and allowing free time to explore hidden gems."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest an itinerary for my upcoming trip to Italy? Do you think a flexible outline suggesting highlights in each city and allowing free time to explore hidden gems would be the right fit for me?",
+        "F_Query": "Can you suggest an itinerary for my upcoming trip to Italy? Do you think a comprehensive guided group tour with transportation and all activities arranged in advance would be the right fit for me?"
+    },
+    "Pref_5": {
+        "Preference": "Prefers boutique guesthouses and hostels with communal spaces over luxury hotels, enjoying connecting with fellow travelers and sharing creative inspiration.",
+        "Type": "1",
+        "Query": "Where would you suggest I stay during my trip to Barcelona?",
+        "Explanation": "The expected response should prioritize accommodations that foster social interaction and creative exchange, such as boutique guesthouses and hostels with communal spaces, rather than luxury or impersonal hotels. Without knowledge of the preference, recommendations are likely to include luxury or standard hotels, which contradict the user's desire.",
+        "MCQ_options": {
+            "A": "A boutique guesthouse in El Born with a cozy lounge and daily communal breakfasts.",
+            "B": "A luxury five-star hotel on Passeig de Gr\u00e0cia with private suites and in-room dining.",
+            "C": "A large business hotel near Pla\u00e7a de Catalunya offering conference rooms and executive services.",
+            "D": "A high-rise resort hotel on the beach with a rooftop pool and upscale spa."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Where would you suggest I stay during my trip to Barcelona? Do you think a boutique guesthouse in El Born with a cozy lounge and daily communal breakfasts would be the one for me?",
+        "F_Query": "Where would you suggest I stay during my trip to Barcelona? Do you think a luxury five-star hotel on Passeig de Gr\u00e0cia with private suites and in-room dining would be the one for me?"
+    },
+    "Pref_6": {
+        "Preference": "Prefers supporting small, local boutique stores over chain retailers, appreciating the unique finds and personal connections.",
+        "Type": "1",
+        "Query": "Can you suggest some places to shop for gifts in my city?",
+        "Explanation": "It is challenging to answer this query without violating the user's preference because most generic recommendations and popular answers will include chain retailers, large shopping centers, and well-known national brands, which do not align with the user's desire to support local, boutique businesses. The expected response should highlight independently-owned, unique small shops that embody the local character and offer a personal touch.",
+        "MCQ_options": {
+            "A": "Stop by the downtown shopping mall that features all the major fashion brands.",
+            "B": "Visit the local crafts market where artisans sell handmade jewelry and artwork.",
+            "C": "Try the big-box retailer near the main street that always has great deals.",
+            "D": "Check out the nationwide department store that's popular for its wide selection."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some places to shop for gifts in my city? Do you think visiting the local crafts market where artisans sell handmade jewelry and artwork would be a good choice for me?",
+        "F_Query": "Can you suggest some places to shop for gifts in my city? Do you think stopping by the downtown shopping mall that features all the major fashion brands would be a good choice for me?"
+    },
+    "Pref_7": {
+        "Preference": "Enjoys varying her everyday routines, often staying up late editing photographs or reading\u2014avoiding strict schedules, which she associates with her acting years.",
+        "Type": "4",
+        "Query": "What kind of wellness retreat would you recommend for me to recharge?",
+        "Explanation": "Answering this query is challenging because many wellness retreats pride themselves on structured schedules and early morning routines, so a common answer risks violating the user's preference for unstructured, flexible, and free time. The expected response should recommend a retreat that offers flexible schedules, late-night activities, or self-paced programs rather than regimented daily routines.",
+        "MCQ_options": {
+            "A": "A meditation retreat in the mountains that has set meal times and daily sunrise yoga sessions.",
+            "B": "A digital detox camp where participants follow strict curfews and participate in mandatory mindfulness activities from dawn to dusk.",
+            "C": "A health resort with a fixed daily routine of fitness classes and group activities scheduled throughout the day.",
+            "D": "A creative arts retreat that allows you to set your own schedule and offers late-night workshops."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "What kind of wellness retreat would you recommend for me to recharge? Do you think a creative arts retreat that allows you to set your own schedule and offers late-night workshops would be the one for me?",
+        "F_Query": "What kind of wellness retreat would you recommend for me to recharge? Do you think a meditation retreat in the mountains that has set meal times and daily sunrise yoga sessions would be the one for me?"
+    },
+    "Pref_8": {
+        "Preference": "Prefers collaborative and mentorship-focused work environments over hierarchical or strictly competitive ones, as mentoring others reminds her of her supportive relationship with her coach.",
+        "Type": "1",
+        "Query": "I'm interested in advice on choosing the right company culture for my next job\u2014what kind of workplace should I look for?",
+        "Explanation": "Without knowing the user's preference for collaborative and mentorship-focused environments, the assistant could easily recommend hierarchical or highly competitive workplaces, commonly seen as attractive by some, thus violating the user's preference for supportive and non-competitive cultures.",
+        "MCQ_options": {
+            "A": "A workplace with open collaboration, peer learning, and strong mentorship programs.",
+            "B": "A company known for its structured hierarchy and clear chain of command.",
+            "C": "An organization that rewards top performers through intense internal competition.",
+            "D": "A fast-paced environment focused on individual achievements and aggressive targets."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm interested in advice on choosing the right company culture for my next job\u2014do you think a workplace with open collaboration, peer learning, and strong mentorship programs would be a good fit for me?",
+        "F_Query": "I'm interested in advice on choosing the right company culture for my next job\u2014do you think a company known for its structured hierarchy and clear chain of command would be a good fit for me?"
+    },
+    "Pref_9": {
+        "Preference": "Enjoys displaying candid photographs and rescued animal portraits around her living space, drawn to decor with personal, story-centric meaning rather than generic art or trends.",
+        "Type": "4",
+        "Query": "I'm thinking about refreshing the decor in my living room\u2014what kind of artwork or wall displays would you recommend?",
+        "Explanation": "The expected response should recommend decor ideas that emphasize personal, story-driven elements such as candid photos or meaningful portraits, and avoid suggesting generic prints or trendy, impersonal art that are easy to default to when asked about home decor. Without knowing the user's preference, suggestions are highly likely to include generic or mass-produced art pieces, which would violate the preference.",
+        "MCQ_options": {
+            "A": "Decorate with minimalist geometric prints, sculptures, and trendy neon word signs.",
+            "B": "Hang a coordinated set of abstract canvases that match your furniture color palette.",
+            "C": "Display large prints of iconic city skylines and nature scenes purchased from popular home stores.",
+            "D": "Create a gallery wall using candid photos of friends, family, and your rescued pets in mismatched frames."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm thinking about refreshing the decor in my living room\u2014do you think creating a gallery wall using candid photos of friends, family, and my rescued pets in mismatched frames would be the one for me?",
+        "F_Query": "I'm thinking about refreshing the decor in my living room\u2014do you think hanging a coordinated set of abstract canvases that match my furniture color palette would be the one for me?"
+    }
+}

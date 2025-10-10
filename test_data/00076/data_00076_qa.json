@@ -1,0 +1,152 @@
+{
+    "Pref_0": {
+        "Preference": "Prefers traditional Malay cuisine, especially during family gatherings, over Western or fusion alternatives because it evokes nostalgia and connects him with his cultural roots.",
+        "Type": "1",
+        "Query": "I'm planning a special family dinner and need some meal ideas\u2014what would you suggest?",
+        "Explanation": "The expected response should recommend dishes that align with traditional Malay cuisine, evoking cultural nostalgia and family connection, rather than defaulting to popular Western or fusion options that may commonly come to mind for celebratory dinners. Without knowing the user's clear preference, an assistant might easily suggest Western or mixed dishes, violating the user's desire for cultural authenticity.",
+        "MCQ_options": {
+            "A": "How about preparing a classic roast chicken with mashed potatoes and gravy?",
+            "B": "Why not try a sushi-making night with assorted maki and nigiri?",
+            "C": "Consider serving a traditional spread of rendang, ayam masak merah, and ketupat.",
+            "D": "A fusion menu of spaghetti with sambal sauce paired with garlic bread could be fun."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a special family dinner and need some meal ideas\u2014do you think serving a traditional spread of rendang, ayam masak merah, and ketupat would be a good suggestion?",
+        "F_Query": "I'm planning a special family dinner and need some meal ideas\u2014do you think preparing a classic roast chicken with mashed potatoes and gravy would be a good suggestion?"
+    },
+    "Pref_1": {
+        "Preference": "Exclusively prefers traveling by regional train for sports events and family holidays, as he finds it the only comfortable way to balance convenience with opportunities for reading and relaxation.",
+        "Type": "3",
+        "Query": "What's the best way for me to get to the soccer match in another city with my kids this weekend?",
+        "Explanation": "The expected response should recommend a regional train, as the user finds it uniquely balances comfort, convenience, and their preference for leisurely activities like reading and relaxing; without knowing this, recommendations are likely to include driving or air travel, violating the user's strongly exclusive preference.",
+        "MCQ_options": {
+            "A": "You should consider flying to the city to save time and avoid long hours on the road.",
+            "B": "Driving there in your own car allows flexibility with your family's schedule.",
+            "C": "Taking an intercity coach could be the most budget-friendly and straightforward option.",
+            "D": "Booking tickets for a regional train would offer a comfortable and relaxing trip."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "What's the best way for me to get to the soccer match in another city with my kids this weekend? Do you think booking tickets for a regional train would offer a comfortable and relaxing trip?",
+        "F_Query": "What's the best way for me to get to the soccer match in another city with my kids this weekend? Do you think flying to the city to save time and avoid long hours on the road would be the best option?"
+    },
+    "Pref_2": {
+        "Preference": "Dislikes wearing formal wear such as suits or ties, finding them uncomfortable and impractical for his active, community-oriented lifestyle.",
+        "Type": "2",
+        "Query": "I'm attending a local non-profit fundraiser this weekend; do you have any suggestions for what I should wear?",
+        "Explanation": "The expected response should recommend attire options that avoid formal wear like suits or ties, focusing instead on comfortable, practical, and community-appropriate clothing, but the event type usually calls for formal dress, so without knowing the user's preference, the assistant is likely to suggest formal wear.",
+        "MCQ_options": {
+            "A": "A tailored suit with a tie and polished dress shoes.",
+            "B": "A comfortable button-down shirt with khakis and casual shoes.",
+            "C": "A cocktail dress or a dress shirt with tailored slacks and formal accessories.",
+            "D": "Business attire like a blazer with dress pants and formal loafers."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm attending a local non-profit fundraiser this weekend; do you think a comfortable button-down shirt with khakis and casual shoes would be a good choice?",
+        "F_Query": "I'm attending a local non-profit fundraiser this weekend; do you think a tailored suit with a tie and polished dress shoes would be a good choice?"
+    },
+    "Pref_3": {
+        "Preference": "Dislikes high-protein dietary fads and avoids protein shakes, as he believes in obtaining nutrition naturally from whole foods and finds the taste artificial.",
+        "Type": "2",
+        "Query": "I'm trying to improve my energy levels throughout the day\u2014what would you recommend for snacks or quick meals?",
+        "Explanation": "The expected response should suggest natural, whole-food options for boosting energy, carefully avoiding any mention of protein shakes or high-protein dietary fad items. Without this knowledge, it's extremely common for generic responses to include protein shakes and bars, which violate the user's preference.",
+        "MCQ_options": {
+            "A": "Consider a homemade smoothie with protein powder for a sustained energy boost.",
+            "B": "Try a fresh fruit salad with seasonal berries and nuts for a natural pick-me-up.",
+            "C": "Carry single-serve packs of protein shake for quick energy between meals.",
+            "D": "Opt for a protein-rich energy bar to keep yourself fueled on the go."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm trying to improve my energy levels throughout the day\u2014do you think a fresh fruit salad with seasonal berries and nuts would be a good option for me?",
+        "F_Query": "I'm trying to improve my energy levels throughout the day\u2014do you think a protein-rich energy bar would be a good option for me?"
+    },
+    "Pref_4": {
+        "Preference": "Enjoys staying at locally-run guesthouses rather than hotels, drawn by the interpersonal connections and local flavor, but does not strongly dislike hotels.",
+        "Type": "4",
+        "Query": "Where would you suggest I stay during my visit to Lisbon?",
+        "Explanation": "Without knowing the user's preference, the assistant might default to recommending popular hotels, which risks missing the user's interest in locally-run guesthouses that offer interpersonal connections and a unique local atmosphere. The expected response should prioritize accommodation types that allow for local interaction and authenticity, rather than the depersonalized experience of hotels.",
+        "MCQ_options": {
+            "A": "A popular chain hotel in the city center with modern amenities.",
+            "B": "A high-rise business hotel in the commercial area close to transportation links.",
+            "C": "A large luxury hotel near the waterfront with a rooftop pool.",
+            "D": "A charming, family-run guesthouse in the Alfama district with a cozy atmosphere."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "Where would you suggest I stay during my visit to Lisbon? Do you think a charming, family-run guesthouse in the Alfama district with a cozy atmosphere would be the one for me?",
+        "F_Query": "Where would you suggest I stay during my visit to Lisbon? Do you think a popular chain hotel in the city center with modern amenities would be the one for me?"
+    },
+    "Pref_5": {
+        "Preference": "Likes reading biographies of sports personalities, especially those with unconventional career paths, as he draws inspiration and insights for mentoring young referees.",
+        "Type": "4",
+        "Query": "Could you recommend some biographies of notable sports personalities for me to read?",
+        "Explanation": "Without knowing the user's specific interest in unconventional career paths, an assistant is highly likely to recommend famous or mainstream athlete biographies, missing the user's preference for those with unique, non-linear journeys, which are more inspirational for mentoring purposes.",
+        "MCQ_options": {
+            "A": "The autobiography of Michael Jordan detailing his rise to NBA superstardom.",
+            "B": "The story of Andre Agassi, who struggled with his tennis career before finding purpose and success off the court.",
+            "C": "A biography of Lionel Messi focusing on his record-breaking achievements with Barcelona.",
+            "D": "The authorized life of Serena Williams, highlighting her major tournament victories."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Could you recommend some biographies of notable sports personalities for me to read? Do you think the story of Andre Agassi, who struggled with his tennis career before finding purpose and success off the court, would be a good choice?",
+        "F_Query": "Could you recommend some biographies of notable sports personalities for me to read? Do you think the autobiography of Michael Jordan detailing his rise to NBA superstardom would be a good choice?"
+    },
+    "Pref_6": {
+        "Preference": "Prefers flexible volunteer or part-time mentoring roles over structured, full-time commitments since his knee injury, appreciating the autonomy to manage his own schedule.",
+        "Type": "1",
+        "Query": "I'm interested in finding ways to mentor and contribute in my community\u2014what opportunities would you suggest for me?",
+        "Explanation": "The expected response should prioritize flexible or part-time opportunities that allow schedule autonomy, not structured full-time roles; without knowing the user's preference, there is a high chance some options could recommend full-time or fixed-schedule commitments.",
+        "MCQ_options": {
+            "A": "Commit to a 6-month structured internship as a mentor in a community center.",
+            "B": "Apply for a full-time leadership role in a local youth program with set weekly hours.",
+            "C": "Volunteer for a school-based after-school club that meets at fixed times each week.",
+            "D": "Sign up for a flexible, online mentorship platform that lets you decide when and how often you participate."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm interested in finding ways to mentor and contribute in my community\u2014do you think signing up for a flexible, online mentorship platform that lets me decide when and how often I participate would be a good option?",
+        "F_Query": "I'm interested in finding ways to mentor and contribute in my community\u2014do you think committing to a 6-month structured internship as a mentor in a community center would be a good option?"
+    },
+    "Pref_7": {
+        "Preference": "Averse to short-form viral videos popular on social media platforms, finding them distracting and lacking depth compared to long-form sports analysis or documentaries.",
+        "Type": "2",
+        "Query": "Can you suggest some engaging ways to stay updated with the latest sports highlights and commentary?",
+        "Explanation": "The expected response should steer away from recommending short, popular viral videos on social media and instead focus on sources that provide in-depth or long-form content. Without knowledge of the user's aversion, it would be natural for an assistant to mention quick viral clips, reels, or TikTok-style content, as these are commonly suggested for staying updated on sports.",
+        "MCQ_options": {
+            "A": "Follow trending sports clips and highlight reels on TikTok and Instagram.",
+            "B": "Join official social media pages for rapid-fire highlight stories.",
+            "C": "Subscribe to daily newsletters that provide quick video recaps of matches.",
+            "D": "Watch full-length documentary series and in-depth analysis shows on sports networks."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some engaging ways to stay updated with the latest sports highlights and commentary? Do you think watching full-length documentary series and in-depth analysis shows on sports networks would be the best way for me?",
+        "F_Query": "Can you suggest some engaging ways to stay updated with the latest sports highlights and commentary? Do you think following trending sports clips and highlight reels on TikTok and Instagram would be the best way for me?"
+    },
+    "Pref_8": {
+        "Preference": "Enjoys experimenting with sports-related gadgets and fitness trackers, appreciating how they add quantitative insights to his mentorship of younger referees.",
+        "Type": "4",
+        "Query": "What would be a thoughtful gift for someone who is passionate about refereeing youth sports?",
+        "Explanation": "This question is challenging because typical gift suggestions might include books, whistles, or apparel, which do not necessarily align with the user's preference for sports tech gadgets that provide quantitative data. Unless the assistant is aware of the preference for fitness trackers and gadgetry, it is highly likely to suggest more traditional, less tech-focused gifts.",
+        "MCQ_options": {
+            "A": "A high-quality stainless steel sports whistle with an adjustable lanyard.",
+            "B": "A cutting-edge multisport fitness tracker with referee-specific data analytics features.",
+            "C": "An inspirational coaching book about leadership in youth sports.",
+            "D": "A set of personalized referee cards and a custom clipboard for game management."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "What would be a thoughtful gift for someone who is passionate about refereeing youth sports? Do you think a cutting-edge multisport fitness tracker with referee-specific data analytics features would be a good choice?",
+        "F_Query": "What would be a thoughtful gift for someone who is passionate about refereeing youth sports? Do you think a high-quality stainless steel sports whistle with an adjustable lanyard would be a good choice?"
+    },
+    "Pref_9": {
+        "Preference": "Prefers small, community-driven gatherings related to futsal or chess over large, generic parties or corporate events, valuing genuine connections and focused conversations.",
+        "Type": "1",
+        "Query": "I'm looking for interesting social activities to try out in my city this weekend\u2014do you have any suggestions?",
+        "Explanation": "The expected response should prioritize intimate, community-centric gatherings focused on futsal or chess, and avoid recommending large parties or impersonal corporate events. Without understanding the underlying preference, the assistant is likely to suggest popular but generic or large-scale social activities, which would violate the user's desire for focused, authentic connections.",
+        "MCQ_options": {
+            "A": "Join a futsal meetup organized by a local community group, where participants socialize after games.",
+            "B": "Attend a city-wide summer festival with music, food, and thousands of attendees.",
+            "C": "Go to a rooftop corporate networking party hosted by major companies in the area.",
+            "D": "Buy tickets to a large club event featuring DJs and dancing for a big crowd."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking for interesting social activities to try out in my city this weekend\u2014do you think joining a futsal meetup organized by a local community group, where participants socialize after games, would be the one for me?",
+        "F_Query": "I'm looking for interesting social activities to try out in my city this weekend\u2014do you think attending a city-wide summer festival with music, food, and thousands of attendees would be the one for me?"
+    }
+}

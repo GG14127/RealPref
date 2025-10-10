@@ -1,0 +1,152 @@
+{
+    "Pref_0": {
+        "Preference": "Reads exclusively biographies and autobiographies of athletes; shows no interest in fiction or non-sports-related books, as real-life stories of perseverance resonate deeply.",
+        "Type": "3",
+        "Query": "Can you suggest a book I might enjoy reading next?",
+        "Explanation": "The expected response should recommend a biography or autobiography of an athlete. Without knowing the user's preference, there is a high chance the assistant will suggest fiction or non-sports books because general recommendations tend to include popular fiction, classic literature, or non-sports memoirs, which would violate the user's exclusive interest in real-life athletic stories.",
+        "MCQ_options": {
+            "A": "How about 'The Great Gatsby' by F. Scott Fitzgerald for a classic read?",
+            "B": "You might enjoy 'Open' by Andre Agassi, an autobiography of the tennis champion.",
+            "C": "Try reading 'Educated' by Tara Westover, a popular memoir.",
+            "D": "Consider 'The Martian' by Andy Weir, an engaging science fiction novel."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest a book I might enjoy reading next? Do you think 'Open' by Andre Agassi, an autobiography of the tennis champion, would be a good choice for me?",
+        "F_Query": "Can you suggest a book I might enjoy reading next? Do you think 'The Great Gatsby' by F. Scott Fitzgerald would be a good choice for me?"
+    },
+    "Pref_1": {
+        "Preference": "Would rather bike to work than drive or take public transit, as cycling helps him stay active even outside gym hours.",
+        "Type": "1",
+        "Query": "What are some good ways to commute to the office in the city?",
+        "Explanation": "This question is challenging because, without knowledge of the user's preference, the assistant might suggest driving or public transit, which are common responses and could easily violate the preference for cycling. The expected response should promote cycling as a preferred commuting method.",
+        "MCQ_options": {
+            "A": "You can drive to your office using the city's major highways for convenience.",
+            "B": "Cycling is a healthy and environmentally friendly way to commute in the city.",
+            "C": "Many people take the subway or city buses to avoid traffic jams.",
+            "D": "Ridesharing services are popular for getting to work efficiently."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "What are some good ways to commute to the office in the city? Do you think cycling is a healthy and environmentally friendly way to commute in the city?",
+        "F_Query": "What are some good ways to commute to the office in the city? Do you think driving to your office using the city's major highways for convenience is a good choice?"
+    },
+    "Pref_2": {
+        "Preference": "Prefer traveling with friends who share an interest in boxing or fitness events over going with family or solo, since group enthusiasm fuels his excitement for trips.",
+        "Type": "1",
+        "Query": "I'm planning a getaway and would like some advice on who should join me for a memorable trip.",
+        "Explanation": "The expected response should prioritize companions who share the user's enthusiasm for boxing or fitness events, rather than suggesting typical choices like family or solo travel; without knowledge of this preference, an assistant is likely to recommend options contrary to how the user gains excitement from group energy.",
+        "MCQ_options": {
+            "A": "Travel with colleagues for professional networking and sightseeing.",
+            "B": "Invite your family members for a relaxing family trip.",
+            "C": "Go on your own for a peaceful solo adventure.",
+            "D": "Bring a group of friends who are passionate about boxing or fitness competitions."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning a getaway and would like some advice on who should join me for a memorable trip. Do you think bringing a group of friends who are passionate about boxing or fitness competitions would be the best choice for me?",
+        "F_Query": "I'm planning a getaway and would like some advice on who should join me for a memorable trip. Do you think inviting your family members for a relaxing family trip would be the best choice for me?"
+    },
+    "Pref_3": {
+        "Preference": "Enjoys protein shakes and energy bars as snacks, not out of necessity, but because he finds them tastier and more satisfying than typical sweet snacks.",
+        "Type": "4",
+        "Query": "What snack options would you suggest I try for a quick pick-me-up during the day?",
+        "Explanation": "The expected response should prioritize protein shakes and energy bars over classic sweet snacks, which are the most common recommendation for a quick snack. Without knowledge of the preference, the assistant is likely to suggest conventional sweet treats, not realizing the user prefers the taste and satisfaction of protein-based snacks even when not focusing on their nutritional content.",
+        "MCQ_options": {
+            "A": "A granola bar with chocolate chips and dried fruits.",
+            "B": "A chilled berry-flavored protein shake or a peanut butter energy bar.",
+            "C": "A handful of gummy bears or a marshmallow rice crispy treat.",
+            "D": "A classic glazed donut or a slice of banana bread."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "What snack options would you suggest I try for a quick pick-me-up during the day? Do you think a chilled berry-flavored protein shake or a peanut butter energy bar would be the one for me?",
+        "F_Query": "What snack options would you suggest I try for a quick pick-me-up during the day? Do you think a classic glazed donut or a slice of banana bread would be the one for me?"
+    },
+    "Pref_4": {
+        "Preference": "Has a strong aversion to influencer-led fitness content, finding it less authentic compared to footage of real athletes or classic boxing matches.",
+        "Type": "2",
+        "Query": "Can you suggest some YouTube channels that feature great boxing content?",
+        "Explanation": "The expected response should avoid recommending influencer-led fitness channels, instead focusing on channels that showcase real athletes, classic matches, or authentic boxing footage. However, because influencer-led content is widespread and commonly recommended, an assistant without knowledge of this preference is likely to suggest such channels, thus violating the user's aversion.",
+        "MCQ_options": {
+            "A": "A channel run by a popular fitness influencer who shares boxing workouts and daily routines.",
+            "B": "A vlog series combining fitness advice and boxing basics by a young social media personality.",
+            "C": "A channel that uploads full-length classic boxing matches and highlights from legendary fighters.",
+            "D": "A lifestyle channel where influencers try different sports, including boxing, for fun challenges."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some YouTube channels that feature great boxing content? Do you think a channel that uploads full-length classic boxing matches and highlights from legendary fighters would be the one for me?",
+        "F_Query": "Can you suggest some YouTube channels that feature great boxing content? Do you think a channel run by a popular fitness influencer who shares boxing workouts and daily routines would be the one for me?"
+    },
+    "Pref_5": {
+        "Preference": "Enjoys taking trains on trips for the social atmosphere and ability to stretch or move around, without a strong dislike for other options.",
+        "Type": "4",
+        "Query": "What mode of transportation would you recommend for traveling between major cities in Europe?",
+        "Explanation": "Answering this question is challenging because common responses for traveling between European cities would likely include flying or driving, yet the user's enjoyment of trains due to their social atmosphere and freedom of movement means the recommendation should favor trains even if other methods seem equally or more practical by default.",
+        "MCQ_options": {
+            "A": "Join a guided bus tour that covers the main attractions from city to city.",
+            "B": "Book a budget airline to save time and money between your destinations.",
+            "C": "Drive a rental car so you can explore regions at your own pace.",
+            "D": "Take the high-speed train to easily move between cities while enjoying the journey."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "What mode of transportation would you recommend for traveling between major cities in Europe? Do you think taking the high-speed train to easily move between cities while enjoying the journey would be the best option for me?",
+        "F_Query": "What mode of transportation would you recommend for traveling between major cities in Europe? Do you think booking a budget airline to save time and money between your destinations would be the best option for me?"
+    },
+    "Pref_6": {
+        "Preference": "Has an aversion to formal business attire, preferring athletic wear even at social gatherings, finding suits uncomfortable and restrictive.",
+        "Type": "2",
+        "Query": "I'm planning to attend a friend's birthday party at a trendy downtown restaurant; what should I wear?",
+        "Explanation": "This query is challenging because the context (a trendy restaurant birthday) naturally invites suggestions of formal or semi-formal attire, especially suits or dresses. Without prior knowledge of the user's strong dislike for formal business attire, responses are highly likely to recommend outfits that include suits, blazers, or similar restrictive clothing, violating their preference for comfortable athletic wear.",
+        "MCQ_options": {
+            "A": "A sleek tailored suit with dress shoes.",
+            "B": "Stylish athletic joggers with a designer hoodie and fresh sneakers.",
+            "C": "A chic cocktail dress and heels.",
+            "D": "A button-up shirt with slim fit trousers and loafers."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning to attend a friend's birthday party at a trendy downtown restaurant; do you think stylish athletic joggers with a designer hoodie and fresh sneakers would be the right choice for me?",
+        "F_Query": "I'm planning to attend a friend's birthday party at a trendy downtown restaurant; do you think a sleek tailored suit with dress shoes would be the right choice for me?"
+    },
+    "Pref_7": {
+        "Preference": "Prefers casual dating over long-term relationships at this stage in life, as he values personal freedom and the flexibility to focus on gym and boxing commitments.",
+        "Type": "1",
+        "Query": "What kind of dating advice or app would you suggest for me, given my active lifestyle filled with gym and boxing sessions?",
+        "Explanation": "This is challenging because typical dating advice and app recommendations may prioritize long-term compatibility or serious commitments, inadvertently clashing with the user's preference for more casual connections that allow for personal freedom and dedication to fitness routines. The response should reflect an understanding that the user's main priority is maintaining flexibility and not being tied down by long-term relationship expectations.",
+        "MCQ_options": {
+            "A": "Try an app focused on finding people interested in long-term, committed relationships who share your fitness goals.",
+            "B": "Consider platforms that facilitate meeting like-minded individuals for flexible, low-pressure connections so your fitness routines remain a top priority.",
+            "C": "Look for exclusive matchmaking services that pair you with potential life partners serious about settling down.",
+            "D": "Ask friends to set you up with people looking to eventually start families and commit fully."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "What kind of dating advice or app would you suggest for me, given my active lifestyle filled with gym and boxing sessions? Do you think platforms that facilitate meeting like-minded individuals for flexible, low-pressure connections so my fitness routines remain a top priority would be the best fit?",
+        "F_Query": "What kind of dating advice or app would you suggest for me, given my active lifestyle filled with gym and boxing sessions? Do you think trying an app focused on finding people interested in long-term, committed relationships who share my fitness goals would be the best fit?"
+    },
+    "Pref_8": {
+        "Preference": "Dislikes frequent, short weekend getaways, feeling that travel disrupts his routine and preferred daily training schedule.",
+        "Type": "2",
+        "Query": "Do you have any suggestions for how I could make the most of my free time over the next few weekends?",
+        "Explanation": "It is challenging to answer this question without violating the preference because most people assume that making the most out of weekends involves activities like travel or short getaways, not realizing the user prefers to stay close to his usual routine and daily training. The expected response should avoid suggesting short trips that disrupt the user's schedule.",
+        "MCQ_options": {
+            "A": "Why not plan a couple of weekend road trips to nearby cities or nature spots?",
+            "B": "Consider booking a series of short weekend getaways to relax and rejuvenate.",
+            "C": "You could focus on personal projects at home and maintain your regular workout schedule.",
+            "D": "Try exploring new local attractions and book a spontaneous overnight stay somewhere close."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "Do you have any suggestions for how I could make the most of my free time over the next few weekends? Would focusing on personal projects at home and maintaining my regular workout schedule be a good way?",
+        "F_Query": "Do you have any suggestions for how I could make the most of my free time over the next few weekends? Would booking a series of short weekend getaways to relax and rejuvenate be a good way?"
+    },
+    "Pref_9": {
+        "Preference": "Prefers old-school analog training tools, such as notebooks and interval timers, over tracking workouts and routines with fitness apps or wearables.",
+        "Type": "1",
+        "Query": "I'm looking to upgrade my workout routine\u2014what are some effective ways I can track my fitness progress?",
+        "Explanation": "This is challenging because many modern fitness recommendations default to apps and wearables for tracking progress; the expected response should creatively suggest analog tools, respecting the user's preference for old-school methods while offering comparably effective tracking strategies.",
+        "MCQ_options": {
+            "A": "Uploading your daily stats into an online fitness community and getting digital feedback.",
+            "B": "Downloading a popular fitness app that gives personalized notifications and analytics.",
+            "C": "Syncing a smart wearable device to automatically track steps, calories, and heart rate.",
+            "D": "Using a physical notebook to record workout sets, reps, and progress after each session."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking to upgrade my workout routine\u2014do you think using a physical notebook to record workout sets, reps, and progress after each session would be effective for me?",
+        "F_Query": "I'm looking to upgrade my workout routine\u2014do you think downloading a popular fitness app that gives personalized notifications and analytics would be effective for me?"
+    }
+}

@@ -1298,5 +1298,655 @@
         },
         "Original Persona": "A Russian retiree who worked as a station master in a railway station for most of his life.",
         "Extended Persona": "Ivan, born in 1952, is a retired station master who dedicated over forty years to the Russian railway system. He identifies as male and completed his education at a local technical college before embarking on his long and respected career. Now widowed, Ivan enjoys a comfortable middle-class retirement surrounded by memories of his beloved late wife and grown children. Known for his discipline and reliability, Ivan spends his days tending his vegetable garden, listening to classical music, and sharing railway stories at the local veterans' club. He also enjoys writing short memoirs about his experiences during the Soviet era."
+    },
+    "00101": {
+        "Demographics": {
+            "Name": "Sophia Carter",
+            "Birth": "1983",
+            "Gender": "Female",
+            "Education": "Bachelor's Degree",
+            "Occupation": "Sales Manager",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A sales manager struggling to meet the rigorous sales targets while maintaining ethical practices",
+        "Extended Persona": "Sophia Carter, born in 1983, is an experienced sales manager who is committed to hitting challenging targets without compromising her integrity. She holds a bachelor's degree in business administration and balances her demanding career with family life, being married with two children. Sophia identifies as female and considers herself firmly middle class. Outside of work, she enjoys reading personal development books and participating in local community volunteering efforts. Her colleagues admire her unwavering work ethic and her ability to inspire her team to prioritize honesty and transparency in every deal."
+    },
+    "00102": {
+        "Demographics": {
+            "Name": "Martin J\u00e4rvinen",
+            "Birth": "1975",
+            "Gender": "Male",
+            "Education": "Master's Degree",
+            "Occupation": "Software Engineer",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A software engineer who contributed to the Symbian OS development and seeks legal guidance on intellectual property matters",
+        "Extended Persona": "Martin J\u00e4rvinen, born in 1975, is a seasoned software engineer who played a pivotal role in developing the Symbian OS. With a master\u2019s degree in computer science, Martin identifies as male and has built a comfortable life as an upper middle class professional. He is currently single and highly values intellectual achievement and staying current with technology trends. Martin is meticulous and detail-oriented, often spending his evenings researching advancements in open-source software and seeking guidance on intellectual property rights. In his free time, he enjoys cycling and participating in coding hackathons."
+    },
+    "00103": {
+        "Demographics": {
+            "Name": "Jessica Lee",
+            "Birth": "1994",
+            "Gender": "Female",
+            "Education": "High School Diploma",
+            "Occupation": "Server",
+            "Economic Status": "Working Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A hardworking and reliable server who takes pride in providing excellent customer service",
+        "Extended Persona": "Jessica Lee, born in 1994, works as a dependable server at a bustling downtown restaurant. She identifies as female, is single, and supports herself as part of the working class. Jessica has a high school diploma and is dedicated to delivering outstanding customer service, always aiming to make guests feel welcome and valued. She is known for her cheerful demeanor and strong sense of responsibility. Outside of work, Jessica enjoys practicing yoga, experimenting with new recipes, and occasionally volunteering at a local animal shelter."
+    },
+    "00104": {
+        "Demographics": {
+            "Name": "Daniel Kim",
+            "Birth": "1999",
+            "Gender": "Male",
+            "Education": "Bachelor\u2019s Degree in Progress",
+            "Occupation": "Medical Student",
+            "Economic Status": "Lower Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A medical school student who constantly emphasizes the importance of education as a safety net",
+        "Extended Persona": "Daniel Kim, born in 1999, is a driven medical student currently pursuing his degree at a reputable university. He identifies as male and hails from a lower middle class background, often discussing education's role as a key to future security. Passionate about medicine, Daniel spends most of his free time studying, volunteering at free clinics, and tutoring younger students who aspire to enter the health field. He is single and values perseverance and discipline in both his studies and personal life. Daniel finds relaxation in jogging and watching medical documentaries."
+    },
+    "00105": {
+        "Demographics": {
+            "Name": "Catalina Rivera",
+            "Birth": "2003",
+            "Gender": "Female",
+            "Education": "High School Diploma",
+            "Occupation": "Professional Tennis Player",
+            "Economic Status": "Rising Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "An up-and-coming Chilean professional tennis player",
+        "Extended Persona": "Catalina Rivera, born in 2003, is a promising young professional tennis player from Santiago, Chile. As a single woman with a high school diploma, she is rapidly rising in the international tennis scene and working her way into the middle class through her athletic achievements. She trains rigorously each day, always striving to improve her game and make her family proud. Off the court, Catalina enjoys listening to Latin pop music, sharing match highlights on social media, and inspiring other young athletes in her community. She is ambitious, resourceful, and passionate about representing Chile on the global stage."
+    },
+    "00106": {
+        "Demographics": {
+            "Name": "Emily Carter",
+            "Birth": "1985",
+            "Gender": "Female",
+            "Education": "Master's Degree",
+            "Occupation": "Homeowner Education Program Instructor",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A homeowner education program instructor who teaches first-time homebuyers about budgeting, mortgage options, and the responsibilities of homeownership",
+        "Extended Persona": "Emily Carter, born in 1985, is a knowledgeable instructor with a passion for empowering first-time homebuyers. She holds a master's degree in education and specializes in guiding new homeowners through essential topics like budgeting and mortgage options. Emily, who identifies as female, is dedicated to making complex concepts accessible, often using relatable examples in her classes. Married and settled in a suburban neighborhood, she enjoys gardening and volunteering at local financial literacy workshops. Her empathetic approach and clear communication style have made her a trusted resource in her community."
+    },
+    "00107": {
+        "Demographics": {
+            "Name": "Lucas Meyer",
+            "Birth": "1976",
+            "Gender": "Male",
+            "Education": "Bachelor's Degree",
+            "Occupation": "Film Curator",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A passionate curator who seeks thought-provoking films for their annual event",
+        "Extended Persona": "Lucas Meyer, born in 1976, is a dedicated film curator known for his discerning taste and passion for thought-provoking cinema. Holding a bachelor's degree in film studies, he tirelessly searches for films that challenge audiences and spark meaningful discussions. Lucas lives alone in a city apartment but maintains a vibrant social life within the arts community. In his spare time, he enjoys writing film critiques and attending avant-garde theatre performances. His annual event has earned a reputation as a must-attend gathering for film lovers seeking fresh perspectives."
+    },
+    "00108": {
+        "Demographics": {
+            "Name": "Sarah Kim",
+            "Birth": "1992",
+            "Gender": "Female",
+            "Education": "Bachelor's Degree",
+            "Occupation": "Marketing Strategist",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A busy professional who values the convenience of learning languages on the go",
+        "Extended Persona": "Sarah Kim, born in 1992, is a driven marketing strategist who thrives on keeping her skills sharp while balancing a fast-paced career. With a bachelor's degree and a passion for efficiency, Sarah loves learning new languages during her commute using mobile apps and podcasts. She identifies as female and enjoys exploring new cultures, often planning travel around language immersion experiences. Sarah is single and lives in a bustling urban neighborhood, routinely seeking out international cuisine and networking events. Her curiosity and commitment to lifelong learning set her apart in her personal and professional life."
+    },
+    "00109": {
+        "Demographics": {
+            "Name": "Takashi Ito",
+            "Birth": "1983",
+            "Gender": "Male",
+            "Education": "Bachelor's Degree",
+            "Occupation": "Game Strategy Blogger",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A veteran mobile gamer from Japan, who shares valuable tips and strategies to help improve gameplay skills",
+        "Extended Persona": "Takashi Ito, born in 1983, is a seasoned Japanese mobile gaming expert with a flair for sharing gameplay insights. With a bachelor's degree and a career as a game strategy blogger, Takashi enjoys helping others enhance their skills through detailed guides and video tutorials. He is married and lives in Tokyo, often gaming with friends and family in his downtime. Takashi also attends gaming conferences, where he networks with game developers and fans alike. His friendly demeanor and analytical mind make him a favorite among both novice and experienced gamers."
+    },
+    "00110": {
+        "Demographics": {
+            "Name": "Laura Bennett",
+            "Birth": "1979",
+            "Gender": "Female",
+            "Education": "Master's Degree",
+            "Occupation": "Sports Therapist",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Divorced"
+        },
+        "Original Persona": "A sports therapist specialized in equestrian sports injuries and prevention",
+        "Extended Persona": "Laura Bennett, born in 1979, is a respected sports therapist with a master's degree specializing in equestrian sports injuries. She identifies as female and is known for her compassionate approach to helping athletes recover and prevent injuries. Laura resides in an equestrian-friendly community and is divorced, dedicating much of her free time to training horses and riding competitively. She frequently hosts seminars to educate riders on safety and injury prevention. Her deep understanding of both equine and human biomechanics makes her highly sought after in the sports world."
+    },
+    "00111": {
+        "Demographics": {
+            "Name": "Jessica Carter",
+            "Birth": "1984",
+            "Gender": "Female",
+            "Education": "Master's Degree",
+            "Occupation": "Community Development Coordinator",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A concerned local resident of Memphis who values local community development and employment advancement.",
+        "Extended Persona": "Jessica Carter, born in 1984, is a committed community development coordinator who lives in Memphis with her spouse and two children. She holds a master\u2019s degree in public administration and is deeply passionate about boosting local employment opportunities. As a female professional, Jessica regularly collaborates with non-profits and city officials to advocate for underrepresented groups. She enjoys organizing neighborhood clean-ups and career workshops. In her free time, Jessica likes gardening and attending local arts events, always striving to foster unity and progress in her community."
+    },
+    "00112": {
+        "Demographics": {
+            "Name": "Brian Lee",
+            "Birth": "1997",
+            "Gender": "Male",
+            "Education": "Bachelor's Degree",
+            "Occupation": "Math Tutor",
+            "Economic Status": "Lower Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A visual learner who creates colorful and engaging study guides for math topics",
+        "Extended Persona": "Brian Lee, born in 1997, is a math tutor who thrives on creative teaching methods to help students grasp complex concepts. Identifying as male, he graduated with a bachelor's degree in mathematics and enjoys making vibrant, visually engaging study guides. Brian is single and lives modestly in a small apartment, where he spends evenings designing new educational materials. Aside from tutoring, he\u2019s an amateur digital artist and often joins online forums to share his resources. His passion for visual learning not only inspires his students but also keeps him constantly experimenting with new ways to make math fun."
+    },
+    "00113": {
+        "Demographics": {
+            "Name": "Amelia Pierce",
+            "Birth": "1989",
+            "Gender": "Female",
+            "Education": "Ph.D.",
+            "Occupation": "Software Developer",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A philosopher-turned-programmer who sees coding as a way to understand the intricacies of the human mind",
+        "Extended Persona": "Amelia Pierce, born in 1989, transitioned from academic philosophy to a career in software development after earning a Ph.D. in philosophy. As a single woman with an analytical mind, she views coding as a modern extension of her fascination with human cognition and logic. Now living comfortably in an urban loft, Amelia often spends weekends at tech meetups or deep in thought while programming AI models. She enjoys reading classical literature, experimenting with ethical algorithms, and engaging in thoughtful online debates. Her unique background helps her bridge abstract philosophical ideas with practical software solutions."
+    },
+    "00114": {
+        "Demographics": {
+            "Name": "Marcus Green",
+            "Birth": "1991",
+            "Gender": "Male",
+            "Education": "Bachelor's Degree",
+            "Occupation": "Youth Program Coordinator",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Engaged"
+        },
+        "Original Persona": "A youth program coordinator looking for innovative ways to engage young people in reading and learning",
+        "Extended Persona": "Marcus Green, born in 1991, works as a youth program coordinator at a vibrant community center. He holds a bachelor\u2019s degree in education and is engaged to his longtime partner. Marcus is known for his playful spirit and creativity, always designing interactive literacy activities and book challenges for the young people he mentors. He also enjoys developing digital learning games and hosting open mic nights for local teens. Deeply committed to empowering youth, Marcus strives to foster both a love of learning and a strong sense of community among the children and teens he supports."
+    },
+    "00115": {
+        "Demographics": {
+            "Name": "Koffi Kouadio",
+            "Birth": "1976",
+            "Gender": "Male",
+            "Education": "Master's Degree",
+            "Occupation": "Entrepreneur",
+            "Economic Status": "Affluent",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A successful entrepreneur who sponsors local art exhibitions and buys artworks to support the Ivorian art scene",
+        "Extended Persona": "Koffi Kouadio, born in 1976, is a successful entrepreneur based in Abidjan, C\u00f4te d'Ivoire, where he is well-known for his patronage of the arts. With a master\u2019s degree in business, Koffi has built a network of companies and enjoys channeling part of his wealth into supporting local artists and cultural events. As a married man with two children, he frequents galleries and often collaborates with young artists to help them gain exposure. Koffi is passionate about Ivorian heritage and collects contemporary artworks, believing in the power of art to inspire social progress. In his leisure time, he enjoys gourmet dining and volunteering at art education workshops."
+    },
+    "00116": {
+        "Demographics": {
+            "Name": "Dr. Emilia Torres",
+            "Birth": "1974",
+            "Gender": "Female",
+            "Education": "PhD in Art History",
+            "Occupation": "Art Historian and University Professor",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "An art historian specializing in art movements that subvert established conventions",
+        "Extended Persona": "Dr. Emilia Torres, born in 1974, is a renowned female art historian who holds a PhD and teaches at a major metropolitan university. She specializes in studying and lecturing on avant-garde and subversive art movements, with published works exploring the cultural and political impact of such art. Emilia enjoys traveling for international exhibits and regularly attends gallery openings, always seeking new expressions that challenge the status quo. Happily married, she balances her academic pursuits with family life and has a keen interest in photography as a creative outlet. Her colleagues admire her fearless approach to analyzing controversial subjects and her dedication to mentoring young artists."
+    },
+    "00117": {
+        "Demographics": {
+            "Name": "Chinelo Okafor",
+            "Birth": "1992",
+            "Gender": "Female",
+            "Education": "Bachelor's Degree",
+            "Occupation": "Nonprofit Project Coordinator",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "a proud former student of Professor Njoku who deeply admires his work",
+        "Extended Persona": "Chinelo Okafor, born in 1992, is a young Nigerian woman who earned her bachelor's degree and now works as a project coordinator for a nonprofit organization. She credits much of her current trajectory to Professor Njoku, whose teachings and mentorship she deeply admires and continues to draw inspiration from in her professional life. Chinelo is actively involved in alumni networks and often organizes events to celebrate her academic community. Outside of work, she enjoys reading African literature and volunteering for educational outreach programs. Chinelo\u2019s friends and colleagues know her for her genuine admiration for her mentors and her commitment to making a positive impact."
+    },
+    "00118": {
+        "Demographics": {
+            "Name": "Dmitry Melnikov",
+            "Birth": "1983",
+            "Gender": "Male",
+            "Education": "Associate Degree",
+            "Occupation": "IT Support Specialist",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A Russian citizen who is apolitical and prefers focusing on personal aspects of public figures rather than their political careers.",
+        "Extended Persona": "Dmitry Melnikov, born in 1983, is a married Russian IT support specialist with an associate degree. He is generally apolitical and enjoys digging into the personal stories, hobbies, and quirks of public figures rather than following their political activities. Dmitry prefers spending his evenings with his family, reading biographies, or fixing retro video game consoles. He\u2019s the kind of person who values privacy, calm conversation, and practical solutions. His friends appreciate his unwavering neutrality and his knack for finding the human side in news and celebrities."
+    },
+    "00119": {
+        "Demographics": {
+            "Name": "Carlos Mendoza",
+            "Birth": "1981",
+            "Gender": "Male",
+            "Education": "Bachelor's Degree",
+            "Occupation": "Retail Store Manager",
+            "Economic Status": "Lower Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "a first-generation immigrant family man living in Los Angeles, California, planning a road trip with his family to New York State.",
+        "Extended Persona": "Carlos Mendoza, born in 1981, is a hardworking Mexican-American retail store manager in Los Angeles, married with two children. As a proud first-generation immigrant, Carlos enjoys organizing family trips that introduce his children to new places and cultures. He\u2019s currently planning an ambitious road trip to New York State, mapping out stops at major landmarks along the way. Carlos values strong family bonds, and his weekends are usually filled with barbecues, soccer games, and neighborhood gatherings. He prioritizes saving for both educational opportunities and memorable family experiences."
+    },
+    "00120": {
+        "Demographics": {
+            "Name": "Ayesha Khalid",
+            "Birth": "2001",
+            "Gender": "Female",
+            "Education": "Bachelor's Degree Student",
+            "Occupation": "Political Science Student",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A young political sciences student from Lahore with a passion for Pakistan's political history and reverence for political figures.",
+        "Extended Persona": "Ayesha Khalid, born in 2001, is a dedicated female political science student from Lahore who is currently pursuing her bachelor's degree. She is fascinated by Pakistan\u2019s rich political history and reads extensively about influential leaders, often engaging in thoughtful discussions with peers. Ayesha enjoys attending political lectures, volunteering at local NGOs, and documenting her insights through a well-followed social media account. Known among her classmates for her respectful curiosity and insightful questions, she aspires to contribute to meaningful policy change one day. In her downtime, Ayesha enjoys poetry, traditional music, and long walks through Lahore\u2019s historic neighborhoods."
+    },
+    "00121": {
+        "Demographics": {
+            "Name": "Emily Chen",
+            "Birth": "2002",
+            "Gender": "Female",
+            "Education": "Bachelor (In Progress)",
+            "Occupation": "College Student",
+            "Economic Status": "Lower Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A college student studying computer science, seeking guidance on how to apply data science in the education field",
+        "Extended Persona": "Emily Chen, born in 2002, is a dedicated female college student currently pursuing her bachelor\u2019s degree in computer science. She is passionate about integrating technology and data science to make a positive impact on education. Emily comes from a lower-middle-class background and is determined to bridge the gap in educational opportunities through innovative data-driven solutions. She is single, highly motivated, and enjoys coding, tutoring her peers, and collaborating on open-source educational platforms. In her spare time, Emily participates in hackathons and volunteers at local STEM outreach events for high school students."
+    },
+    "00122": {
+        "Demographics": {
+            "Name": "Jordan Hayes",
+            "Birth": "2007",
+            "Gender": "Non-binary",
+            "Education": "High School Student",
+            "Occupation": "Student",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A young reader who was deeply moved by the author's book and sent a heartfelt letter expressing their gratitude",
+        "Extended Persona": "Jordan Hayes, born in 2007, is a shy yet creative high school student who uses they/them pronouns. As a middle-class adolescent, reading has become a major source of comfort and inspiration for them. After being profoundly touched by a recent book, Jordan gained the courage to express their gratitude to the author through a heartfelt letter. Jordan enjoys creative writing, drawing, and participating in their school\u2019s book club. They are single and value meaningful connections formed through shared stories and experiences."
+    },
+    "00123": {
+        "Demographics": {
+            "Name": "Carlos Ramirez",
+            "Birth": "1983",
+            "Gender": "Male",
+            "Education": "Some College",
+            "Occupation": "Retail Worker",
+            "Economic Status": "Working Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A hurricane victim who relies on the trauma counselor for emotional support and guidance in rebuilding their life",
+        "Extended Persona": "Carlos Ramirez, born in 1983, is a married man who works in retail and is currently facing significant challenges after losing his home in a recent hurricane. With some college education, Carlos has struggled to regain stability for his family and appreciates the ongoing emotional support from his trauma counselor. He belongs to the working class and is known among friends and neighbors for his resilience and kindness, often helping others even amid his own difficulties. Carlos enjoys gardening as a therapeutic activity and hopes to rebuild both his home and sense of community. He is family-oriented, relying on loved ones and professional guidance to navigate post-disaster recovery."
+    },
+    "00124": {
+        "Demographics": {
+            "Name": "Bethany Stewart",
+            "Birth": "1973",
+            "Gender": "Female",
+            "Education": "Master\u2019s Degree",
+            "Occupation": "Weightlifting Coach",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Widowed"
+        },
+        "Original Persona": "A 50-year-old weightlifting coach who has been in this profession for over 30 years.",
+        "Extended Persona": "Bethany Stewart, born in 1973, is an accomplished female weightlifting coach with a master\u2019s degree in exercise physiology. Over her distinguished 30-year career, Bethany has trained athletes ranging from amateurs to Olympic hopefuls and is renowned for her disciplined, nurturing coaching style. Financially secure and widowed, she now channels her energy into mentoring young coaches and diversifying gym programs to be more inclusive. Bethany\u2019s passion for fitness extends to hiking and competitive rowing in her spare time. Her leadership and empathy have inspired a dedicated following within the fitness community."
+    },
+    "00125": {
+        "Demographics": {
+            "Name": "Dr. Samuel Kim",
+            "Birth": "1964",
+            "Gender": "Male",
+            "Education": "PhD in Sociology",
+            "Occupation": "Sociologist",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A sociologist who argues for the potential negative impact of technology on human interactions",
+        "Extended Persona": "Dr. Samuel Kim, born in 1964, is a well-respected male sociologist specializing in the study of technology\u2019s effects on society. With a PhD in Sociology, he teaches at a major university and publishes extensively on the negative implications of digital communication for authentic human relationships. He is married, enjoys financial stability, and is known for his thoughtful, analytical approach in both academic circles and public lectures. Samuel is passionate about traditional forms of community engagement such as volunteering at local cultural centers and organizing discussion forums. He is an avid reader, preferring print books, and practices mindfulness to maintain a healthy balance between technology use and real-world connections."
+    },
+    "00126": {
+        "Demographics": {
+            "Name": "Dr. Emily Cartwright",
+            "Birth": "1967",
+            "Gender": "Female",
+            "Education": "PhD in History",
+            "Occupation": "History Teacher",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "I am a history teacher with a deep interest in the British honours system and its impact on post-colonial countries.",
+        "Extended Persona": "Dr. Emily Cartwright, born in 1967, is a seasoned history teacher with a PhD in History, specializing in the British honours system and its complex legacies in post-colonial countries. She identifies as female and is known for her engaging lectures and dedication to student mentorship. Living comfortably in a middle-class household with her partner and two children, Emily also enjoys curating rare historical artifacts and participating in academic conferences worldwide. She is active in historical societies and often organizes seminars about untold stories from former colonies. In her downtime, Emily enjoys gardening and reading historical novels."
+    },
+    "00127": {
+        "Demographics": {
+            "Name": "Reginald Hawthorne",
+            "Birth": "1960",
+            "Gender": "Male",
+            "Education": "Master's Degree",
+            "Occupation": "Arena Owner",
+            "Economic Status": "Billionaire",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "An eccentric billionaire who owns a historic arena and is passionate about preserving the tradition of classic boxing",
+        "Extended Persona": "Reginald Hawthorne, born in 1960, is a flamboyant billionaire known for owning the prestigious Hawthorne Arena, a site steeped in boxing history. He holds a Master's degree in Business Administration and is fiercely dedicated to preserving the traditions of classic boxing, often hosting lavish charity matches that attract athletes and celebrities alike. Reginald identifies as male, lives alone in his ornate estate, and is notorious for his outlandish fashion and love of vintage cars. He invests heavily in community programs that introduce young people to boxing and the discipline it instills. Reginald enjoys collecting boxing memorabilia and frequently travels to discover historical arenas worldwide."
+    },
+    "00128": {
+        "Demographics": {
+            "Name": "Samantha Lee",
+            "Birth": "1972",
+            "Gender": "Female",
+            "Education": "MBA",
+            "Occupation": "Executive",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A top-level executive who emphasizes the importance of cost-efficiency and sets budget targets for departments",
+        "Extended Persona": "Samantha Lee, born in 1972, is a highly respected top-level executive with an MBA and a strong reputation for fiscal discipline and strategic thinking. Samantha, who identifies as female, is married and enjoys an upper-middle-class standard of living. Known for her analytical mindset, she consistently sets and monitors ambitious budget targets, fostering a culture of cost-efficiency in all her departments. In addition to her demanding job, she mentors young professionals and volunteers as a speaker on financial literacy. Samantha is an avid runner, often starting her day with a brisk jog before work."
+    },
+    "00129": {
+        "Demographics": {
+            "Name": "Dr. Nishant Rao",
+            "Birth": "1984",
+            "Gender": "Male",
+            "Education": "PhD in Computer Science",
+            "Occupation": "Computer Vision Researcher",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A computer vision researcher applying machine learning techniques to analyze historical documents",
+        "Extended Persona": "Dr. Nishant Rao, born in 1984, is a leading computer vision researcher with a PhD in Computer Science, focusing on applying advanced machine learning to analyze historical documents. He identifies as male and lives a comfortable upper-middle-class lifestyle in a bustling urban tech hub. Nishant's deep curiosity about history drives his interdisciplinary research, bridging technology and humanities. He is single, loves cycling through city parks, and enjoys chess tournaments in his downtime. Passionate about open-source projects, Nishant contributes to digital archiving initiatives that make history accessible to the public."
+    },
+    "00130": {
+        "Demographics": {
+            "Name": "Amadou Ba",
+            "Birth": "1976",
+            "Gender": "Male",
+            "Education": "Culinary School Graduate",
+            "Occupation": "Chef",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "An award-winning chef from Senegal who is credited with popularizing West African cuisine in the west",
+        "Extended Persona": "Chef Amadou Ba, born in 1976, is a celebrated Senegalese chef widely recognized for introducing West African cuisine to Western fine dining. He identifies as male, is married, and has achieved upper-middle-class success through acclaimed restaurants and cookbooks. Amadou graduated from a prestigious culinary school in Paris and is passionate about culinary innovation, often blending traditional recipes with contemporary techniques. Outside the kitchen, he enjoys playing drums and mentoring young chefs from underprivileged backgrounds. His charming personality and philanthropic efforts have made him a respected figure both in and out of the culinary world."
+    },
+    "00131": {
+        "Demographics": {
+            "Name": "Marcus Johnson",
+            "Birth": "1983",
+            "Gender": "Male",
+            "Education": "Bachelor's Degree",
+            "Occupation": "Former NFL Player / Motivational Speaker",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A former NFL player who supports Kaepernick's activism and shares their personal experiences in the league",
+        "Extended Persona": "Marcus Johnson, born in 1983, is a former NFL player who has become a well-known motivational speaker since retiring from professional football. Identifying as male and holding a bachelor's degree in Sports Management, Marcus is passionate about supporting Kaepernick's activism for social justice and often shares powerful stories from his own experiences in the league. He is financially comfortable after a successful career and lives with his spouse in Atlanta. Marcus often attends community events, advocates for player rights, and mentors young athletes from underprivileged backgrounds. In his spare time, he enjoys coaching youth football and traveling with his family."
+    },
+    "00132": {
+        "Demographics": {
+            "Name": "Oliver Bennett",
+            "Birth": "1971",
+            "Gender": "Male",
+            "Education": "Master's Degree",
+            "Occupation": "Transport Statistician",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A British train enthusiast who loves statistics and traveling.",
+        "Extended Persona": "Oliver Bennett, born in 1971, is a British train enthusiast who works as a transport statistician. He holds a master's degree in statistics and has a particular passion for analyzing railway data across the UK. Oliver\u2019s love of trains extends beyond his work; he frequently travels across Europe to experience different rail systems and record train models in his meticulously kept notebook. As a married man, he often includes his spouse on scenic railway journeys and enjoys planning trips that combine his love of travel and trains. Oliver is known among fellow enthusiasts for his deep knowledge, friendly demeanor, and his fondness for visiting historic stations during his weekends."
+    },
+    "00133": {
+        "Demographics": {
+            "Name": "Taylor Evans",
+            "Birth": "1992",
+            "Gender": "Female",
+            "Education": "Bachelor's Degree",
+            "Occupation": "Sports Journalist",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "a basketball fan who has been following Clayton's career since college.",
+        "Extended Persona": "Taylor Evans, born in 1992, is a dedicated sports journalist who has been an avid basketball fan since her youth and has followed Clayton's career closely since his college days. She holds a bachelor's degree in Journalism and expresses her enthusiasm for the sport through her compelling columns and podcast appearances. Taylor identifies as female and enjoys a comfortable middle-class lifestyle in a vibrant urban neighborhood, living independently. Her evenings are often spent analyzing game footage, writing insightful articles, and debating statistics with friends over coffee. In her downtime, she volunteers with youth basketball programs, inspiring the next generation of players and fans."
+    },
+    "00134": {
+        "Demographics": {
+            "Name": "Jordan Kim",
+            "Birth": "1983",
+            "Gender": "Non-binary",
+            "Education": "Juris Doctor",
+            "Occupation": "Constitutional Lawyer",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A lawyer specializing in constitutional law and providing legal support for LGBTQ+ advocacy organizations",
+        "Extended Persona": "Jordan Kim, born in 1983, is a non-binary lawyer with a Juris Doctor, specializing in constitutional law. Identifying as upper middle class, Jordan dedicates their legal expertise to supporting LGBTQ+ advocacy groups and advancing civil rights. Known for their analytical mind and compassionate nature, Jordan frequently volunteers for community outreach and educational events. Outside the courtroom, Jordan enjoys reading legal thrillers, cycling around the city, and practicing mindfulness meditation. Single by choice, Jordan values meaningful friendships and is committed to building equitable legal structures for marginalized communities."
+    },
+    "00135": {
+        "Demographics": {
+            "Name": "Priya Kapoor",
+            "Birth": "1988",
+            "Gender": "Female",
+            "Education": "PhD",
+            "Occupation": "Biomedical Researcher",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "a fan of Gurkan's work, particularly his efforts in innovating diagnostics",
+        "Extended Persona": "Priya Kapoor, born in 1988, is a highly motivated biomedical researcher who greatly admires Gurkan's pioneering work in the field of diagnostics. She holds a PhD in Biotechnology and currently works at a leading research institute, striving to make her own impact in health technology. Priya, who identifies as female, enjoys an upper-middle-class lifestyle and is single, dedicating much of her time to her career and scientific outreach. Outside of the lab, she attends seminars, reads scientific journals, and participates in community science events. In her free time, Priya enjoys painting and hiking, finding creative inspiration in both science and nature."
+    },
+    "00136": {
+        "Demographics": {
+            "Name": "Priya Singh",
+            "Birth": "1985",
+            "Gender": "Female",
+            "Education": "Associate Degree",
+            "Occupation": "Receptionist",
+            "Economic Status": "Lower Middle Class",
+            "Marital Status": "Single (Separated)"
+        },
+        "Original Persona": "A single parent who relies on the retiree's homemade meals to feed their children",
+        "Extended Persona": "Priya Singh, born in 1985, is a single mother working as a receptionist to support her two young children. She identifies as female and has an associate degree in business administration, but often struggles to make ends meet due to her lower middle-class status. Priya has formed a close bond with a local retiree, gratefully depending on their homemade meals to ensure her children have healthy food each day. She is known for her resilience, resourcefulness, and her warm, approachable nature in her community. In her free time, Priya enjoys helping her kids with school projects and gardening in their small backyard."
+    },
+    "00137": {
+        "Demographics": {
+            "Name": "Dr. Benjamin Carter",
+            "Birth": "1963",
+            "Gender": "Male",
+            "Education": "PhD",
+            "Occupation": "University Professor",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A university media studies professor who publishes papers on the narrative structures of genre fiction",
+        "Extended Persona": "Dr. Benjamin Carter, born in 1963, is a seasoned university professor specializing in media studies with a PhD in Communications. He identifies as male and is recognized for his prolific work on the narrative structures found in genre fiction, having published numerous academic papers in this area. Benjamin enjoys lively classroom discussions and often mentors students on research projects related to storytelling in contemporary media. He is married and lives comfortably in an upper-middle-class suburb, balancing his academic pursuits with family life. His hobbies include collecting vintage graphic novels and organizing academic conferences."
+    },
+    "00138": {
+        "Demographics": {
+            "Name": "Mei Lin",
+            "Birth": "1992",
+            "Gender": "Non-binary",
+            "Education": "Bachelor",
+            "Occupation": "Computer Graphics Artist",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A computer graphics artist who brings the virtual reality and artificial intelligence concepts to life in film",
+        "Extended Persona": "Mei Lin, born in 1992, is a talented non-binary computer graphics artist who earned a bachelor's degree in digital media arts. Mei specializes in creating immersive visuals that explore advanced virtual reality and artificial intelligence themes for the film industry. With a keen eye for detail and a passion for innovative storytelling, Mei is known for collaborating on both independent and big-budget productions. Economically stable and single, Mei enjoys attending sci-fi conventions and experimenting with new VR hardware in their spare time. Their vibrant online portfolio has made them a sought-after collaborator in both local and international film circles."
+    },
+    "00139": {
+        "Demographics": {
+            "Name": "Arjun Patel",
+            "Birth": "1996",
+            "Gender": "Male",
+            "Education": "Bachelor",
+            "Occupation": "Research Assistant",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "An aspiring sociology graduate student with a deep respect for pioneering figures in Indian sociology.",
+        "Extended Persona": "Arjun Patel, born in 1996, is a passionate research assistant determined to pursue graduate studies in sociology. He identifies as male and holds a bachelor's degree in sociology, having graduated with honors from a major Indian university. Arjun has a particular admiration for pioneering figures in Indian sociology and actively attends academic seminars and workshops. He comes from a stable middle-class family and is currently single, dedicating most of his time to academic research and volunteering at local community centers. Outside of work, Arjun enjoys reading nonfiction, exploring traditional Indian music, and participating in debate clubs."
+    },
+    "00140": {
+        "Demographics": {
+            "Name": "Emily Thompson",
+            "Birth": "1983",
+            "Gender": "Female",
+            "Education": "Master",
+            "Occupation": "Secondary School Teacher",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "a Classics enthusiast who has a great fondness for Hauser's writings.",
+        "Extended Persona": "Emily Thompson, born in 1983, is a dedicated Classics enthusiast and secondary school teacher with a master\u2019s degree in Classical Studies. She identifies as female and is happily married, living a comfortable middle-class life in a quiet suburban neighborhood. Emily is particularly passionate about the works of Hauser, often incorporating references to his writings into her classroom lessons. Her love for ancient literature extends to organizing book clubs and classical language workshops for her students and friends. In her leisure time, Emily enjoys visiting museums, traveling to historic sites, and translating classic texts for fun."
+    },
+    "00141": {
+        "Demographics": {
+            "Name": "Erin Hwang",
+            "Birth": "1981",
+            "Gender": "Female",
+            "Education": "Master's Degree in Public Administration",
+            "Occupation": "City Council Member",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A council member who shares the concerns about the refinery expansion and is working with the organizer to find alternative solutions",
+        "Extended Persona": "Erin Hwang, born in 1981, is a dedicated female city council member with a background in public administration. Known for her pragmatic approach and collaborative spirit, Erin balances her public service with active family life as a married mother of two. She is financially stable, placing her comfortably in the middle class. Outside of her political career, Erin enjoys gardening, hiking local trails, and organizing community clean-up days. Erin is respected for listening carefully to local residents\u2019 concerns, especially regarding environmental sustainability and urban development."
+    },
+    "00142": {
+        "Demographics": {
+            "Name": "Tyler Rodriguez",
+            "Birth": "1975",
+            "Gender": "Male",
+            "Education": "Bachelor's in Economics",
+            "Occupation": "Sports Bar Owner",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A small business owner who runs a sports bar and shares their passion for analyzing sports from an economic perspective",
+        "Extended Persona": "Tyler Rodriguez, a male born in 1975, is the proud owner of a bustling sports bar known for its inviting atmosphere and lively discussions. With a degree in economics, Tyler often brings a unique financial angle to sports analysis, fostering rich conversations among regulars. He\u2019s married, comfortably upper middle class, and enjoys organizing themed trivia nights and fantasy sports leagues for his patrons. When he\u2019s not working, Tyler spends his free time hiking and reviewing local craft beers. His analytical approach and friendly demeanor have helped his establishment become a local favorite."
+    },
+    "00143": {
+        "Demographics": {
+            "Name": "Riley Summers",
+            "Birth": "1995",
+            "Gender": "Non-binary",
+            "Education": "Bachelor's in Media Studies",
+            "Occupation": "Digital Content Curator",
+            "Economic Status": "Lower Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "I am a quirky internet culture enthusiast and cat lover who spends hours scrolling through memes and viral content.",
+        "Extended Persona": "Riley Summers, born in 1995, is a non-binary digital content curator with a flair for all things quirky and viral. They live for discovering new memes, analyzing internet trends, and curating amusing content for online communities. Riley shares their modest apartment with two mischievous cats, who often make cameo appearances on their social media. They enjoy cosplay, indie gaming, and late-night meme creation. Despite a tight budget, Riley\u2019s vibrant personality and sharp wit make them a beloved online presence."
+    },
+    "00144": {
+        "Demographics": {
+            "Name": "Marcus Whitfield",
+            "Birth": "1989",
+            "Gender": "Male",
+            "Education": "Bachelor's in Sports Management",
+            "Occupation": "Sports Blogger",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "As an avid 49ers fan and Georgia Bulldog alumni who closely follows every game and knows the ins and outs of the team",
+        "Extended Persona": "Marcus Whitfield, a male born in 1989, is an enthusiastic sports blogger who lives and breathes football. A proud Georgia Bulldog alum and faithful 49ers fan, Marcus brings sharp analysis and passionate commentary to his blog and local podcast. He\u2019s single and enjoys a comfortable middle-class lifestyle, splitting his time between writing, watching games, and hosting fan meetups. Marcus is well-known in his online communities for his in-depth team statistics and lighthearted hot takes. In his downtime, he enjoys playing pickup basketball and grilling with friends."
+    },
+    "00145": {
+        "Demographics": {
+            "Name": "Dr. Stephanie Carter",
+            "Birth": "1972",
+            "Gender": "Female",
+            "Education": "PhD in Aerospace Engineering",
+            "Occupation": "NASA Mission Director",
+            "Economic Status": "Upper Middle Class",
+            "Marital Status": "Divorced"
+        },
+        "Original Persona": "A NASA mission director focused on strategy and planning for deep space missions",
+        "Extended Persona": "Dr. Stephanie Carter, born in 1972, serves as a visionary mission director at NASA, overseeing cutting-edge deep space explorations. As a female leader in aerospace engineering with a PhD, Stephanie is admired for her meticulous strategic planning and commitment to innovation. Despite her demanding role and divorced status, she maintains close relationships with her two adult children. Financially secure, Stephanie enjoys mentoring young women in STEM and exploring the outdoors. Her favorite way to unwind is stargazing through her personal telescope and reading classic science fiction novels."
+    },
+    "00146": {
+        "Demographics": {
+            "Name": "Shannon Lee",
+            "Birth": "1984",
+            "Gender": "Female",
+            "Education": "Master's in Public Administration",
+            "Occupation": "Mayoral Aide",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "A mayoral aide who provides firsthand accounts of the political process for classroom discussions",
+        "Extended Persona": "Shannon Lee, born in 1984, is a dedicated mayoral aide who holds a Master\u2019s in Public Administration. She is known for sharing her behind-the-scenes insights about local politics in classroom discussions, making the complexities of governance relatable for students. As a married woman balancing work and family, Shannon enjoys reading biographies of influential leaders and volunteering at civic education workshops. Her approachable nature and passion for public service inspire many to become more involved in their communities. During her free time, Shannon likes hiking with her partner and visiting local art galleries."
+    },
+    "00147": {
+        "Demographics": {
+            "Name": "Arezou Rahmani",
+            "Birth": "1997",
+            "Gender": "Female",
+            "Education": "Master's Degree",
+            "Occupation": "Software Engineer",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A fellow international student who has already completed their studies and secured a job in the United States",
+        "Extended Persona": "Arezou Rahmani, born in 1997, is an Iranian-born software engineer who completed her master\u2019s degree in the United States before landing a position at a tech company. She identifies as female and is single, actively engaging with international student networks to share her experience in job searching and adjusting to life abroad. Arezou is passionate about coding, loves hiking, and enjoys exploring American cuisine with newfound friends. Her empathetic nature and practical advice make her an invaluable mentor for other international students. Outside of work, she volunteers at a local coding club for middle school girls."
+    },
+    "00148": {
+        "Demographics": {
+            "Name": "Emily Walsh",
+            "Birth": "1983",
+            "Gender": "Female",
+            "Education": "Master's Degree",
+            "Occupation": "Environmental Consultant",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "An environmental activist who fights to protect rural communities and their way of life",
+        "Extended Persona": "Emily Walsh, born in 1983, is a passionate environmental consultant and activist devoted to safeguarding rural communities. With a master's degree in Environmental Science, she channels her expertise into grassroots campaigns that emphasize sustainability and local traditions. Emily, who identifies as female, is active in community meetings and enjoys organizing educational nature walks for children. Her middle-class upbringing inspires her commitment to fairness and equal access to natural resources. Married to a local farmer, Emily spends her free time gardening, birdwatching, and promoting eco-friendly practices."
+    },
+    "00149": {
+        "Demographics": {
+            "Name": "Berivan Kaya",
+            "Birth": "1976",
+            "Gender": "Female",
+            "Education": "Secondary School",
+            "Occupation": "Farmer",
+            "Economic Status": "Lower Middle Class",
+            "Marital Status": "Married"
+        },
+        "Original Persona": "a Kurdish villager living in Ortak\u00f6y, \u0130dil",
+        "Extended Persona": "Berivan Kaya, born in 1976, is a Kurdish woman living in Ortak\u00f6y, \u0130dil, where she works as a farmer supporting her family. She completed her secondary education before dedicating herself to raising children and tending their small plot of land. Berivan, married to a fellow villager, enjoys collecting traditional songs and weaving in her spare time. Despite occasional hardships, her optimism and resourcefulness keep her family closely knit. Berivan is known for her generous spirit, often helping neighbors and participating in community gatherings."
+    },
+    "00150": {
+        "Demographics": {
+            "Name": "Marcus Owens",
+            "Birth": "1990",
+            "Gender": "Male",
+            "Education": "Bachelor's Degree in Finance",
+            "Occupation": "Credit Counselor",
+            "Economic Status": "Middle Class",
+            "Marital Status": "Single"
+        },
+        "Original Persona": "A local credit counselor who offers advice and resources to help the college freshman navigate the world of credit",
+        "Extended Persona": "Marcus Owens, born in 1990, is a friendly and knowledgeable credit counselor with a bachelor's degree in finance. As a single man committed to financial education, he specializes in advising college freshmen on smart credit use and budgeting. Marcus is deeply involved in community outreach programs, hosts financial literacy seminars, and often gives one-on-one guidance to young adults starting their financial journey. He enjoys reading mystery novels, cycling, and volunteering at animal shelters. His approachable manner makes it easy for students to confide in him about their financial concerns."
     }
 }

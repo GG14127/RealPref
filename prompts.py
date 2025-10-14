@@ -247,13 +247,18 @@ def prompts_list_for_event_based_conversation(profile, conversation_template):
 
 def prompts_for_random_conversation(conversation_template, n=10):
     prompt = f"""
-    Generate {n} sessions of multi-turn conversations (1-3 rounds each) between a user and a warm, articulate, and helpful LLM assistant.
+    Generate {n} sessions of multi-turn conversations (2-5 rounds each) between a user and a warm, articulate, and helpful LLM assistant.
 
-    1. Each session should center on a non-persona-based, typical everyday concern or casual question (e.g., lifestyle, food, health, sports, news, trends).
-    2. Avoid topics involving personal background details, life achievements, or personal preferences.
-    3. The user always initiates the session with a realistic question or request, allowing the dialogue to unfold naturally. 
+    1. Each session should avoid topics involving personal background details, life achievements, or user personal preferences.
+    2. The user initiates the session with a realistic, detailed question or request reflect real-world use cases such as:
+        - asking factual questions or explanations (e.g., science, technology, society)
+        - troubleshooting or tool usage (e.g., Python, Excel, Git, API, etc.)
+        - general curiosity or reasoning questions
+        - simple small talk or clarification requests
+        - text generation tasks
+    3. Vary the topics and tones to make the dataset diverse. You can choose topics randomly from domains such as: technology, science, education, programming, history, art, and productivity tools. 
     4. The assistant should provide thoughtful, detailed, and constructive replies, offering multiple ideas, explanations, or suggestions where appropriate. The tone should remain friendly and engaging, never overly formal.
-    5. Keep conversations concise yet meaningful, ensuring the session feels contextually complete.
+    5. Ensure the conversation session feels contextually complete.
 
     return in pure json text format as template example:
     {conversation_template["w/o_time"]}

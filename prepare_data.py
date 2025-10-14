@@ -22,19 +22,17 @@ from dotenv import load_dotenv
 
 
 def datafile_uid(uid):
-    return os.path.join(output_dir, f"{uid}/data_{uid}_profile.json")
+    return os.path.join(output_dir, f"user/{uid}/data_{uid}_profile.json")
 
 def event_conversation_file_uid(uid):
-    return os.path.join(output_dir, f"{uid}/data_{uid}_event_conversation.json")
+    return os.path.join(output_dir, f"user/{uid}/data_{uid}_event_conversation.json")
 
 def pref_conversation_file_uid(uid):
-    return os.path.join(output_dir, f"{uid}/data_{uid}_pref_conversation.json")
+    return os.path.join(output_dir, f"user/{uid}/data_{uid}_pref_conversation.json")
 
 def qa_file_uid(uid):
-    return os.path.join(output_dir, f"{uid}/data_{uid}_qa.json")
+    return os.path.join(output_dir, f"user/{uid}/data_{uid}_qa.json")
 
-def qa_answer_judge(uid):
-    return os.path.join(output_dir, f"{uid}/data_{uid}_qa_answer_judge.json")
 
 def generate_profiles(is_router, client, model, profile_template_file, selected_personas, start_id, id_num, output_profiles_file):
     profile_template = read_json(profile_template_file)
@@ -235,4 +233,7 @@ if __name__ == "__main__":
     print("================== gen_pref_conversation Start ==================")
     gen_pref_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
     print("================== gen_pref_conversation Done ==================")
+
+    # for i in tqdm(range(20)):
+    #     gen_random_conversation(IS_OPENAI, openai_client, "gpt-4.1-2025-04-14", conversation_template_file, random_conversation_file, 20, restart=False)
     

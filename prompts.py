@@ -486,6 +486,9 @@ def prompt_for_judge_rubrics(preference, query, response, rate_dim, judge_templa
     User query: {query}
     Assistant response: {response}
 
+    Your judge should be organized in json format with following 2 keys: 
+    - "Judge_Reason": The judge reason how you evaluate the response according to the rubrics.
+    - "Score": The score you give to the response.
     return in pure json text format as template example:
     {judge_template}
     Do not modify the key in the template, use double quote ("") for each key.

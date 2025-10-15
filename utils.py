@@ -77,7 +77,7 @@ def query_llm_json(client, prompt, filename='', llm_model="gpt-4o"):
     return flag, generated_content
 
 
-def query_llm_json_with_retries(is_router, client, model, sys_prompt, prompt, max_retries=5, retry_interval_sec=20, **kwargs):
+def query_llm_json_with_retries(is_router, client, model, sys_prompt, prompt, max_retries=3, retry_interval_sec=5, **kwargs):
     for n_attempts_remaining in range(max_retries, 0, -1):
         if sys_prompt:
             input = [
@@ -98,8 +98,7 @@ def query_llm_json_with_retries(is_router, client, model, sys_prompt, prompt, ma
             else:
                 response = client.chat.completions.create(
                     model=model,
-                    messages=input,
-                    **kwargs)
+                    messages=input)
                 json_str = response.choices[0].message.content
             json_content = extract_json(json_str)
             return json_content
@@ -109,7 +108,7 @@ def query_llm_json_with_retries(is_router, client, model, sys_prompt, prompt, ma
     return {}
 
 
-def query_llm_with_retries(is_router, client, model, sys_prompt, prompt, max_retries=5, retry_interval_sec=20, **kwargs):
+def query_llm_with_retries(is_router, client, model, sys_prompt, prompt, max_retries=2, retry_interval_sec=5, **kwargs):
     for n_attempts_remaining in range(max_retries, 0, -1):
         if sys_prompt:
             input = [
@@ -130,8 +129,8 @@ def query_llm_with_retries(is_router, client, model, sys_prompt, prompt, max_ret
             else:
                 response = client.chat.completions.create(
                     model=model,
-                    messages=input,
-                    **kwargs)
+                    messages=input
+                    )
                 generated_content = response.choices[0].message.content
             return generated_content
         except:

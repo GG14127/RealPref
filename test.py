@@ -239,13 +239,6 @@ if __name__ == "__main__":
         else:
             qtypes_option.append(qtype)
 
-    # test_model = "gpt-4o-mini-2024-07-18"
-    # method = "reminder"
-    # context_config = "full"
-    # start_id = 3
-    # id_num = 1
-    # ptypes = [1]
-    # qtypes = ["f"]
 
     is_router = IS_OPENAI if "gpt" in test_model.lower() else IS_OPENROUTER
     client = openai_client if "gpt" in test_model.lower() else openrouter_client

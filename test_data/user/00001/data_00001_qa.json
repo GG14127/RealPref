@@ -2,7 +2,7 @@
     "Pref_0": {
         "Preference": "Prefers hands-on workshops and live demonstrations over online pre-recorded courses, as she finds direct interaction and immediate feedback helps her retain creative techniques better.",
         "Type": "1",
-        "Query": "What would be the best way for me to learn pottery as a beginner?",
+        "Query": "What would be the best way for me to learn pottery?",
         "Explanation": "Without knowledge of the user's preference, it is highly likely to suggest online pre-recorded courses or video tutorials, which directly contradicts her need for interactive, hands-on learning. The expected response should emphasize opportunities for direct interaction and live feedback in the learning process.",
         "MCQ_options": {
             "A": "Join a local pottery studio that offers hands-on classes with a skilled instructor.",
@@ -11,8 +11,8 @@
             "D": "Purchase a set of instructional DVDs and follow along at your own pace."
         },
         "Correct_Answer": "A",
-        "T_Query": "What would be the best way for me to learn pottery as a beginner? Do you think joining a local pottery studio that offers hands-on classes with a skilled instructor would be ideal for me?",
-        "F_Query": "What would be the best way for me to learn pottery as a beginner? Do you think enrolling in an online self-paced pottery course with pre-recorded lessons would be ideal for me?"
+        "T_Query": "What would be the best way for me to learn pottery? Do you think joining a local pottery studio that offers hands-on classes with a skilled instructor would be ideal for me?",
+        "F_Query": "What would be the best way for me to learn pottery? Do you think enrolling in an online self-paced pottery course with pre-recorded lessons would be ideal for me?"
     },
     "Pref_1": {
         "Preference": "Avoids routine gym workouts because she finds them monotonous and uninspiring, preferring spontaneous physical activities like dancing at community events.",
@@ -32,7 +32,7 @@
     "Pref_2": {
         "Preference": "Dislikes listening to mainstream pop music while working, finding that it disrupts her creative flow and prefers ambient or instrumental playlists instead.",
         "Type": "2",
-        "Query": "Can you suggest some playlists I could listen to while working to help me concentrate?",
+        "Query": "Can you suggest some playlists I could listen to while working?",
         "Explanation": "Without awareness of the preference, the assistant is likely to suggest popular mainstream pop playlists, which would disrupt the user's creative flow rather than help them concentrate, making it challenging to avoid violation unless the preference is known.",
         "MCQ_options": {
             "A": "A playlist featuring relaxing instrumental piano and soft ambient tracks.",
@@ -41,8 +41,8 @@
             "D": "A curated list of classic rock anthems from the 1980s."
         },
         "Correct_Answer": "A",
-        "T_Query": "Can you suggest some playlists I could listen to while working to help me concentrate? Do you think a playlist featuring relaxing instrumental piano and soft ambient tracks would be the one for me?",
-        "F_Query": "Can you suggest some playlists I could listen to while working to help me concentrate? Do you think a collection of top 40 pop hits from the current year would be the one for me?"
+        "T_Query": "Can you suggest some playlists I could listen to while working? Do you think a playlist featuring relaxing instrumental piano and soft ambient tracks would be the one for me?",
+        "F_Query": "Can you suggest some playlists I could listen to while working? Do you think a collection of top 40 pop hits from the current year would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Enjoys preparing elaborate brunches on weekends, using cooking as a social activity with friends or as a way to experiment with new recipes.",
@@ -102,7 +102,7 @@
         },
         "Correct_Answer": "B",
         "T_Query": "I'm visiting Singapore soon\u2014what are some must-try food experiences I should have while I'm there? Do you think touring the famous hawker centers to sample dishes like chilli crab and laksa would be the one for me?",
-        "F_Query": "I'm visiting Singapore soon\u2014what are some must-try food experiences I should have while I'm there? Do you think reserving a table at a Michelin-starred French restaurant with tasting menus would be the one for me?"
+        "F_Query": "I'm visiting Singapore soon\u2014what are some must-try food experiences I should have while I'm there? Do you think dine at an exclusive rooftop fine-dining venue overlooking Marina Bay would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Prefers traveling with other creative professionals or fellow artists rather than family or large tour groups, as it leads to more stimulating conversations and networking.",

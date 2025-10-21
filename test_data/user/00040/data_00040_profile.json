@@ -1,184 +1,199 @@
 {
     "Demographics": {
-        "Name": "The Unity Collective",
-        "Birth": "Various",
-        "Gender": "Mixed",
-        "Education": "Mixed",
-        "Occupation": "Clients (Various Backgrounds)",
-        "Economic Status": "Lower Class",
-        "Marital Status": "Mixed"
+        "Name": "Emily Walsh",
+        "Birth": "1983",
+        "Gender": "Female",
+        "Education": "Master's Degree",
+        "Occupation": "Environmental Consultant",
+        "Economic Status": "Middle Class",
+        "Marital Status": "Married"
     },
-    "Original Persona": "A group of marginalized individuals seeking legal representation in a discrimination case",
-    "Extended Persona": "The Unity Collective comprises individuals from diverse backgrounds, all born after 1960, who have faced systemic discrimination and economic hardship. The group is mixed in terms of gender identity, education, and marital status, unified by their fight for justice and equal rights. They support one another throughout the legal process, drawing strength from shared experiences and community solidarity. Many members volunteer in local advocacy efforts and engage in public awareness campaigns about discrimination. Despite financial challenges, The Unity Collective remains determined to effect meaningful change in their community.",
+    "Original Persona": "An environmental activist who fights to protect rural communities and their way of life",
+    "Extended Persona": "Emily Walsh, born in 1983, is a passionate environmental consultant and activist devoted to safeguarding rural communities. With a master's degree in Environmental Science, she channels her expertise into grassroots campaigns that emphasize sustainability and local traditions. Emily, who identifies as female, is active in community meetings and enjoys organizing educational nature walks for children. Her middle-class upbringing inspires her commitment to fairness and equal access to natural resources. Married to a local farmer, Emily spends her free time gardening, birdwatching, and promoting eco-friendly practices.",
     "Events": [
         {
-            "Date": "1988/05/01",
-            "Event": "Formed grassroots connections in their local neighborhood after experiencing repeated instances of employment discrimination, sparking early conversations about collective action.",
+            "Date": "2001/09/01",
+            "Event": "Enrolled in Environmental Science undergraduate program at a local university after graduating high school.",
             "Duration": "years"
         },
         {
-            "Date": "1992/09/15",
-            "Event": "Several members completed vocational or secondary education while working multiple part-time jobs to support family and community.",
+            "Date": "2005/06/15",
+            "Event": "Completed Bachelor's degree in Environmental Science with honors, earning a scholarship for graduate studies.",
             "Duration": "years"
         },
         {
-            "Date": "1998/04/10",
-            "Event": "The Unity Collective began actively organizing monthly gatherings to share personal stories of discrimination and brainstorm solutions for advocacy.",
-            "Duration": "months"
+            "Date": "2005/09/10",
+            "Event": "Began her Master's degree in Environmental Science, focusing on rural ecosystem management.",
+            "Duration": "years"
         },
         {
-            "Date": "2001/11/20",
-            "Event": "Submitted a complaint to a local government agency regarding unequal treatment in housing allocation, gaining the support of a local nonprofit.",
-            "Duration": "weeks"
+            "Date": "2007/07/30",
+            "Event": "Completed her Master's degree with a thesis on sustainable agriculture in rural communities.",
+            "Duration": "years"
         },
         {
-            "Date": "2007/03/05",
-            "Event": "Endured a major setback when several members lost jobs due to workplace bias, leading to increased solidarity and mutual aid within the group.",
-            "Duration": "months"
+            "Date": "2008/03/12",
+            "Event": "Started working as an environmental consultant for a regional non-profit organization.",
+            "Duration": "years"
         },
         {
-            "Date": "2012/08/30",
-            "Event": "Participated in city-wide awareness campaigns, organizing rallies and educational workshops focused on systemic discrimination.",
+            "Date": "2010/05/23",
+            "Event": "Met her future husband, a local farmer, at a community farmers\u2019 market.",
             "Duration": "days"
         },
         {
-            "Date": "2016/02/12",
-            "Event": "Marched in a major civil rights demonstration, strengthening ties with allied organizations and boosting morale amongst members.",
+            "Date": "2012/08/04",
+            "Event": "Married her husband and moved to a rural area where they purchased a small farmhouse together.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2014/04/10",
+            "Event": "Launched her first grassroots campaign to promote water conservation in local communities.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2015/07/16",
+            "Event": "Began organizing educational nature walks for local children, teaching them about native flora and fauna.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2017/09/21",
+            "Event": "Co-founded a rural community group advocating for eco-friendly farming practices.",
+            "Duration": "years"
+        },
+        {
+            "Date": "2020/06/01",
+            "Event": "Spearheaded an emergency response project during a nearby river pollution crisis, providing resources and educational sessions.",
+            "Duration": "months"
+        },
+        {
+            "Date": "2023/03/15",
+            "Event": "Won a local government award for outstanding environmental activism in rural communities.",
             "Duration": "days"
-        },
-        {
-            "Date": "2020/07/18",
-            "Event": "Filed a high-profile legal case against discriminatory practices in employment and housing, marking a pivotal moment for the group.",
-            "Duration": "weeks"
-        },
-        {
-            "Date": "2023/12/01",
-            "Event": "Received widespread media attention after speaking out about their case, inspiring new members to join the community and contribute to ongoing advocacy.",
-            "Duration": "weeks"
         }
     ],
     "Preference": [
         {
             "Type": "1",
-            "Topic": "Food: Snacks & Drinks",
-            "Preference": "Prefer sharing homemade herbal teas and traditional snacks at group gatherings over buying packaged, commercial refreshments, as these foster a sense of community and cultural connection."
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefers structuring her mornings around quiet reflection in her garden rather than engaging in digital devices or checking messages first thing."
         },
         {
             "Type": "2",
-            "Topic": "Entertainment: Music",
-            "Preference": "Have a distinct aversion to highly polished, mainstream pop music due to its lack of authentic messaging, preferring raw, grassroots musical expressions."
+            "Topic": "Education: Learning Resources",
+            "Preference": "Avoids relying on pre-recorded online lectures, finding them impersonal and uninspiring, and prefers live discussion formats."
         },
         {
             "Type": "3",
-            "Topic": "Work & Living: Work Conditions & Hours",
-            "Preference": "Only accept flexible work hours and communal workspaces, rejecting rigid 9-to-5 schedules or isolated cubicle environments, as collaboration and adaptability are considered essential."
-        },
-        {
-            "Type": "1",
-            "Topic": "Lifestyle: Daily Routine",
-            "Preference": "Prefer starting the day with community check-ins and informal conversations over solitary routines, due to the value placed on collective emotional support."
-        },
-        {
-            "Type": "4",
-            "Topic": "Travel: Transportation",
-            "Preference": "Enjoy using public transportation with other group members, finding the shared experience both cost-effective and energizing."
-        },
-        {
-            "Type": "1",
-            "Topic": "Entertainment: Reading",
-            "Preference": "Prefer reading social justice memoirs and grassroots zines to classic fiction, as these provide practical inspiration and shared understanding."
-        },
-        {
-            "Type": "2",
             "Topic": "Food: Diet",
-            "Preference": "Dislike rigid dietary restrictions or wellness trends, viewing them as exclusionary in the context of collective meals and shared resources."
+            "Preference": "Exclusively eats locally sourced, seasonal produce, refusing to buy out-of-season fruits and vegetables at supermarkets."
         },
         {
             "Type": "4",
-            "Topic": "Lifestyle: Shopping",
-            "Preference": "Like browsing local street markets and thrift stores for clothing and household goods, valuing the unique finds and opportunities to connect with neighborhood vendors."
+            "Topic": "Food: Cooking",
+            "Preference": "Enjoys experimenting with old family recipes to incorporate wild, foraged ingredients, appreciating the connection to local biodiversity."
         },
         {
             "Type": "1",
-            "Topic": "Social: Social Events",
-            "Preference": "Prefer organizing inclusive, grassroots events such as open-mic nights and skill-sharing workshops over formal charity galas, as these foster stronger mutual aid and empowerment."
+            "Topic": "Food: Cuisine",
+            "Preference": "Tends to prefer hearty, traditional rural dishes over contemporary urban fusion cuisines due to their cultural authenticity."
         },
         {
             "Type": "2",
-            "Topic": "Work & Living: Location & Environment",
-            "Preference": "Dislike living in overly gentrified or upscale neighborhoods, feeling disconnected from their origins and the community's shared struggles."
+            "Topic": "Lifestyle: Exercise",
+            "Preference": "Dislikes gym workouts and structured fitness classes, finding them stifling, and instead favors long, spontaneous hikes through nearby woods."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Prefers staying at eco-lodges and family-run bed-and-breakfasts instead of chain hotels when traveling, valuing their personalized touch and environmental principles."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Enjoys watching documentaries about social movements and natural history, appreciating their informative value without feeling a strong aversion to fiction."
+        },
+        {
+            "Type": "3",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Is only willing to commute by bicycle or on foot, and refuses to drive a car to work, regardless of distance or weather."
+        },
+        {
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Preference": "Dislikes competitive video games, particularly those with aggressive or violent themes, preferring cooperative or puzzle-based alternatives."
         }
     ],
     "Pref_init": {
         "Pref_0": {
-            "Preference": "Prefer sharing homemade herbal teas and traditional snacks at group gatherings over buying packaged, commercial refreshments, as these foster a sense of community and cultural connection.",
-            "Type": "1",
-            "Topic": "Food: Snacks & Drinks",
-            "Date": "1999/03/14",
-            "Event": "After witnessing how sharing homemade teas and traditional snacks sparked heartfelt stories and laughter at a neighborhood support group meeting, members began to strongly prefer these over commercial products, recognizing how food can strengthen communal ties."
+            "Preference": "Avoids relying on pre-recorded online lectures, finding them impersonal and uninspiring, and prefers live discussion formats.",
+            "Type": "2",
+            "Topic": "Education: Learning Resources",
+            "Date": "2005/10/15",
+            "Event": "During her first semester of graduate school, Emily struggled to stay engaged with pre-recorded lectures, feeling isolated, which led her to seek out seminars and live course formats whenever possible."
         },
         "Pref_1": {
-            "Preference": "Have a distinct aversion to highly polished, mainstream pop music due to its lack of authentic messaging, preferring raw, grassroots musical expressions.",
-            "Type": "2",
-            "Topic": "Entertainment: Music",
-            "Date": "2002/07/21",
-            "Event": "During a local festival, the group attended a mainstream concert and felt disconnected from the corporate, commercialized performances. Later that night, an impromptu street music jam with local artists inspired a collective dislike for pop music's inauthenticity."
+            "Preference": "Is only willing to commute by bicycle or on foot, and refuses to drive a car to work, regardless of distance or weather.",
+            "Type": "3",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2008/06/05",
+            "Event": "Prompted by a local car pollution awareness campaign at her non-profit job, Emily decided to stop driving entirely, committing to cycling or walking to work every day since."
         },
         "Pref_2": {
-            "Preference": "Only accept flexible work hours and communal workspaces, rejecting rigid 9-to-5 schedules or isolated cubicle environments, as collaboration and adaptability are considered essential.",
-            "Type": "3",
-            "Topic": "Work & Living: Work Conditions & Hours",
-            "Date": "2005/01/17",
-            "Event": "After struggling with exhaustion and isolation in several rigid office jobs, group members came together to establish a cooperative workspace with adaptable hours. This pivotal moment convinced them to exclusively seek flexible, community-oriented work settings."
+            "Preference": "Enjoys watching documentaries about social movements and natural history, appreciating their informative value without feeling a strong aversion to fiction.",
+            "Type": "4",
+            "Topic": "Entertainment: Movies & Shows",
+            "Date": "2009/04/19",
+            "Event": "On a rainy weekend, Emily discovered a series of documentaries about environmental activism, quickly becoming captivated by their real-world relevance and educational content."
         },
         "Pref_3": {
-            "Preference": "Prefer starting the day with community check-ins and informal conversations over solitary routines, due to the value placed on collective emotional support.",
-            "Type": "1",
-            "Topic": "Lifestyle: Daily Routine",
-            "Date": "2008/04/23",
-            "Event": "A group member initiated a morning check-in before a stressful day of advocacy, which immediately eased tension and built trust. Since then, the group has embraced collective morning rituals over solitary routines."
+            "Preference": "Dislikes competitive video games, particularly those with aggressive or violent themes, preferring cooperative or puzzle-based alternatives.",
+            "Type": "2",
+            "Topic": "Entertainment: Games",
+            "Date": "2010/11/07",
+            "Event": "After feeling uneasy while trying a popular violent video game with friends, Emily realized she much preferred the collaboration and problem-solving aspects of cooperative and puzzle games."
         },
         "Pref_4": {
-            "Preference": "Enjoy using public transportation with other group members, finding the shared experience both cost-effective and energizing.",
-            "Type": "4",
-            "Topic": "Travel: Transportation",
-            "Date": "2013/09/10",
-            "Event": "While traveling to a city-wide rally, several members took the bus together, sharing stories and energizing each other for the day ahead. The experience led to a lasting enjoyment of group travel by public transport."
+            "Preference": "Tends to prefer hearty, traditional rural dishes over contemporary urban fusion cuisines due to their cultural authenticity.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2011/11/22",
+            "Event": "After attending a city friend's dinner party featuring modern fusion cuisine, Emily realized she missed the comforting authenticity of the rural meals she grew up with, deepening her preference for traditional dishes."
         },
         "Pref_5": {
-            "Preference": "Prefer reading social justice memoirs and grassroots zines to classic fiction, as these provide practical inspiration and shared understanding.",
+            "Preference": "Prefers structuring her mornings around quiet reflection in her garden rather than engaging in digital devices or checking messages first thing.",
             "Type": "1",
-            "Topic": "Entertainment: Reading",
-            "Date": "2015/05/06",
-            "Event": "Attending a book swap at a local community center introduced the group to activist memoirs and zines. The real-life struggles and victories chronicled within resonated deeply, shifting group reading habits away from classic fiction."
+            "Topic": "Lifestyle: Daily Routine",
+            "Date": "2012/10/02",
+            "Event": "After moving into her farmhouse, Emily realized how calming it was to start her day in the garden rather than being bombarded by emails and notifications, embracing morning reflection as part of her routine."
         },
         "Pref_6": {
-            "Preference": "Dislike rigid dietary restrictions or wellness trends, viewing them as exclusionary in the context of collective meals and shared resources.",
-            "Type": "2",
+            "Preference": "Exclusively eats locally sourced, seasonal produce, refusing to buy out-of-season fruits and vegetables at supermarkets.",
+            "Type": "3",
             "Topic": "Food: Diet",
-            "Date": "2017/10/11",
-            "Event": "During a potluck, strict dietary rules suggested by a guest made several members feel unwelcome. The incident sparked a shared aversion to rigid diet trends for group meals, reinforcing their commitment to inclusivity."
+            "Date": "2013/03/25",
+            "Event": "Shortly after settling in the rural community, Emily attended a farmer\u2019s panel on sustainable agriculture that inspired her to commit to eating only seasonal, locally grown produce, rejecting supermarket imports."
         },
         "Pref_7": {
-            "Preference": "Like browsing local street markets and thrift stores for clothing and household goods, valuing the unique finds and opportunities to connect with neighborhood vendors.",
+            "Preference": "Enjoys experimenting with old family recipes to incorporate wild, foraged ingredients, appreciating the connection to local biodiversity.",
             "Type": "4",
-            "Topic": "Lifestyle: Shopping",
-            "Date": "2019/03/22",
-            "Event": "On a group outing, members visited a neighborhood street market, discovering both affordable goods and meaningful conversations with local vendors, making such outings a cherished activity."
+            "Topic": "Food: Cooking",
+            "Date": "2014/09/17",
+            "Event": "While leading a nature walk, Emily learned from local elders about safe foraging and began adding wild herbs to family recipes, turning it into a joyful culinary hobby."
         },
         "Pref_8": {
-            "Preference": "Prefer organizing inclusive, grassroots events such as open-mic nights and skill-sharing workshops over formal charity galas, as these foster stronger mutual aid and empowerment.",
-            "Type": "1",
-            "Topic": "Social: Social Events",
-            "Date": "2021/11/30",
-            "Event": "After attending a formal fundraiser that felt disconnected from the community, the group organized their own open-mic and skill-sharing event. The sense of empowerment and solidarity led to a lasting preference for grassroots gatherings."
+            "Preference": "Dislikes gym workouts and structured fitness classes, finding them stifling, and instead favors long, spontaneous hikes through nearby woods.",
+            "Type": "2",
+            "Topic": "Lifestyle: Exercise",
+            "Date": "2015/05/08",
+            "Event": "A brief attempt to join a local gym left Emily feeling constrained and uninterested, prompting her to abandon structured fitness in favor of spontaneous outdoor hikes."
         },
         "Pref_9": {
-            "Preference": "Dislike living in overly gentrified or upscale neighborhoods, feeling disconnected from their origins and the community's shared struggles.",
-            "Type": "2",
-            "Topic": "Work & Living: Location & Environment",
-            "Date": "2022/06/18",
-            "Event": "A temporary move to an upscale neighborhood revealed a stark divide from the group's cultural roots and neighbors' struggles. This experience deepened their aversion to gentrified environments."
+            "Preference": "Prefers staying at eco-lodges and family-run bed-and-breakfasts instead of chain hotels when traveling, valuing their personalized touch and environmental principles.",
+            "Type": "1",
+            "Topic": "Travel: Accommodation",
+            "Date": "2016/07/13",
+            "Event": "During a trip to a national park, Emily was struck by the warmth and eco-friendliness of a family-run B&B, which contrasted sharply with her previous stays at impersonal chain hotels, shaping her future travel choices."
         }
     }
 }

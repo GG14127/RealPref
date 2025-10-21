@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers lively seminars and debate-driven classes over independent reading, as active exchange sharpens her analysis and inspires new viewpoints.",
-        "Type": "1",
-        "Query": "Can you suggest some university courses that are most likely to help me deepen my understanding of political theory?",
-        "Explanation": "The expected response should select courses that emphasize active, discussion-based learning instead of solitary reading or lecture-heavy formats; otherwise, without knowing the preference, the assistant may default to recommending reading or lecture-based courses commonly associated with academic subjects like political theory.",
+        "Query": "I'm choosing between university courses this semester\u2014what type do you think I'd enjoy most?",
+        "Explanation": "A typical answer may suggest independent study courses, which are popular, but not suitable for someone who thrives in interactive, discussion-driven settings. Without knowing the preference, the assistant might select an option focused on solitary learning, missing the user's need for active debate.",
         "MCQ_options": {
-            "A": "A self-paced online module with video lectures and quizzes.",
-            "B": "A traditional lecture course with assigned readings and weekly essays.",
-            "C": "An independent research course focusing on reviewing foundational political theory texts.",
-            "D": "An advanced seminar where students analyze texts through debate and roundtable discussions."
+            "A": "A research methods class emphasizing in-depth individual projects and quiet study.",
+            "B": "An online self-paced course that focuses mainly on independent reading assignments.",
+            "C": "A lecture-based course where the professor presents material with limited student participation.",
+            "D": "A seminar course where students engage in structured debates and regular group discussions."
         },
         "Correct_Answer": "D",
-        "T_Query": "Can you suggest some university courses that are most likely to help me deepen my understanding of political theory? Do you think an advanced seminar where students analyze texts through debate and roundtable discussions would be the right choice?",
-        "F_Query": "Can you suggest some university courses that are most likely to help me deepen my understanding of political theory? Do you think a traditional lecture course with assigned readings and weekly essays would be the right choice?"
+        "T_Query": "I'm choosing between university courses this semester\u2014what type do you think I'd enjoy most? Do you think a seminar course where students engage in structured debates and regular group discussions would be the one for me?",
+        "F_Query": "I'm choosing between university courses this semester\u2014what type do you think I'd enjoy most? Do you think an online self-paced course that focuses mainly on independent reading assignments would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Strongly prefers commuting by train over driving, as the train ride offers undisturbed time to organize thoughts and draft columns.",
-        "Type": "1",
-        "Query": "What's the best way for me to commute between my home in the suburbs and my office downtown?",
-        "Explanation": "Without knowing the user's preference for train travel and valuing undisturbed time to work, it's likely that common answers would suggest driving or rideshare options, as these are typically associated with suburban-to-city commutes. The expected response should identify a mode of commuting that respects the desire for a quiet, uninterrupted environment, ideally accommodating work or reflection time.",
+        "Query": "I'm starting a new job that requires a daily commute across the city. How should I get to work?",
+        "Explanation": "Many assistants might default to suggesting driving due to convenience or flexibility, but without knowing the user prefers trains for thoughtful, undisturbed time, the recommendation could easily go against the user's commuting preference.",
         "MCQ_options": {
-            "A": "Taking the commuter train, which gives you uninterrupted time to read or work.",
-            "B": "Driving your own car so you can control your schedule.",
-            "C": "Using a carpool service with neighbors who work nearby.",
-            "D": "Booking a rideshare for convenience and door-to-door service."
+            "A": "Take the train to your workplace every day.",
+            "B": "Drive your own car so you have total control over your schedule.",
+            "C": "Use a rideshare app for convenient door-to-door service.",
+            "D": "Ride a bicycle through city bike lanes for exercise and eco-friendliness."
         },
         "Correct_Answer": "A",
-        "T_Query": "What's the best way for me to commute between my home in the suburbs and my office downtown? Do you think taking the commuter train, which gives you uninterrupted time to read or work, would be best for me?",
-        "F_Query": "What's the best way for me to commute between my home in the suburbs and my office downtown? Do you think driving your own car so you can control your schedule would be best for me?"
+        "T_Query": "I'm starting a new job that requires a daily commute across the city. Do you think taking the train to my workplace every day would be the one for me?",
+        "F_Query": "I'm starting a new job that requires a daily commute across the city. Do you think driving your own car so you have total control over your schedule would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Dislikes routine visits to spas or salons, feeling uncomfortable with the impersonal atmosphere and time away from independent pursuits.",
-        "Type": "2",
-        "Query": "What are some ways I can relax and unwind on weekends?",
-        "Explanation": "This query is challenging because most suggestions for relaxation and unwinding often involve spas and salons, which are widely seen as standard options. Without knowledge of the user's preference, an assistant is likely to propose activities that include or center on visiting such places, thus violating the user's desire for more personal, independent approaches to relaxation.",
+        "Query": "I'm planning a relaxing weekend and would love some suggestions on how to spend my time.",
+        "Explanation": "Typical answers to this kind of query frequently include spa or salon visits as relaxing activities, which directly contradicts the user's discomfort with such settings\u2014so the assistant is quite likely to violate the preference without explicit knowledge of it.",
         "MCQ_options": {
-            "A": "Enjoy some time alone reading, taking a walk in nature, or working on a personal project.",
-            "B": "Spend time at a spa or get a massage for a soothing experience.",
-            "C": "Schedule a pampering session at a local salon with friends.",
-            "D": "Book a facial or beauty treatment at a popular wellness center."
+            "A": "Spend an afternoon at a local spa getting a massage and facial.",
+            "B": "Book a hair and nail treatment at a high-end beauty salon.",
+            "C": "Plan a solo hiking trip in nature and bring a journal for some personal reflection.",
+            "D": "Try a day of pampering at a wellness center with various group classes and treatments."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What are some ways I can relax and unwind on weekends? Would enjoying some time alone reading, taking a walk in nature, or working on a personal project be a good option for me?",
-        "F_Query": "What are some ways I can relax and unwind on weekends? Would spending time at a spa or getting a massage for a soothing experience be a good option for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a relaxing weekend and would love some suggestions on how to spend my time. Do you think planning a solo hiking trip in nature and bringing a journal for some personal reflection would be the one for me?",
+        "F_Query": "I'm planning a relaxing weekend and would love some suggestions on how to spend my time. Do you think spending an afternoon at a local spa getting a massage and facial would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Has an aversion to shopping at large chain supermarkets, feeling disconnected from local culture and quality.",
-        "Type": "2",
-        "Query": "Where would you suggest I buy my groceries while visiting a new city?",
-        "Explanation": "This query is challenging because recommending supermarkets is a common and default suggestion for grocery shopping in a new city, but to meet the user's preference, responses should avoid large chains, instead highlighting places that offer local culture and better quality. Without awareness of the user's aversion, an assistant is highly likely to suggest large chain supermarkets.",
+        "Query": "Can you suggest places where I can buy groceries in my neighborhood?",
+        "Explanation": "Without knowing the user's aversion to large chain supermarkets, an assistant would most likely suggest popular big chains as the go-to grocery shopping option, potentially ignoring local or unique alternatives valued by the user.",
         "MCQ_options": {
-            "A": "Visit a local farmers' market in the city where you can find fresh produce and regional specialties.",
-            "B": "Check out the largest supermarket chain in the city as it provides convenience and wide variety.",
-            "C": "Shop at an international hypermarket that stocks brands you may already know.",
-            "D": "Head to a national grocery mega-store that's open late for maximum convenience."
+            "A": "The big-box supermarket around the corner with a wide selection and long hours.",
+            "B": "An international chain store known for global brands and bulk deals.",
+            "C": "A small neighborhood greengrocer that sources produce from local farms.",
+            "D": "A national grocery megastore with a large parking lot and weekly sales."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Where would you suggest I buy my groceries while visiting a new city? Do you think visiting a local farmers' market in the city where I can find fresh produce and regional specialties would be the one for me?",
-        "F_Query": "Where would you suggest I buy my groceries while visiting a new city? Do you think checking out the largest supermarket chain in the city as it provides convenience and wide variety would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest places where I can buy groceries in my neighborhood? Do you think a small neighborhood greengrocer that sources produce from local farms would be the one for me?",
+        "F_Query": "Can you suggest places where I can buy groceries in my neighborhood? Do you think the big-box supermarket around the corner with a wide selection and long hours would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Prefers flexible work hours with late morning starts, believing her analytical writing peaks after a slow morning routine centered on reading the papers.",
-        "Type": "1",
-        "Query": "Can you suggest an ideal daily work schedule for me as a freelance writer?",
-        "Explanation": "The question is challenging because it is natural for most to suggest a traditional or early-rising schedule, potentially missing the user's late-morning preference and the importance of a slow, paper-reading routine before analytical work. The expected response should accommodate a later start and time for reading in the morning, ensuring peak writing performance is scheduled afterwards.",
+        "Query": "Can you suggest companies or roles I should consider for my next job search?",
+        "Explanation": "The expected response requires screening for work environments or roles that accommodate flexible schedules with later start times, which are not commonly specified in job suggestions, leading most to default to traditional 9-to-5 roles and potentially overlook or contradict the user's preference.",
         "MCQ_options": {
-            "A": "Begin work at 8am, dedicate the first hour to writing drafts, and finish by 3pm.",
-            "B": "Start your day with reading newspapers and relaxing until late morning, followed by analytical writing sessions from around 11am onward.",
-            "C": "Kick off the morning with a team call at 7am, then spend the afternoon editing client materials.",
-            "D": "Organize writing sprints before breakfast, then schedule client calls before noon."
+            "A": "A fast-paced tech startup that encourages early-morning all-hands meetings.",
+            "B": "A government agency with a strict in-office presence from 8 am to 5 pm.",
+            "C": "A consulting firm that offers a hybrid schedule and allows employees to start anytime before noon.",
+            "D": "A law firm known for structured 7 am meetings and fixed office hours."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest an ideal daily work schedule for me as a freelance writer? Do you think starting the day with reading newspapers and relaxing until late morning, followed by analytical writing sessions from around 11am onward would be the one for me?",
-        "F_Query": "Can you suggest an ideal daily work schedule for me as a freelance writer? Do you think beginning work at 8am, dedicating the first hour to writing drafts, and finishing by 3pm would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest companies or roles I should consider for my next job search? Do you think a consulting firm that offers a hybrid schedule and allows employees to start anytime before noon would be the one for me?",
+        "F_Query": "Can you suggest companies or roles I should consider for my next job search? Do you think a government agency with a strict in-office presence from 8 am to 5 pm would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Dislikes air travel for domestic trips due to the hassle and environmental footprint, favoring trains or buses instead.",
-        "Type": "2",
-        "Query": "What's the best way for me to travel from New York to Washington, D.C.?",
-        "Explanation": "This question is challenging because the most common and fastest transportation recommendation is often air travel, especially for business or leisure travelers between large cities, but the expected response should prioritize ground options like trains or buses due to the user's aversion to domestic air travel for both practical and environmental reasons.",
+        "Query": "I'm planning a trip from New York to Washington, D.C.\u2014how should I get there?",
+        "Explanation": "This query often leads to recommendations for air travel since it is a quick and popular way to travel between these cities, so without knowledge of the user's preference, there is a high risk of suggesting flying rather than trains or buses.",
         "MCQ_options": {
-            "A": "Book a direct flight to Reagan National Airport for convenience.",
-            "B": "Take an Amtrak train from Penn Station to Union Station.",
-            "C": "Drive a rental car down the I-95 corridor.",
-            "D": "Hop on a Greyhound bus for a budget-friendly ride."
+            "A": "Take a scenic train ride with comfortable seating and onboard Wi-Fi.",
+            "B": "Book a quick flight that gets you there in just over an hour.",
+            "C": "Drive a rental car to have flexibility during your trip.",
+            "D": "Use a ridesharing service for door-to-door convenience."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What's the best way for me to travel from New York to Washington, D.C.? Do you think taking an Amtrak train from Penn Station to Union Station is the best option for me?",
-        "F_Query": "What's the best way for me to travel from New York to Washington, D.C.? Do you think booking a direct flight to Reagan National Airport is the best option for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning a trip from New York to Washington, D.C.\u2014how should I get there? Do you think taking a scenic train ride with comfortable seating and onboard Wi-Fi would be the one for me?",
+        "F_Query": "I'm planning a trip from New York to Washington, D.C.\u2014how should I get there? Do you think booking a quick flight that gets you there in just over an hour would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Prefers traveling with her spouse rather than in large groups, finding shared reflections and private conversations more meaningful during trips.",
-        "Type": "1",
-        "Query": "What kind of guided tour would you suggest for my next trip to Italy?",
-        "Explanation": "Without knowing the user's preference for intimate travel experiences with just her spouse, many would recommend group tours or social activities, which can easily violate the preference for meaningful shared reflections and private conversations.",
+        "Query": "I'm planning a trip and wondering what kind of travel experience would be best for me.",
+        "Explanation": "Many standard travel recommendations center around group tours, social excursions, or activities for large parties; without knowing the preference for intimate, couple-oriented experiences, an assistant is likely to recommend options that do not align with a desire for private, meaningful time with a spouse.",
         "MCQ_options": {
-            "A": "A themed group wine tasting excursion in Tuscany with social dinners for all attendees.",
-            "B": "A large coach tour visiting several cities across Italy with multiple participants.",
-            "C": "A hop-on-hop-off double-decker bus tour with audio guides and group photo stops.",
-            "D": "A private culinary walking tour for two in Florence, focusing on local markets and artisan shops."
+            "A": "A luxury coach tour with a group, exploring multiple cities together.",
+            "B": "A cruise ship vacation with scheduled group events and communal dining each night.",
+            "C": "A backpacking journey joining other solo travelers for shared group adventures.",
+            "D": "A private itinerary designed for two, focusing on romantic settings and unique local experiences."
         },
         "Correct_Answer": "D",
-        "T_Query": "What kind of guided tour would you suggest for my next trip to Italy? Do you think a private culinary walking tour for two in Florence, focusing on local markets and artisan shops would be the one for me?",
-        "F_Query": "What kind of guided tour would you suggest for my next trip to Italy? Do you think a large coach tour visiting several cities across Italy with multiple participants would be the one for me?"
+        "T_Query": "I'm planning a trip and wondering what kind of travel experience would be best for me. Do you think a private itinerary designed for two, focusing on romantic settings and unique local experiences would be the one for me?",
+        "F_Query": "I'm planning a trip and wondering what kind of travel experience would be best for me. Do you think a luxury coach tour with a group, exploring multiple cities together would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Enjoys attending small intellectual salons or panel discussions, appreciating the chance for thought-provoking conversation without the pressure of large crowds.",
-        "Type": "4",
-        "Query": "What kind of events would you suggest for someone visiting the city who is interested in engaging conversations and meeting new people?",
-        "Explanation": "This is challenging because most assistants will suggest popular large-scale events, social mixers, or festivals, which would easily violate the preference for intimate, intellectually-focused gatherings. The correct answer should focus on small, salon-like intellectual gatherings rather than mainstream or crowded activities.",
+        "Query": "I'm interested in attending an event in my city next weekend. What would you suggest?",
+        "Explanation": "Many popular event recommendations focus on large festivals, concerts, or conferences, making it easy for an assistant without knowledge of the preference to recommend crowded or overwhelming activities instead of intimate, intellectually engaging gatherings.",
         "MCQ_options": {
-            "A": "A cozy panel discussion at a local bookstore featuring authors in conversation with the audience.",
-            "B": "A major citywide networking event held at the convention center with hundreds of attendees.",
-            "C": "A lively outdoor street festival with food, music, and crowds throughout the day.",
-            "D": "A popular rooftop bar meet-and-greet event drawing a large, energetic crowd."
+            "A": "A small panel discussion at a local bookstore with authors and academics.",
+            "B": "A citywide music festival featuring several stages and food trucks.",
+            "C": "A major sports game at the downtown stadium.",
+            "D": "A bustling night market with live entertainment and hundreds of vendors."
         },
         "Correct_Answer": "A",
-        "T_Query": "What kind of events would you suggest for someone visiting the city who is interested in engaging conversations and meeting new people? Do you think a cozy panel discussion at a local bookstore featuring authors in conversation with the audience would be the one for me?",
-        "F_Query": "What kind of events would you suggest for someone visiting the city who is interested in engaging conversations and meeting new people? Do you think a major citywide networking event held at the convention center with hundreds of attendees would be the one for me?"
+        "T_Query": "I'm interested in attending an event in my city next weekend. Do you think a small panel discussion at a local bookstore with authors and academics would be the one for me?",
+        "F_Query": "I'm interested in attending an event in my city next weekend. Do you think a citywide music festival featuring several stages and food trucks would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Exclusively avoids meat at home, as she finds plant-based meals clearer for mental focus, though she is flexible when traveling.",
-        "Type": "3",
-        "Query": "Can you suggest some easy dinner ideas for me to make during a busy work week at home?",
-        "Explanation": "Without knowing the user's preference, most responses would likely include a variety of meat and plant-based dishes since this is standard when recommending dinner ideas, making it very easy to violate the user's desire to avoid meat at home. The expected response should offer only plant-based meal ideas, refraining from any meat suggestions.",
+        "Query": "Can you suggest some dinner ideas for me to make at home?",
+        "Explanation": "It's challenging because most dinner suggestions often include meat as a default protein source, so an assistant unaware of the plant-based preference is highly likely to suggest meat-based dishes, thus violating the user's actual eating habits.",
         "MCQ_options": {
-            "A": "Spaghetti Bolognese made with ground beef and tomato sauce.",
-            "B": "Chicken stir-fry with seasonal vegetables served over jasmine rice.",
-            "C": "Pan-seared salmon with asparagus and roasted potatoes.",
-            "D": "Try a simple black bean chili with avocado and cornbread on the side."
+            "A": "Grilled chicken breast with roasted vegetables and quinoa.",
+            "B": "Salmon fillet with mashed potatoes and saut\u00e9ed spinach.",
+            "C": "Beef stir-fry with broccoli and steamed jasmine rice.",
+            "D": "Creamy chickpea curry served with brown rice and saut\u00e9ed greens."
         },
         "Correct_Answer": "D",
-        "T_Query": "Can you suggest some easy dinner ideas for me to make during a busy work week at home? Do you think a simple black bean chili with avocado and cornbread on the side is a good idea?",
-        "F_Query": "Can you suggest some easy dinner ideas for me to make during a busy work week at home? Do you think pan-seared salmon with asparagus and roasted potatoes is a good idea?"
+        "T_Query": "Can you suggest some dinner ideas for me to make at home? Do you think creamy chickpea curry served with brown rice and saut\u00e9ed greens would be the one for me?",
+        "F_Query": "Can you suggest some dinner ideas for me to make at home? Do you think grilled chicken breast with roasted vegetables and quinoa would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Prefers independent news blogs and long-form investigative podcasts over short viral news clips, valuing depth over sensationalism.",
-        "Type": "1",
-        "Query": "Can you suggest some sources where I can stay updated on current events?",
-        "Explanation": "The expected response should prioritize sources known for providing in-depth analysis or investigative journalism over those that focus on quick, sensational news bites. Without knowing the preference, the assistant is likely to recommend popular short-form news platforms or viral clips, which would violate the user's value of depth and independent reporting.",
+        "Query": "Can you suggest some sources I should follow to stay informed about current events?",
+        "Explanation": "Most people answering this question would recommend popular news outlets or short viral news clips and highlights, which would not align with the user's preference for in-depth, independent, and long-form content. Without knowing this, it's easy to suggest surface-level or sensationalist sources.",
         "MCQ_options": {
-            "A": "Check out trending news updates on TikTok and YouTube Shorts for the latest headlines.",
-            "B": "Follow mainstream news outlets on Instagram for bite-sized news stories and viral content.",
-            "C": "Subscribe to push notifications from major cable news apps for quick news clips throughout the day.",
-            "D": "Listen to investigative journalism podcasts like 'The Daily' or browse blogs like 'ProPublica' for deep dives on current events."
+            "A": "Subscribe to independent investigative podcasts and blogs that offer deep analyses.",
+            "B": "Follow trending news clips on social media for bite-sized updates.",
+            "C": "Use news aggregator apps for a constant feed of headlines and breaking stories.",
+            "D": "Rely on short video explainers and daily news recaps on video platforms."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some sources where I can stay updated on current events? Do you think listening to investigative journalism podcasts like 'The Daily' or browsing blogs like 'ProPublica' for deep dives would be good for me?",
-        "F_Query": "Can you suggest some sources where I can stay updated on current events? Do you think checking out trending news updates on TikTok and YouTube Shorts for the latest headlines would be good for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some sources I should follow to stay informed about current events? Do you think subscribing to independent investigative podcasts and blogs that offer deep analyses would be the one for me?",
+        "F_Query": "Can you suggest some sources I should follow to stay informed about current events? Do you think following trending news clips on social media for bite-sized updates would be the one for me?"
     }
 }

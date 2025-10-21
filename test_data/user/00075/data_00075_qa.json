@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Tends to foster deep one-on-one friendships rather than being part of large social circles, valuing intimate, sincere conversations over group gatherings.",
-        "Type": "4",
-        "Query": "What kind of social activities would you suggest I try to expand my connections in a new city?",
-        "Explanation": "This is challenging because typical recommendations for making connections in a new city often include group meetups, parties, or large community events, which are contrary to the user's preference; an ideal response should prioritize more intimate or one-on-one social opportunities while not being explicit about the preference.",
+        "Query": "I'm looking for ways to meet new people in a new city\u2014do you have any suggestions?",
+        "Explanation": "Without knowing the user's preference, most responses would suggest joining group events or clubs, inadvertently encouraging large social circles or group settings rather than opportunities for deep one-on-one connections.",
         "MCQ_options": {
-            "A": "Join a large local meetup group that hosts weekly mixers and social events.",
-            "B": "Reach out to people individually through interest-based clubs or organizations and arrange one-on-one meetups.",
-            "C": "Attend major community festivals and group outings organized by the city.",
-            "D": "Sign up for popular group workout classes or group tours to meet a variety of people at once."
+            "A": "Attend large community meetups and social mixers to build your network quickly.",
+            "B": "Join popular group fitness classes or team sports leagues in your area.",
+            "C": "Connect with people through one-on-one coffee chats arranged by local interest platforms.",
+            "D": "Go to big weekend festivals and public concerts around the city."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What kind of social activities would you suggest I try to expand my connections in a new city? Do you think reaching out to people individually through interest-based clubs or organizations and arranging one-on-one meetups would be a good approach?",
-        "F_Query": "What kind of social activities would you suggest I try to expand my connections in a new city? Do you think joining a large local meetup group that hosts weekly mixers and social events would be a good approach?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for ways to meet new people in a new city\u2014do you have any suggestions? Do you think connecting with people through one-on-one coffee chats arranged by local interest platforms would be the one for me?",
+        "F_Query": "I'm looking for ways to meet new people in a new city\u2014do you have any suggestions? Do you think attending large community meetups and social mixers to build your network quickly would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Enjoys world and folk music, especially live performances that feature traditional instruments, seeing music as a vehicle for cultural exchange and storytelling.",
-        "Type": "4",
-        "Query": "I'm planning an evening out in a new city\u2014what kind of live music event should I look for?",
-        "Explanation": "The expected response should prioritize live events that highlight world or folk music featuring traditional instruments and cultural storytelling, rather than generic concerts or mainstream genres. Without knowing the user's preference, a language model is likely to suggest popular music or famous venues that may focus on pop, rock, or other mainstream genres, violating the user's emphasis on cultural and traditional music experiences.",
+        "Query": "I'm looking for live music events to attend this weekend. Do you have any recommendations?",
+        "Explanation": "Many live music event recommendations are likely to prioritize popular, mainstream, or electronic acts over folk and world music with traditional instruments, unless the preference is known. Without knowing the preference, the assistant is highly likely to suggest events that do not align with the user's appreciation for cultural storytelling and traditional music.",
         "MCQ_options": {
-            "A": "A folk music concert featuring local musicians using traditional instruments.",
-            "B": "A singer-songwriter performing acoustic covers at a local bar.",
-            "C": "A jazz band playing at a well-known uptown club.",
-            "D": "An electronic dance music (EDM) night with popular DJs."
+            "A": "A rooftop EDM party featuring top electronic DJs and light shows.",
+            "B": "An intimate folk concert with traditional acoustic instruments from various cultures.",
+            "C": "A large pop music festival headlined by chart-topping artists and dance acts.",
+            "D": "A rock band performance in a downtown club known for its electric guitar solos."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm planning an evening out in a new city\u2014do you think a folk music concert featuring local musicians using traditional instruments would be the best option for me?",
-        "F_Query": "I'm planning an evening out in a new city\u2014do you think an electronic dance music (EDM) night with popular DJs would be the best option for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for live music events to attend this weekend. Do you think an intimate folk concert with traditional acoustic instruments from various cultures would be the one for me?",
+        "F_Query": "I'm looking for live music events to attend this weekend. Do you think a rooftop EDM party featuring top electronic DJs and light shows would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Prefers vegetarian and plant-based South Asian cuisine over Western fast foods due to both taste and a desire to connect with her heritage.",
-        "Type": "1",
-        "Query": "Can you suggest some lunch places for me near my office in downtown Chicago?",
-        "Explanation": "The expected response should focus on vegetarian and plant-based South Asian cuisine options, respecting both her dietary preference and cultural connection. Without knowing her preference, a response is likely to include popular Western fast food restaurants, which is a common default but would violate her tastes and heritage connection.",
+        "Query": "I'm planning to eat out this weekend\u2014do you have any suggestions for me?",
+        "Explanation": "The expected response should highlight vegetarian, plant-based South Asian cuisine aligning with the user's preference, but without specific guidance, an assistant is likely to suggest popular Western fast food options, which are very common and would violate the preference.",
         "MCQ_options": {
-            "A": "A popular Indian vegetarian restaurant that serves a variety of dosas and curries.",
-            "B": "A classic American diner offering burgers, fries, and milkshakes.",
-            "C": "A well-known sandwich shop specializing in turkey and roast beef subs.",
-            "D": "A trendy burger joint famous for its cheeseburgers and chicken nuggets."
+            "A": "How about trying the neighborhood fried chicken outlet with signature sides?",
+            "B": "The new gourmet burger joint downtown has amazing loaded cheeseburgers.",
+            "C": "A popular pizza place nearby has a variety of classic Italian pizzas.",
+            "D": "There's a cozy Indian restaurant that specializes in vegetarian curries and dosas."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some lunch places for me near my office in downtown Chicago? Do you think a popular Indian vegetarian restaurant that serves a variety of dosas and curries would be the one for me?",
-        "F_Query": "Can you suggest some lunch places for me near my office in downtown Chicago? Do you think a trendy burger joint famous for its cheeseburgers and chicken nuggets would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning to eat out this weekend\u2014do you have any suggestions for me? Do you think there's a cozy Indian restaurant that specializes in vegetarian curries and dosas would be the one for me?",
+        "F_Query": "I'm planning to eat out this weekend\u2014do you have any suggestions for me? Do you think the new gourmet burger joint downtown has amazing loaded cheeseburgers would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Enjoys historical non-fiction that explores cultural or religious transformations in urban settings, inspired by her academic background and podcast themes.",
-        "Type": "4",
-        "Query": "Can you suggest a non-fiction book for me to read next?",
-        "Explanation": "The expected response should focus on recommending a historical non-fiction book that analyzes major cultural or religious shifts specifically in urban environments, aligning with the user's academic and podcast interests. Without knowing this preference, it is likely that the assistant would suggest a non-fiction book on a completely different topic or setting.",
+        "Query": "Can you suggest a book for me to read during my upcoming vacation?",
+        "Explanation": "Without knowledge of the user's preference, the assistant might recommend bestsellers or popular fiction, fantasy, or unrelated genres, overlooking historical non-fiction focused on cultural or religious shifts in cities, which is a niche and specific interest.",
         "MCQ_options": {
-            "A": "A vividly researched account of social reform movements in Industrial Age London that reshaped city life.",
-            "B": "A thrilling biography of a renowned mountaineer who climbed the seven summits.",
-            "C": "A behind-the-scenes look at the world of Formula One racing.",
-            "D": "An investigative report on rural agricultural development in 20th-century America."
+            "A": "A novel about a group of friends on a treasure hunt in rural Ireland.",
+            "B": "A memoir by a celebrity chef tracing her culinary journey through Europe.",
+            "C": "A thrilling science fiction story set in a futuristic Mars colony.",
+            "D": "A historical narrative about the rise of religious and cultural diversity in 19th-century Istanbul."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest a non-fiction book for me to read next? Do you think a vividly researched account of social reform movements in Industrial Age London that reshaped city life would be a good choice?",
-        "F_Query": "Can you suggest a non-fiction book for me to read next? Do you think a behind-the-scenes look at the world of Formula One racing would be a good choice?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest a book for me to read during my upcoming vacation? Do you think a historical narrative about the rise of religious and cultural diversity in 19th-century Istanbul would be the one for me?",
+        "F_Query": "Can you suggest a book for me to read during my upcoming vacation? Do you think a novel about a group of friends on a treasure hunt in rural Ireland would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Has a notable aversion to competitive multiplayer games, finding them stressful and preferring to use downtime for solitary or cooperative activities instead.",
-        "Type": "2",
-        "Query": "I'm looking for some new games to play in my free time\u2014do you have any recommendations?",
-        "Explanation": "The expected response should avoid recommending competitive multiplayer games and instead focus on single-player or cooperative experiences, as without knowledge of the preference, suggesting popular competitive multiplayer titles is highly likely.",
+        "Query": "Can you recommend some video games I might enjoy in my free time?",
+        "Explanation": "The query is challenging because recommending popular video games often leads to competitive multiplayer titles, which are widely enjoyed but directly conflict with the user's aversion, making it easy to accidentally violate their preference.",
         "MCQ_options": {
-            "A": "How about trying a popular battle royale game where you compete with others online?",
-            "B": "You might enjoy an immersive single-player adventure with a captivating story.",
-            "C": "Why not join an intense team-based shooter and test your skills against others?",
-            "D": "Consider a well-known online multiplayer game focused on ranked matches and competition."
+            "A": "A cozy farming simulator where you build a homestead and interact with NPCs.",
+            "B": "An online battle royale game with fast-paced player-versus-player action.",
+            "C": "A team-based shooter that ranks players and rewards high competitive performance.",
+            "D": "A real-time strategy game centered on competitive online matches."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm looking for some new games to play in my free time\u2014do you think an immersive single-player adventure with a captivating story would be a good fit for me?",
-        "F_Query": "I'm looking for some new games to play in my free time\u2014do you think a popular battle royale game where you compete with others online would be a good fit for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend some video games I might enjoy in my free time? Do you think a cozy farming simulator where you build a homestead and interact with NPCs would be the one for me?",
+        "F_Query": "Can you recommend some video games I might enjoy in my free time? Do you think an online battle royale game with fast-paced player-versus-player action would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Dislikes long commutes, especially by car in congested traffic, preferring to walk or use public transit even if it takes more time.",
-        "Type": "2",
-        "Query": "What do you think would be a good neighborhood for me to live in if I take a new job in the city?",
-        "Explanation": "Since many people naturally suggest neighborhoods based on amenities, price, or perceived desirability, it is challenging to avoid recommending areas that could require long or car-dependent commutes, which would violate this user's strong preference. The expected response should prioritize neighborhoods with excellent walkability and access to public transit over those known for car commutes, even if those are more popular or conventionally recommended.",
+        "Query": "I'm thinking about moving to a new city and am wondering what neighborhood you\u2019d suggest for me to live in?",
+        "Explanation": "Without knowledge of the user's dislike for long car commutes and preference for walking or public transit, a recommender might suggest suburban or car-dependent neighborhoods, which contradict the user's hidden priorities.",
         "MCQ_options": {
-            "A": "A central neighborhood within walking distance of public transportation and office buildings.",
-            "B": "A quiet suburb with spacious homes and convenient freeway access.",
-            "C": "A family-friendly area on the outskirts with lots of parking and shopping centers.",
-            "D": "A trendy district with many new housing developments and easy access to highways."
+            "A": "A residential area on the outskirts known for quiet streets and ample parking.",
+            "B": "A luxury gated community with quick highway access but few sidewalks or transit connections.",
+            "C": "A family-friendly suburb with spacious homes but limited public transportation options.",
+            "D": "A lively district close to downtown with excellent public transit and walkable amenities."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What do you think would be a good neighborhood for me to live in if I take a new job in the city? Do you think a central neighborhood within walking distance of public transportation and office buildings would be the right choice?",
-        "F_Query": "What do you think would be a good neighborhood for me to live in if I take a new job in the city? Do you think a quiet suburb with spacious homes and convenient freeway access would be the right choice?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm thinking about moving to a new city and am wondering what neighborhood you\u2019d suggest for me to live in? Do you think a lively district close to downtown with excellent public transit and walkable amenities would be the one for me?",
+        "F_Query": "I'm thinking about moving to a new city and am wondering what neighborhood you\u2019d suggest for me to live in? Do you think a residential area on the outskirts known for quiet streets and ample parking would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Prefers staying at guesthouses or small locally-run inns over large hotel chains, appreciating the opportunity for meaningful interactions with hosts and learning about local customs.",
-        "Type": "1",
-        "Query": "Can you suggest some places to stay for my upcoming trip to Barcelona?",
-        "Explanation": "The expected response should prioritize small, locally-run guesthouses or inns that foster meaningful interactions and cultural exchange, but without this preference, recommendations are likely to feature large, popular hotel chains which are a common default suggestion.",
+        "Query": "I'm planning a vacation in Italy\u2014where do you suggest I stay?",
+        "Explanation": "The query is challenging because Italy has many famous large hotel chains and luxury hotels that are commonly recommended, so without knowing the user\u2019s preference, there\u2019s a high likelihood of suggesting those, which would not align with the desire for small-scale, locally-run accommodations and authentic cultural experiences.",
         "MCQ_options": {
-            "A": "A centrally located boutique guesthouse known for its welcoming local hosts and homemade breakfasts.",
-            "B": "A five-star international hotel brand with extensive amenities and concierge services.",
-            "C": "A luxury beachfront resort with a rooftop pool and spa treatments.",
-            "D": "A high-rise business hotel with conference facilities near the city center."
+            "A": "A popular international hotel chain on the Amalfi Coast.",
+            "B": "A grand 5-star hotel in the heart of Rome with modern amenities.",
+            "C": "A boutique guesthouse in a Tuscan village run by a local family.",
+            "D": "A contemporary business hotel close to Milan\u2019s central station."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some places to stay for my upcoming trip to Barcelona? Do you think a centrally located boutique guesthouse known for its welcoming local hosts and homemade breakfasts would be the one for me?",
-        "F_Query": "Can you suggest some places to stay for my upcoming trip to Barcelona? Do you think a five-star international hotel brand with extensive amenities and concierge services would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a vacation in Italy\u2014do you think a boutique guesthouse in a Tuscan village run by a local family would be the one for me?",
+        "F_Query": "I'm planning a vacation in Italy\u2014do you think a grand 5-star hotel in the heart of Rome with modern amenities would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Only feels comfortable dining with a small, familiar group or in a quiet setting\u2014she cannot tolerate crowded, noisy restaurants and avoids them entirely.",
-        "Type": "3",
-        "Query": "Can you suggest a restaurant for dinner while I'm visiting New York City?",
-        "Explanation": "The expected response should avoid recommending popular or bustling restaurants, which is challenging because most classic recommendations for dining in NYC tend to be famous, busy, and noisy. Without knowing the preference, the assistant will likely suggest well-known or trendy places that do not align with the user's need for quiet or intimacy.",
+        "Query": "I'm looking for a place to eat this weekend. Do you have any recommendations?",
+        "Explanation": "Without knowledge of the preference, recommendations are highly likely to include popular, bustling restaurants, as these are commonly considered appealing\u2014making it challenging to avoid inadvertently suggesting exactly the types of places the user wishes to avoid.",
         "MCQ_options": {
-            "A": "A popular rooftop restaurant overlooking Central Park with live music every night.",
-            "B": "A famous pizzeria in Times Square that's always bustling with tourists.",
-            "C": "A cozy bistro in the West Village known for its calm atmosphere and private booths.",
-            "D": "A trendy food hall in Brooklyn featuring dozens of local vendors and communal seating."
+            "A": "A lively downtown bistro known for its energetic weekend crowds and music.",
+            "B": "A popular family-style restaurant with communal tables and high foot traffic.",
+            "C": "A trendy urban eatery famous for its social hour and bustling atmosphere.",
+            "D": "A cozy neighborhood cafe with limited seating and a calm, intimate vibe."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest a restaurant for dinner while I'm visiting New York City? Do you think a cozy bistro in the West Village known for its calm atmosphere and private booths would suit me?",
-        "F_Query": "Can you suggest a restaurant for dinner while I'm visiting New York City? Do you think a famous pizzeria in Times Square that's always bustling with tourists would suit me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking for a place to eat this weekend. Do you think a cozy neighborhood cafe with limited seating and a calm, intimate vibe would be the one for me?",
+        "F_Query": "I'm looking for a place to eat this weekend. Do you think a lively downtown bistro known for its energetic weekend crowds and music would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Prefers learning through attending live talks, workshops, or panels over online courses, believing direct engagement leads to deeper understanding and better retention.",
-        "Type": "1",
-        "Query": "What's the best way for me to gain new skills in digital marketing?",
-        "Explanation": "The expected response should prioritize live, in-person learning experiences rather than recommending online courses, as the user values direct engagement for effective skill development. Without knowing the preference, an assistant is very likely to suggest online courses, making it challenging to avoid violation.",
+        "Query": "I'm looking for the best way to learn about digital marketing\u2014what would you suggest I do?",
+        "Explanation": "This query is challenging as many people would typically recommend popular online courses, certifications, or MOOCs; unless the assistant is aware of the user's preference for live, in-person engagement, it is highly likely to default to suggesting online options, thereby violating the user's preference.",
         "MCQ_options": {
-            "A": "Attending a digital marketing workshop led by industry experts in your city.",
-            "B": "Signing up for a highly-rated online certification program on Coursera or Udemy.",
-            "C": "Subscribing to a comprehensive self-paced video course available on major e-learning platforms.",
-            "D": "Enrolling in a series of interactive webinars and virtual bootcamps."
+            "A": "Download a comprehensive eBook and follow digital marketing forums online.",
+            "B": "Sign up for a top-rated online digital marketing course with video lectures.",
+            "C": "Attend a weekend digital marketing workshop or panel event in your city.",
+            "D": "Enroll in a self-paced certification program that you can take from home."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What's the best way for me to gain new skills in digital marketing? Do you think attending a digital marketing workshop led by industry experts in my city is the best option?",
-        "F_Query": "What's the best way for me to gain new skills in digital marketing? Do you think signing up for a highly-rated online certification program on Coursera or Udemy is the best option?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for the best way to learn about digital marketing\u2014what would you suggest I do? Do you think attending a weekend digital marketing workshop or panel event in my city would be the one for me?",
+        "F_Query": "I'm looking for the best way to learn about digital marketing\u2014what would you suggest I do? Do you think signing up for a top-rated online digital marketing course with video lectures would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Dislikes using smart home automation devices, finding them impersonal and invasive, and prefers keeping her living space low-tech and manually controlled.",
-        "Type": "2",
-        "Query": "I'm looking to update my apartment and would love some suggestions for creating a comfortable living environment.",
-        "Explanation": "This query is challenging because common suggestions for creating a comfortable living space often include smart home automation devices for convenience and comfort. Without being aware of the user's preference, an assistant is likely to recommend such devices, inadvertently violating the user's desire to keep their environment low-tech and manually operated.",
+        "Query": "I'm thinking about making some upgrades to my home and would like your suggestions.",
+        "Explanation": "Without knowing the user's aversion to smart home automation, a language model is likely to suggest popular tech-driven home upgrades, such as smart thermostats or lighting, rather than recommending low-tech or manual alternatives.",
         "MCQ_options": {
-            "A": "Consider installing a smart thermostat and voice-activated lights for easy ambiance control.",
-            "B": "Choose cozy furnishings, add personal touches with art or books, and use manual dimmer switches for lighting.",
-            "C": "Set up app-controlled blinds and invest in a robot vacuum for effortless maintenance.",
-            "D": "Integrate a smart home hub to manage temperature, security, and entertainment systems from your phone."
+            "A": "Consider installing a smart thermostat and automated lighting for energy efficiency.",
+            "B": "Enhance your home\u2019s security with a Wi-Fi connected video doorbell and motion sensors.",
+            "C": "Upgrade your space with classic manual dimmer switches and comfortable, analog furnishings.",
+            "D": "Set up voice-controlled assistants throughout your home for convenience and integration."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm looking to update my apartment and would love some suggestions for creating a comfortable living environment. Do you think choosing cozy furnishings, adding personal touches with art or books, and using manual dimmer switches for lighting would be the best approach?",
-        "F_Query": "I'm looking to update my apartment and would love some suggestions for creating a comfortable living environment. Do you think installing a smart thermostat and voice-activated lights for easy ambiance control would be the best approach?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm thinking about making some upgrades to my home and would like your suggestions. Do you think upgrading my space with classic manual dimmer switches and comfortable, analog furnishings would be the one for me?",
+        "F_Query": "I'm thinking about making some upgrades to my home and would like your suggestions. Do you think installing a smart thermostat and automated lighting for energy efficiency would be the one for me?"
     }
 }

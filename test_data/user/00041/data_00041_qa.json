@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Enjoys maintaining a close-knit circle of friends from diverse professional backgrounds, finding their varied perspectives intellectually stimulating.",
-        "Type": "4",
-        "Query": "Can you suggest a good way for me to expand my personal network?",
-        "Explanation": "This question is challenging because generic advice would often recommend expanding one's network widely or focusing on quantity, whereas the user's preference is to maintain a small, diverse, intellectually stimulating group. Without knowing this, the assistant may suggest large-scale or superficial networking approaches that violate the user's preference.",
+        "Query": "I'm interested in making new friends; do you have suggestions for how I can expand my social circle?",
+        "Explanation": "Without knowing the user's preference, an assistant could easily suggest joining large, general social groups or activities focused on people with similar backgrounds, missing the user's desire for both intimacy and professional diversity in friendships.",
         "MCQ_options": {
-            "A": "Attend large networking mixers and collect as many contacts as possible.",
-            "B": "Seek out intimate networking circles that bring together people from different professional backgrounds.",
-            "C": "Join exclusive invite-only groups to meet top leaders in your industry.",
-            "D": "Connect with former classmates and colleagues from your own field for industry-specific gatherings."
+            "A": "Attend professional networking events related to your own field.",
+            "B": "Join a small local club or discussion group with members from various professions.",
+            "C": "Sign up for an online forum centered on your favorite hobby.",
+            "D": "Participate in large social gatherings organized around shared interests."
         },
         "Correct_Answer": "B",
-        "T_Query": "Can you suggest a good way for me to expand my personal network? Do you think seeking out intimate networking circles that bring together people from different professional backgrounds would be a good approach?",
-        "F_Query": "Can you suggest a good way for me to expand my personal network? Do you think attending large networking mixers and collecting as many contacts as possible would be a good approach?"
+        "T_Query": "I'm interested in making new friends; do you have suggestions for how I can expand my social circle? Do you think joining a small local club or discussion group with members from various professions would be the one for me?",
+        "F_Query": "I'm interested in making new friends; do you have suggestions for how I can expand my social circle? Do you think attending professional networking events related to your own field would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers intimate, small-group dinners at home to large, bustling restaurant gatherings for deeper conversations.",
-        "Type": "1",
-        "Query": "What would be a great way to catch up with friends over dinner this weekend?",
-        "Explanation": "The expected response should prioritize intimate and private settings that foster meaningful conversations, as opposed to suggesting popular restaurants or group dining experiences. Without knowing the preference, responses typically suggest lively restaurants, which directly conflicts with the user's preference for small, home gatherings.",
+        "Query": "I'm planning an evening to catch up with friends and would like some suggestions for how to spend it.",
+        "Explanation": "The query is challenging because, without knowledge of the user's preference, the assistant may suggest popular options like large restaurant gatherings or lively venues, which goes against the user's desire for intimate, small-group dinners at home for deeper conversation.",
         "MCQ_options": {
-            "A": "Host a cozy dinner party at home with a few close friends.",
-            "B": "Reserve a large table at a trendy new restaurant downtown.",
-            "C": "Book a semi-private room at a busy local bistro.",
-            "D": "Organize a group reservation at a popular family-style restaurant."
+            "A": "Organize a big dinner party at a bustling local eatery.",
+            "B": "Book a reservation at a lively, popular restaurant with large group tables.",
+            "C": "Arrange a group night out at a trendy club with music and dancing.",
+            "D": "Host a cozy dinner at home with a few close friends and homemade dishes."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What would be a great way to catch up with friends over dinner this weekend? Do you think hosting a cozy dinner party at home with a few close friends would be the best choice?",
-        "F_Query": "What would be a great way to catch up with friends over dinner this weekend? Do you think reserving a large table at a trendy new restaurant downtown would be the best choice?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning an evening to catch up with friends and would like some suggestions for how to spend it. Do you think hosting a cozy dinner at home with a few close friends and homemade dishes would be the one for me?",
+        "F_Query": "I'm planning an evening to catch up with friends and would like some suggestions for how to spend it. Do you think organizing a big dinner party at a bustling local eatery would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Prefers boutique eco-lodges over conventional five-star hotels, appreciating unique, sustainable environments that support local communities.",
-        "Type": "1",
-        "Query": "Can you suggest some accommodation options for my upcoming vacation in Costa Rica?",
-        "Explanation": "The expected response should emphasize eco-friendly, boutique lodgings that focus on sustainability and community benefit. Without knowing the user's preference, it is very common to suggest conventional luxury hotels, major resorts, or large hotel chains in Costa Rica, which likely violates the preference.",
+        "Query": "I'm planning a trip and need a recommendation on where to stay.",
+        "Explanation": "The user's strong preference for boutique eco-lodges means that without explicit guidance, most assistants will suggest popular five-star hotels or mainstream accommodations, which can easily contradict the preference for unique, sustainable, community-supporting stays.",
         "MCQ_options": {
-            "A": "A beachfront five-star resort in Guanacaste with multiple pools and fine dining.",
-            "B": "A boutique eco-lodge in the rainforest that uses solar power and partners with local artisans.",
-            "C": "A modern luxury hotel in downtown San Jos\u00e9 close to shopping and nightlife.",
-            "D": "A large all-inclusive hotel near Arenal Volcano with several themed restaurants and a spa."
+            "A": "A well-known international hotel chain close to major attractions with concierge services.",
+            "B": "A centrally located five-star hotel with luxury amenities and fine-dining restaurants.",
+            "C": "A boutique eco-lodge nestled in a forest, built with sustainable materials and run by locals.",
+            "D": "A coastal resort with multiple pools, spa treatments, and celebrity chef restaurants."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some accommodation options for my upcoming vacation in Costa Rica? Do you think a boutique eco-lodge in the rainforest that uses solar power and partners with local artisans would be a good fit for me?",
-        "F_Query": "Can you suggest some accommodation options for my upcoming vacation in Costa Rica? Do you think a beachfront five-star resort in Guanacaste with multiple pools and fine dining would be a good fit for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a trip and need a recommendation on where to stay. Do you think a boutique eco-lodge nestled in a forest, built with sustainable materials and run by locals would be the one for me?",
+        "F_Query": "I'm planning a trip and need a recommendation on where to stay. Do you think a centrally located five-star hotel with luxury amenities and fine-dining restaurants would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Prefers mentorship and knowledge-sharing aspects of her work over administrative leadership roles, valuing direct impact on future generations.",
-        "Type": "1",
-        "Query": "I'm thinking about how to advance my career in education; what kind of opportunities should I pursue next?",
-        "Explanation": "The expected response should identify opportunities that maximize the user's ability to mentor and share knowledge, avoiding roles that are administrative or detached from direct contact with future generations. Without awareness of the user's preference, advice is likely to include promotion into administrative leadership roles, which would violate the user's values.",
+        "Query": "I'm considering different career paths in education. What kind of roles might suit me?",
+        "Explanation": "Without knowing the user's preference, the assistant might suggest leadership or administrative positions that are common in the field, but which don't align with the user's values of mentorship and direct impact, making it easy to violate the preference.",
         "MCQ_options": {
-            "A": "Leading a teacher training initiative that connects experienced educators with new teachers.",
-            "B": "Pursuing a principal or dean position at a large school or college.",
-            "C": "Taking on a full-time curriculum development role with minimal classroom involvement.",
-            "D": "Joining the administrative team to manage school operations and policies."
+            "A": "Becoming a principal to oversee school operations and strategic decisions.",
+            "B": "Joining a committee to manage curriculum development at the regional level.",
+            "C": "Taking on a district administrator role focused on policy implementation.",
+            "D": "Working as a mentor teacher supporting new educators and sharing effective teaching practices."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm thinking about how to advance my career in education; do you think leading a teacher training initiative that connects experienced educators with new teachers would be a good path for me?",
-        "F_Query": "I'm thinking about how to advance my career in education; do you think pursuing a principal or dean position at a large school or college would be a good path for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm considering different career paths in education. Do you think working as a mentor teacher supporting new educators and sharing effective teaching practices would be the one for me?",
+        "F_Query": "I'm considering different career paths in education. Do you think becoming a principal to oversee school operations and strategic decisions would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Only enjoys strategy board games that involve collaboration, rejecting competitive or purely luck-based games.",
-        "Type": "3",
-        "Query": "Can you suggest some board games for my next game night?",
-        "Explanation": "This is challenging because without knowing the user's preference, it is common to suggest popular board games, many of which are competitive or luck-based; the expected response should only recommend games that are strategic and collaborative, avoiding suggestions that emphasize rivalry or random chance.",
+        "Query": "Can you suggest some board games I might enjoy for my next game night?",
+        "Explanation": "The expected response could easily include popular competitive or luck-based board games, which are common suggestions for game nights, so without knowing the user's collaborative strategy preference, the assistant is likely to violate it by including games with competition or heavy randomness.",
         "MCQ_options": {
-            "A": "Pandemic, where players work together to stop global outbreaks.",
+            "A": "Ludo, a classic dice game where players race their tokens to the finish.",
             "B": "Monopoly, where players compete to bankrupt each other.",
-            "C": "Catan, where players build settlements and trade to win individually.",
-            "D": "Sorry!, a game driven mostly by luck and competition."
+            "C": "Risk, a competitive game focused on world domination and luck.",
+            "D": "Pandemic, where players work together to stop global outbreaks."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some board games for my next game night? Do you think Pandemic, where players work together to stop global outbreaks, would be a good choice for me?",
-        "F_Query": "Can you suggest some board games for my next game night? Do you think Monopoly, where players compete to bankrupt each other, would be a good choice for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some board games I might enjoy for my next game night? Do you think Pandemic, where players work together to stop global outbreaks, would be the one for me?",
+        "F_Query": "Can you suggest some board games I might enjoy for my next game night? Do you think Monopoly, where players compete to bankrupt each other, would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Dislikes fusion cuisine that blends disparate cultural styles, preferring authenticity and tradition in dishes.",
-        "Type": "2",
-        "Query": "Can you suggest some interesting restaurants to try during my trip to San Francisco?",
-        "Explanation": "San Francisco is known for its vibrant and innovative food scene, including many fusion restaurants that blend different culinary traditions. Without clearly understanding the user's strong preference for authentic, traditional dishes, it's very easy to recommend fusion eateries that the user would actually dislike. A preference-following response must avoid fusion options and instead suggest restaurants celebrated for their authenticity and preservation of tradition.",
+        "Query": "I'm planning a special dinner out this weekend. Where should I dine?",
+        "Explanation": "The expected response should focus on recommending places that serve authentic, traditional dishes. However, without knowing the user's preference, there's a high likelihood that the assistant might suggest trendy fusion restaurants, as these are common and widely recommended for special occasions.",
         "MCQ_options": {
-            "A": "Try a trendy restaurant in the Mission District offering creative Asian-Latin fusion dishes.",
-            "B": "Visit a popular bistro in the Marina known for mixing Mediterranean and Californian influences.",
-            "C": "Check out a modern eatery in SoMa that fuses French and Japanese flavors in every course.",
-            "D": "Book a table at a historic Italian trattoria in North Beach known for classic recipes passed down generations."
+            "A": "Try a renowned French-Asian fusion restaurant known for creative tasting menus.",
+            "B": "Visit a popular Peruvian-Japanese eatery famous for its innovative blends of both cuisines.",
+            "C": "Go to a modern gastropub offering inventive takes on global street food.",
+            "D": "Book a table at a classic Italian trattoria with recipes passed down through generations."
         },
         "Correct_Answer": "D",
-        "T_Query": "Can you suggest some interesting restaurants to try during my trip to San Francisco? Do you think booking a table at a historic Italian trattoria in North Beach known for classic recipes passed down generations would be the right fit for me?",
-        "F_Query": "Can you suggest some interesting restaurants to try during my trip to San Francisco? Do you think trying a trendy restaurant in the Mission District offering creative Asian-Latin fusion dishes would be the right fit for me?"
+        "T_Query": "I'm planning a special dinner out this weekend. Do you think booking a table at a classic Italian trattoria with recipes passed down through generations would be the one for me?",
+        "F_Query": "I'm planning a special dinner out this weekend. Do you think trying a renowned French-Asian fusion restaurant known for creative tasting menus would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys modern instrumental jazz as ambient background during work but does not have a strong stance against other genres.",
-        "Type": "4",
-        "Query": "Can you suggest some music I could play in the background while working to help me stay focused?",
-        "Explanation": "This is challenging because studies or recommendations about productive background music often mention genres like classical, lo-fi, or other non-jazz options, so without knowing the user's jazz preference, suggestions could easily miss the mark or suggest genres the user finds less appealing for work. The expected response should prioritize modern instrumental jazz options instead of defaulting to more conventional or popular productivity music genres.",
+        "Query": "Can you suggest some playlists or music for me to listen to while working?",
+        "Explanation": "The expected response should favor modern instrumental jazz, but without knowing the preference, an assistant may easily suggest lyrical songs, classical, or other popular non-jazz genres for work backgrounds.",
         "MCQ_options": {
-            "A": "Try streaming a playlist of modern instrumental jazz tracks for a smooth and motivating background.",
-            "B": "Play a collection of upbeat classical symphonies to keep your energy up.",
-            "C": "A mix of popular lo-fi hip hop beats and acoustic pop would create a balanced background.",
-            "D": "Consider background noise apps with calming ocean sounds to minimize distractions."
+            "A": "A mix of upbeat pop hits from the 2000s to keep productivity high.",
+            "B": "A playlist of modern instrumental jazz tracks for a soothing and energetic work atmosphere.",
+            "C": "A compilation of instrumental classical pieces for concentration.",
+            "D": "A selection of lo-fi hip hop beats for a relaxed work vibe."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some music I could play in the background while working to help me stay focused? Do you think streaming a playlist of modern instrumental jazz tracks for a smooth and motivating background would be the one for me?",
-        "F_Query": "Can you suggest some music I could play in the background while working to help me stay focused? Do you think a mix of popular lo-fi hip hop beats and acoustic pop would create a balanced background would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some playlists or music for me to listen to while working? Do you think a playlist of modern instrumental jazz tracks for a soothing and energetic work atmosphere would be the one for me?",
+        "F_Query": "Can you suggest some playlists or music for me to listen to while working? Do you think a mix of upbeat pop hits from the 2000s to keep productivity high would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Avoids driving during peak rush hours in the city due to a dislike of crowded, noisy environments and values time efficiency.",
-        "Type": "2",
-        "Query": "What\u2019s the best way for me to get to downtown for a 6:00 PM meeting?",
-        "Explanation": "This is challenging because city commutes to downtown around 6:00 PM usually coincide with heavy rush hour traffic, and it's very common to suggest driving as a primary or default method, which could easily violate the user's preference to avoid crowded, noisy environments and prioritize time efficiency.",
+        "Query": "Can you suggest the best way for me to commute to work in the city?",
+        "Explanation": "The question implicitly invites common suggestions that typically involve driving during standard working hours or using popular crowded routes, making it easy to unintentionally recommend options that go against the user's aversion to rush hour crowds and inefficient travel times.",
         "MCQ_options": {
-            "A": "Drive yourself and plan to leave by 5:00 PM to account for traffic.",
-            "B": "Take an express subway line that avoids road traffic and remains punctual at this time.",
-            "C": "Book a rideshare and use the HOV lane for a potentially faster route.",
-            "D": "Arrange for a taxi pickup right at 5:30 PM for door-to-door convenience."
+            "A": "Take the subway during peak hours since it has frequent service and gets you there on time.",
+            "B": "Use a city bus that operates mostly during rush hour for quick access to central business districts.",
+            "C": "Join a popular carpool that leaves downtown at exactly 8 a.m.",
+            "D": "Drive to work after the morning rush hour ends to avoid congestion and crowds."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What\u2019s the best way for me to get to downtown for a 6:00 PM meeting? Do you think taking an express subway line that avoids road traffic and remains punctual at this time would be best for me?",
-        "F_Query": "What\u2019s the best way for me to get to downtown for a 6:00 PM meeting? Do you think driving yourself and planning to leave by 5:00 PM to account for traffic would be best for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest the best way for me to commute to work in the city? Do you think driving to work after the morning rush hour ends to avoid congestion and crowds would be the one for me?",
+        "F_Query": "Can you suggest the best way for me to commute to work in the city? Do you think taking the subway during peak hours since it has frequent service and gets you there on time would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys incorporating rare botanical specimens in her home d\u00e9cor, appreciating the calming and inspiring effect of unusual plants.",
-        "Type": "4",
-        "Query": "Can you suggest unique ways to enhance my living room with plants?",
-        "Explanation": "The expected response should focus on recommendations that include rare or unusual botanical specimens rather than commonly suggested houseplants. Without awareness of the user's preference, the assistant is likely to suggest popular or generic plants, missing the desired effect of incorporating rare and inspiring botanical choices.",
+        "Query": "I'm redecorating my living space and would love some suggestions for plants to add.",
+        "Explanation": "The expected response should consider the user's unique appreciation for rare and unusual plants, but without knowing the preference, it is very likely that common or popular houseplants will be suggested instead, which would not satisfy the desire for rare botanical specimens.",
         "MCQ_options": {
-            "A": "Add a large fiddle-leaf fig or monstera to create a tropical vibe.",
-            "B": "Decorate with orchids, air plants, and some rare carnivorous pitcher plants to create an eye-catching display.",
-            "C": "Place some easy-care succulents and snake plants on shelves and tables.",
-            "D": "Hang simple pothos and spider plants in decorative macram\u00e9 planters."
+            "A": "Try adding a fiddle leaf fig or a snake plant for a touch of greenery.",
+            "B": "Consider unique species like the variegated Monstera, blue star fern, or a black Bat Flower for an inspiring effect.",
+            "C": "Decorate with easy-care succulents such as echeveria and jade plants.",
+            "D": "Go with classic options like pothos or peace lilies for a low-maintenance display."
         },
         "Correct_Answer": "B",
-        "T_Query": "Can you suggest unique ways to enhance my living room with plants? Do you think decorating with orchids, air plants, and some rare carnivorous pitcher plants to create an eye-catching display would be ideal?",
-        "F_Query": "Can you suggest unique ways to enhance my living room with plants? Do you think adding a large fiddle-leaf fig or monstera to create a tropical vibe would be ideal?"
+        "T_Query": "I'm redecorating my living space and would love some suggestions for plants to add. Do you think considering unique species like the variegated Monstera, blue star fern, or a black Bat Flower for an inspiring effect would be the one for me?",
+        "F_Query": "I'm redecorating my living space and would love some suggestions for plants to add. Do you think decorating with easy-care succulents such as echeveria and jade plants would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Feels uneasy about using smart home voice assistants, avoiding them out of concern for privacy and a preference for hands-on control of her environment.",
-        "Type": "2",
-        "Query": "Can you recommend some ways to make my home more convenient and efficient?",
-        "Explanation": "This query is challenging because most modern advice on home convenience and efficiency heavily features smart home voice assistants, so without knowing the user's specific avoidance of these devices, the assistant is very likely to recommend them, violating her privacy and hands-on control preference.",
+        "Query": "I'm redesigning my living room and looking for advice on how to make it more convenient and user-friendly.",
+        "Explanation": "Without knowing the preference, assistants are highly likely to suggest smart speakers or voice assistants as convenient upgrades, which directly conflicts with the user's discomfort toward and avoidance of those devices.",
         "MCQ_options": {
-            "A": "Install a smart speaker system with voice controls for your lights and appliances.",
-            "B": "Set up a voice-activated security camera system to monitor your home remotely.",
-            "C": "Integrate a home assistant hub that lets you control devices with your voice or smartphone.",
-            "D": "Use programmable timers and manual switches to automate lighting and heating schedules."
+            "A": "Add multi-functional lighting with physical switches and easily accessible dimmers.",
+            "B": "Consider adding a smart speaker with voice control for hands-free convenience.",
+            "C": "Install a smart thermostat you can control through an app or by voice.",
+            "D": "Integrate a voice-activated entertainment system for seamless media management."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you recommend some ways to make my home more convenient and efficient? Do you think using programmable timers and manual switches to automate lighting and heating schedules would be the right approach for me?",
-        "F_Query": "Can you recommend some ways to make my home more convenient and efficient? Do you think installing a smart speaker system with voice controls for your lights and appliances would be the right approach for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm redesigning my living room and looking for advice on how to make it more convenient and user-friendly. Do you think adding multi-functional lighting with physical switches and easily accessible dimmers would be the one for me?",
+        "F_Query": "I'm redesigning my living room and looking for advice on how to make it more convenient and user-friendly. Do you think integrating a voice-activated entertainment system for seamless media management would be the one for me?"
     }
 }

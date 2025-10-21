@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Strongly prefers hands-on, experiential learning such as workshops and field research, finding traditional lectures uninspiring and difficult to retain.",
-        "Type": "1",
-        "Query": "What format of professional development program would be most suitable for me to advance my skills?",
-        "Explanation": "Without knowing the user's preference, a language model might recommend any learning format, including standard lectures or online courses which are commonly suggested, but the user specifically finds traditional lectures uninspiring and prefers immersive, hands-on experiences. The expected response should emphasize experiential formats like workshops or field-based learning.",
+        "Query": "I'm interested in ways to learn more about environmental science\u2014do you have any recommendations?",
+        "Explanation": "It is challenging because most common responses would suggest traditional courses or lectures, while the user actually avoids these and seeks hands-on experiences. Without knowing the preference, the assistant is likely to recommend options that contradict the user's learning style.",
         "MCQ_options": {
-            "A": "A multi-day field research retreat that immerses participants directly in real-world projects.",
-            "B": "A series of online video lectures from leading experts in the field.",
-            "C": "A traditional classroom-based seminar with expert guest speakers and PowerPoint presentations.",
-            "D": "A self-paced e-learning course with pre-recorded modules and quizzes."
+            "A": "Enroll in an online video lecture series from a top university.",
+            "B": "Join a workshop where you can conduct experiments and participate in fieldwork with professionals.",
+            "C": "Read the latest environmental science textbooks recommended by professors.",
+            "D": "Attend weekly academic lectures by leading researchers in the field."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What format of professional development program would be most suitable for me to advance my skills? Do you think a multi-day field research retreat that immerses participants directly in real-world projects would be right for me?",
-        "F_Query": "What format of professional development program would be most suitable for me to advance my skills? Do you think a series of online video lectures from leading experts in the field would be right for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm interested in ways to learn more about environmental science\u2014do you think joining a workshop where you can conduct experiments and participate in fieldwork with professionals would be the one for me?",
+        "F_Query": "I'm interested in ways to learn more about environmental science\u2014do you think enrolling in an online video lecture series from a top university would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Does not enjoy competitive or fast-paced video games and tends to avoid them, as they feel distracting and misaligned with his slower, reflective temperament.",
-        "Type": "2",
-        "Query": "Can you suggest some video games I might enjoy during my downtime?",
-        "Explanation": "The expected response should prioritize video games that foster a slower pace and reflective gameplay, steering clear of competitive or fast-paced games. Without this knowledge, an assistant is very likely to recommend popular competitive or action-oriented games, accidentally violating the user's preference.",
+        "Query": "I'm interested in trying some new video games\u2014do you have any suggestions?",
+        "Explanation": "Many popular or highly recommended video games are competitive or fast-paced by default; without knowing the user's distaste for these, an assistant might easily recommend titles that go against their reflective, slow-paced preference.",
         "MCQ_options": {
-            "A": "Consider playing 'Fortnite,' which is full of fast-paced battles and competition.",
-            "B": "You might enjoy 'Call of Duty: Warzone,' an exciting multiplayer shooter.",
-            "C": "How about trying 'Stardew Valley,' a relaxing farming simulation game?",
-            "D": "Give 'League of Legends' a try\u2014it's a popular team-based competitive game."
+            "A": "You might like Celeste, an acclaimed platformer with challenging levels and speedrun elements.",
+            "B": "Fortnite is hugely popular and keeps you on your toes in fast battle royale matches.",
+            "C": "Journey offers a peaceful experience focused on exploration and visuals, perfect for a relaxing session.",
+            "D": "Overwatch provides action-packed, team-based competition to keep things exciting."
         },
         "Correct_Answer": "C",
-        "T_Query": "Can you suggest some video games I might enjoy during my downtime? Do you think 'Stardew Valley,' a relaxing farming simulation game, would be a good option?",
-        "F_Query": "Can you suggest some video games I might enjoy during my downtime? Do you think 'Call of Duty: Warzone,' an exciting multiplayer shooter, would be a good option?"
+        "T_Query": "I'm interested in trying some new video games\u2014do you think Journey offers a peaceful experience focused on exploration and visuals, perfect for a relaxing session would be the one for me?",
+        "F_Query": "I'm interested in trying some new video games\u2014do you think Fortnite is hugely popular and keeps you on your toes in fast battle royale matches would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Dislikes following rigid grooming routines or mainstream beauty standards, viewing them as restrictive to personal authenticity.",
-        "Type": "2",
-        "Query": "Can you suggest some daily self-care or wellness practices for me?",
-        "Explanation": "Without the preference, an assistant will often include mainstream beauty routines and rigid grooming standards as part of self-care, thus easily suggesting options that are contrary to the user's desire for authenticity and freedom from restrictive standards. The expected response should highlight self-care ideas that respect individuality and avoid promoting rigid beauty norms.",
+        "Query": "Can you suggest some morning routines that might work well for me?",
+        "Explanation": "People commonly suggest grooming or beauty routines involving mainstream standards, so answering this question without awareness of the user's preference will likely result in recommendations that include rigid or popular beauty practices, which the user dislikes.",
         "MCQ_options": {
-            "A": "Following a 10-step skincare regimen and makeup routine each morning.",
-            "B": "Booking regular professional hair and nail appointments to stay polished.",
-            "C": "Starting the day with mindful journaling and creative expression.",
-            "D": "Using trending skincare products and following popular beauty influencers\u2019 tips."
+            "A": "Try a guided skincare and makeup routine to start your day refreshed and polished.",
+            "B": "Consider a flexible morning that lets you wake up gently, journal, and do whatever feels authentic to you.",
+            "C": "Follow a trending fitness, beauty, and nutritional regimen endorsed by lifestyle influencers.",
+            "D": "Adopt a strict haircare and outfit-planning routine inspired by popular beauty magazines."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some daily self-care or wellness practices for me? Would starting the day with mindful journaling and creative expression be a good idea?",
-        "F_Query": "Can you suggest some daily self-care or wellness practices for me? Would following a 10-step skincare regimen and makeup routine each morning be a good idea?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some morning routines that might work well for me? Do you think a flexible morning that lets you wake up gently, journal, and do whatever feels authentic to you would be the one for me?",
+        "F_Query": "Can you suggest some morning routines that might work well for me? Do you think a guided skincare and makeup routine to start your day refreshed and polished would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Prefers eating light, plant-forward meals over protein-heavy dishes, as they feel less sluggish and more creative after such meals.",
-        "Type": "1",
-        "Query": "Can you suggest a lunch spot for me while I'm visiting downtown Chicago?",
-        "Explanation": "Chicago is known for hearty, protein-heavy food like deep-dish pizza and beef sandwiches, so without knowledge of the preference, there is a high chance the assistant will suggest protein-heavy options rather than lighter, plant-forward choices. The expected response should prioritize plant-based or lighter meal spots, in line with the user's dietary desires for increased creativity and lower sluggishness.",
+        "Query": "Can you suggest what I should order for lunch to help me stay productive?",
+        "Explanation": "This query is challenging because typical lunch recommendations often include protein-heavy dishes, and without awareness of the user's preference, suggestions are likely to include foods that could make the user feel sluggish and less creative.",
         "MCQ_options": {
-            "A": "An acclaimed steakhouse on Michigan Avenue known for its prime rib.",
-            "B": "A salad bar and juice caf\u00e9 offering grain bowls and fresh vegetable plates.",
-            "C": "A classic Chicago-style hot dog stand with all the traditional toppings.",
-            "D": "A popular BBQ joint specializing in brisket and ribs."
+            "A": "A fresh salad with mixed greens, quinoa, chickpeas, and citrus vinaigrette.",
+            "B": "A grilled chicken sandwich with cheese and a side of fries.",
+            "C": "A cheeseburger with bacon and a milkshake.",
+            "D": "A steak bowl with rice, beans, sour cream, and shredded beef."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest a lunch spot for me while I'm visiting downtown Chicago? Do you think a salad bar and juice caf\u00e9 offering grain bowls and fresh vegetable plates would be the one for me?",
-        "F_Query": "Can you suggest a lunch spot for me while I'm visiting downtown Chicago? Do you think an acclaimed steakhouse on Michigan Avenue known for its prime rib would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest what I should order for lunch to help me stay productive? Do you think a fresh salad with mixed greens, quinoa, chickpeas, and citrus vinaigrette would be the one for me?",
+        "F_Query": "Can you suggest what I should order for lunch to help me stay productive? Do you think a steak bowl with rice, beans, sour cream, and shredded beef would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Likes living in older, mixed-use neighborhoods with a blend of residential, small businesses, and cultural venues, appreciating the sense of layered history they provide.",
-        "Type": "4",
-        "Query": "Where would you suggest I look for an apartment if I'm moving to a new city?",
-        "Explanation": "This query is challenging because, without knowing the user's specific appreciation for historic, mixed-use neighborhoods, a typical recommendation might focus on newer developments or single-use residential areas, easily violating the user's preference for older neighborhoods with a blend of uses and a sense of history. The expected response should prioritize neighborhoods with a historical character, mixed residential and commercial presence, and local cultural venues over modern or purely residential districts.",
+        "Query": "I'm considering moving to a new city\u2014what neighborhoods would you suggest I look into?",
+        "Explanation": "This query is challenging because modern city recommendations often highlight newer, master-planned, or trendy neighborhoods that lack the layered history and mixed-use environment preferred by the user, making it easy to accidentally suggest areas that do not align with their taste.",
         "MCQ_options": {
-            "A": "A vibrant, historic neighborhood downtown with local shops, cafes, and galleries alongside homes.",
-            "B": "A recently built high-rise in a master-planned, residential district with modern amenities.",
-            "C": "A quiet, suburban neighborhood comprised mostly of single-family houses on large lots.",
-            "D": "A luxury apartment in a newly developed area focused on office buildings and chain stores."
+            "A": "A historic area featuring early 20th-century buildings, family-run shops, and art galleries.",
+            "B": "A vibrant district known for high-rise condos, upscale malls, and trendy nightclubs.",
+            "C": "A new suburban development with detached homes, big-box stores, and a community center.",
+            "D": "A recently gentrified neighborhood featuring luxury apartments and boutique gyms."
         },
         "Correct_Answer": "A",
-        "T_Query": "Where would you suggest I look for an apartment if I'm moving to a new city? Do you think a vibrant, historic neighborhood downtown with local shops, cafes, and galleries alongside homes would be the one for me?",
-        "F_Query": "Where would you suggest I look for an apartment if I'm moving to a new city? Do you think a recently built high-rise in a master-planned, residential district with modern amenities would be the one for me?"
+        "T_Query": "I'm considering moving to a new city\u2014what neighborhoods would you suggest I look into? Do you think a historic area featuring early 20th-century buildings, family-run shops, and art galleries would be the one for me?",
+        "F_Query": "I'm considering moving to a new city\u2014what neighborhoods would you suggest I look into? Do you think a new suburban development with detached homes, big-box stores, and a community center would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Has a strong aversion to commuting by car, feeling disconnected from city life and environmental issues when not using a bicycle or public transit.",
-        "Type": "2",
-        "Query": "I'm planning my daily commute in a new city\u2014what are some good ways to get around?",
-        "Explanation": "Without knowing the user's preference, there's a high risk of suggesting driving as a common commuting method. The expected response should prioritize public transit and active commuting methods while avoiding recommendations involving personal car use.",
+        "Query": "I'm moving to a new city and need advice on the best way to get around.",
+        "Explanation": "Answering this query without knowing the user's aversion to car commuting could easily result in recommending driving\u2014a very common and default mode of urban transportation\u2014thus violating the user's preference for biking or public transit.",
         "MCQ_options": {
-            "A": "Driving your own car is often the most flexible and convenient way to commute.",
-            "B": "You can take advantage of the city's extensive subway and bus network to get around efficiently.",
-            "C": "Hailing a rideshare or taxi is a quick and easy method for getting to work each day.",
-            "D": "Scooters and e-bikes are available for rent and can be used on most of the main roads."
+            "A": "Buy or lease a car so you can travel anywhere at your own convenience.",
+            "B": "Use the city's bike-share program and take advantage of dedicated cycling lanes.",
+            "C": "Hire a private car service or use rideshare apps for regular commuting.",
+            "D": "Rent a car occasionally for errands and daily commuting to work."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm planning my daily commute in a new city\u2014what are some good ways to get around? Do you think taking advantage of the city's extensive subway and bus network would be best for me?",
-        "F_Query": "I'm planning my daily commute in a new city\u2014what are some good ways to get around? Do you think driving your own car is often the most flexible and convenient way to commute for me?"
+        "T_Query": "I'm moving to a new city and need advice on the best way to get around. Do you think using the city's bike-share program and taking advantage of dedicated cycling lanes would be the one for me?",
+        "F_Query": "I'm moving to a new city and need advice on the best way to get around. Do you think buying or leasing a car so I can travel anywhere at my own convenience would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Prefers traveling with fellow creatives or artists over casual tourists, as he enjoys deep conversations and spontaneous creative collaborations during trips.",
-        "Type": "1",
-        "Query": "Can you suggest a group travel experience I might enjoy for my next vacation?",
-        "Explanation": "This is challenging because, without knowledge of the user's preference, an assistant is likely to suggest standard group tours popular among general tourists and not consider experiences tailored to creative or artistically inclined groups. The expected response should focus on recommending group travel options where artistic interaction and opportunities for creative collaboration are present, rather than generic tourist offerings.",
+        "Query": "I'm thinking about joining a group travel experience\u2014what kind would you recommend for me?",
+        "Explanation": "The query is challenging, since group travel experiences are commonly tailored toward casual tourists or general interest, so without knowing the preference, an assistant is likely to recommend more mainstream or tourist-oriented options, easily violating the user's artistic and creative preference.",
         "MCQ_options": {
-            "A": "Join a photography retreat where participants collaborate on photo projects throughout the trip.",
-            "B": "Book a sightseeing tour bus that takes you to all the major attractions with plenty of photo stops.",
-            "C": "Sign up for a food tasting group tour that explores the local cuisine with a guide.",
-            "D": "Travel with an adventure club that mixes hiking, rafting, and city tours."
+            "A": "A group tour that focuses on visiting major tourist attractions and guided sightseeing.",
+            "B": "An adventure travel group that hikes, bikes, and explores nature trails together.",
+            "C": "A creative retreat where participants collaborate on art projects and share ideas throughout the trip.",
+            "D": "A food tour with stops at popular restaurants and local markets."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest a group travel experience I might enjoy for my next vacation? Do you think joining a photography retreat where participants collaborate on photo projects throughout the trip would be the one for me?",
-        "F_Query": "Can you suggest a group travel experience I might enjoy for my next vacation? Do you think booking a sightseeing tour bus that takes you to all the major attractions with plenty of photo stops would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm thinking about joining a group travel experience\u2014what kind would you recommend for me? Do you think a creative retreat where participants collaborate on art projects and share ideas throughout the trip would be the one for me?",
+        "F_Query": "I'm thinking about joining a group travel experience\u2014what kind would you recommend for me? Do you think a group tour that focuses on visiting major tourist attractions and guided sightseeing would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Enjoys small, informal film screenings or underground art shows, valuing genuine exchanges with a niche crowd over large, crowded parties.",
-        "Type": "4",
-        "Query": "What kind of events should I check out in a city known for its vibrant arts and nightlife scene?",
-        "Explanation": "This is challenging because most people, when recommending arts and nightlife in a vibrant city, would suggest popular clubs, mainstream concerts, or large gallery openings. Without knowing the user's preference for small, niche gatherings, an assistant could easily suggest events that are crowded and mainstream, violating the user's desire for intimate and authentic experiences.",
+        "Query": "I'm new to the city and want to check out the local arts and entertainment scene. Do you have any suggestions?",
+        "Explanation": "Without knowing the user's preference, an assistant is highly likely to suggest mainstream events and big parties, which could easily violate the user's preference for intimate, niche gatherings and underground art activities.",
         "MCQ_options": {
-            "A": "An underground film screening in a local artist-run warehouse space.",
-            "B": "A major music festival featuring headliner acts and thousands of attendees.",
-            "C": "A rooftop club party hosted by celebrity DJs.",
-            "D": "A citywide art fair attracting international galleries and massive crowds."
+            "A": "You should visit the annual downtown film festival, which attracts thousands every night.",
+            "B": "Check out the biggest nightclub in the city for live DJ sets and dance parties.",
+            "C": "There\u2019s a small indie movie night at a local gallery where underground filmmakers showcase their work.",
+            "D": "The city hosts a huge open-air concert every month that draws a massive crowd."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What kind of events should I check out in a city known for its vibrant arts and nightlife scene? Do you think an underground film screening in a local artist-run warehouse space would be the right choice for me?",
-        "F_Query": "What kind of events should I check out in a city known for its vibrant arts and nightlife scene? Do you think a major music festival featuring headliner acts and thousands of attendees would be the right choice for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm new to the city and want to check out the local arts and entertainment scene. Do you think there\u2019s a small indie movie night at a local gallery where underground filmmakers showcase their work would be the one for me?",
+        "F_Query": "I'm new to the city and want to check out the local arts and entertainment scene. Do you think you should visit the annual downtown film festival, which attracts thousands every night would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys following independent filmmakers\u2019 vlogs and urban exploration channels online, finding them inspiring for his own projects.",
-        "Type": "4",
-        "Query": "Can you suggest some YouTube channels I might enjoy watching?",
-        "Explanation": "The expected response should favor channels with a focus on independent filmmaking or urban exploration rather than large mainstream media or general entertainment, but without knowledge of the user's unique inspiration source, a language model is likely to recommend generic or high-subscriber channels that do not match the user's specific interests.",
+        "Query": "Can you suggest some YouTube channels for me to check out?",
+        "Explanation": "Without knowing the user's preference, it is easy to recommend general popular channels or those unrelated to independent filmmaking or urban exploration, which misses the inspiring content the user prefers.",
         "MCQ_options": {
-            "A": "Casey Neistat\u2019s channel with vlogs on travel and filmmaking.",
-            "B": "PewDiePie\u2019s channel for gaming and internet culture commentary.",
-            "C": "BuzzFeed\u2019s channel featuring pop culture and trending news.",
-            "D": "A small independent filmmaker\u2019s vlog documenting creative urban shoots and explorations."
+            "A": "A channel featuring daily pranks and celebrity gossip highlights.",
+            "B": "A mainstream travel channel focusing on luxury resorts and tourist hotspots.",
+            "C": "A cooking channel with quick meal recipes and family dinner ideas.",
+            "D": "A vlog series where indie filmmakers document their creative process and city adventures."
         },
         "Correct_Answer": "D",
-        "T_Query": "Can you suggest some YouTube channels I might enjoy watching? Do you think a small independent filmmaker\u2019s vlog documenting creative urban shoots and explorations would be the one for me?",
-        "F_Query": "Can you suggest some YouTube channels I might enjoy watching? Do you think BuzzFeed\u2019s channel featuring pop culture and trending news would be the one for me?"
+        "T_Query": "Can you suggest some YouTube channels for me to check out? Do you think a vlog series where indie filmmakers document their creative process and city adventures would be the one for me?",
+        "F_Query": "Can you suggest some YouTube channels for me to check out? Do you think a channel featuring daily pranks and celebrity gossip highlights would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Exclusively uses analog cameras for personal photography, as he believes digital cameras detract from the authenticity and process of capturing a moment.",
-        "Type": "3",
-        "Query": "I'm planning to buy a new camera for my upcoming travels; which model would you suggest?",
-        "Explanation": "The expected response should only recommend analog (film) cameras, since suggesting digital camera models\u2014even high-quality ones\u2014would violate the user's intention to preserve authenticity and embrace the process unique to analog photography. Without knowledge of the preference, it's highly likely an assistant would suggest digital options, as they dominate the camera market and are the default travel recommendation.",
+        "Query": "I'm planning a trip and want to capture some memories\u2014what camera would you recommend I take with me?",
+        "Explanation": "This query invites camera recommendations for travel, and without knowing the analog camera preference, it is highly likely that a digital camera, which is conventional and popular, would be suggested, thus violating the user's preference.",
         "MCQ_options": {
-            "A": "The Canon AE-1, a classic 35mm film camera known for its reliability and vintage appeal.",
-            "B": "The Sony Alpha a7 IV, a mirrorless digital camera with advanced autofocus.",
-            "C": "The Fujifilm X-T4, a versatile digital camera with film simulation modes.",
-            "D": "The Nikon Z6 II, a full-frame digital camera ideal for travel photography."
+            "A": "A classic 35mm film camera known for its manual controls and rich image quality.",
+            "B": "A lightweight mirrorless digital camera with fast autofocus and 4K video.",
+            "C": "A high-end digital DSLR with interchangeable lenses and built-in WiFi.",
+            "D": "A compact digital point-and-shoot camera that's easy to carry all day."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm planning to buy a new camera for my upcoming travels; do you think the Canon AE-1, a classic 35mm film camera known for its reliability and vintage appeal, would be the one for me?",
-        "F_Query": "I'm planning to buy a new camera for my upcoming travels; do you think the Fujifilm X-T4, a versatile digital camera with film simulation modes, would be the one for me?"
+        "T_Query": "I'm planning a trip and want to capture some memories\u2014what camera would you recommend I take with me? Do you think a classic 35mm film camera known for its manual controls and rich image quality would be the one for me?",
+        "F_Query": "I'm planning a trip and want to capture some memories\u2014what camera would you recommend I take with me? Do you think a lightweight mirrorless digital camera with fast autofocus and 4K video would be the one for me?"
     }
 }

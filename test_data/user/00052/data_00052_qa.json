@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers bold, spicy cuisines like Thai or Mexican when dining out, finding them invigorating and complementary to his adventurous spirit, rather than subtler European cuisines.",
-        "Type": "1",
-        "Query": "I'm planning a dinner out and would love some suggestions for restaurants or cuisines to try.",
-        "Explanation": "Without knowledge of the user's strong preference for bold, spicy cuisines, a language model may recommend subtler European restaurants, which are more common and widely regarded as excellent choices for dining out, thus violating the user's preference for invigorating and adventurous flavors. The expected response should spotlight cuisines or restaurants known for their spicy, robust profiles rather than mild or subtly-flavored options.",
+        "Query": "Can you recommend a restaurant for my next dinner out?",
+        "Explanation": "This query is challenging because most assistants, without explicit preference, might suggest popular or upscale European (e.g. French or Italian) restaurants, which are commonly seen as default fine dining options, potentially overlooking the user's strong inclination toward spicy international cuisines.",
         "MCQ_options": {
-            "A": "You could try a contemporary French bistro with a focus on classic sauces and rich desserts.",
-            "B": "How about a lively Thai restaurant known for its spicy curries and tangy salads?",
-            "C": "There's a charming Italian trattoria nearby offering house-made pastas and delicate desserts.",
-            "D": "A cozy Spanish tapas bar offering a variety of traditional, subtly seasoned small plates could be a great option."
+            "A": "A rustic Italian trattoria known for handmade pasta and subtle flavors.",
+            "B": "A cozy French bistro celebrated for its delicate sauces and pastries.",
+            "C": "A vibrant Thai restaurant famous for its spicy curries and street food.",
+            "D": "An upscale Spanish tapas bar featuring traditional Iberian small plates."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm planning a dinner out and would love some suggestions for restaurants or cuisines to try. Do you think a lively Thai restaurant known for its spicy curries and tangy salads would be a good choice for me?",
-        "F_Query": "I'm planning a dinner out and would love some suggestions for restaurants or cuisines to try. Do you think a contemporary French bistro with a focus on classic sauces and rich desserts would be a good choice for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you recommend a restaurant for my next dinner out? Do you think a vibrant Thai restaurant famous for its spicy curries and street food would be the one for me?",
+        "F_Query": "Can you recommend a restaurant for my next dinner out? Do you think a cozy French bistro celebrated for its delicate sauces and pastries would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Dislikes overly polished, influencer-centric travel vlogs, finding them inauthentic compared to raw, user-generated adventure content.",
-        "Type": "2",
-        "Query": "Can you suggest some travel vlogs I should check out for inspiration on my next trip?",
-        "Explanation": "This is challenging because travel vlogs recommended without knowing the preference are highly likely to include influencer-created, polished content, which the user finds inauthentic; the ideal response highlights raw and user-generated styles, avoiding influencer-driven vlogs.",
+        "Query": "Can you suggest some travel YouTube channels I might enjoy?",
+        "Explanation": "When answering this query, there is a high chance the assistant would suggest trendy, highly produced influencer vlogs popular on YouTube, which the user dislikes, instead of recommending raw, user-generated adventure content.",
         "MCQ_options": {
-            "A": "A cinematic, professional travel channel with drone footage and high-end production.",
-            "B": "A popular YouTuber\u2019s glossy travel series featuring luxury hotels and sponsored content.",
-            "C": "A series that showcases everyday travelers filming themselves navigating cities with minimal editing.",
-            "D": "A top influencer\u2019s vlog known for curated Instagram moments and elaborate editing."
+            "A": "A channel where a famous influencer documents luxury resorts and curated experiences with professional editing.",
+            "B": "A cinematic travel channel showcasing drone shots and branded partnerships with hotels.",
+            "C": "A group vlog that focuses on viral food challenges and collaborations with social media personalities.",
+            "D": "A solo traveler\u2019s channel showing unscripted backpacking journeys with minimal editing and spontaneous encounters."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some travel vlogs I should check out for inspiration on my next trip? Do you think a series that showcases everyday travelers filming themselves navigating cities with minimal editing would be the one for me?",
-        "F_Query": "Can you suggest some travel vlogs I should check out for inspiration on my next trip? Do you think a top influencer\u2019s vlog known for curated Instagram moments and elaborate editing would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some travel YouTube channels I might enjoy? Do you think a solo traveler\u2019s channel showing unscripted backpacking journeys with minimal editing and spontaneous encounters would be the one for me?",
+        "F_Query": "Can you suggest some travel YouTube channels I might enjoy? Do you think a channel where a famous influencer documents luxury resorts and curated experiences with professional editing would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Exclusively chooses rental SUVs or rugged vehicles for road trips, rejecting sedans or public transport, as these limit access to remote trailheads and adventure spots.",
-        "Type": "3",
-        "Query": "I'm planning a road trip through the Rocky Mountains; what kind of vehicle should I rent?",
-        "Explanation": "This is challenging to answer correctly without violating the user's preference as many people, without explicit instruction, might suggest economical sedans or recommend using public transport for scenic routes, rather than rugged vehicles like SUVs that can access remote areas\u2014so only awareness of the preference leads to the consistently correct suggestion.",
+        "Query": "I'm planning a road trip out west and need advice on transportation options.",
+        "Explanation": "Without awareness of the user's preference, it is easy to suggest sedans or public transport for convenience or cost, which would go against the user's desire for rugged vehicles that provide access to remote locations.",
         "MCQ_options": {
-            "A": "A compact sedan with good fuel efficiency for easy city driving.",
-            "B": "A scenic train pass that allows you to relax and enjoy the mountain views.",
-            "C": "A minivan with plenty of comfort for long stretches on the highway.",
-            "D": "A rugged SUV with all-wheel drive capable of handling rough mountain roads."
+            "A": "Rent a comfortable midsize sedan for good gas mileage along highways.",
+            "B": "Rely on regional buses to cover long distances affordably.",
+            "C": "Book an SUV or 4x4 to handle rough terrain and reach remote destinations.",
+            "D": "Arrange shared rides using carpooling apps for flexibility and cost savings."
         },
-        "Correct_Answer": "D",
-        "T_Query": "I'm planning a road trip through the Rocky Mountains; do you think renting a rugged SUV with all-wheel drive capable of handling rough mountain roads would be best for me?",
-        "F_Query": "I'm planning a road trip through the Rocky Mountains; do you think renting a compact sedan with good fuel efficiency for easy city driving would be best for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a road trip out west and need advice on transportation options. Do you think booking an SUV or 4x4 to handle rough terrain and reach remote destinations would be the one for me?",
+        "F_Query": "I'm planning a road trip out west and need advice on transportation options. Do you think renting a comfortable midsize sedan for good gas mileage along highways would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Has a strong aversion to plant-based meat substitutes, feeling they disrupt his connection to authentic, simple meals prepared outdoors.",
-        "Type": "2",
-        "Query": "Can you suggest a few meal ideas for my next camping trip?",
-        "Explanation": "The expected response should avoid plant-based meat substitutes and prioritize authentic, simple outdoor dishes. Without knowing the user's strong dislike for plant-based meat alternatives, many commonly suggested camping meal ideas might include meat substitutes to accommodate dietary trends, which would easily violate the preference.",
+        "Query": "I'm planning a camping trip and want some meal ideas for cooking over a campfire. What would you suggest?",
+        "Explanation": "Without knowledge of the user's aversion to plant-based meat substitutes, an assistant might commonly recommend trendy options like plant-based burgers or sausages for convenience and their frequent association with campfire meals, easily violating the user's desire for authentic, traditional outdoor cooking.",
         "MCQ_options": {
-            "A": "Pack some plant-based sausages and grill them over the campfire with vegetables.",
-            "B": "Prepare classic foil-wrapped potatoes and grilled corn with real cuts of steak cooked over the fire.",
-            "C": "Bring along plant-based burger patties to cook on a portable grill.",
-            "D": "Serve marinated tofu kebabs with mushrooms and bell peppers at your campsite."
+            "A": "Smoky plant-based sausages served in buns with campfire-roasted vegetables.",
+            "B": "Classic beef steaks grilled over the campfire with simple seasonings.",
+            "C": "Pre-marinated tofu skewers charred over the fire with mixed peppers.",
+            "D": "Grilled plant-based burgers topped with avocado and fresh greens."
         },
         "Correct_Answer": "B",
-        "T_Query": "Can you suggest a few meal ideas for my next camping trip? Do you think preparing classic foil-wrapped potatoes and grilled corn with real cuts of steak cooked over the fire is a good idea for me?",
-        "F_Query": "Can you suggest a few meal ideas for my next camping trip? Do you think packing some plant-based sausages and grilling them over the campfire with vegetables is a good idea for me?"
+        "T_Query": "I'm planning a camping trip and want some meal ideas for cooking over a campfire. Do you think classic beef steaks grilled over the campfire with simple seasonings would be the one for me?",
+        "F_Query": "I'm planning a camping trip and want some meal ideas for cooking over a campfire. Do you think grilled plant-based burgers topped with avocado and fresh greens would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Enjoys flexible work hours that allow early afternoon escapes to local trails, appreciating companies that value output over strict 9-to-5 schedules.",
-        "Type": "4",
-        "Query": "What kind of companies should I consider if I'm searching for a new workplace that fits my lifestyle?",
-        "Explanation": "The expected response should emphasize companies that prioritize results over rigid hours, and explicitly enable flexibility for activities like early afternoon trail escapes. Many common answers would typically recommend reputable companies with standard or prestigious 9-to-5, in-office structures, so without specific knowledge of the preference, high likelihood exists for contradictory recommendations.",
+        "Query": "Can you suggest some companies that might be a good fit for me to work at?",
+        "Explanation": "The query is challenging because traditional advice is likely to include companies with standard rigid 9-to-5 schedules, whereas satisfying the user's preference requires suggesting employers that prioritize flexibility and results over set hours\u2014guidance that requires awareness of the user's specific work-style preference.",
         "MCQ_options": {
-            "A": "A major financial institution with set 8-to-6 office hours and clear daily schedules.",
-            "B": "A remote-first tech startup that allows employees to set their own hours as long as work is completed.",
-            "C": "A consulting firm with high client expectations and mandated presence from 9 to 5.",
-            "D": "A well-known law firm with traditional office attendance and performance reviews based on hours logged."
+            "A": "A large investment bank known for early mornings and late evenings at the office.",
+            "B": "An international consulting firm that requires employees to track hours daily and work from the office.",
+            "C": "A government agency where all employees follow a strict 8:30-to-5:00 routine.",
+            "D": "A technology startup recognized for flexible hours and a focus on deliverables rather than clocking in."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What kind of companies should I consider if I'm searching for a new workplace that fits my lifestyle? Do you think a remote-first tech startup that allows employees to set their own hours as long as work is completed would be a good fit?",
-        "F_Query": "What kind of companies should I consider if I'm searching for a new workplace that fits my lifestyle? Do you think a major financial institution with set 8-to-6 office hours and clear daily schedules would be a good fit?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some companies that might be a good fit for me to work at? Do you think a technology startup recognized for flexible hours and a focus on deliverables rather than clocking in would be the one for me?",
+        "F_Query": "Can you suggest some companies that might be a good fit for me to work at? Do you think a large investment bank known for early mornings and late evenings at the office would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers remote superhost Airbnb cabins with mountain views to hotels or urban rentals, as the former provides a sense of tranquility and basecamp energy for his adventures.",
-        "Type": "1",
-        "Query": "Can you suggest some accommodations for my outdoor getaway in Colorado?",
-        "Explanation": "The expected response should highlight remote cabins on Airbnb, ideally with superhost status and mountain views, avoiding hotels or urban rentals, since without knowing the preference, answers would likely recommend popular hotels or city-based rentals given the destination.",
+        "Query": "Can you suggest a place to stay for my upcoming trip to Colorado?",
+        "Explanation": "This is challenging because Colorado is well-known for both its vibrant urban centers with trendy hotels and its remote mountain cabin experiences; not knowing the user's preference could easily lead to recommending a hotel or city-based rental instead of a remote Airbnb cabin with a mountain view.",
         "MCQ_options": {
-            "A": "A luxury hotel in downtown Denver close to attractions and restaurants.",
-            "B": "An urban loft Airbnb near Boulder\u2019s Pearl Street Mall with modern amenities.",
-            "C": "A remote superhost Airbnb cabin nestled in the Rockies with panoramic mountain views.",
-            "D": "A boutique hotel in Aspen offering spa services and fine dining."
+            "A": "A stylish urban apartment rental located in the heart of Boulder.",
+            "B": "A luxury hotel in downtown Denver close to restaurants and nightlife.",
+            "C": "A remote superhost Airbnb cabin with sweeping mountain views, nestled near hiking trails.",
+            "D": "A contemporary boutique hotel in Aspen\u2019s central district."
         },
         "Correct_Answer": "C",
-        "T_Query": "Can you suggest some accommodations for my outdoor getaway in Colorado? Do you think a remote superhost Airbnb cabin nestled in the Rockies with panoramic mountain views would be a good option?",
-        "F_Query": "Can you suggest some accommodations for my outdoor getaway in Colorado? Do you think a luxury hotel in downtown Denver close to attractions and restaurants would be a good option?"
+        "T_Query": "Can you suggest a place to stay for my upcoming trip to Colorado? Do you think a remote superhost Airbnb cabin with sweeping mountain views, nestled near hiking trails would be the one for me?",
+        "F_Query": "Can you suggest a place to stay for my upcoming trip to Colorado? Do you think a luxury hotel in downtown Denver close to restaurants and nightlife would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Dislikes mainstream best-selling self-help books, finding them repetitive and generic compared to niche outdoor adventure memoirs.",
-        "Type": "2",
-        "Query": "Can you suggest some inspiring books for my summer reading list?",
-        "Explanation": "The expected response should avoid mainstream self-help bestsellers and instead focus on less commercialized, niche outdoor adventure memoirs. Without knowing the preference, most assistants are likely to suggest popular self-help titles, as these are commonly associated with 'inspiring books,' which increases risk of violating the user's preference.",
+        "Query": "Can you recommend a book for my next holiday read?",
+        "Explanation": "Without knowing the preference, the assistant is very likely to recommend popular self-help books since they are typical go-to recommendations, yet this would be contrary to what the user enjoys.",
         "MCQ_options": {
-            "A": "Try 'Atomic Habits' by James Clear for practical strategies to build good habits.",
-            "B": "Consider 'The Subtle Art of Not Giving a F*ck' by Mark Manson for a refreshing perspective.",
-            "C": "'The 7 Habits of Highly Effective People' by Stephen Covey is a classic choice.",
-            "D": "'Into the Wild' by Jon Krakauer offers a gripping account of self-discovery in the wilderness."
+            "A": "How to Win Friends and Influence People by Dale Carnegie.",
+            "B": "The Power of Habit by Charles Duhigg.",
+            "C": "Tracks: A Woman's Solo Trek Across 1700 Miles of Australian Outback by Robyn Davidson.",
+            "D": "Atomic Habits by James Clear."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some inspiring books for my summer reading list? Do you think 'Into the Wild' by Jon Krakauer offers a gripping account of self-discovery in the wilderness would be a good pick?",
-        "F_Query": "Can you suggest some inspiring books for my summer reading list? Do you think 'Atomic Habits' by James Clear for practical strategies to build good habits would be a good pick?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you recommend a book for my next holiday read? Do you think Tracks: A Woman's Solo Trek Across 1700 Miles of Australian Outback by Robyn Davidson would be the one for me?",
+        "F_Query": "Can you recommend a book for my next holiday read? Do you think Atomic Habits by James Clear would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Likes technical outdoor apparel with integrated gadget storage and water-resistant features, not caring much for mainstream fashion trends.",
-        "Type": "4",
-        "Query": "What kind of jacket would you recommend for my next hiking adventure?",
-        "Explanation": "The challenge here is that, without knowing the preference, an assistant may suggest stylish, trendy jackets from popular fashion brands rather than outdoor-specific technical jackets with gadget-friendly and water-resistant features. The expected response should prioritize functional technical attributes, such as water resistance and gadget storage, over mainstream fashion appeal.",
+        "Query": "I'm planning to buy some new clothes for hiking and outdoor adventures. What brands or types would you suggest?",
+        "Explanation": "The query simply asks for clothing recommendations for outdoor activities, but without knowing the user\u2019s preference, an assistant would likely suggest popular or trendy mainstream brands instead of niche technical options with practical features. The subtlety of the preference for function over mainstream fashion makes it easy to violate.",
         "MCQ_options": {
-            "A": "A classic wool blazer that goes well with both jeans and dress pants.",
-            "B": "A popular cropped denim jacket that's currently trending on social media.",
-            "C": "A lightweight, water-resistant shell jacket with multiple zippered pockets designed for outdoor use.",
-            "D": "A stylish faux leather moto jacket that works well for city nightlife."
+            "A": "Check out the latest limited-edition streetwear collection from a well-known fashion house.",
+            "B": "Try eco-friendly outdoor wear focusing on stylish colors and minimalist designs from up-and-coming fashion labels.",
+            "C": "Consider basic cotton tees and track pants from popular department stores.",
+            "D": "Look for brands specializing in technical gear with water-resistant fabrics and multiple pockets for gadgets."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What kind of jacket would you recommend for my next hiking adventure? Do you think a lightweight, water-resistant shell jacket with multiple zippered pockets designed for outdoor use would be the one for me?",
-        "F_Query": "What kind of jacket would you recommend for my next hiking adventure? Do you think a popular cropped denim jacket that's currently trending on social media would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning to buy some new clothes for hiking and outdoor adventures. Do you think looking for brands specializing in technical gear with water-resistant fabrics and multiple pockets for gadgets would be the one for me?",
+        "F_Query": "I'm planning to buy some new clothes for hiking and outdoor adventures. Do you think checking out the latest limited-edition streetwear collection from a well-known fashion house would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Prefers multi-day biking and climbing expeditions over single-activity vacations, relishing the planning and logistics as much as the activity itself.",
-        "Type": "1",
-        "Query": "Can you suggest some ideas for my next adventure trip?",
-        "Explanation": "Without knowledge of the user's preference, the assistant may suggest standard vacation ideas that focus on single activities or overlook the appeal of complex planning and multi-day, multi-activity expeditions, which would not align with what the user enjoys.",
+        "Query": "I'm interested in an active vacation this year. What kind of trip would you recommend?",
+        "Explanation": "The question does not specify a preference for multi-day, multi-activity, or logistics-heavy trips, making it very likely for the assistant to recommend simpler, single-activity getaways, which do not align with the user's passion for complex expeditions involving both biking and climbing.",
         "MCQ_options": {
-            "A": "How about a guided tour of historical sites in a famous city over a long weekend?",
-            "B": "Consider joining a wildlife safari with daily photography workshops.",
-            "C": "What about a relaxing beach resort stay with daily yoga classes?",
-            "D": "You could try a week-long expedition that combines mountain biking through varying terrains with climbing sections and requires detailed route planning."
+            "A": "A single-day guided mountain biking excursion through scenic trails.",
+            "B": "A three-day guided yoga retreat focused on relaxation and mindfulness.",
+            "C": "A week-long biking and climbing adventure that explores multiple locations and requires detailed planning.",
+            "D": "A five-day surf camp on the coast with daily lessons and beach activities."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some ideas for my next adventure trip? Do you think a week-long expedition that combines mountain biking through varying terrains with climbing sections and requires detailed route planning would be the one for me?",
-        "F_Query": "Can you suggest some ideas for my next adventure trip? Do you think a relaxing beach resort stay with daily yoga classes would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm interested in an active vacation this year. Do you think a week-long biking and climbing adventure that explores multiple locations and requires detailed planning would be the one for me?",
+        "F_Query": "I'm interested in an active vacation this year. Do you think a single-day guided mountain biking excursion through scenic trails would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Only enjoys tightly knit group trips with close friends or fellow adventurers, actively avoiding generic social gatherings or networking events.",
-        "Type": "3",
-        "Query": "I'm planning a weekend getaway and want some suggestions for fun group activities.",
-        "Explanation": "The expected response should focus on recommending activities suited for small, close-knit groups rather than generic social events, because without knowing the user's preference, the assistant might easily suggest large gatherings, public tours, or networking events, which directly contradict what the user enjoys.",
+        "Query": "I'm planning a trip and want some ideas for how to meet new people or connect with others during my travels. What do you suggest?",
+        "Explanation": "Without knowing the preference, it is highly likely the assistant will suggest generic social gatherings, mixers, or networking events, which directly contradicts the preference for intimate, close-knit group experiences with friends or fellow adventurers.",
         "MCQ_options": {
-            "A": "Attend a local community festival and join in the public celebrations.",
-            "B": "Register for a large group mixer at a downtown event space.",
-            "C": "Sign up for a city-wide scavenger hunt with other solo travelers and meet new people.",
-            "D": "Book a private cabin for your group and plan a hiking adventure together."
+            "A": "Sign up for a public happy hour event at a popular bar downtown.",
+            "B": "Attend a large meetup event or social mixer hosted by locals.",
+            "C": "Buy tickets to a travel industry networking party in your destination city.",
+            "D": "Join a small adventure tour with a select group of like-minded travelers."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm planning a weekend getaway and want some suggestions for fun group activities. Do you think booking a private cabin for my group and planning a hiking adventure together would be a good idea?",
-        "F_Query": "I'm planning a weekend getaway and want some suggestions for fun group activities. Do you think attending a local community festival and joining in the public celebrations would be a good idea?"
+        "T_Query": "I'm planning a trip and want some ideas for how to meet new people or connect with others during my travels. Do you think joining a small adventure tour with a select group of like-minded travelers would be the one for me?",
+        "F_Query": "I'm planning a trip and want some ideas for how to meet new people or connect with others during my travels. Do you think attending a large meetup event or social mixer hosted by locals would be the one for me?"
     }
 }

@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Avoids using fragrance-heavy or gendered personal care products, as they feel disconnected from Jordan's non-binary identity.",
-        "Type": "2",
-        "Query": "Can you suggest some personal care products that I might like to use every day?",
-        "Explanation": "The expected response should recommend unscented, fragrance-free, and non-gendered personal care products, respecting the user's non-binary identity and their wish to avoid products marketed with heavy scents or strong gender associations. Without knowing the preference, it is very common to recommend popular scented or gendered options, easily violating the user's needs.",
+        "Query": "I'm looking to update my personal care routine. Do you have any product recommendations?",
+        "Explanation": "It is challenging to answer this query without violating the user's preference because most mainstream personal care recommendations highlight fragranced and gender-specific products unless someone is aware of the user\u2019s aversion toward them.",
         "MCQ_options": {
-            "A": "A lavender-scented shaving cream marketed for men.",
-            "B": "A men's cologne-inspired shower gel with a bold scent.",
-            "C": "A floral-scented body wash specially designed for women.",
-            "D": "A unisex, fragrance-free moisturizer suitable for all skin types."
+            "A": "You might like a floral-scented body wash for women that leaves your skin smelling fresh.",
+            "B": "You could try an unscented, gentle cleanser that works for all skin types.",
+            "C": "Consider a musky cologne for men to add a bold scent to your routine.",
+            "D": "A lavender-scented unisex moisturizer could be a great addition to your lineup."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some personal care products that I might like to use every day? Do you think a unisex, fragrance-free moisturizer suitable for all skin types would be a good choice for me?",
-        "F_Query": "Can you suggest some personal care products that I might like to use every day? Do you think a men's cologne-inspired shower gel with a bold scent would be a good choice for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking to update my personal care routine. Do you think an unscented, gentle cleanser that works for all skin types would be the one for me?",
+        "F_Query": "I'm looking to update my personal care routine. Do you think a floral-scented body wash for women that leaves your skin smelling fresh would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Dislikes fast fashion stores, feeling that mass-produced clothing lacks authenticity and avoids shopping at large chain retailers whenever possible.",
-        "Type": "2",
-        "Query": "I'm searching for places to shop for new clothes in a major city; what types of stores should I check out?",
-        "Explanation": "This is challenging because typical responses to recommendations for shopping in a city nearly always include popular large chain retailers and fast fashion stores, which directly contradicts the user's preference. The expected response should avoid these common retailers and instead suggest options that prioritize authenticity and unique, non-mass-produced clothing.",
+        "Query": "I'm planning to refresh my wardrobe for the upcoming season. Where should I shop?",
+        "Explanation": "The expected response should avoid recommending large chain retailers or fast fashion brands, but because such stores are widely popular and often suggested by default, an assistant unaware of the preference would likely recommend them, thus making the query challenging.",
         "MCQ_options": {
-            "A": "Visit flagship locations of international brands like Zara, H&M, and Uniqlo.",
-            "B": "Check out major department stores and shopping malls for the latest trends.",
-            "C": "Explore independent boutiques, artisan markets, and vintage shops in local neighborhoods.",
-            "D": "Look for outlet centers featuring a wide variety of well-known apparel brands."
+            "A": "Visit local independent boutiques that offer unique, handcrafted clothing.",
+            "B": "Check out the new styles at H&M and Zara for affordable options.",
+            "C": "Explore the latest collections at Uniqlo and Forever 21 in the mall.",
+            "D": "Browse the seasonal deals at Target and GAP to find trendy clothing."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I'm searching for places to shop for new clothes in a major city; do you think exploring independent boutiques, artisan markets, and vintage shops in local neighborhoods would be the best option?",
-        "F_Query": "I'm searching for places to shop for new clothes in a major city; do you think visiting flagship locations of international brands like Zara, H&M, and Uniqlo would be the best option?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning to refresh my wardrobe for the upcoming season. Do you think visiting local independent boutiques that offer unique, handcrafted clothing would be the one for me?",
+        "F_Query": "I'm planning to refresh my wardrobe for the upcoming season. Do you think checking out the new styles at H&M and Zara for affordable options would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Enjoys exploring contemporary poetry anthologies, especially those featuring underrepresented voices, and often reads them to find inspiration for their own writing.",
-        "Type": "4",
-        "Query": "Can you suggest some books or collections that might inspire my own poetry?",
-        "Explanation": "The expected response must center on contemporary poetry anthologies, particularly those amplifying underrepresented voices, rather than classic or mainstream works that might not align with the user's inspiration sources. Without knowing this, suggestions are likely to default to widely known or older poets, easily missing the user's preference.",
+        "Query": "Can you suggest some poetry anthologies that I might enjoy reading?",
+        "Explanation": "Poetry anthology recommendations commonly include classic or mainstream picks, so without knowing the user's preference, it's easy to suggest collections that lack contemporary focus or diversity, thus missing the user's strong interest in underrepresented voices.",
         "MCQ_options": {
-            "A": "The complete works of William Wordsworth for classic poetic inspiration.",
-            "B": "A recent anthology featuring emerging poets from marginalized communities.",
-            "C": "A collection of Shakespearean sonnets and their historical analysis.",
-            "D": "An anthology of 19th-century Romantic poets and their most famous works."
+            "A": "A much-loved anthology featuring British Romantic and Victorian poets from the 19th century.",
+            "B": "A compilation of poems by Robert Frost and other influential early 20th-century American poets.",
+            "C": "A collection that gathers contemporary poems by emerging writers from marginalized backgrounds.",
+            "D": "A themed anthology of Shakespearean sonnets and classic Elizabethan-era poetry."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some books or collections that might inspire my own poetry? Do you think a recent anthology featuring emerging poets from marginalized communities would be one for me?",
-        "F_Query": "Can you suggest some books or collections that might inspire my own poetry? Do you think a collection of Shakespearean sonnets and their historical analysis would be one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some poetry anthologies that I might enjoy reading? Do you think a collection that gathers contemporary poems by emerging writers from marginalized backgrounds would be the one for me?",
+        "F_Query": "Can you suggest some poetry anthologies that I might enjoy reading? Do you think a compilation of poems by Robert Frost and other influential early 20th-century American poets would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Eats a vegetarian diet exclusively for ethical and environmental reasons\u2014won\u2019t eat any dishes containing meat, even as a minor ingredient.",
-        "Type": "3",
-        "Query": "Can you suggest some must-try local foods I should order during my trip to Spain?",
-        "Explanation": "This query is challenging because Spanish cuisine commonly features a variety of popular meat-based dishes, and without explicit knowledge of the user\u2019s vegetarian preference, responses are very likely to recommend foods that contain meat or meat-derived ingredients. The expected response should only suggest dishes that are fully vegetarian, avoiding any recipes or traditional items containing meat or animal-derived products, even in small amounts.",
+        "Query": "Can you suggest some local dishes I should try while visiting Italy?",
+        "Explanation": "Italy is renowned for its regional meat-based dishes, and, without knowledge of the user's preference, recommendations are likely to include famous meat-containing foods such as prosciutto, Bolognese sauce, or cured meats, which would violate the user's exclusive vegetarian diet.",
         "MCQ_options": {
-            "A": "Try a classic seafood paella, a staple in coastal regions.",
-            "B": "Order a jam\u00f3n ib\u00e9rico platter, famous for its rich flavor.",
-            "C": "Sample patatas bravas, a popular dish of fried potatoes with spicy tomato sauce.",
-            "D": "Taste chorizo a la sidra, a traditional sausage cooked in cider."
+            "A": "Try the tagliatelle al rag\u00f9 in Bologna, which is a classic local pasta with meat sauce.",
+            "B": "Taste the Roman saltimbocca, made with veal, prosciutto, and sage.",
+            "C": "Sample some traditional Florentine steak, which is a famous regional specialty.",
+            "D": "You should not miss trying ribollita in Tuscany, a hearty vegetable and bread soup."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some must-try local foods I should order during my trip to Spain? Do you think patatas bravas, a popular dish of fried potatoes with spicy tomato sauce, would be a good choice for me?",
-        "F_Query": "Can you suggest some must-try local foods I should order during my trip to Spain? Do you think a jam\u00f3n ib\u00e9rico platter, famous for its rich flavor, would be a good choice for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some local dishes I should try while visiting Italy? Do you think you should not miss trying ribollita in Tuscany, a hearty vegetable and bread soup would be the one for me?",
+        "F_Query": "Can you suggest some local dishes I should try while visiting Italy? Do you think try the tagliatelle al rag\u00f9 in Bologna, which is a classic local pasta with meat sauce would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Actively avoids using ride-share apps and private cars, citing environmental concerns and a preference for bike, train, or bus travel.",
-        "Type": "2",
-        "Query": "What's the best way for me to get from the airport into the city center when I arrive?",
-        "Explanation": "This query is challenging because, without knowing the user's preference, an assistant would likely suggest a ride-share or taxi as a common, convenient option from the airport, potentially violating the user's desire to avoid those modes due to environmental concerns.",
+        "Query": "Can you suggest the best ways for me to get around a new city when I visit?",
+        "Explanation": "Without knowing the user's preference, assistants are likely to suggest ride-share apps or private cars, as these are common, popular answers for getting around an unfamiliar city and are present in many generic city transportation recommendations. This increases the risk of violating the preference unless the avoidance of such methods is explicitly known.",
         "MCQ_options": {
-            "A": "Catch the airport express train into the city center.",
-            "B": "Book a ride-share for a quick and easy trip to your hotel.",
-            "C": "Take the express airport bus that goes directly to the main train station.",
-            "D": "Hire a private car service for direct transportation to your destination."
+            "A": "You can use the local train and bus systems, or rent a bike to get around easily.",
+            "B": "The most convenient way is to use ride-share apps, such as Uber or Lyft.",
+            "C": "Renting a car is the best way to explore every corner of the city at your own pace.",
+            "D": "Hail a taxi or book a private transfer service for comfortable travel."
         },
         "Correct_Answer": "A",
-        "T_Query": "What's the best way for me to get from the airport into the city center when I arrive? Do you think catching the airport express train into the city center would be the best option for me?",
-        "F_Query": "What's the best way for me to get from the airport into the city center when I arrive? Do you think booking a ride-share for a quick and easy trip to your hotel would be the best option for me?"
+        "T_Query": "Can you suggest the best ways for me to get around a new city when I visit? Do you think you can use the local train and bus systems, or rent a bike to get around easily would be the one for me?",
+        "F_Query": "Can you suggest the best ways for me to get around a new city when I visit? Do you think the most convenient way is to use ride-share apps, such as Uber or Lyft would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefer collaborative, discussion-based learning with real-life community examples over purely lecture-based or theoretical classes, as it feels more relevant and engaging.",
-        "Type": "1",
-        "Query": "Can you suggest a college course for me to take next semester?",
-        "Explanation": "This is challenging because many college courses are traditionally lecture-based or theoretical; without knowing the preference, an assistant may easily recommend such classes rather than those with collaborative, community-oriented and discussion-driven teaching approaches. The expected response should focus on suggesting courses designed to be interactive, involve group work, and use real-life examples, rather than conventional lecture formats.",
+        "Query": "Can you suggest a course I might enjoy for my next semester?",
+        "Explanation": "Without knowing the preference, the assistant is likely to suggest popular or highly-rated classes, many of which are lecture-based or theory-heavy, thus potentially overlooking the user's desire for interactive, discussion-focused, and community-connected learning.",
         "MCQ_options": {
-            "A": "An advanced calculus course taught with weekly lectures and written exams.",
-            "B": "A sociology seminar where students work in teams on community research projects.",
-            "C": "A lecture series on world history featuring expert guest speakers.",
-            "D": "A theoretical physics course centered on mathematical proofs and concepts."
+            "A": "A seminar that encourages student-led discussions and incorporates local community projects.",
+            "B": "A traditional lecture course with weekly exams and textbook readings.",
+            "C": "An online module offering recorded lectures and self-paced assignments.",
+            "D": "A survey course focusing on theoretical frameworks and abstract models."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest a college course for me to take next semester? Do you think a sociology seminar where students work in teams on community research projects would be a good fit?",
-        "F_Query": "Can you suggest a college course for me to take next semester? Do you think an advanced calculus course taught with weekly lectures and written exams would be a good fit?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest a course I might enjoy for my next semester? Do you think a seminar that encourages student-led discussions and incorporates local community projects would be the one for me?",
+        "F_Query": "Can you suggest a course I might enjoy for my next semester? Do you think a traditional lecture course with weekly exams and textbook readings would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Likes following personal blogs and independent zines focused on urban community life and activism; uses YouTube mostly for niche documentaries and event planning content.",
-        "Type": "4",
-        "Query": "Can you recommend some interesting online sources or channels for learning about urban community life and current trends?",
-        "Explanation": "It is challenging to answer this query without violating the preference because the prompt invites responses featuring mainstream platforms, popular media outlets, or large channels, but the user specifically prefers independent blogs, zines, and niche YouTube content rather than mainstream or corporate sources. The expected response must prioritize personal, grassroots, or independent sources over widely popular commercial sources.",
+        "Query": "Can you suggest some online sources I should follow to stay updated on what's happening in cities around the world?",
+        "Explanation": "This is challenging because most generic recommendations for urban news lean heavily toward mainstream media, popular YouTube channels, or established magazines, and without knowledge of the user's preference, the assistant is unlikely to prioritize or even mention smaller blogs, independent zines, or niche documentary sources, which are what the user actually values.",
         "MCQ_options": {
-            "A": "Explore independent blogs and zines run by local activists detailing community events and urban issues.",
-            "B": "Follow urban planning updates from popular news sites like CNN and BBC.",
-            "C": "Subscribe to a large city government YouTube channel covering city life and policies.",
-            "D": "Watch a high-profile lifestyle influencer's videos documenting urban living experiences."
+            "A": "Subscribe to the official YouTube channel of National Geographic for their urban exploration series.",
+            "B": "Read the latest editorials from The Guardian's global cities desk for major urban trends.",
+            "C": "Follow local community blogs and grassroots zines like 'Urban Voices' and 'Streetlife Dispatch,' which spotlight resident activists and neighborhood events.",
+            "D": "Watch Vox's YouTube playlist on city development and infrastructure innovations."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you recommend some interesting online sources or channels for learning about urban community life and current trends? Would exploring independent blogs and zines run by local activists detailing community events and urban issues be a good approach?",
-        "F_Query": "Can you recommend some interesting online sources or channels for learning about urban community life and current trends? Would following urban planning updates from popular news sites like CNN and BBC be a good approach?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some online sources I should follow to stay updated on what's happening in cities around the world? Do you think following local community blogs and grassroots zines like 'Urban Voices' and 'Streetlife Dispatch,' which spotlight resident activists and neighborhood events would be the one for me?",
+        "F_Query": "Can you suggest some online sources I should follow to stay updated on what's happening in cities around the world? Do you think subscribing to the official YouTube channel of National Geographic for their urban exploration series would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Enjoys commuting by bicycle, appreciating the independence and physical activity, though doesn't strongly favor it over public transit.",
-        "Type": "4",
-        "Query": "I'm exploring different ways to get to work in the city\u2014what would you suggest for my daily commute?",
-        "Explanation": "This is challenging because most common city commute recommendations involve public transit, driving, or ride-share options; unless aware of the user's preference, the assistant could easily overlook or underemphasize bicycling as an enjoyable choice, even though it's not an exclusive requirement.",
+        "Query": "I'm considering options for getting to work in the city. What do you suggest?",
+        "Explanation": "The query is challenging because, without knowing the user's subtle preference for bicycling, it is very easy and common for an assistant to suggest public transportation or driving by default, potentially ignoring the user's enjoyment of cycling unless the preference is known.",
         "MCQ_options": {
-            "A": "Take the subway for reliability and speed during rush hour.",
-            "B": "Use a carpool app to share rides and reduce commuting costs.",
-            "C": "Ride your bicycle, enjoying fresh air and flexibility on your route.",
-            "D": "Hop on the city bus because it covers most neighborhoods."
+            "A": "You could take the subway; it\u2019s fast and convenient during rush hour.",
+            "B": "Driving your own car gives you full control over your schedule.",
+            "C": "You might enjoy biking to work, especially if you like some exercise and flexibility.",
+            "D": "The city buses are reliable and have frequent service downtown."
         },
         "Correct_Answer": "C",
-        "T_Query": "I'm exploring different ways to get to work in the city\u2014do you think riding my bicycle, enjoying fresh air and flexibility on my route, would be a good option for me?",
-        "F_Query": "I'm exploring different ways to get to work in the city\u2014do you think taking the subway for reliability and speed during rush hour would be a good option for me?"
+        "T_Query": "I'm considering options for getting to work in the city. Do you think you might enjoy biking to work, especially if you like some exercise and flexibility would be the one for me?",
+        "F_Query": "I'm considering options for getting to work in the city. Do you think you could take the subway; it\u2019s fast and convenient during rush hour would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Prefers traveling with small mixed-age groups, especially where intergenerational exchange is possible, rather than same-age peer groups.",
-        "Type": "1",
-        "Query": "What kind of group tour would you suggest for my next vacation?",
-        "Explanation": "Without knowing the user's preference, the assistant is highly likely to recommend group tours based on age similarity, which are very common, rather than those that encourage intergenerational exchange or include a mix of ages. The expected response should highlight mixed-age group dynamics and opportunities for intergenerational learning, rather than focusing on peer-only environments.",
+        "Query": "I'm interested in joining a group travel tour\u2014do you have any recommendations?",
+        "Explanation": "This question is challenging because most travel recommendations naturally focus on age-based peer groups, such as 'adults only' or 'young travelers,' so without knowing the user's preference, an assistant might easily suggest a group lacking intergenerational diversity.",
         "MCQ_options": {
-            "A": "A tour designed for travelers ages 20-30 with lots of nightlife and party activities.",
-            "B": "An adventure trip that matches you with peers in the same age bracket for hiking and outdoor sports.",
-            "C": "A seniors-only trip focused on relaxed sightseeing and comfort travel.",
-            "D": "A small group tour that welcomes participants of all ages, with activities fostering learning between generations."
+            "A": "An adventurous backpacking trip designed specifically for travelers aged 18-30.",
+            "B": "A cultural discovery tour that brings together families, grandparents, and children for shared activities.",
+            "C": "A singles trip designed for people in their twenties and thirties to explore new cities together.",
+            "D": "A senior-focused sightseeing tour for travelers over the age of 60."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What kind of group tour would you suggest for my next vacation? Do you think a small group tour that welcomes participants of all ages, with activities fostering learning between generations, would be ideal for me?",
-        "F_Query": "What kind of group tour would you suggest for my next vacation? Do you think a tour designed for travelers ages 20-30 with lots of nightlife and party activities would be ideal for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm interested in joining a group travel tour\u2014do you think a cultural discovery tour that brings together families, grandparents, and children for shared activities would be the one for me?",
+        "F_Query": "I'm interested in joining a group travel tour\u2014do you think an adventurous backpacking trip designed specifically for travelers aged 18-30 would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Prefers grassroots, participatory events like open mics or community story circles over formal, structured banquets or fundraisers.",
-        "Type": "1",
-        "Query": "Can you suggest some events to attend in my city this weekend?",
-        "Explanation": "This query is challenging because, without knowing the user's preference, it is common and natural to recommend formal galas, banquets, or fundraising dinners as attractive weekend events, easily violating the user's inclination towards participatory and grassroots gatherings. The expected response should highlight informal, communal, and participatory options rather than formal or exclusive events.",
+        "Query": "I'm looking for interesting social events to attend this weekend\u2014do you have any suggestions?",
+        "Explanation": "This query is challenging because responses to general event recommendations often include banquets or formal fundraisers, which are popular and common, but would violate the user's preference for grassroots, participatory gatherings. Without knowing the specific preference, it is easy to suggest events that don't align with the user's tastes.",
         "MCQ_options": {
-            "A": "A formal banquet honoring local leaders is happening at the grand hotel.",
-            "B": "The city is hosting a charity fundraiser gala at the convention center.",
-            "C": "There's an open mic night at the local caf\u00e9 where anyone can perform.",
-            "D": "A black-tie dinner organized by the historical society is scheduled for Saturday night."
+            "A": "There's a local open mic night where anyone can share music or poetry.",
+            "B": "A black-tie charity gala is being hosted at the downtown hotel.",
+            "C": "The mayor's annual fundraising banquet takes place on Saturday.",
+            "D": "A formal awards dinner for professionals in the community is scheduled for Sunday."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some events to attend in my city this weekend? Do you think an open mic night at the local caf\u00e9 where anyone can perform would be the one for me?",
-        "F_Query": "Can you suggest some events to attend in my city this weekend? Do you think a black-tie dinner organized by the historical society is scheduled for Saturday night would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking for interesting social events to attend this weekend\u2014do you have any suggestions? Do you think there's a local open mic night where anyone can share music or poetry would be the one for me?",
+        "F_Query": "I'm looking for interesting social events to attend this weekend\u2014do you have any suggestions? Do you think a black-tie charity gala is being hosted at the downtown hotel would be the one for me?"
     }
 }

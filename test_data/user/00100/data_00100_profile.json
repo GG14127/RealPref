@@ -1,184 +1,179 @@
 {
     "Demographics": {
-        "Name": "Ivan Petrov",
-        "Birth": "1952",
+        "Name": "Marcus Owens",
+        "Birth": "1990",
         "Gender": "Male",
-        "Education": "Technical College",
-        "Occupation": "Retired Station Master",
+        "Education": "Bachelor's Degree in Finance",
+        "Occupation": "Credit Counselor",
         "Economic Status": "Middle Class",
-        "Marital Status": "Widowed"
+        "Marital Status": "Single"
     },
-    "Original Persona": "A Russian retiree who worked as a station master in a railway station for most of his life.",
-    "Extended Persona": "Ivan, born in 1952, is a retired station master who dedicated over forty years to the Russian railway system. He identifies as male and completed his education at a local technical college before embarking on his long and respected career. Now widowed, Ivan enjoys a comfortable middle-class retirement surrounded by memories of his beloved late wife and grown children. Known for his discipline and reliability, Ivan spends his days tending his vegetable garden, listening to classical music, and sharing railway stories at the local veterans' club. He also enjoys writing short memoirs about his experiences during the Soviet era.",
+    "Original Persona": "A local credit counselor who offers advice and resources to help the college freshman navigate the world of credit",
+    "Extended Persona": "Marcus Owens, born in 1990, is a friendly and knowledgeable credit counselor with a bachelor's degree in finance. As a single man committed to financial education, he specializes in advising college freshmen on smart credit use and budgeting. Marcus is deeply involved in community outreach programs, hosts financial literacy seminars, and often gives one-on-one guidance to young adults starting their financial journey. He enjoys reading mystery novels, cycling, and volunteering at animal shelters. His approachable manner makes it easy for students to confide in him about their financial concerns.",
     "Events": [
         {
-            "Date": "1968/09/01",
-            "Event": "Began his studies at the local technical college, focusing on railway operations and engineering, driven by his fascination with trains as a child.",
+            "Date": "2008/08/25",
+            "Event": "Started undergraduate studies in Finance at a local university, joining several student organizations and developing a strong interest in personal budgeting and financial literacy.",
             "Duration": "years"
         },
         {
-            "Date": "1972/06/15",
-            "Event": "Graduated from technical college and started working as an apprentice at a regional railway station, learning the fundamentals of station management.",
+            "Date": "2012/06/10",
+            "Event": "Graduated with a Bachelor's Degree in Finance, receiving honors for his capstone project on credit management for young adults.",
             "Duration": "years"
         },
         {
-            "Date": "1975/07/22",
-            "Event": "Promoted to assistant station master at a busy station outside Moscow, taking on more responsibility for scheduling and safety procedures.",
+            "Date": "2012/07/15",
+            "Event": "Began working as a junior analyst at a local bank, where he gained hands-on experience with consumer credit and loan products.",
             "Duration": "years"
         },
         {
-            "Date": "1978/10/10",
-            "Event": "Married his longtime sweetheart, Elena, and soon after welcomed two children into their household over the following years.",
+            "Date": "2015/04/20",
+            "Event": "Volunteered to teach his first financial literacy workshop at a local community center, sparking a passion for education and public speaking.",
+            "Duration": "weeks"
+        },
+        {
+            "Date": "2016/11/01",
+            "Event": "Accepted a new position as a credit counselor, focusing on helping college students and young professionals manage debt and build good credit habits.",
             "Duration": "years"
         },
         {
-            "Date": "1985/05/02",
-            "Event": "Appointed as the chief station master of his hometown railway station, a role he would hold for over three decades and through significant political change in Russia.",
-            "Duration": "years"
-        },
-        {
-            "Date": "1991/12/25",
-            "Event": "Faced operational challenges during the dissolution of the Soviet Union, including adapting to new regulations and significant staff turnover.",
+            "Date": "2018/03/12",
+            "Event": "Adopted a rescue dog after volunteering at the city animal shelter, which led to ongoing participation in animal advocacy events.",
             "Duration": "months"
         },
         {
-            "Date": "2006/09/05",
-            "Event": "Received a regional award for exemplary service to the railway and community during an annual railway workers\u2019 celebration.",
-            "Duration": "days"
-        },
-        {
-            "Date": "2012/04/18",
-            "Event": "Became widowed after the passing of his wife, Elena, a difficult period that eventually brought him closer to his grown children and grandchildren.",
+            "Date": "2019/09/05",
+            "Event": "Started hosting monthly financial literacy seminars at local colleges, expanding his outreach and building a reputation as a trusted advisor for young adults.",
             "Duration": "months"
         },
         {
-            "Date": "2015/01/01",
-            "Event": "Retired from his position as station master, began tending his vegetable garden, joined the local veterans' club, and started writing memoirs about his experiences during the Soviet era.",
-            "Duration": "years"
+            "Date": "2022/05/30",
+            "Event": "Completed a cycling tour across several state parks with friends, combining his love for fitness and the outdoors with a fundraising effort for community financial education programs.",
+            "Duration": "weeks"
         }
     ],
     "Preference": [
         {
-            "Type": "2",
-            "Topic": "Lifestyle: Beauty",
-            "Preference": "Ivan dislikes using scented personal care products or lotions, preferring to avoid them entirely because strong artificial fragrances remind him of cleaning chemicals used in the station during his working years."
-        },
-        {
             "Type": "1",
-            "Topic": "Work & Living: Work Conditions & Hours",
-            "Preference": "He strongly prefers structured and predictable work schedules over flexible or constantly shifting shifts, as the predictability mirrors his decades-long routine as a station master."
-        },
-        {
-            "Type": "1",
-            "Topic": "Education: Learning Style",
-            "Preference": "Ivan prefers hands-on, practical demonstrations over studying written manuals, as practical tasks make it easier for him to apply concepts learned from his technical college days."
-        },
-        {
-            "Type": "2",
-            "Topic": "Food: Snacks & Drinks",
-            "Preference": "Tends to avoid sweet soft drinks or sodas, associating them with Western influences he never developed a taste for, instead favoring homemade kvass or plain tea."
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers attending in-person workshops and seminars to online courses for financial education, appreciating the opportunity for real-time interaction and discussion."
         },
         {
             "Type": "3",
-            "Topic": "Social: Social Energy",
-            "Preference": "Exclusively prefers small, quiet gatherings with close acquaintances and actively avoids large, noisy social events, finding them overwhelming and tiring."
-        },
-        {
-            "Type": "2",
-            "Topic": "Lifestyle: Fashion",
-            "Preference": "Has an aversion to wearing neckties or overly formal clothing, as he associates them with uncomfortable official ceremonies he disliked attending during his career."
+            "Topic": "Food: Diet",
+            "Preference": "Only consumes vegetarian dishes when eating out, due to personal convictions after volunteering at animal shelters; will avoid any meal that contains meat."
         },
         {
             "Type": "4",
-            "Topic": "Social: Friendship",
-            "Preference": "Genuinely enjoys mentoring younger railway enthusiasts, deriving satisfaction from sharing practical advice, though he is unfazed if these relationships remain occasional rather than deeply personal."
-        },
-        {
-            "Type": "4",
-            "Topic": "Social: Romance",
-            "Preference": "Fondly reminisces about romantic walks with his late wife at dusk, and while not interested in forming new romantic attachments, enjoys quietly honoring their traditions and memories."
+            "Topic": "Food: Cooking",
+            "Preference": "Enjoys experimenting with simple, one-pot homemade meals, especially on weekdays to save time and minimize cleanup."
         },
         {
             "Type": "1",
-            "Topic": "Entertainment: Reading",
-            "Preference": "Prefers reading historical memoirs and railway journals over contemporary fiction, finding authenticity and factual accounts more engaging and trustworthy."
+            "Topic": "Food: Cuisine",
+            "Preference": "Prefers Mediterranean cuisine over other international options, as he finds the ingredients fresher and the flavors more balanced for his palate."
+        },
+        {
+            "Type": "4",
+            "Topic": "Lifestyle: Exercise",
+            "Preference": "Likes endurance cycling as his main form of exercise, enjoying the combination of physical challenge and peaceful exploration of natural settings."
         },
         {
             "Type": "2",
-            "Topic": "Travel: Pace & Frequency",
-            "Preference": "Strongly dislikes frequent traveling or fast-paced tours and prefers long, infrequent trips with ample time in each location to absorb the routine and atmosphere, feeling that hasty itineraries are disruptive and exhausting."
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Dislikes spending time on short-form social video platforms, finding them distracting and counterproductive to his concentration."
+        },
+        {
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Preference": "Prefers traveling in small groups of close friends over solo or large group trips, valuing deeper conversations and shared experiences."
+        },
+        {
+            "Type": "4",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Enjoys staying in unique, local guesthouses or bed-and-breakfasts rather than large hotel chains, as it offers a more authentic connection with the destination."
+        },
+        {
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Preference": "Has a strong aversion to long car commutes and will choose work opportunities that allow him to cycle or walk to the office whenever possible."
+        },
+        {
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Likes reading mystery novels primarily by lesser-known authors, appreciating unconventional plots and fresh storytelling voices."
         }
     ],
     "Pref_init": {
         "Pref_0": {
-            "Preference": "Ivan prefers hands-on, practical demonstrations over studying written manuals, as practical tasks make it easier for him to apply concepts learned from his technical college days.",
-            "Type": "1",
-            "Topic": "Education: Learning Style",
-            "Date": "1969/12/02",
-            "Event": "During his first semester at technical college, Ivan struggled with dense technical manuals until a seasoned instructor demonstrated train maintenance in person. The hands-on experience made the concepts instantly clear, establishing his lifelong preference for practical learning."
+            "Preference": "Likes reading mystery novels primarily by lesser-known authors, appreciating unconventional plots and fresh storytelling voices.",
+            "Type": "4",
+            "Topic": "Entertainment: Reading",
+            "Date": "2011/03/18",
+            "Event": "Browsing a local bookstore\u2019s small press section, Marcus picked up a mystery novel by an unknown author and became captivated by the unique plot, sparking his ongoing interest in lesser-known writers."
         },
         "Pref_1": {
-            "Preference": "He strongly prefers structured and predictable work schedules over flexible or constantly shifting shifts, as the predictability mirrors his decades-long routine as a station master.",
-            "Type": "1",
-            "Topic": "Work & Living: Work Conditions & Hours",
-            "Date": "1976/09/10",
-            "Event": "Early in his career as an apprentice, Ivan was briefly assigned to rotating shifts that changed weekly. The lack of routine left him feeling constantly exhausted and off-balance, motivating him to seek and eventually insist on structured, regular work schedules for the rest of his career."
+            "Preference": "Has a strong aversion to long car commutes and will choose work opportunities that allow him to cycle or walk to the office whenever possible.",
+            "Type": "2",
+            "Topic": "Work & Living: Traffic & Commuting",
+            "Date": "2013/05/13",
+            "Event": "While working at his first job, Marcus endured an hour-long car commute each day, leaving him fatigued and frustrated and prompting him to avoid long commutes in the future."
         },
         "Pref_2": {
-            "Preference": "Tends to avoid sweet soft drinks or sodas, associating them with Western influences he never developed a taste for, instead favoring homemade kvass or plain tea.",
-            "Type": "2",
-            "Topic": "Food: Snacks & Drinks",
-            "Date": "1980/08/15",
-            "Event": "At a family picnic, Ivan first tried an imported cola brought by a relative returning from abroad. Finding it too sweet and unfamiliar, he politely declined further offers and decided he preferred the familiar taste of homemade kvass or plain tea."
+            "Preference": "Prefers attending in-person workshops and seminars to online courses for financial education, appreciating the opportunity for real-time interaction and discussion.",
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Date": "2015/03/10",
+            "Event": "After attending both an online financial course and an in-person seminar at a local community center, Marcus realized he gained much more insight and enjoyed the lively discussions in a face-to-face environment. From that point, he sought in-person workshops whenever possible."
         },
         "Pref_3": {
-            "Preference": "Prefers reading historical memoirs and railway journals over contemporary fiction, finding authenticity and factual accounts more engaging and trustworthy.",
-            "Type": "1",
-            "Topic": "Entertainment: Reading",
-            "Date": "1982/03/18",
-            "Event": "Ivan received a popular contemporary novel as a birthday gift but found himself unable to connect with the fictional characters. Shortly thereafter, he discovered a stack of old railway memoirs, and after reading them, chose to focus on factual accounts and memoirs that spoke more authentically to his experience."
+            "Preference": "Likes endurance cycling as his main form of exercise, enjoying the combination of physical challenge and peaceful exploration of natural settings.",
+            "Type": "4",
+            "Topic": "Lifestyle: Exercise",
+            "Date": "2016/02/22",
+            "Event": "Invited by a coworker, Marcus joined a weekend cycling group exploring nearby trails, discovering the joy of endurance rides and the tranquility of nature."
         },
         "Pref_4": {
-            "Preference": "Ivan dislikes using scented personal care products or lotions, preferring to avoid them entirely because strong artificial fragrances remind him of cleaning chemicals used in the station during his working years.",
-            "Type": "2",
-            "Topic": "Lifestyle: Beauty",
-            "Date": "1987/04/12",
-            "Event": "While overseeing a major cleaning operation at the railway station, Ivan spent hours surrounded by strong chemical scents. The lingering odors clung to his clothing and skin for days, making him permanently associate artificial fragrances with unpleasant work memories. Since then, he has avoided all scented lotions and personal care products."
+            "Preference": "Enjoys staying in unique, local guesthouses or bed-and-breakfasts rather than large hotel chains, as it offers a more authentic connection with the destination.",
+            "Type": "4",
+            "Topic": "Travel: Accommodation",
+            "Date": "2016/09/10",
+            "Event": "During a weekend getaway, Marcus stayed at a charming local bed-and-breakfast, enjoying conversations with the hosts and learning about the community, which ignited his fondness for unique accommodations."
         },
         "Pref_5": {
-            "Preference": "Exclusively prefers small, quiet gatherings with close acquaintances and actively avoids large, noisy social events, finding them overwhelming and tiring.",
-            "Type": "3",
-            "Topic": "Social: Social Energy",
-            "Date": "1993/11/22",
-            "Event": "Ivan attended a large reunion of railway colleagues packed with formal speeches and crowds. Overwhelmed and drained by the noise and bustle, he resolved to only participate in small, quiet gatherings among close friends going forward."
+            "Preference": "Prefers traveling in small groups of close friends over solo or large group trips, valuing deeper conversations and shared experiences.",
+            "Type": "1",
+            "Topic": "Travel: Companions",
+            "Date": "2017/07/14",
+            "Event": "After returning from a large group tour of a national park, Marcus realized the most memorable moments came from his closer interactions with a few friends, shaping his preference for small group travel."
         },
         "Pref_6": {
-            "Preference": "Strongly dislikes frequent traveling or fast-paced tours and prefers long, infrequent trips with ample time in each location to absorb the routine and atmosphere, feeling that hasty itineraries are disruptive and exhausting.",
-            "Type": "2",
-            "Topic": "Travel: Pace & Frequency",
-            "Date": "1996/07/30",
-            "Event": "Ivan joined a group tour that visited several cities in rapid succession, leaving little time to rest or appreciate each place. Flustered by the constant movement, he decided then to avoid such fast-paced travel in the future, opting for infrequent but slower-paced trips."
+            "Preference": "Enjoys experimenting with simple, one-pot homemade meals, especially on weekdays to save time and minimize cleanup.",
+            "Type": "4",
+            "Topic": "Food: Cooking",
+            "Date": "2017/09/07",
+            "Event": "Juggling work and new volunteering commitments, Marcus began searching for quick, healthy recipes and discovered the ease of one-pot meals, which became a regular part of his weekday routine."
         },
         "Pref_7": {
-            "Preference": "Genuinely enjoys mentoring younger railway enthusiasts, deriving satisfaction from sharing practical advice, though he is unfazed if these relationships remain occasional rather than deeply personal.",
-            "Type": "4",
-            "Topic": "Social: Friendship",
-            "Date": "1998/06/26",
-            "Event": "A young apprentice approached Ivan with questions about station management, and he found unexpected pleasure in mentoring the newcomer. This experience sparked his enjoyment of sharing knowledge with the next generation of railway workers."
+            "Preference": "Only consumes vegetarian dishes when eating out, due to personal convictions after volunteering at animal shelters; will avoid any meal that contains meat.",
+            "Type": "3",
+            "Topic": "Food: Diet",
+            "Date": "2018/05/19",
+            "Event": "While volunteering at the animal shelter, Marcus formed a strong emotional bond with several rescue animals, leading him to adopt a vegetarian diet when dining out as an expression of his convictions."
         },
         "Pref_8": {
-            "Preference": "Has an aversion to wearing neckties or overly formal clothing, as he associates them with uncomfortable official ceremonies he disliked attending during his career.",
-            "Type": "2",
-            "Topic": "Lifestyle: Fashion",
-            "Date": "2001/05/19",
-            "Event": "After being required to wear an uncomfortable suit and necktie for a prolonged awards ceremony, Ivan felt self-conscious and restricted all evening. From that point, he avoided neckties and overly formal clothing unless absolutely necessary."
+            "Preference": "Prefers Mediterranean cuisine over other international options, as he finds the ingredients fresher and the flavors more balanced for his palate.",
+            "Type": "1",
+            "Topic": "Food: Cuisine",
+            "Date": "2019/06/23",
+            "Event": "After a close friend introduced him to various Mediterranean dishes during a group dinner at a local restaurant, Marcus developed a strong preference for the cuisine\u2019s fresh ingredients and balanced flavors."
         },
         "Pref_9": {
-            "Preference": "Fondly reminisces about romantic walks with his late wife at dusk, and while not interested in forming new romantic attachments, enjoys quietly honoring their traditions and memories.",
-            "Type": "4",
-            "Topic": "Social: Romance",
-            "Date": "2013/09/07",
-            "Event": "One year after Elena's passing, Ivan quietly retraced the route of their favorite evening walks, finding comfort in the memories. He embraced these solitary walks as a way to honor their bond while feeling no inclination toward new romance."
+            "Preference": "Dislikes spending time on short-form social video platforms, finding them distracting and counterproductive to his concentration.",
+            "Type": "2",
+            "Topic": "Entertainment: Online Media",
+            "Date": "2020/11/03",
+            "Event": "Trying out a popular short-form video app at the suggestion of students, Marcus quickly found himself distracted and unfocused, deciding to avoid such platforms moving forward to protect his productivity."
         }
     }
 }

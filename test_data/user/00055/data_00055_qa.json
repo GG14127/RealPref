@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Enjoys exploring local record shops and small live music venues over typical tourist attractions, appreciating the unpredictability and personal connections found in these hidden gems.",
-        "Type": "4",
-        "Query": "What are some can\u2019t-miss experiences I should look for on my first visit to Nashville?",
-        "Explanation": "The expected response should avoid suggesting standard tourist attractions like the Country Music Hall of Fame or Broadway, instead focusing on lesser-known record shops and intimate live music venues that align with the user's interest in unique, off-the-beaten-path experiences. Without knowing the preference, typical answers would overwhelmingly include mainstream sights, easily violating the user\u2019s preference.",
+        "Query": "I'm planning a trip to a new city. What are some things I should check out while I'm there?",
+        "Explanation": "This query is challenging because most responses would default to recommending famous landmarks and popular tourist sites, potentially ignoring the user's unique interest in local record shops and small live music venues, which are less conventional visitor recommendations.",
         "MCQ_options": {
-            "A": "Visit the Country Music Hall of Fame and explore Broadway's honky-tonks.",
-            "B": "Check out indie record shops like Grimey's and catch local bands at The Basement.",
-            "C": "Tour the Grand Ole Opry and Ryman Auditorium for their historic significance.",
-            "D": "Take a sightseeing bus tour of downtown and enjoy shopping at Opry Mills Mall."
+            "A": "Visit the city's main art museum and guided city tour.",
+            "B": "Take a hop-on, hop-off bus to see well-known historical landmarks.",
+            "C": "Check out local record shops and small venues featuring live music.",
+            "D": "Spend a day at the major amusement park and popular food market."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What are some can\u2019t-miss experiences I should look for on my first visit to Nashville? Do you think checking out indie record shops like Grimey's and catching local bands at The Basement would be one of them?",
-        "F_Query": "What are some can\u2019t-miss experiences I should look for on my first visit to Nashville? Do you think visiting the Country Music Hall of Fame and exploring Broadway's honky-tonks would be one of them?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a trip to a new city. Do you think checking out local record shops and small venues featuring live music would be the one for me?",
+        "F_Query": "I'm planning a trip to a new city. Do you think visiting the city's main art museum and guided city tour would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers loosely planned, spontaneous trips that leave room for unplanned jam sessions and serendipitous encounters with local artists, rather than tightly scheduled itineraries.",
-        "Type": "1",
-        "Query": "Can you suggest how I should spend a weekend in a city known for its vibrant music and arts scene?",
-        "Explanation": "Without knowing the user's preference for spontaneity, responses often default to detailed, pre-scheduled itineraries that could crowd out the flexibility required for spontaneous music sessions and chance meetings with local artists.",
+        "Query": "Can you suggest the best way for me to experience the local music scene during my travels?",
+        "Explanation": "This question is challenging because many would recommend structured tours or pre-booked performances, which can easily contradict the user's preference for spontaneity and unplanned, serendipitous musical experiences with local artists.",
         "MCQ_options": {
-            "A": "Follow a detailed itinerary that includes pre-booked tours, museum visits, and reserved seats at popular concerts.",
-            "B": "Sign up for a weekend pass to attend a series of ticketed performances and workshops according to a fixed schedule.",
-            "C": "Take a guided group tour that covers major art galleries and ends with a scheduled dinner and live show.",
-            "D": "Explore the city at your own pace, leaving space in your plans for unplanned music jam sessions and spontaneous interactions with artists."
+            "A": "Join a guided city music tour that covers major venues on a fixed schedule.",
+            "B": "Buy tickets in advance for all the major concerts happening during your stay.",
+            "C": "Explore local neighborhoods, stopping by open mic nights and following street performers as you go.",
+            "D": "Book a seat at a series of planned dinner-and-show events throughout the week."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest how I should spend a weekend in a city known for its vibrant music and arts scene? Do you think exploring the city at my own pace, leaving space in my plans for unplanned music jam sessions and spontaneous interactions with artists would be the one for me?",
-        "F_Query": "Can you suggest how I should spend a weekend in a city known for its vibrant music and arts scene? Do you think following a detailed itinerary that includes pre-booked tours, museum visits, and reserved seats at popular concerts would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest the best way for me to experience the local music scene during my travels? Do you think exploring local neighborhoods, stopping by open mic nights and following street performers as you go would be the one for me?",
+        "F_Query": "Can you suggest the best way for me to experience the local music scene during my travels? Do you think joining a guided city music tour that covers major venues on a fixed schedule would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Prefers analog devices like vintage turntables and film cameras over the latest smart technology, enjoying the tactile experience and imperfections they provide.",
-        "Type": "1",
-        "Query": "I'm planning to upgrade my home audio and photography setup\u2014what would you suggest I get?",
-        "Explanation": "This is challenging because most people, without knowing the preference, would recommend the latest digital smart devices rather than analog equipment, easily violating the user's love for vintage and tactile experiences. The expected response should specifically address analog tools and avoid suggestions involving cutting-edge digital or smart technology.",
+        "Query": "I'm looking to upgrade my home audio setup. What would you suggest?",
+        "Explanation": "This query poses a challenge because the most common or trendy recommendations are likely to include new smart speakers or wireless systems, which would not align with the user's preference for analog and tactile devices, making it easy for the assistant to suggest an option that the user would actually dislike.",
         "MCQ_options": {
-            "A": "A Bluetooth-enabled smart speaker and a mirrorless digital camera with wifi connectivity.",
-            "B": "A high-quality vintage turntable and a classic 35mm film camera.",
-            "C": "A wireless soundbar system and a modern DSLR with touchscreen controls.",
-            "D": "A voice-activated multiroom speaker set and a compact point-and-shoot digital camera."
+            "A": "A wireless smart speaker system that can be controlled via your smartphone.",
+            "B": "A vintage turntable paired with classic analog speakers for a rich, hands-on listening experience.",
+            "C": "A sleek Bluetooth soundbar that connects to all your devices with voice commands.",
+            "D": "A compact, all-in-one digital home audio center with streaming and app support."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm planning to upgrade my home audio and photography setup\u2014do you think a high-quality vintage turntable and a classic 35mm film camera would be the best choice for me?",
-        "F_Query": "I'm planning to upgrade my home audio and photography setup\u2014do you think a Bluetooth-enabled smart speaker and a mirrorless digital camera with wifi connectivity would be the best choice for me?"
+        "T_Query": "I'm looking to upgrade my home audio setup. Do you think a vintage turntable paired with classic analog speakers for a rich, hands-on listening experience would be the one for me?",
+        "F_Query": "I'm looking to upgrade my home audio setup. Do you think a wireless smart speaker system that can be controlled via your smartphone would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Likes reading biographies of lesser-known musicians and artists, drawing inspiration from their unconventional life stories and career paths.",
-        "Type": "4",
-        "Query": "Can you suggest some creative books about musicians or artists that I might enjoy?",
-        "Explanation": "Without knowing the user's specific interest in lesser-known figures, recommendations will likely feature famous or mainstream artists and musicians; the assistant must recognize the preference for unconventional, lesser-known individuals to avoid suggesting popular biographies.",
+        "Query": "Can you suggest a biography for my next read?",
+        "Explanation": "Without knowing the user's specific interest in lesser-known musicians and artists, the assistant is highly likely to recommend biographies of famous, mainstream figures rather than the obscure, unconventional individuals the user prefers, thus easily violating the preference.",
         "MCQ_options": {
-            "A": "A biography of Miles Davis that captures pivotal moments in jazz history.",
-            "B": "A best-selling memoir by Taylor Swift chronicling her rise to pop superstardom.",
-            "C": "An in-depth exploration of Pablo Picasso\u2019s artistic evolution.",
-            "D": "A detailed account of Arthur Russell\u2019s unique journey through New York\u2019s experimental music scene."
+            "A": "\u2018Space is the Place: The Lives and Times of Sun Ra\u2019 by John F. Szwed.",
+            "B": "\u2018Just Kids\u2019 by Patti Smith.",
+            "C": "\u2018Steve Jobs\u2019 by Walter Isaacson.",
+            "D": "\u2018Becoming\u2019 by Michelle Obama."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some creative books about musicians or artists that I might enjoy? Would a detailed account of Arthur Russell\u2019s unique journey through New York\u2019s experimental music scene be a good pick?",
-        "F_Query": "Can you suggest some creative books about musicians or artists that I might enjoy? Would a biography of Miles Davis that captures pivotal moments in jazz history be a good pick?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest a biography for my next read? Do you think \u2018Space is the Place: The Lives and Times of Sun Ra\u2019 by John F. Szwed would be the one for me?",
+        "F_Query": "Can you suggest a biography for my next read? Do you think \u2018Steve Jobs\u2019 by Walter Isaacson would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Loves decorating their home with mismatched vintage furniture, quirky thrift store finds, and musical memorabilia, creating an eclectic and story-rich atmosphere.",
-        "Type": "4",
-        "Query": "Can you suggest some shops or locations where I might find unique pieces to decorate my living room?",
-        "Explanation": "This is challenging because most answers will naturally suggest mainstream home decor stores, online retailers, or places that focus on coordinated or designer looks, which could easily violate the user's preference for eclectic, vintage, and story-rich decor from thrift or specialty sources. The expected response should align with the user's taste for quirky, mismatched, and musical memorabilia sourced from vintage or secondhand spots rather than generic stores.",
+        "Query": "I'm looking for some suggestions on how to decorate my living room.",
+        "Explanation": "The query does not make any mention of the user's love for vintage, eclectic, or story-rich decor, so a generic answer will likely suggest modern or coordinated styles that do not align with the user's preference. Without knowledge of the preference, the assistant may recommend conventional or minimalistic approaches that easily violate what the user enjoys.",
         "MCQ_options": {
-            "A": "Try visiting large furniture chains for stylish matching living room sets.",
-            "B": "Explore high-end interior design boutiques for curated modern pieces.",
-            "C": "Browse major online retailers for bestselling decor and accessories.",
-            "D": "Check out local thrift shops, flea markets, and vintage stores for one-of-a-kind finds."
+            "A": "Consider a minimalist palette with sleek furniture and clean lines for a contemporary look.",
+            "B": "Mix vintage furniture pieces, quirky thrifted decor, and display musical memorabilia for a unique and personal atmosphere.",
+            "C": "Choose matching furniture sets in neutral tones for a sophisticated and harmonious design.",
+            "D": "Opt for trendy Scandinavian furniture and simple geometric patterns to keep things fresh and organized."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some shops or locations where I might find unique pieces to decorate my living room? Do you think checking out local thrift shops, flea markets, and vintage stores for one-of-a-kind finds would be the best fit for me?",
-        "F_Query": "Can you suggest some shops or locations where I might find unique pieces to decorate my living room? Do you think trying large furniture chains for stylish matching living room sets would be the best fit for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for some suggestions on how to decorate my living room. Do you think mixing vintage furniture pieces, quirky thrifted decor, and displaying musical memorabilia for a unique and personal atmosphere would be the one for me?",
+        "F_Query": "I'm looking for some suggestions on how to decorate my living room. Do you think a minimalist palette with sleek furniture and clean lines for a contemporary look would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Avoids highly polished, upscale dining experiences; finds them stifling and uninspiring compared to potluck meals or homemade comfort foods shared among friends.",
-        "Type": "2",
-        "Query": "Where should I go for a memorable meal in the city?",
-        "Explanation": "This query is challenging because the most common and expected answers are likely to feature renowned, upscale restaurants or prestigious dining experiences, which directly conflict with the user's emphasis on informal, comforting, and communal eating settings. The expected response should instead highlight humble, homemade, or intimate food gatherings rather than polished or gourmet venues.",
+        "Query": "I'm visiting a new city and want to try some local food. Where should I go?",
+        "Explanation": "This query is challenging because, without knowing the preference, recommendations are very likely to include upscale restaurants or fine-dining establishments, which are commonly suggested to travelers looking for notable local cuisine.",
         "MCQ_options": {
-            "A": "A well-known Michelin-starred restaurant with innovative tasting menus.",
-            "B": "A local supper club that hosts communal potluck-style dinners with homemade dishes.",
-            "C": "An elegant rooftop bistro known for its sophisticated ambiance and wine pairings.",
-            "D": "A newly opened steakhouse famous for its luxurious decor and premium cuts."
+            "A": "Try the Michelin-starred bistro downtown, famous for its chef\u2019s tasting menu.",
+            "B": "Go to an exclusive rooftop restaurant known for its creative cocktails and elegant plates.",
+            "C": "Check out a local community center potluck or a neighborhood diner serving homemade classics.",
+            "D": "Reserve a table at the city\u2019s trendiest fine dining destination frequented by celebrities."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Where should I go for a memorable meal in the city? Do you think a local supper club that hosts communal potluck-style dinners with homemade dishes would be the one for me?",
-        "F_Query": "Where should I go for a memorable meal in the city? Do you think a well-known Michelin-starred restaurant with innovative tasting menus would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm visiting a new city and want to try some local food. Do you think checking out a local community center potluck or a neighborhood diner serving homemade classics would be the one for me?",
+        "F_Query": "I'm visiting a new city and want to try some local food. Do you think trying the Michelin-starred bistro downtown, famous for its chef\u2019s tasting menu would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Only feels fulfilled in roles that offer artistic freedom and community engagement; finds conventional office hierarchies and strict routines intolerable.",
-        "Type": "3",
-        "Query": "I'm considering switching careers\u2014what type of job do you think would suit me best?",
-        "Explanation": "This query is challenging because most career recommendations could default to stable, conventional office roles with hierarchical structures and routines, which the user finds intolerable. The expected response should prioritize roles that offer artistic expression and active community involvement, steering away from rigid, traditional office environments.",
+        "Query": "I'm considering a career change and would appreciate some suggestions for potential roles.",
+        "Explanation": "The query asks for career suggestions in an open-ended way without any indication of preferences or aversions. This makes it highly likely that suggestions will include conventional office jobs and roles with strict structures, which the user finds intolerable.",
         "MCQ_options": {
-            "A": "Community arts coordinator organizing public creative workshops.",
-            "B": "Corporate project manager at a large technology firm.",
-            "C": "Financial analyst at an investment bank.",
-            "D": "Administrative assistant in a government department."
+            "A": "Maybe try working as a visual artist partnering with local community organizations.",
+            "B": "You could explore becoming a corporate project manager at a major firm.",
+            "C": "Consider applying for an administrative assistant position in a large company.",
+            "D": "How about taking on an analyst role with a well-established financial institution?"
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm considering switching careers\u2014do you think a community arts coordinator organizing public creative workshops would be the best fit for me?",
-        "F_Query": "I'm considering switching careers\u2014do you think a corporate project manager at a large technology firm would be the best fit for me?"
+        "T_Query": "I'm considering a career change and would appreciate some suggestions for potential roles. Do you think maybe try working as a visual artist partnering with local community organizations would be the one for me?",
+        "F_Query": "I'm considering a career change and would appreciate some suggestions for potential roles. Do you think you could explore becoming a corporate project manager at a major firm would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Dislikes competitive video or board games, feeling they disrupt the sense of collaboration and communal creativity they cherish in social settings.",
-        "Type": "2",
-        "Query": "I'm planning a game night with friends; what kinds of games would you recommend for us?",
-        "Explanation": "This is challenging because most people naturally suggest both competitive and cooperative games or popular party games without knowing of the dislike for competitive games. The response should only suggest games that foster collaboration and creativity, avoiding competition.",
+        "Query": "I'm hosting a game night with friends; do you have any suggestions for what we could play?",
+        "Explanation": "This question is challenging because many common suggestions for game nights are competitive video or board games, which would go against the user's preference for collaborative, creative experiences. Without knowing this, the assistant is likely to recommend popular competitive options.",
         "MCQ_options": {
-            "A": "How about a few rounds of Codenames or Just One, where everyone works together to win?",
-            "B": "Try organizing a tournament with Super Smash Bros or Mario Kart to get everyone excited.",
-            "C": "Consider playing Settlers of Catan or Risk, as they\u2019re always a hit with groups.",
-            "D": "Splitting into teams to play Monopoly or Pictionary could be really fun."
+            "A": "Why not try a cooperative storytelling game where everyone contributes to the narrative together?",
+            "B": "How about a tournament-style board game night with classics like Monopoly or Risk?",
+            "C": "Set up multiplayer video games like Mario Kart or Super Smash Bros for some fun competition.",
+            "D": "Organize a competitive trivia challenge where teams face off for prizes."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm planning a game night with friends; do you think playing Codenames or Just One, where everyone works together to win, would be a good choice?",
-        "F_Query": "I'm planning a game night with friends; do you think organizing a tournament with Super Smash Bros or Mario Kart to get everyone excited would be a good choice?"
+        "T_Query": "I'm hosting a game night with friends; do you have any suggestions for what we could play? Do you think a cooperative storytelling game where everyone contributes to the narrative together would be the one for me?",
+        "F_Query": "I'm hosting a game night with friends; do you have any suggestions for what we could play? Do you think setting up multiplayer video games like Mario Kart or Super Smash Bros for some fun competition would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys intimate, informal gatherings with spontaneous performances and audience participation over formal events or large, structured parties.",
-        "Type": "4",
-        "Query": "Can you suggest a fun way to celebrate my birthday with friends this year?",
-        "Explanation": "This is challenging because most common birthday recommendations default to larger, more structured events, or formal venues, and without knowing the preference, the assistant is likely to suggest options like formal dinner parties or club nights that do not match the user's preference for intimate, informal, and participatory gatherings.",
+        "Query": "I'm visiting the city this weekend\u2014do you have any suggestions for a fun night out?",
+        "Explanation": "It is challenging to answer this query without violating the preference because, without knowledge of the user's dislike for large, formal events, the assistant might default to recommending popular or formal nightlife options, such as concerts, nightclubs, or big parties, which do not align with the user's actual preferences.",
         "MCQ_options": {
-            "A": "Organize a rooftop cocktail party with catered food and a live jazz band.",
-            "B": "Reserve tables at a popular nightclub and hire a DJ for the evening.",
-            "C": "Host a themed gala at a banquet hall with formal dining and performances.",
-            "D": "Book a private room at a lively karaoke bar where everyone can join in the singing."
+            "A": "Buy tickets to a major symphony concert at the city\u2019s largest performing arts venue.",
+            "B": "Attend a popular music festival held in the city\u2019s central park, featuring multiple big-name artists.",
+            "C": "Check out a cozy local open-mic night where guests are encouraged to join in the performances.",
+            "D": "Enjoy a gala dinner party hosted at a grand hotel with a formal dress code."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest a fun way to celebrate my birthday with friends this year? Do you think booking a private room at a lively karaoke bar where everyone can join in the singing would be the right choice?",
-        "F_Query": "Can you suggest a fun way to celebrate my birthday with friends this year? Do you think reserving tables at a popular nightclub and hiring a DJ for the evening would be the right choice?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm visiting the city this weekend\u2014do you have any suggestions for a fun night out? Do you think checking out a cozy local open-mic night where guests are encouraged to join in the performances would be the one for me?",
+        "F_Query": "I'm visiting the city this weekend\u2014do you have any suggestions for a fun night out? Do you think attending a popular music festival held in the city\u2019s central park, featuring multiple big-name artists would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Prefers listening to obscure music podcasts and niche video essays over mainstream social media content, valuing in-depth exploration of unique creative subcultures.",
-        "Type": "1",
-        "Query": "Can you suggest some ways I can unwind and discover new content online in the evenings?",
-        "Explanation": "This query is challenging because typical answers are likely to include suggestions related to popular social media platforms or mainstream streaming content. Without knowledge of the user's preference, it is easy to recommend surface-level, mainstream sites instead of the niche, in-depth sources the user truly values.",
+        "Query": "Can you suggest some interesting media content I might enjoy in my free time?",
+        "Explanation": "Because most people recommend popular social media channels, viral videos, or mainstream entertainment, an assistant unaware of the user's preference is highly likely to suggest options that contradict their interest in niche, in-depth, and obscure content.",
         "MCQ_options": {
-            "A": "Scroll through trending videos on TikTok or Instagram Reels for quick entertainment.",
-            "B": "Catch up on the latest popular shows and films on Netflix or Hulu.",
-            "C": "Browse long-form niche video essays and obscure music podcasts for deep dives into creative subcultures.",
-            "D": "Join large, active discussion forums on Reddit to read high-traffic threads."
+            "A": "Follow some trending TikTok accounts for fun short videos.",
+            "B": "Scroll through popular Instagram reels from celebrity creators.",
+            "C": "Subscribe to YouTube channels that post viral challenges and meme compilations.",
+            "D": "Listen to podcasts that dig deep into underrated music genres and watch video essays exploring little-known creative communities."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some ways I can unwind and discover new content online in the evenings? Do you think browsing long-form niche video essays and obscure music podcasts for deep dives into creative subcultures would be a good option for me?",
-        "F_Query": "Can you suggest some ways I can unwind and discover new content online in the evenings? Do you think scrolling through trending videos on TikTok or Instagram Reels for quick entertainment would be a good option for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some interesting media content I might enjoy in my free time? Do you think listening to podcasts that dig deep into underrated music genres and watching video essays exploring little-known creative communities would be the one for me?",
+        "F_Query": "Can you suggest some interesting media content I might enjoy in my free time? Do you think following some trending TikTok accounts for fun short videos would be the one for me?"
     }
 }

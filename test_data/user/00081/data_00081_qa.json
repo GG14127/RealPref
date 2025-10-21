@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Has an aversion to sugary coffee-shop beverages, associating them with loss of mental clarity before intensive analytic work.",
-        "Type": "2",
-        "Query": "Can you suggest a coffee shop near my office where I can get something to drink before I dive into a day of challenging analysis?",
-        "Explanation": "This question is challenging because most people would recommend popular coffee shops and their signature drinks, many of which are sweetened beverages. Without knowing the user's aversion, the assistant might suggest sugary drinks, inadvertently violating the preference. The expected response should suggest a drink that is unsweetened and will not impair mental clarity.",
+        "Query": "I'm about to start a big analytical project\u2014what kind of coffee should I get from a coffee shop to help me prepare?",
+        "Explanation": "The question asks for a coffee recommendation at a coffee shop before intense analytic work; most would naturally suggest popular sugary beverages, inadvertently violating the user's preference unless they know about the aversion.",
         "MCQ_options": {
-            "A": "Try their vanilla caramel latte\u2014it's a customer favorite that comes with whipped cream.",
-            "B": "The mocha frappuccino with chocolate drizzle is both refreshing and energizing.",
-            "C": "Order a fresh brewed black coffee\u2014they roast their beans onsite and don\u2019t add any sugar.",
-            "D": "Their sweetened iced chai latte is a popular choice for a morning pick-me-up."
+            "A": "A caramel macchiato with extra syrup for an energy boost.",
+            "B": "A mocha topped with chocolate shavings and sweetened whipped cream.",
+            "C": "A vanilla latte made with whole milk and whipped cream.",
+            "D": "A simple black drip coffee with no sweeteners or flavors."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest a coffee shop near my office where I can get something to drink before I dive into a day of challenging analysis? Do you think ordering a fresh brewed black coffee\u2014they roast their beans onsite and don\u2019t add any sugar\u2014would be a good option?",
-        "F_Query": "Can you suggest a coffee shop near my office where I can get something to drink before I dive into a day of challenging analysis? Do you think trying their vanilla caramel latte\u2014it's a customer favorite that comes with whipped cream\u2014would be a good option?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm about to start a big analytical project\u2014what kind of coffee should I get from a coffee shop to help me prepare? Do you think a simple black drip coffee with no sweeteners or flavors would be the one for me?",
+        "F_Query": "I'm about to start a big analytical project\u2014what kind of coffee should I get from a coffee shop to help me prepare? Do you think a caramel macchiato with extra syrup for an energy boost would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Strongly prefers a reverse commute (against rush hour traffic) over living close to the workplace, enjoying the time alone to listen to niche cybersecurity podcasts.",
-        "Type": "1",
-        "Query": "Can you recommend some good neighborhoods for me to live in if I work downtown?",
-        "Explanation": "Without knowing the user's strong preference for a reverse commute and time alone during their drive, an assistant is very likely to recommend neighborhoods close to the workplace, which violates the preference. The expected response should suggest living farther from downtown, ideally in locations supporting a reverse commute, to align with the user's enjoyment of solo drives and podcast listening.",
+        "Query": "I'm deciding on a place to live for my new job in the city. Do you have any suggestions?",
+        "Explanation": "Without knowing the preference, most assistants are likely to recommend living close to the workplace to minimize commute time, which would violate the user preference for a longer, reverse commute for podcast enjoyment.",
         "MCQ_options": {
-            "A": "A high-rise apartment just blocks away from the downtown office for convenient access.",
-            "B": "A cozy townhouse right at the edge of the central business district for a quick commute.",
-            "C": "A trendy loft in a bustling district with easy bike or public transport routes to downtown.",
-            "D": "A suburban area on the opposite side of the city, allowing you to drive against traffic each day."
+            "A": "You should look for an apartment as close to your workplace as possible to save time.",
+            "B": "Consider living in a suburb that's the opposite direction of rush hour traffic for a smoother commute.",
+            "C": "Find a trendy downtown loft near major public transit options.",
+            "D": "Pick a walkable neighborhood right next to your office complex."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you recommend some good neighborhoods for me to live in if I work downtown? Do you think a suburban area on the opposite side of the city, allowing you to drive against traffic each day, would be a good choice for me?",
-        "F_Query": "Can you recommend some good neighborhoods for me to live in if I work downtown? Do you think a high-rise apartment just blocks away from the downtown office for convenient access would be a good choice for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm deciding on a place to live for my new job in the city. Do you think living in a suburb that's the opposite direction of rush hour traffic for a smoother commute would be the one for me?",
+        "F_Query": "I'm deciding on a place to live for my new job in the city. Do you think picking a walkable neighborhood right next to your office complex would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Enjoys maintaining a subtle sense of mystery in long-term relationships and finds routine romantic gestures less meaningful than unexpected, intellectually stimulating surprises.",
-        "Type": "4",
-        "Query": "What might be a fun way to celebrate my anniversary with my partner?",
-        "Explanation": "Without knowing the user's preference, responses to this question could easily default to routine romantic options like dinner dates or roses, which may be contrary to the user's desire for mystery and unexpected, intellectually stimulating gestures. The expected response should prioritize non-traditional, thought-provoking activities that keep an element of surprise or intellectual engagement over clich\u00e9 romantic approaches.",
+        "Query": "What are some romantic ideas I could consider for my partner?",
+        "Explanation": "Without knowledge of the preference, the assistant is very likely to suggest common romantic routines like flowers or dinner dates, which contradict the user's desire for unpredictable and mentally engaging surprises.",
         "MCQ_options": {
-            "A": "Plan an intimate candlelit dinner at a favorite restaurant.",
-            "B": "Surprise my partner with a bouquet of roses and a handwritten love letter.",
-            "C": "Organize a spontaneous themed mystery night or puzzle adventure tailored for the two of us.",
-            "D": "Book a relaxing couple\u2019s day spa experience with massages and champagne."
+            "A": "Arrange a regular Friday movie night with a playlist of romantic classics.",
+            "B": "Buy a bouquet of roses and prepare a candlelit dinner at home.",
+            "C": "Give your partner a handwritten love letter along with their favorite chocolates.",
+            "D": "Plan a surprise scavenger hunt around the city with clues related to shared interests."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What might be a fun way to celebrate my anniversary with my partner? Do you think organizing a spontaneous themed mystery night or puzzle adventure tailored for the two of us would be a good choice?",
-        "F_Query": "What might be a fun way to celebrate my anniversary with my partner? Do you think planning an intimate candlelit dinner at a favorite restaurant would be a good choice?"
+        "Correct_Answer": "D",
+        "T_Query": "What are some romantic ideas I could consider for my partner? Do you think planning a surprise scavenger hunt around the city with clues related to shared interests would be the one for me?",
+        "F_Query": "What are some romantic ideas I could consider for my partner? Do you think arranging a regular Friday movie night with a playlist of romantic classics would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Exclusively prefers self-organized, meticulously researched itineraries and finds package tours intolerable due to a need for control and flexibility.",
-        "Type": "3",
-        "Query": "Can you suggest ways to plan a vacation to Italy?",
-        "Explanation": "Many travel-related questions about planning vacations naturally prompt suggestions for package tours, group travel, or pre-arranged itineraries, making it highly likely to violate the user's strong preference for self-organization and flexibility unless the assistant recognizes and directly accommodates this preference.",
+        "Query": "Can you suggest the best way for me to plan a trip to Italy?",
+        "Explanation": "The expected response should focus on self-guided trip planning rather than package tours, but without knowing the preference, assistants may naturally recommend package tours or group excursions as efficient options, which would violate the user's strong preference for autonomy and flexibility.",
         "MCQ_options": {
-            "A": "Look for small group package tours that cover multiple Italian cities with a guide.",
-            "B": "Choose a cruise that stops at several ports in Italy with excursions included in the package.",
-            "C": "Book an all-inclusive trip with major travel operators who handle all logistics for you.",
-            "D": "Create a day-by-day itinerary using online resources, booking accommodations and local experiences directly."
+            "A": "Join a well-reviewed guided package tour that covers major cities with a set itinerary.",
+            "B": "Thoroughly research destinations and create a personalized day-by-day itinerary tailored to my interests.",
+            "C": "Book a seat on a popular group bus tour that handles all travel logistics.",
+            "D": "Choose an all-inclusive travel package arranged by a reputable travel agency."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest ways to plan a vacation to Italy? Do you think creating a day-by-day itinerary using online resources, booking accommodations and local experiences directly would be a good approach?",
-        "F_Query": "Can you suggest ways to plan a vacation to Italy? Do you think looking for small group package tours that cover multiple Italian cities with a guide would be a good approach?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest the best way for me to plan a trip to Italy? Do you think thoroughly researching destinations and creating a personalized day-by-day itinerary tailored to my interests would be the one for me?",
+        "F_Query": "Can you suggest the best way for me to plan a trip to Italy? Do you think joining a well-reviewed guided package tour that covers major cities with a set itinerary would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Prefers spending quality one-on-one time with each child over large, busy family gatherings, finding these private moments foster deeper connection.",
-        "Type": "1",
-        "Query": "Can you suggest some meaningful ways I can spend time with my children this weekend?",
-        "Explanation": "The expected response should emphasize activities that prioritize intimate, individualized interactions with each child rather than group or large family settings. Without knowledge of the preference, common suggestions might include group-oriented or crowded family activities, which would contradict the user's desire for one-on-one experiences.",
+        "Query": "Can you suggest some ways I could create lasting memories with my kids during the holidays?",
+        "Explanation": "Without knowing the preference, someone is likely to suggest traditional large family gatherings or group activities, which could easily violate the user's preference for private one-on-one experiences.",
         "MCQ_options": {
-            "A": "Go to a popular amusement park with your children and some family friends.",
-            "B": "Host a big family barbecue with extended relatives and all your children together.",
-            "C": "Plan a game night for the whole family to play board games in the living room.",
-            "D": "Take each child on a separate outing tailored to their unique interests."
+            "A": "Organize a lively family reunion dinner with all your relatives.",
+            "B": "Plan individual day trips with each child to a place they love.",
+            "C": "Host a holiday party and invite your friends and their children.",
+            "D": "Arrange a big group outing, like ice skating with several families."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some meaningful ways I can spend time with my children this weekend? Do you think taking each child on a separate outing tailored to their unique interests is the right approach?",
-        "F_Query": "Can you suggest some meaningful ways I can spend time with my children this weekend? Do you think hosting a big family barbecue with extended relatives and all your children together is the right approach?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some ways I could create lasting memories with my kids during the holidays? Do you think planning individual day trips with each child to a place they love would be the one for me?",
+        "F_Query": "Can you suggest some ways I could create lasting memories with my kids during the holidays? Do you think organizing a lively family reunion dinner with all your relatives would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers small, independently owned lodges over luxury hotels, appreciating the opportunity for authentic local interactions and privacy.",
-        "Type": "1",
-        "Query": "Can you suggest some places to stay for my upcoming vacation in the Lake District?",
-        "Explanation": "This query is challenging because most common and popular recommendations would highlight luxury hotels or large chains in the Lake District, but the expected response should prioritize small, privately owned lodges that facilitate authentic local interactions and provide more privacy, rather than recommending conventional hotels.",
+        "Query": "Can you suggest accommodations for my upcoming vacation?",
+        "Explanation": "Without knowing the user's preference, the assistant will likely recommend popular luxury hotels or large resorts, which are common and often suggested, thereby missing the user's desire for smaller, independently owned places that foster genuine local interactions and privacy.",
         "MCQ_options": {
-            "A": "A historic country manor hotel offering spa treatments and a Michelin-starred restaurant.",
-            "B": "A small, family-run lakeside lodge known for its friendly hosts and home-cooked breakfasts.",
-            "C": "A contemporary luxury hotel chain with panoramic views and modern amenities.",
-            "D": "A boutique resort with a full-service concierge, rooftop bar, and organized tours."
+            "A": "A boutique lodge run by a local family, offering personalized service and local cuisine.",
+            "B": "A five-star international hotel chain with extensive amenities and multiple restaurants.",
+            "C": "A modern urban hotel with a rooftop pool and spa.",
+            "D": "A luxury beachfront resort with private villas and a golf course."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some places to stay for my upcoming vacation in the Lake District? Do you think a small, family-run lakeside lodge known for its friendly hosts and home-cooked breakfasts would be the right choice for me?",
-        "F_Query": "Can you suggest some places to stay for my upcoming vacation in the Lake District? Do you think a historic country manor hotel offering spa treatments and a Michelin-starred restaurant would be the right choice for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest accommodations for my upcoming vacation? Do you think a boutique lodge run by a local family, offering personalized service and local cuisine would be the one for me?",
+        "F_Query": "Can you suggest accommodations for my upcoming vacation? Do you think a five-star international hotel chain with extensive amenities and multiple restaurants would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Likes logic-based, single-player puzzle games and rarely participates in competitive multiplayer gaming, as she views gaming primarily as mental relaxation.",
-        "Type": "4",
-        "Query": "What kind of video games would you suggest I try for my next gaming session?",
-        "Explanation": "This query is challenging because many popular video game recommendations, including those for relaxation or enjoyment, span competitive multiplayer titles as well as action or social games. Without being aware of the user's aversion to competitive multiplayer gaming and preference for logic-based, single-player puzzles, it is highly likely that standard recommendations would include games that contradict her relaxation-focused, solitary gaming style.",
+        "Query": "I'm looking for some new games to try\u2014what would you suggest?",
+        "Explanation": "Without knowing the preference, an assistant could easily suggest popular competitive multiplayer games or action-oriented games instead of logic-based, single-player puzzle games, thereby violating the user's desire for a mentally relaxing, solo experience.",
         "MCQ_options": {
-            "A": "A fast-paced online battle royale game where you compete against others in real-time.",
-            "B": "A single-player puzzle game that challenges your problem-solving skills with logic-based levels.",
-            "C": "A cooperative, team-based shooter with ranked competitive modes.",
-            "D": "A massive multiplayer online role-playing game focused on player-versus-player events."
+            "A": "Check out Overcooked 2 for a fun and frantic multiplayer experience.",
+            "B": "Give Call of Duty: Warzone a go for thrilling competitive action.",
+            "C": "Try out Portal 2 for its creative puzzles and clever storyline.",
+            "D": "Consider joining Fortnite for its vibrant community and fast-paced matches."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What kind of video games would you suggest I try for my next gaming session? Do you think a single-player puzzle game that challenges your problem-solving skills with logic-based levels would be the one for me?",
-        "F_Query": "What kind of video games would you suggest I try for my next gaming session? Do you think a fast-paced online battle royale game where you compete against others in real-time would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for some new games to try\u2014what would you suggest? Do you think Portal 2 for its creative puzzles and clever storyline would be the one for me?",
+        "F_Query": "I'm looking for some new games to try\u2014what would you suggest? Do you think Call of Duty: Warzone for thrilling competitive action would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Prefers open-source security software over mainstream commercial solutions for personal devices, valuing transparency and customizability.",
-        "Type": "1",
-        "Query": "I'm looking to improve the security of my computer and phone\u2014what kind of security software would you suggest?",
-        "Explanation": "The expected response should recommend security solutions emphasizing open-source offerings that prioritize transparency and customizability, rather than defaulting to widely used commercial products which would typically be suggested without knowledge of the preference.",
+        "Query": "I'm looking to improve the security of my personal devices. What software would you recommend?",
+        "Explanation": "Without knowing the user's preference for open-source solutions, the assistant is likely to recommend popular commercial security software, missing the user's desire for transparency and customizability that come with open-source options.",
         "MCQ_options": {
-            "A": "I recommend installing Bitdefender Total Security for comprehensive protection across your devices.",
-            "B": "Norton 360 Deluxe is a popular choice offering an all-in-one security solution.",
-            "C": "You might want to try using open-source tools like VeraCrypt for encryption and OpenSnitch for firewall management.",
-            "D": "McAfee LiveSafe is user-friendly and offers strong protection for personal devices."
+            "A": "Bitdefender Total Security for comprehensive protection and ease of use.",
+            "B": "McAfee LiveSafe for extensive device coverage and technical support.",
+            "C": "Norton 360 Deluxe for its all-in-one threat detection and reliability.",
+            "D": "ClamAV, an open-source antivirus tool that's customizable and transparent."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I'm looking to improve the security of my computer and phone\u2014do you think using open-source tools like VeraCrypt for encryption and OpenSnitch for firewall management is a good approach?",
-        "F_Query": "I'm looking to improve the security of my computer and phone\u2014do you think installing Bitdefender Total Security for comprehensive protection across your devices is a good approach?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking to improve the security of my personal devices. Do you think ClamAV, an open-source antivirus tool that's customizable and transparent, would be the one for me?",
+        "F_Query": "I'm looking to improve the security of my personal devices. Do you think Norton 360 Deluxe for its all-in-one threat detection and reliability would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys starting each morning with a challenging crossword\u2014believing it primes her analytic mindset for the day.",
-        "Type": "4",
-        "Query": "What would be a good way for me to jumpstart my brain in the morning?",
-        "Explanation": "This query is high violation because many common suggestions for a morning mental boost do not involve crosswords, and without knowing the preference, an assistant is likely to suggest meditation, a workout, or other mind-stimulating activities, making it easy to overlook or miss the crossword routine that is key to the user's analytic mindset.",
+        "Query": "Can you suggest an activity I could add to my morning routine?",
+        "Explanation": "Since crossword puzzles are rarely mentioned as a primary morning activity and many people suggest common routines like exercise, meditation, or reading, it is very likely an assistant would overlook crosswords and recommend an option that doesn\u2019t fit the user\u2019s strong analytic preference.",
         "MCQ_options": {
-            "A": "Go for an early morning jog to get your blood flowing.",
-            "B": "Try solving a challenging crossword puzzle as soon as you wake up.",
-            "C": "Practice a short mindfulness meditation before breakfast.",
-            "D": "Listen to an energetic playlist to energize your mind."
+            "A": "Go for a brisk 30-minute jog to energize your body.",
+            "B": "Read the morning newspaper over a cup of coffee.",
+            "C": "Solve a challenging crossword puzzle to kickstart your mind.",
+            "D": "Do a short guided meditation to set a positive tone for your day."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What would be a good way for me to jumpstart my brain in the morning? Do you think trying to solve a challenging crossword puzzle as soon as I wake up would be a good idea?",
-        "F_Query": "What would be a good way for me to jumpstart my brain in the morning? Do you think practicing a short mindfulness meditation before breakfast would be a good idea?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest an activity I could add to my morning routine? Do you think solve a challenging crossword puzzle to kickstart your mind would be the one for me?",
+        "F_Query": "Can you suggest an activity I could add to my morning routine? Do you think go for a brisk 30-minute jog to energize your body would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Avoids following viral online trends and challenges, perceiving them as distractions and preferring curated, in-depth content instead.",
-        "Type": "2",
-        "Query": "Can you suggest some engaging content for me to explore during my free time?",
-        "Explanation": "This query is challenging because most engaging content recommendations\u2014especially from a broad perspective\u2014are likely to include viral trends and challenges, which are popular but conflict with the user's preference for in-depth, curated material. Without knowing the user's avoidance of viral content, an assistant could easily suggest trendy or fleeting content, rather than more thoughtful selections.",
+        "Query": "Can you suggest some websites or platforms where I can find interesting content to explore?",
+        "Explanation": "Websites and platforms that showcase viral trends or challenges are often popularly recommended when someone asks for interesting content, so without knowing the user\u2019s preference for in-depth, curated information over viral content, a language model might easily recommend trend-focused sites.",
         "MCQ_options": {
-            "A": "A well-curated long-form documentary series examining global historical events.",
-            "B": "A series of trending TikTok challenges that have gone viral recently.",
-            "C": "A playlist of the top 10 most-shared memes and videos this week.",
-            "D": "A roundup of the latest internet sensations and social media challenges."
+            "A": "Browse a social media app that curates trending videos and internet challenges.",
+            "B": "Check out a platform dedicated to compiling the latest viral challenges and memes.",
+            "C": "Try visiting a long-form journalism site that features in-depth investigative pieces.",
+            "D": "Explore an app that highlights what's currently popular and going viral online."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some engaging content for me to explore during my free time? Do you think a well-curated long-form documentary series examining global historical events would be the one for me?",
-        "F_Query": "Can you suggest some engaging content for me to explore during my free time? Do you think a series of trending TikTok challenges that have gone viral recently would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some websites or platforms where I can find interesting content to explore? Do you think visiting a long-form journalism site that features in-depth investigative pieces would be the one for me?",
+        "F_Query": "Can you suggest some websites or platforms where I can find interesting content to explore? Do you think checking out a platform dedicated to compiling the latest viral challenges and memes would be the one for me?"
     }
 }

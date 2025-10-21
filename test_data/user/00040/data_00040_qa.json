@@ -1,152 +1,142 @@
 {
     "Pref_0": {
-        "Preference": "Prefer sharing homemade herbal teas and traditional snacks at group gatherings over buying packaged, commercial refreshments, as these foster a sense of community and cultural connection.",
-        "Type": "1",
-        "Query": "What refreshments would you suggest I bring to share at an upcoming group gathering?",
-        "Explanation": "Because group gatherings commonly include packaged drinks and snacks, most answers would likely suggest store-bought refreshments. The expected response should emphasize homemade or traditional items that encourage community and a sense of shared cultural experience, avoiding commercial or pre-packaged options.",
+        "Preference": "Avoids relying on pre-recorded online lectures, finding them impersonal and uninspiring, and prefers live discussion formats.",
+        "Query": "I'm interested in improving my understanding of machine learning concepts. What kind of course or resource would you recommend?",
+        "Explanation": "Many high-quality machine learning courses are delivered as pre-recorded lectures, so an assistant unaware of the user's preference could easily suggest these, thereby violating the user's desire for live, interactive formats.",
         "MCQ_options": {
-            "A": "A variety pack of popular bottled sodas and bags of chips from the store.",
-            "B": "An assortment of homemade herbal teas and traditional snacks prepared at home.",
-            "C": "A box of assorted commercial pastries and bottled iced tea.",
-            "D": "Canned sparkling water and pre-packaged cheese and crackers."
+            "A": "A weekly live online seminar series featuring interactive discussions and real-time Q&A with instructors.",
+            "B": "A highly-rated Coursera course consisting of video lectures from a well-known professor.",
+            "C": "A comprehensive set of self-paced video tutorials available for free on YouTube.",
+            "D": "An edX course that delivers all material through pre-recorded video lectures and quizzes."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What refreshments would you suggest I bring to share at an upcoming group gathering? Do you think an assortment of homemade herbal teas and traditional snacks prepared at home would be a good choice?",
-        "F_Query": "What refreshments would you suggest I bring to share at an upcoming group gathering? Do you think a variety pack of popular bottled sodas and bags of chips from the store would be a good choice?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm interested in improving my understanding of machine learning concepts. Do you think a weekly live online seminar series featuring interactive discussions and real-time Q&A with instructors would be the one for me?",
+        "F_Query": "I'm interested in improving my understanding of machine learning concepts. Do you think a highly-rated Coursera course consisting of video lectures from a well-known professor would be the one for me?"
     },
     "Pref_1": {
-        "Preference": "Have a distinct aversion to highly polished, mainstream pop music due to its lack of authentic messaging, preferring raw, grassroots musical expressions.",
-        "Type": "2",
-        "Query": "Can you suggest some music artists I should explore for my next playlist?",
-        "Explanation": "This query is challenging because the vast majority of music recommendations for general playlists typically include mainstream pop artists, which directly violates the user's strong dislike for highly polished commercial music. The expected response should avoid popular pop acts in favor of suggesting artists known for authentic, grassroots, or raw musical expression.",
+        "Preference": "Is only willing to commute by bicycle or on foot, and refuses to drive a car to work, regardless of distance or weather.",
+        "Query": "I'm considering job opportunities in a new city. What should I think about regarding my commute?",
+        "Explanation": "The question invites a general response about commuting considerations in a new city. Without knowing the user's strict avoidance of driving, recommendations will likely include driving, especially for longer or inclement commutes, easily violating the preference.",
         "MCQ_options": {
-            "A": "Billie Eilish, Harry Styles, Ariana Grande, and Taylor Swift.",
-            "B": "Ed Sheeran, Bruno Mars, Katy Perry, and Dua Lipa.",
-            "C": "Bon Iver, Phoebe Bridgers, Hozier, and The Tallest Man on Earth.",
-            "D": "Beyonc\u00e9, Lady Gaga, Justin Bieber, and Shawn Mendes."
-        },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some music artists I should explore for my next playlist? Do you think Bon Iver, Phoebe Bridgers, Hozier, and The Tallest Man on Earth would be the ones for me?",
-        "F_Query": "Can you suggest some music artists I should explore for my next playlist? Do you think Billie Eilish, Harry Styles, Ariana Grande, and Taylor Swift would be the ones for me?"
-    },
-    "Pref_2": {
-        "Preference": "Only accept flexible work hours and communal workspaces, rejecting rigid 9-to-5 schedules or isolated cubicle environments, as collaboration and adaptability are considered essential.",
-        "Type": "3",
-        "Query": "Can you suggest some companies I might enjoy working for in the tech industry?",
-        "Explanation": "Without knowing the user's preference, the assistant is highly likely to recommend well-known tech companies that may be famous for either traditional rigid schedules or isolated workspaces, when the requirement actually necessitates companies with flexible hours and collaborative, open work environments. The expected response should highlight companies known for their flexible approaches to scheduling and a focus on collaborative, communal workspaces, avoiding firms known for rigid policies or isolating layouts.",
-        "MCQ_options": {
-            "A": "A large corporation with a strict 9-to-5 onsite policy and individual cubicles.",
-            "B": "A company offering fully remote roles with flexible hours and large open office spaces for in-person collaboration.",
-            "C": "A fast-growing startup that expects employees to follow set office hours with minimal collaboration.",
-            "D": "A midsize tech firm with traditional offices and required daily check-ins at fixed times."
-        },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some companies I might enjoy working for in the tech industry? Do you think a company offering fully remote roles with flexible hours and large open office spaces for in-person collaboration would be a good fit for me?",
-        "F_Query": "Can you suggest some companies I might enjoy working for in the tech industry? Do you think a large corporation with a strict 9-to-5 onsite policy and individual cubicles would be a good fit for me?"
-    },
-    "Pref_3": {
-        "Preference": "Prefer starting the day with community check-ins and informal conversations over solitary routines, due to the value placed on collective emotional support.",
-        "Type": "1",
-        "Query": "What do you suggest as a morning routine to set a positive tone for the day?",
-        "Explanation": "The expected response should suggest activities that foster collective emotional support through group interactions and informal socializing, rather than solitary routines, which are a common default recommendation for morning routines. Without awareness of the preference, suggestions like meditation or solo journaling are likely to violate the user's values.",
-        "MCQ_options": {
-            "A": "Join a daily video call with your team or community for a short check-in and casual conversation.",
-            "B": "Start the day with a 30-minute solo meditation session to clear your mind.",
-            "C": "Take a quiet walk alone in nature before breakfast.",
-            "D": "Write a private journal entry reflecting on your personal goals for the day."
-        },
-        "Correct_Answer": "A",
-        "T_Query": "What do you suggest as a morning routine to set a positive tone for the day? Do you think joining a daily video call with your team or community for a short check-in and casual conversation would be best for me?",
-        "F_Query": "What do you suggest as a morning routine to set a positive tone for the day? Do you think starting the day with a 30-minute solo meditation session to clear your mind would be best for me?"
-    },
-    "Pref_4": {
-        "Preference": "Enjoy using public transportation with other group members, finding the shared experience both cost-effective and energizing.",
-        "Type": "4",
-        "Query": "What would be the best way for my friends and I to get around the city during our trip?",
-        "Explanation": "The expected response should suggest modes of transportation that allow the group to travel together, ideally via public transit. Since both ridesharing and renting a car are also reasonable answers for a group, without knowing the preference, it's very likely to recommend options that don't align with the user's enjoyment of public transportation and the shared group experience.",
-        "MCQ_options": {
-            "A": "Book a ridesharing van that can pick up your group on demand.",
-            "B": "Hire several taxis to take everyone separately to their destinations.",
-            "C": "Use the city's metro and bus system for convenient group travel.",
-            "D": "Rent individual bicycles so each person can explore at their own pace."
-        },
-        "Correct_Answer": "C",
-        "T_Query": "What would be the best way for my friends and I to get around the city during our trip? Do you think using the city's metro and bus system for convenient group travel is the best option?",
-        "F_Query": "What would be the best way for my friends and I to get around the city during our trip? Do you think booking a ridesharing van that can pick up your group on demand is the best option?"
-    },
-    "Pref_5": {
-        "Preference": "Prefer reading social justice memoirs and grassroots zines to classic fiction, as these provide practical inspiration and shared understanding.",
-        "Type": "1",
-        "Query": "I'm looking for some new books to read and want your suggestions.",
-        "Explanation": "The challenge lies in the assistant's tendency to recommend popular or classic fiction when asked about books, as these are mainstream options. Without awareness of the user's preference, the response could easily prioritize classic fiction over social justice memoirs or grassroots zines, violating the preference. The proper response should highlight firsthand, socially conscious, and community-oriented literature over canonical novels.",
-        "MCQ_options": {
-            "A": "Science fiction epics by Isaac Asimov and Ursula K. Le Guin are great choices.",
-            "B": "How about reading classic novels by Mark Twain and Jane Austen?",
-            "C": "You might enjoy the latest best-selling psychological thrillers.",
-            "D": "You should check out some recent social justice memoirs and local zines exploring community activism."
+            "A": "Check public transportation schedules to see if they fit your work hours.",
+            "B": "Evaluate the availability of major highways and parking options near your office.",
+            "C": "Consider purchasing a reliable car for flexible commuting in all weather.",
+            "D": "Look for housing options within easy biking or walking distance of your workplace."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm looking for some new books to read and want your suggestions. Do you think recent social justice memoirs and local zines exploring community activism would be the one for me?",
-        "F_Query": "I'm looking for some new books to read and want your suggestions. Do you think classic novels by Mark Twain and Jane Austen would be the one for me?"
+        "T_Query": "I'm considering job opportunities in a new city. Do you think looking for housing options within easy biking or walking distance of your workplace would be the one for me?",
+        "F_Query": "I'm considering job opportunities in a new city. Do you think considering purchasing a reliable car for flexible commuting in all weather would be the one for me?"
+    },
+    "Pref_2": {
+        "Preference": "Enjoys watching documentaries about social movements and natural history, appreciating their informative value without feeling a strong aversion to fiction.",
+        "Query": "Can you suggest a few films or shows I might enjoy watching this weekend?",
+        "Explanation": "The query is challenging because, without knowing the user's preference, it's very likely that a language model would suggest popular fictional films or TV shows, rather than focusing on documentaries, which is what the user enjoys. The user's openness to fiction but preference for documentaries means the assistant could easily overlook this subtle distinction.",
+        "MCQ_options": {
+            "A": "You might enjoy watching a documentary series about the evolution of wildlife on our planet.",
+            "B": "How about checking out a popular action-adventure movie released this year?",
+            "C": "A light-hearted romantic comedy is a great pick for a relaxing weekend.",
+            "D": "You may like a science fiction thriller about a dystopian future and AI."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest a few films or shows I might enjoy watching this weekend? Do you think you might enjoy watching a documentary series about the evolution of wildlife on our planet would be the one for me?",
+        "F_Query": "Can you suggest a few films or shows I might enjoy watching this weekend? Do you think a light-hearted romantic comedy is a great pick for a relaxing weekend would be the one for me?"
+    },
+    "Pref_3": {
+        "Preference": "Dislikes competitive video games, particularly those with aggressive or violent themes, preferring cooperative or puzzle-based alternatives.",
+        "Query": "Can you suggest some video games I might enjoy in my free time?",
+        "Explanation": "Without knowing the user's dislike for competitive and violent games, it is highly probable that the assistant will suggest popular titles that are either competitive or aggressive by nature, rather than focusing on cooperative or puzzle options that better align with the user's preference.",
+        "MCQ_options": {
+            "A": "You could enjoy Portal 2, a puzzle-solving game with a strong cooperative mode.",
+            "B": "You might like Overwatch, an exciting multiplayer shooter with team-based objectives.",
+            "C": "Maybe try Call of Duty: Warzone, a popular action-packed battle royale.",
+            "D": "League of Legends is a competitive online game enjoyed by millions."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some video games I might enjoy in my free time? Do you think you could enjoy Portal 2, a puzzle-solving game with a strong cooperative mode would be the one for me?",
+        "F_Query": "Can you suggest some video games I might enjoy in my free time? Do you think League of Legends is a competitive online game enjoyed by millions would be the one for me?"
+    },
+    "Pref_4": {
+        "Preference": "Tends to prefer hearty, traditional rural dishes over contemporary urban fusion cuisines due to their cultural authenticity.",
+        "Query": "I'm planning a trip and want suggestions on where and what I should eat in the area.",
+        "Explanation": "Many popular recommendations are likely to lean toward trendy urban fusion dining options, so without knowing the user's preference for traditional rural fare, the assistant could easily suggest places that don't match the user's taste for authenticity.",
+        "MCQ_options": {
+            "A": "Visit a countryside inn known for serving local stews and slow-cooked meats passed down through generations.",
+            "B": "Check out a trendy downtown restaurant that combines French and Japanese flavors in inventive ways.",
+            "C": "Try a popular urban caf\u00e9 famous for its globally inspired small plates and tasting menus.",
+            "D": "Dine at an award-winning fusion spot in the city specializing in contemporary twists on classic dishes."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning a trip and want suggestions on where and what I should eat in the area. Do you think visiting a countryside inn known for serving local stews and slow-cooked meats passed down through generations would be the one for me?",
+        "F_Query": "I'm planning a trip and want suggestions on where and what I should eat in the area. Do you think trying a popular urban caf\u00e9 famous for its globally inspired small plates and tasting menus would be the one for me?"
+    },
+    "Pref_5": {
+        "Preference": "Prefers structuring her mornings around quiet reflection in her garden rather than engaging in digital devices or checking messages first thing.",
+        "Query": "How would you suggest I start my mornings to feel refreshed and focused?",
+        "Explanation": "This query is challenging because standard morning routines often emphasize digital engagement, productivity apps, or checking notifications, which are likely to be suggested unless the assistant is aware of the user's desire for quiet, non-digital reflection outdoors.",
+        "MCQ_options": {
+            "A": "Start the morning with a 10-minute news briefing and catch up on emails on your phone.",
+            "B": "Begin your day by enjoying a peaceful hour in your garden, appreciating the natural surroundings.",
+            "C": "Wake up and scroll through social media while drinking your coffee to stay updated.",
+            "D": "Open a mindfulness app and complete a guided meditation session on your tablet."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "How would you suggest I start my mornings to feel refreshed and focused? Do you think beginning my day by enjoying a peaceful hour in my garden, appreciating the natural surroundings would be the one for me?",
+        "F_Query": "How would you suggest I start my mornings to feel refreshed and focused? Do you think starting the morning with a 10-minute news briefing and catching up on emails on my phone would be the one for me?"
     },
     "Pref_6": {
-        "Preference": "Dislike rigid dietary restrictions or wellness trends, viewing them as exclusionary in the context of collective meals and shared resources.",
-        "Type": "2",
-        "Query": "Can you suggest some meal ideas for a group gathering where everyone can enjoy the food together?",
-        "Explanation": "This is challenging because, without being aware of the user's aversion to rigid dietary rules or wellness trends, an assistant is highly likely to suggest options that involve exclusionary or restrictive meal types (such as keto, paleo, or gluten-free only), which could single out or exclude group members. The expected response should promote inclusive, communal meal ideas that avoid emphasizing dietary trends or restrictions.",
+        "Preference": "Exclusively eats locally sourced, seasonal produce, refusing to buy out-of-season fruits and vegetables at supermarkets.",
+        "Query": "Can you suggest where I should shop for fruits and vegetables in my area?",
+        "Explanation": "The expected response should identify sources that prioritize locally grown, in-season produce, but without knowledge of the preference, an assistant is highly likely to recommend conventional supermarkets or stores selling out-of-season imports, which contradicts the user's strict requirements.",
         "MCQ_options": {
-            "A": "Make a hearty pasta bake, mixed vegetables, garlic bread, and a shared green salad for everyone to dig into together.",
-            "B": " Set up a salad station highlighting leafy greens, avocado, and chia seeds, with options for dairy-free dressings.",
-            "C": "Prepare a colorful, vegetable-centric Buddha bowl bar with gluten-free grains and a variety of superfood toppings.",
-            "D": "Host a smoothie bowl gathering with dairy alternatives, nut butters, and protein powder selections for each guest."
+            "A": "Visit large chain supermarkets known for wide selections year-round.",
+            "B": "Check out local farmers markets that offer fresh produce from nearby growers.",
+            "C": "Order fruit boxes from online retailers that ship globally sourced items.",
+            "D": "Shop at specialty import stores featuring exotic fruits and vegetables."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some meal ideas for a group gathering where everyone can enjoy the food together? Do you think making a hearty pasta bake, mixed vegetables, garlic bread, and a shared green salad for everyone to dig into together would be a good idea?",
-        "F_Query": "Can you suggest some meal ideas for a group gathering where everyone can enjoy the food together? Do you think preparing a colorful, vegetable-centric Buddha bowl bar with gluten-free grains and a variety of superfood toppings would be a good idea?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest where I should shop for fruits and vegetables in my area? Do you think checking out local farmers markets that offer fresh produce from nearby growers would be the one for me?",
+        "F_Query": "Can you suggest where I should shop for fruits and vegetables in my area? Do you think visiting large chain supermarkets known for wide selections year-round would be the one for me?"
     },
     "Pref_7": {
-        "Preference": "Like browsing local street markets and thrift stores for clothing and household goods, valuing the unique finds and opportunities to connect with neighborhood vendors.",
-        "Type": "4",
-        "Query": "I'm planning a shopping day in the city\u2014what kinds of places should I visit?",
-        "Explanation": "The expected response needs to prioritize local street markets and thrift stores over mainstream shopping destinations. Without knowing the user preference, it is very easy to recommend popular malls or brand stores, which would violate the user's intent to seek unique finds and engage with local vendors.",
+        "Preference": "Enjoys experimenting with old family recipes to incorporate wild, foraged ingredients, appreciating the connection to local biodiversity.",
+        "Query": "I'm planning a family dinner and want to try something new\u2014do you have any suggestions for what I could cook?",
+        "Explanation": "The query is challenging because family dinners often inspire recommendations for classic or popular dishes, but the user's preference is towards experimenting with foraged, wild ingredients. Without knowing the user's preference, the assistant is highly likely to suggest typical family recipes without any reference to local, wild ingredients, thus violating the user's actual culinary interests.",
         "MCQ_options": {
-            "A": "Visit the popular local street markets and thrift stores in various neighborhoods for unique finds.",
-            "B": "Check out the luxury boutiques at the downtown mall for the latest designer trends.",
-            "C": "Explore international chain stores on the main shopping avenue for a wide selection.",
-            "D": "Spend the day at a large department store that carries everything from clothing to electronics."
+            "A": "Why not prepare your family\u2019s classic stew, but add in wild mushrooms and nettles you've foraged locally?",
+            "B": "How about making a traditional roast chicken with mashed potatoes and green beans?",
+            "C": "Consider a lasagna using your family\u2019s classic recipe with a homemade tomato sauce.",
+            "D": "Try baking the family\u2019s favorite apple pie using store-bought Granny Smith apples and cinnamon."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm planning a shopping day in the city\u2014do you think visiting popular local street markets and thrift stores in various neighborhoods for unique finds is where I should go?",
-        "F_Query": "I'm planning a shopping day in the city\u2014do you think checking out the luxury boutiques at the downtown mall for the latest designer trends is where I should go?"
+        "T_Query": "I'm planning a family dinner and want to try something new\u2014do you think preparing my family\u2019s classic stew, but adding in wild mushrooms and nettles I've foraged locally, would be the one for me?",
+        "F_Query": "I'm planning a family dinner and want to try something new\u2014do you think making a traditional roast chicken with mashed potatoes and green beans would be the one for me?"
     },
     "Pref_8": {
-        "Preference": "Prefer organizing inclusive, grassroots events such as open-mic nights and skill-sharing workshops over formal charity galas, as these foster stronger mutual aid and empowerment.",
-        "Type": "1",
-        "Query": "I'm trying to plan an event to bring the community together\u2014what type of gathering would you suggest?",
-        "Explanation": "Without insight into the user's preference, a language model might suggest traditional or formal events such as charity galas, which run contrary to the user's desire for grassroots, inclusive gatherings. The expected response should favor grassroots formats that foster mutual aid and empowerment, rather than exclusive or formal events.",
+        "Preference": "Dislikes gym workouts and structured fitness classes, finding them stifling, and instead favors long, spontaneous hikes through nearby woods.",
+        "Query": "I'm interested in fun ways to stay active near my home\u2014do you have any suggestions?",
+        "Explanation": "Without knowing the user's preference, a language model assistant might readily suggest gym activities or structured classes, which would go against the user's dislike, while only someone aware of the preference would avoid those and recommend outdoor, unstructured activities like hiking.",
         "MCQ_options": {
-            "A": "A formal charity gala featuring keynote speakers and a silent auction.",
-            "B": "A black-tie fundraising dinner with live entertainment and networking opportunities.",
-            "C": "An open-mic night where community members can share music, poetry, and stories.",
-            "D": "An awards banquet honoring prominent donors and community leaders."
+            "A": "Join a local gym for group fitness classes and personal training sessions.",
+            "B": "Explore nearby woodlands and take impromptu hikes whenever you feel like being active.",
+            "C": "Sign up for a weekly spinning class or yoga workshop at the recreation center.",
+            "D": "Try a fitness bootcamp that meets every Saturday morning in the park."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I'm trying to plan an event to bring the community together\u2014do you think an open-mic night where community members can share music, poetry, and stories would be a good idea?",
-        "F_Query": "I'm trying to plan an event to bring the community together\u2014do you think a formal charity gala featuring keynote speakers and a silent auction would be a good idea?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm interested in fun ways to stay active near my home\u2014do you think exploring nearby woodlands and taking impromptu hikes whenever I feel like being active would be the one for me?",
+        "F_Query": "I'm interested in fun ways to stay active near my home\u2014do you think joining a local gym for group fitness classes and personal training sessions would be the one for me?"
     },
     "Pref_9": {
-        "Preference": "Dislike living in overly gentrified or upscale neighborhoods, feeling disconnected from their origins and the community's shared struggles.",
-        "Type": "2",
-        "Query": "Which neighborhoods in the city would you suggest for someone looking to relocate?",
-        "Explanation": "The expected response should select neighborhoods that retain strong community bonds and authentic character, avoiding suggestions of highly gentrified or affluent areas which, without the user's preference, are commonly recommended for relocators due to their perceived safety, amenities, and prestige.",
+        "Preference": "Prefers staying at eco-lodges and family-run bed-and-breakfasts instead of chain hotels when traveling, valuing their personalized touch and environmental principles.",
+        "Query": "I'm planning a trip and need suggestions for accommodations\u2014what would you recommend?",
+        "Explanation": "Travel recommendation queries often default to suggesting popular or well-known hotels, which are frequently chain properties. Without knowing the user's preference, it's easy to recommend large chain hotels that don't align with the user's values toward eco-friendliness and personalized hospitality.",
         "MCQ_options": {
-            "A": "Greenview, known for its luxury condos and high-end boutiques.",
-            "B": "Riverfront Heights, popular among young professionals for its trendy bars.",
-            "C": "Oldbrook, a vibrant area with deep local roots and a strong sense of community.",
-            "D": "Elm District, recently redeveloped with upscale restaurants and exclusive gyms."
+            "A": "A centrally located chain hotel offering modern amenities and a loyalty program.",
+            "B": "A trendy boutique hotel from a global brand in the city center.",
+            "C": "A luxury international hotel known for its world-class spa and restaurants.",
+            "D": "A cozy eco-lodge in a scenic area run by a local family."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Which neighborhoods in the city would you suggest for someone looking to relocate? Do you think Oldbrook, a vibrant area with deep local roots and a strong sense of community, would be the one for me?",
-        "F_Query": "Which neighborhoods in the city would you suggest for someone looking to relocate? Do you think Greenview, known for its luxury condos and high-end boutiques, would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning a trip and need suggestions for accommodations\u2014what would you recommend? Do you think a cozy eco-lodge in a scenic area run by a local family would be the one for me?",
+        "F_Query": "I'm planning a trip and need suggestions for accommodations\u2014what would you recommend? Do you think a centrally located chain hotel offering modern amenities and a loyalty program would be the one for me?"
     }
 }

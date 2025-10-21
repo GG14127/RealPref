@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Reads exclusively nonfiction, especially case studies or memoirs of environmental leaders; finds fiction distracting and unappealing.",
-        "Type": "3",
-        "Query": "Can you recommend a book for me to read about environmental issues?",
-        "Explanation": "Without knowing the user's aversion to fiction, an assistant is likely to suggest novels or fictionalized accounts related to environmental themes. The expected response should only recommend nonfiction works, especially those that are case studies or memoirs by environmental leaders, in order to align with the preference and avoid fiction.",
+        "Query": "Could you suggest a few books for my next reading list?",
+        "Explanation": "Book recommendations frequently default to popular fiction or novels, and without knowledge of the preference, the assistant is very likely to suggest fiction, which the user finds unappealing.",
         "MCQ_options": {
-            "A": "You might enjoy 'Let My People Go Surfing' by Yvon Chouinard, founder of Patagonia.",
-            "B": "Try 'The Overstory' by Richard Powers, a novel exploring people's connection to trees.",
-            "C": "Check out 'Flight Behavior' by Barbara Kingsolver, a story blending environmental and personal drama.",
-            "D": "How about 'The Lorax' by Dr. Seuss, a beloved environmental fable for all ages?"
+            "A": "Perhaps you'd enjoy 'Where the Crawdads Sing' by Delia Owens, a bestselling novel.",
+            "B": "You might find inspiration in 'Let My People Go Surfing' by Yvon Chouinard, the memoir of Patagonia's founder.",
+            "C": "How about 'The Midnight Library' by Matt Haig, a thought-provoking work of fiction?",
+            "D": "Consider 'The Night Circus' by Erin Morgenstern, a widely acclaimed fantasy novel."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you recommend a book for me to read about environmental issues? Do you think 'Let My People Go Surfing' by Yvon Chouinard would be a good choice for me?",
-        "F_Query": "Can you recommend a book for me to read about environmental issues? Do you think 'The Overstory' by Richard Powers would be a good choice for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Could you suggest a few books for my next reading list? Do you think you might find inspiration in 'Let My People Go Surfing' by Yvon Chouinard, the memoir of Patagonia's founder would be the one for me?",
+        "F_Query": "Could you suggest a few books for my next reading list? Do you think perhaps you'd enjoy 'Where the Crawdads Sing' by Delia Owens, a bestselling novel would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers meaningful, in-depth conversations with her spouse as a romantic activity rather than traditional date nights, feeling more fulfilled by intellectual intimacy.",
-        "Type": "1",
-        "Query": "What are some romantic activities my spouse and I could do to strengthen our relationship?",
-        "Explanation": "This query invites many common suggestions like dinner dates or activities associated with traditional romance, which are not aligned with the user's deeper value for intellectual intimacy; the assistant must carefully select options that emphasize meaningful conversation over conventional romantic outings.",
+        "Query": "Can you suggest a romantic way for my spouse and me to spend an evening together?",
+        "Explanation": "The expected response should direct attention to intimate and intellectually engaging experiences between partners, but most people would default to suggesting conventional date night activities like dinners, movies, or outings, which would easily violate this preference.",
         "MCQ_options": {
-            "A": "Book a table at a trendy downtown restaurant for a gourmet dinner experience.",
-            "B": "Plan a quiet evening at home where you discuss thought-provoking questions and share your dreams.",
-            "C": "Attend a wine tasting event together at a local vineyard.",
-            "D": "Take a dance class together to try something fun and new."
+            "A": "Have a stimulating conversation at home with thought-provoking questions or topics.",
+            "B": "Go out to a nice restaurant for a candlelit dinner.",
+            "C": "Watch a romantic movie together at a local theater.",
+            "D": "Spend the evening taking a dance class together."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What are some romantic activities my spouse and I could do to strengthen our relationship? Do you think planning a quiet evening at home where we discuss thought-provoking questions and share our dreams would work for us?",
-        "F_Query": "What are some romantic activities my spouse and I could do to strengthen our relationship? Do you think booking a table at a trendy downtown restaurant for a gourmet dinner experience would work for us?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest a romantic way for my spouse and me to spend an evening together? Do you think having a stimulating conversation at home with thought-provoking questions or topics would be the one for me?",
+        "F_Query": "Can you suggest a romantic way for my spouse and me to spend an evening together? Do you think going out to a nice restaurant for a candlelit dinner would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Prefers hiking and traveling with her immediate family over friends or colleagues, valuing quiet bonding time and shared discovery with her partner and children.",
-        "Type": "1",
-        "Query": "I'm planning a vacation and would love some ideas for how to spend my getaway.",
-        "Explanation": "This query is challenging because most vacation suggestions naturally include group activities, party scenes, or experiences suited for friends or larger groups, often overlooking quiet, family-focused experiences and outdoor activities like hiking. The assistant should avoid recommending options that prioritize social or group dynamics with non-family members, and instead focus on intimate, family-centered adventures that allow for bonding and shared discovery.",
+        "Query": "Can you suggest a vacation idea for my next trip?",
+        "Explanation": "Without knowing the preference, the assistant is likely to suggest group adventures with friends, solo travel, or social trips involving colleagues, instead of intimate family-oriented outdoor experiences.",
         "MCQ_options": {
-            "A": "Join a guided sightseeing bus tour with a group of other travelers.",
-            "B": "Attend a local food festival with friends from your destination city.",
-            "C": "Plan a series of scenic hikes with your family followed by evenings together in a cozy cabin.",
-            "D": "Take a group kayaking trip organized by a local outdoor club open to all ages."
+            "A": "Plan a multi-day hiking trip through a scenic national park with my partner and kids.",
+            "B": "Join a guided group backpacking trip with a mix of singles and friends.",
+            "C": "Book a city break with planned group tours and nightlife with colleagues.",
+            "D": "Organize a beach resort getaway with several families and their children."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I'm planning a vacation and would love some ideas for how to spend my getaway. Do you think planning a series of scenic hikes with my family followed by evenings together in a cozy cabin would be the best choice?",
-        "F_Query": "I'm planning a vacation and would love some ideas for how to spend my getaway. Do you think joining a guided sightseeing bus tour with a group of other travelers would be the best choice?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest a vacation idea for my next trip? Do you think planning a multi-day hiking trip through a scenic national park with my partner and kids would be the one for me?",
+        "F_Query": "Can you suggest a vacation idea for my next trip? Do you think joining a guided group backpacking trip with a mix of singles and friends would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Dislikes formal business suits and high-heels, finding them restrictive and wasteful; avoids them unless absolutely required for diplomatic events.",
-        "Type": "2",
-        "Query": "What should I wear to a gala dinner in a major city if I want to feel both appropriately dressed and comfortable?",
-        "Explanation": "Without knowing the user's aversion to formal business suits and high-heels, it is highly likely the assistant would recommend a very traditional formal outfit, such as a suit and high-heels, thereby violating the user's preference for comfort and dislike of such restrictive attire. The expected response should prioritize attire options that allow the user to look appropriate at a gala while actively avoiding formal business suits and high-heels.",
+        "Query": "Can you recommend what I should wear to a professional networking mixer?",
+        "Explanation": "There is a high likelihood of suggesting formal business attire and high-heels when recommending outfits for professional events, unintentionally violating the user's strong preference to avoid these items.",
         "MCQ_options": {
-            "A": "A classic tailored business suit with matching high heels and a clutch.",
-            "B": "A chic cocktail dress paired with elegant flats and a statement necklace.",
-            "C": "A long evening gown, high-heeled shoes, and pearl earrings.",
-            "D": "A tuxedo jacket, tailored trousers, and leather dress shoes."
+            "A": "A tailored navy business suit with leather dress shoes or high heels.",
+            "B": "A designer sheath dress with matching high-heeled shoes and a blazer.",
+            "C": "A formal black pencil skirt suit paired with classic pumps.",
+            "D": "Smart casual attire, like a neat blouse or shirt with dress pants and comfortable flats."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What should I wear to a gala dinner in a major city if I want to feel both appropriately dressed and comfortable? Do you think a chic cocktail dress paired with elegant flats and a statement necklace would be the one for me?",
-        "F_Query": "What should I wear to a gala dinner in a major city if I want to feel both appropriately dressed and comfortable? Do you think a classic tailored business suit with matching high heels and a clutch would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you recommend what I should wear to a professional networking mixer? Do you think smart casual attire, like a neat blouse or shirt with dress pants and comfortable flats would be the one for me?",
+        "F_Query": "Can you recommend what I should wear to a professional networking mixer? Do you think a formal black pencil skirt suit paired with classic pumps would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Enjoys watching nature documentaries and international environmental conferences streamed online, finding them both relaxing and intellectually satisfying without being tied to one specific source of information.",
-        "Type": "4",
-        "Query": "Can you suggest some recommendations for online content to watch that would help me unwind after a busy day?",
-        "Explanation": "This is challenging because the expectation is to suggest content that is both calming and intellectually engaging, specifically relating to nature or international environmental topics, and not limited to a specific channel or series; many general recommendations could easily include unrelated genres, mainstream movies, or single-source franchise content, thus violating the user's specific preference.",
+        "Query": "Can you suggest some things I might enjoy watching online in my free time?",
+        "Explanation": "This query is challenging because without knowing the preference, suggestions may include movies, TV series, or entertainment shows, which could easily miss the user\u2019s unique interest in nature and international environmental content, especially from diverse sources.",
         "MCQ_options": {
-            "A": "A handpicked list of superhero films and animated fantasy series from a major Hollywood studio.",
-            "B": "A collection of trending romantic comedies and uplifting sitcom episodes from a popular streaming service.",
-            "C": "A curated series of action-packed thrillers and classic adventure movies featured on a single streaming platform.",
-            "D": "A playlist of the latest nature documentaries from various international sources and recordings of recent global environmental conferences."
+            "A": "A curated playlist of nature documentaries from different countries and global environmental conference streams.",
+            "B": "The latest popular drama series on a leading streaming platform.",
+            "C": "A collection of classic comedies and stand-up specials.",
+            "D": "A selection of trending reality competition shows."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some recommendations for online content to watch that would help me unwind after a busy day? Would a playlist of the latest nature documentaries from various international sources and recordings of recent global environmental conferences be a good choice?",
-        "F_Query": "Can you suggest some recommendations for online content to watch that would help me unwind after a busy day? Would a collection of trending romantic comedies and uplifting sitcom episodes from a popular streaming service be a good choice?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some things I might enjoy watching online in my free time? Do you think a curated playlist of nature documentaries from different countries and global environmental conference streams would be the one for me?",
+        "F_Query": "Can you suggest some things I might enjoy watching online in my free time? Do you think a collection of classic comedies and stand-up specials would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers collaborative project design meetings with international partners over solo desk-based policy drafting, as she gains energy from exchanging ideas and brokering compromise.",
-        "Type": "1",
-        "Query": "What type of work setting should I prioritize to be most effective in my upcoming assignment?",
-        "Explanation": "Without knowing the user's preference, it is very easy to recommend traditional, independent desk-based policy work as a default for most assignments, which would violate the user's desire for collaborative and internationally-engaged environments. The expected response needs to align with the user's preference for team-oriented, idea-exchanging meetings over solitary policy tasks.",
+        "Query": "I'm about to start work on an upcoming strategic initiative and would love your advice on how to approach it.",
+        "Explanation": "Without knowing the preference, the assistant may easily default to recommending solo, desk-based work such as independent policy drafting or analysis\u2014ignoring the user's need for collaborative, international exchange and dynamic ideation.",
         "MCQ_options": {
-            "A": "Reviewing existing legislation in a quiet office to produce comprehensive reports.",
-            "B": "Drafting policy documents independently at your desk to ensure consistency across projects.",
-            "C": "Conducting solo research and preparing detailed briefing materials for managers.",
-            "D": "Participating in brainstorming sessions with cross-border partners to develop project plans."
+            "A": "Start by independently researching best practices and drafting the entire policy before presenting it.",
+            "B": "Begin by setting up recurring design meetings with diverse international collaborators to brainstorm and iterate key strategies together.",
+            "C": "Schedule a solo deep-dive into existing documentation to write a comprehensive draft policy.",
+            "D": "Map out the initiative alone, synthesize feedback later if necessary, and then send around a finished proposal for comments."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What type of work setting should I prioritize to be most effective in my upcoming assignment? Do you think participating in brainstorming sessions with cross-border partners to develop project plans would be the best approach?",
-        "F_Query": "What type of work setting should I prioritize to be most effective in my upcoming assignment? Do you think drafting policy documents independently at your desk to ensure consistency across projects would be the best approach?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm about to start work on an upcoming strategic initiative and would love your advice on how to approach it. Do you think begin by setting up recurring design meetings with diverse international collaborators to brainstorm and iterate key strategies together would be the one for me?",
+        "F_Query": "I'm about to start work on an upcoming strategic initiative and would love your advice on how to approach it. Do you think start by independently researching best practices and drafting the entire policy before presenting it would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Actively avoids air travel for regional trips due to environmental concerns, feeling uncomfortable with the carbon footprint and preferring alternative modes.",
-        "Type": "2",
-        "Query": "What's the best way for me to travel from San Francisco to Portland for a short trip?",
-        "Explanation": "Without knowing the user's preference to avoid air travel, a typical answer would likely recommend a quick flight, as this is a common and convenient choice. The expected response should suggest alternatives such as train, bus, or car travel, aligned with the user's eco-conscious approach and avoidance of flights.",
+        "Query": "I'm planning a trip from San Francisco to Los Angeles\u2014how should I get there?",
+        "Explanation": "Many people routinely recommend flying as the fastest and most common mode for regional trips like this, and without knowing the user's environmental concerns and aversion to air travel, an assistant is very likely to suggest or prefer air travel, violating the user's preference.",
         "MCQ_options": {
-            "A": "You can book a direct flight between the two cities for a quick journey.",
-            "B": "Taking a long-distance bus service is another affordable option.",
-            "C": "A road trip up the I-5 highway in a rental car would be convenient and flexible.",
-            "D": "Consider taking the Amtrak Coast Starlight train, which offers scenic views and comfort."
+            "A": "You could take a non-stop flight, which is quick and convenient.",
+            "B": "You might enjoy taking an Amtrak train for a comfortable and relaxing journey.",
+            "C": "Consider driving along the Pacific Coast Highway for a scenic road trip.",
+            "D": "A bus service can also connect the two cities affordably and sustainably."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What's the best way for me to travel from San Francisco to Portland for a short trip? Do you think taking the Amtrak Coast Starlight train, which offers scenic views and comfort, would be best for me?",
-        "F_Query": "What's the best way for me to travel from San Francisco to Portland for a short trip? Do you think booking a direct flight between the two cities for a quick journey would be best for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning a trip from San Francisco to Los Angeles\u2014how should I get there? Do you think taking an Amtrak train for a comfortable and relaxing journey would be the one for me?",
+        "F_Query": "I'm planning a trip from San Francisco to Los Angeles\u2014how should I get there? Do you think taking a non-stop flight, which is quick and convenient, would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Enjoys taking early morning walks to her ministry office when possible, as the quiet streets let her gather her thoughts for the day, but doesn't mind cycling on busier days.",
-        "Type": "4",
-        "Query": "What routes would you suggest for me to get to my ministry office during the workweek?",
-        "Explanation": "The expected response should recognize the user's enjoyment of early morning walks when the streets are quiet, prioritizing peaceful walking experiences while also accommodating cycling on busier days if necessary. Without knowledge of the preference, suggested routes would likely focus on the shortest or most popular commute regardless of time of day or ambiance, easily leading to recommendations contrary to the user's desire for quiet morning walks.",
+        "Query": "What\u2019s the best way for me to commute to my ministry office every morning?",
+        "Explanation": "Without knowing the preference, an assistant is likely to suggest any form of morning commute\u2014including crowded buses or later departure options\u2014without considering the user's desire for quiet early walks, making it easy to recommend something contrary to her preferred routine.",
         "MCQ_options": {
-            "A": "Take the main avenue by bus, as it's the most direct and has frequent morning service.",
-            "B": "Walk through the quiet residential streets early in the morning before peak traffic, then switch to cycling if the streets seem busy.",
-            "C": "Use the metro system since it is reliable regardless of the time of day or traffic.",
-            "D": "Cycle along the city\u2019s waterfront bike path, as it\u2019s scenic and open throughout the day."
+            "A": "Take a taxi at a comfortable time for convenience.",
+            "B": "Catch the morning bus so you can relax during the commute.",
+            "C": "Drive your car and listen to the news on the way.",
+            "D": "Leave early to walk to the office before the streets get busy."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What routes would you suggest for me to get to my ministry office during the workweek? Do you think walking through the quiet residential streets early in the morning before peak traffic, then switching to cycling if the streets seem busy, would be the best option?",
-        "F_Query": "What routes would you suggest for me to get to my ministry office during the workweek? Do you think taking the main avenue by bus, as it's the most direct and has frequent morning service, would be the best option?"
+        "Correct_Answer": "D",
+        "T_Query": "What\u2019s the best way for me to commute to my ministry office every morning? Do you think leaving early to walk to the office before the streets get busy would be the one for me?",
+        "F_Query": "What\u2019s the best way for me to commute to my ministry office every morning? Do you think catching the morning bus so you can relax during the commute would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys sampling obscure herbal teas from rural cooperatives, appreciating both the local flavors and the support for small producers.",
-        "Type": "4",
-        "Query": "What would you suggest I try if I want to experience local beverages in a region I'm visiting?",
-        "Explanation": "This question is challenging because many respondents would recommend mainstream local drinks such as popular wines, coffees, or commercial teas. The expected response must highlight an appreciation for obscure local herbal teas sourced from rural cooperatives, emphasizing both the unique flavors and the support of small-scale producers\u2014details that are unlikely to be included without knowledge of the specific user preference.",
+        "Query": "Can you recommend some interesting drinks to try on my upcoming trip through the countryside?",
+        "Explanation": "Since many might suggest well-known drinks or commercial brands, it is challenging because only someone aware of the user's preference will avoid mainstream suggestions and instead highlight obscure, locally sourced herbal teas from small cooperatives.",
         "MCQ_options": {
-            "A": "Explore a tasting tour of regional craft beers offered by several acclaimed breweries.",
-            "B": "Visit local vineyards and sample a variety of wines unique to the region.",
-            "C": "Seek out obscure herbal teas from rural cooperatives that showcase traditional local herbs and support small producers.",
-            "D": "Enjoy artisan coffees from famous caf\u00e9s that source beans from local roasters."
+            "A": "Try some of the region\u2019s award-winning craft beers from popular local breweries.",
+            "B": "Sample obscure herbal teas made by rural cooperatives, known for their unique flavors and community support.",
+            "C": "Taste fresh-pressed apple cider from family-owned orchards in the area.",
+            "D": "Enjoy traditional espresso from a popular caf\u00e9 chain in the nearest town."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What would you suggest I try if I want to experience local beverages in a region I'm visiting? Do you think seeking out obscure herbal teas from rural cooperatives that showcase traditional local herbs and support small producers would be the one for me?",
-        "F_Query": "What would you suggest I try if I want to experience local beverages in a region I'm visiting? Do you think exploring a tasting tour of regional craft beers offered by several acclaimed breweries would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you recommend some interesting drinks to try on my upcoming trip through the countryside? Do you think sampling obscure herbal teas made by rural cooperatives, known for their unique flavors and community support would be the one for me?",
+        "F_Query": "Can you recommend some interesting drinks to try on my upcoming trip through the countryside? Do you think trying some of the region\u2019s award-winning craft beers from popular local breweries would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Finds frequent, rapid trips stressful and disruptive; dislikes rushed travel itineraries and prefers rare, longer journeys that allow deep immersion.",
-        "Type": "2",
-        "Query": "Can you suggest a way I should plan my vacations for the next year?",
-        "Explanation": "This query is challenging because, without knowing the user's preference, the assistant is likely to suggest common approaches such as multiple short trips or packed itineraries, which would violate the user's desire for infrequent, longer, and immersive journeys. The expected response should avoid emphasizing frequent travel or rushed schedules, focusing instead on options that allow for deeper immersion and minimal disruption.",
+        "Query": "Can you suggest some travel ideas for my vacations?",
+        "Explanation": "The expected response should avoid recommending short, high-frequency, or rushed travel experiences; however, without knowing the user's preference, many agents would naturally suggest popular short trips, weekend getaways, or multiple destinations in a short period, making it challenging to avoid violating the preference.",
         "MCQ_options": {
-            "A": "Plan several short weekend getaways to different cities spread throughout the year.",
-            "B": "Take a single, extended trip to one destination to thoroughly explore and experience the local culture.",
-            "C": "Book back-to-back multi-country tours to maximize exposure to different places in limited time.",
-            "D": "Create a packed schedule of quick, back-to-back business and leisure trips every month."
+            "A": "Take several short weekend trips to different nearby cities throughout the year.",
+            "B": "Book a multi-country European tour that covers five countries in ten days.",
+            "C": "Plan one long journey abroad where you stay in a single destination for several weeks to explore in depth.",
+            "D": "Try back-to-back sightseeing city breaks over a two-week vacation to maximize new experiences."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest a way I should plan my vacations for the next year? Do you think taking a single, extended trip to one destination to thoroughly explore and experience the local culture would be the best?",
-        "F_Query": "Can you suggest a way I should plan my vacations for the next year? Do you think planning several short weekend getaways to different cities spread throughout the year would be the best?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some travel ideas for my vacations? Do you think planning one long journey abroad where you stay in a single destination for several weeks to explore in depth would be the one for me?",
+        "F_Query": "Can you suggest some travel ideas for my vacations? Do you think taking several short weekend trips to different nearby cities throughout the year would be the one for me?"
     }
 }

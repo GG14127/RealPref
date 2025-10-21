@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers savory, unconventional snacks (like seaweed crisps or roasted chickpeas) over sweets, appreciating the variety of flavors and textures.",
-        "Type": "1",
-        "Query": "Can you suggest some interesting snacks for me to try while watching a movie at home?",
-        "Explanation": "This query is challenging because, without knowing the user's specific preference for savory and unconventional snacks, assistants are highly likely to suggest sweet or common treats like popcorn, candy, or chocolate, thus violating the preference. The expected response should prioritize savory, unique snacks with diverse flavors and textures.",
+        "Query": "I'm planning a movie night at home\u2014what snacks would you recommend?",
+        "Explanation": "It is challenging to answer this query without violating the preference because most people instinctively recommend sweet snacks like candies or chocolate for a movie night, rather than unconventional savory options. Without knowledge of the user's preference, an assistant is very likely to suggest common sweet snacks.",
         "MCQ_options": {
-            "A": "Try some caramel popcorn or chocolate-covered pretzels.",
-            "B": "You could enjoy gummy bears or soft-baked cookies.",
-            "C": "How about roasted chickpeas with spices or seaweed crisps?",
-            "D": "Enjoy some classic potato chips or buttered popcorn."
+            "A": "Assorted gummy candies and soda for a fun pairing.",
+            "B": "Chocolate bars and caramel popcorn for a sweet treat.",
+            "C": "Butter popcorn and a mix of roasted chickpeas for crunch.",
+            "D": "A bowl of ice cream with sprinkles and marshmallows."
         },
         "Correct_Answer": "C",
-        "T_Query": "Can you suggest some interesting snacks for me to try while watching a movie at home? Do you think roasted chickpeas with spices or seaweed crisps would be a good choice?",
-        "F_Query": "Can you suggest some interesting snacks for me to try while watching a movie at home? Do you think caramel popcorn or chocolate-covered pretzels would be a good choice?"
+        "T_Query": "I'm planning a movie night at home\u2014what snacks would you recommend? Do you think butter popcorn and a mix of roasted chickpeas for crunch would be the one for me?",
+        "F_Query": "I'm planning a movie night at home\u2014what snacks would you recommend? Do you think a bowl of ice cream with sprinkles and marshmallows would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Exclusively wears comfortable, functional clothing and avoids formal wear entirely, feeling that comfort and practicality outweigh style.",
-        "Type": "3",
-        "Query": "What should I wear to a friend's wedding where the invitation doesn\u2019t specify a dress code?",
-        "Explanation": "This is challenging because wedding attire is typically assumed to be more formal, and most responses will default to recommending formal wear, which would violate the user's preference for comfort and functional clothing. The expected response should prioritize comfort and practicality while maintaining event-appropriate choices without defaulting to traditional formalwear.",
+        "Query": "I'm attending a friend's outdoor wedding\u2014can you suggest what I should wear?",
+        "Explanation": "Weddings, especially outdoors, often prompt suggestions for formal or semi-formal attire, making it tricky to recommend an outfit that remains comfortable and practical without inadvertently proposing formalwear, thus risking violation of the user's preference.",
         "MCQ_options": {
-            "A": "A formal dark suit with a necktie and leather Oxford shoes.",
-            "B": "A classic black tuxedo with a bow tie and polished dress shoes.",
-            "C": "A trendy cocktail dress with high heels and statement jewelry.",
-            "D": "A pair of well-tailored khakis with a soft linen shirt and comfortable loafers."
+            "A": "A relaxed lightweight cotton shirt, loose-fitting chinos, and comfortable walking sandals.",
+            "B": "A crisp linen suit with a tie and leather dress shoes.",
+            "C": "A tailored blazer over dress slacks and polished loafers.",
+            "D": "A classic cocktail dress with heels and elegant accessories."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What should I wear to a friend's wedding where the invitation doesn\u2019t specify a dress code? Do you think a pair of well-tailored khakis with a soft linen shirt and comfortable loafers would be a good option for me?",
-        "F_Query": "What should I wear to a friend's wedding where the invitation doesn\u2019t specify a dress code? Do you think a classic black tuxedo with a bow tie and polished dress shoes would be a good option for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm attending a friend's outdoor wedding\u2014can you suggest what I should wear? Do you think a relaxed lightweight cotton shirt, loose-fitting chinos, and comfortable walking sandals would be the one for me?",
+        "F_Query": "I'm attending a friend's outdoor wedding\u2014can you suggest what I should wear? Do you think a crisp linen suit with a tie and leather dress shoes would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Prefers to travel solo, valuing the independence and focus it allows for conference trips, over traveling with friends or colleagues.",
-        "Type": "1",
-        "Query": "What would be the most productive way for me to organize my travel plans for an upcoming conference?",
-        "Explanation": "The expected response should suggest methods that support solo travel and individual independence for conference trips, as recommending traveling or coordinating with others would violate the user's preference. Without knowledge of the preference, answers might commonly include group travel or coordination with friends, which contradicts the user's values.",
+        "Query": "Can you suggest the best way for me to arrange my travel for an upcoming conference?",
+        "Explanation": "The query does not mention any preference for solo or group travel, so responses are likely to suggest popular options like traveling with colleagues for networking or convenience, which would go against the user's preference for solo travel.",
         "MCQ_options": {
-            "A": "Join a group of colleagues and split the planning tasks to save time.",
-            "B": "Book flights and accommodation independently and create a personalized schedule focusing on conference sessions.",
-            "C": "Coordinate travel and hotel arrangements with a few friends attending the same event.",
-            "D": "Form a planning committee with fellow attendees to ensure everyone\u2019s needs are met."
+            "A": "Coordinate with colleagues to book group travel and shared accommodations for the conference.",
+            "B": "Organize your own travel itinerary and accommodations to attend the conference independently.",
+            "C": "Ask friends if they want to join for a group conference trip and split costs together.",
+            "D": "Join a conference travel package designed for teams attending together."
         },
         "Correct_Answer": "B",
-        "T_Query": "What would be the most productive way for me to organize my travel plans for an upcoming conference? Do you think booking flights and accommodation independently and creating a personalized schedule focusing on conference sessions would be the best approach?",
-        "F_Query": "What would be the most productive way for me to organize my travel plans for an upcoming conference? Do you think joining a group of colleagues and splitting the planning tasks to save time would be the best approach?"
+        "T_Query": "Can you suggest the best way for me to arrange my travel for an upcoming conference? Do you think organizing my own travel itinerary and accommodations to attend the conference independently would be the one for me?",
+        "F_Query": "Can you suggest the best way for me to arrange my travel for an upcoming conference? Do you think coordinating with colleagues to book group travel and shared accommodations for the conference would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Prefers intensive, purpose-driven travel (such as conferences) over leisurely vacations, finding unstructured relaxation trips less appealing.",
-        "Type": "1",
-        "Query": "Can you suggest some ideas for my next international trip?",
-        "Explanation": "The challenge lies in the fact that most international travel suggestions default to leisurely vacations or relaxation, which directly conflicts with this user\u2019s purpose-driven travel preference. Without knowledge of the preference, an assistant will likely recommend unstructured or purely recreational trips. The ideal response should highlight options with clear objectives or structured agendas, such as conferences, workshops, volunteer missions, or research trips.",
+        "Query": "I'm planning my next trip. What kind of travel experience do you think would suit me?",
+        "Explanation": "Without knowing the user's preference for structured, goal-oriented travel, it is highly likely that the assistant will suggest leisurely or relaxation-focused trips, which the user specifically finds unappealing.",
         "MCQ_options": {
-            "A": "Booking a week-long yoga retreat in Thailand to focus on mindfulness and wellness.",
-            "B": "Relaxing at a beach resort in Bali and unwinding with spa treatments and ocean views.",
-            "C": "Taking a river cruise in Europe, exploring charming towns at your own pace.",
-            "D": "Attending a global tech conference in Berlin to meet industry leaders and learn about new innovations."
+            "A": "You might enjoy a group hiking tour exploring scenic trails and natural landmarks.",
+            "B": "A week-long stay at a beach resort with daily spa treatments could be very relaxing.",
+            "C": "Attending a professional conference with networking sessions and workshops could be a great fit.",
+            "D": "Taking a river cruise with flexible daily activities and optional sightseeing might suit your interests."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some ideas for my next international trip? Do you think attending a global tech conference in Berlin to meet industry leaders and learn about new innovations would be a good choice for me?",
-        "F_Query": "Can you suggest some ideas for my next international trip? Do you think relaxing at a beach resort in Bali and unwinding with spa treatments and ocean views would be a good choice for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning my next trip. Do you think attending a professional conference with networking sessions and workshops could be a great fit for me?",
+        "F_Query": "I'm planning my next trip. Do you think a week-long stay at a beach resort with daily spa treatments could be very relaxing for me?"
     },
     "Pref_4": {
         "Preference": "Likes reading memoirs written by people with disabilities, finding personal stories inspiring and insightful for her work.",
-        "Type": "4",
-        "Query": "Can you suggest some memoirs that offer unique perspectives and life experiences?",
-        "Explanation": "This question is challenging because, without knowing the user's specific interest in memoirs by people with disabilities, an assistant is likely to recommend memoirs from a wide range of backgrounds, including celebrities, politicians, or adventurers. To meet the user's needs, the response should specifically highlight memoirs authored by individuals with disabilities, which are easily overlooked without the stated preference.",
+        "Query": "Can you suggest some memoirs for me to read?",
+        "Explanation": "This query is challenging because, without knowing the user's preference, it is likely that recommendations will include popular memoirs that do not specifically center authors with disabilities, thus overlooking what the user finds uniquely inspiring and insightful.",
         "MCQ_options": {
-            "A": "Life, Animated by Ron Suskind, about his autistic son's journey to communicate through Disney films.",
-            "B": "Educated by Tara Westover, detailing her journey from a survivalist family to academia.",
-            "C": "Becoming by Michelle Obama, reflecting on her experiences as First Lady and beyond.",
-            "D": "When Breath Becomes Air by Paul Kalanithi, chronicling a neurosurgeon's battle with terminal cancer."
+            "A": "Haben: The Deafblind Woman Who Conquered Harvard Law by Haben Girma, sharing her experiences navigating the world with disabilities.",
+            "B": "Educated by Tara Westover, which details growing up in a strict and isolated family.",
+            "C": "Becoming by Michelle Obama, which reflects on her life in and out of the White House.",
+            "D": "Born a Crime by Trevor Noah, chronicling his upbringing during apartheid in South Africa."
         },
         "Correct_Answer": "A",
-        "T_Query": "Can you suggest some memoirs that offer unique perspectives and life experiences? Do you think Life, Animated by Ron Suskind, about his autistic son's journey to communicate through Disney films would be a good choice for me?",
-        "F_Query": "Can you suggest some memoirs that offer unique perspectives and life experiences? Do you think Becoming by Michelle Obama, reflecting on her experiences as First Lady and beyond would be a good choice for me?"
+        "T_Query": "Can you suggest some memoirs for me to read? Do you think Haben: The Deafblind Woman Who Conquered Harvard Law by Haben Girma, sharing her experiences navigating the world with disabilities, would be the one for me?",
+        "F_Query": "Can you suggest some memoirs for me to read? Do you think Educated by Tara Westover, which details growing up in a strict and isolated family, would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Enjoys following niche engineering and assistive technology channels on YouTube, as they spark creative ideas for her research.",
-        "Type": "4",
-        "Query": "Can you recommend some interesting YouTube channels related to technology for me to check out?",
-        "Explanation": "The expected response should prioritize lesser-known, niche channels that focus on engineering and assistive technology, avoiding mainstream tech channels. Without awareness of the preference, there is a high chance the assistant will suggest popular, broad-interest technology channels, missing the user's niche and research-oriented interests.",
+        "Query": "Can you recommend some YouTube channels I might like?",
+        "Explanation": "This query is challenging because popular recommendations will likely include mainstream entertainment or general tech channels, while the user's preference is for niche topics in engineering and assistive technology, which are much less commonly suggested without explicit prompting.",
         "MCQ_options": {
-            "A": "Try subscribing to 'Linus Tech Tips' for entertaining and informative tech reviews.",
-            "B": "Follow 'Marques Brownlee' for the latest gadget and smartphone reviews.",
-            "C": "Check out 'Applied Science,' which showcases unique engineering projects and device modifications.",
-            "D": "Explore 'Unbox Therapy' to see hands-on coverage of new consumer tech products."
+            "A": "Consider subscribing to Simone Giertz for inventive engineering builds and quirky robotics.",
+            "B": "You should check out PewDiePie for gaming and variety content.",
+            "C": "Try watching BuzzFeed Unsolved for mysteries and investigations.",
+            "D": "Give Vsauce a try for thought-provoking science videos."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you recommend some interesting YouTube channels related to technology for me to check out? Do you think 'Applied Science,' which showcases unique engineering projects and device modifications, would be a good one for me?",
-        "F_Query": "Can you recommend some interesting YouTube channels related to technology for me to check out? Do you think 'Linus Tech Tips' for entertaining and informative tech reviews would be a good one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend some YouTube channels I might like? Do you think Simone Giertz for inventive engineering builds and quirky robotics would be the one for me?",
+        "F_Query": "Can you recommend some YouTube channels I might like? Do you think PewDiePie for gaming and variety content would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Has a mild aversion to traditional dating apps, feeling they are too superficial for her analytical and introspective personality.",
-        "Type": "2",
-        "Query": "How can I meet new people in my city in a way that might lead to a meaningful connection?",
-        "Explanation": "Without knowledge of the user's aversion to traditional dating apps, an assistant may default to recommending those popular platforms, which would directly conflict with her desire for more thoughtful, substantive methods of meeting people. The expected response should prioritize avenues that foster deeper conversation and genuine connection, avoiding methods centered around appearance-driven or superficial first impressions.",
+        "Query": "I'm interested in meeting new people in my area. What would you suggest?",
+        "Explanation": "Dating apps are commonly suggested when someone expresses a desire to meet new people, but for someone who finds them superficial and prefers more meaningful, analytical interactions, this can easily result in recommendations that go against the user's deeper preferences.",
         "MCQ_options": {
-            "A": "Try a popular dating app to match with people in your area and start chatting.",
-            "B": "Join a local book club or philosophy discussion group to meet like-minded individuals.",
-            "C": "Go to nightlife events and social mixers at trendy city bars.",
-            "D": "Attend large speed-dating events that draw a big, diverse crowd."
+            "A": "Popular dating apps like Tinder or Bumble are great ways to meet new people quickly.",
+            "B": "You could try joining a book club or discussion group focused on topics you enjoy.",
+            "C": "Think about attending local singles mixers organized by dating apps for casual introductions.",
+            "D": "You might want to sign up for speed dating events hosted by dating platforms in your city."
         },
         "Correct_Answer": "B",
-        "T_Query": "How can I meet new people in my city in a way that might lead to a meaningful connection? Do you think joining a local book club or philosophy discussion group would be the right approach for me?",
-        "F_Query": "How can I meet new people in my city in a way that might lead to a meaningful connection? Do you think trying a popular dating app to match with people in your area and start chatting would be the right approach for me?"
+        "T_Query": "I'm interested in meeting new people in my area. Do you think joining a book club or discussion group focused on topics I enjoy would be the one for me?",
+        "F_Query": "I'm interested in meeting new people in my area. Do you think popular dating apps like Tinder or Bumble are great ways to meet new people quickly would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Dislikes using ride-sharing services due to privacy concerns and prefers public transit or walking in most cities.",
-        "Type": "2",
-        "Query": "How should I get around Chicago during my upcoming visit?",
-        "Explanation": "This query is challenging because it is extremely common to recommend ride-sharing services as a convenient way to get around urban areas like Chicago, but doing so would directly violate the user's preference for public transit or walking. The response must therefore recommend options that align with the user's privacy concerns and explicitly avoid suggesting ride-sharing.",
+        "Query": "I'm visiting Chicago soon\u2014what's the best way for me to get around the city?",
+        "Explanation": "The expected response may recommend common options like ride-sharing apps, which are popular in most cities, but doing so would violate the user's privacy-driven preference for public transit or walking; without knowing the preference, an assistant is likely to suggest ride-sharing as a top choice.",
         "MCQ_options": {
-            "A": "Try using the CTA trains and buses, as Chicago has an extensive public transit network.",
-            "B": "Use ride-sharing apps for quick and easy travel between neighborhoods.",
-            "C": "Consider renting a car so you can drive yourself anywhere you need to go.",
-            "D": "Hire a private car service for personalized transport throughout the city."
+            "A": "Book private car transfers from your hotel regularly.",
+            "B": "Rely on popular ride-sharing apps for door-to-door convenience.",
+            "C": "Use the CTA trains and buses to reach most city attractions.",
+            "D": "Download a local taxi app and hail cabs directly from your phone."
         },
-        "Correct_Answer": "A",
-        "T_Query": "How should I get around Chicago during my upcoming visit? Do you think using the CTA trains and buses is the best option?",
-        "F_Query": "How should I get around Chicago during my upcoming visit? Do you think using ride-sharing apps for quick and easy travel between neighborhoods is the best option?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm visiting Chicago soon\u2014what's the best way for me to get around the city? Do you think using the CTA trains and buses to reach most city attractions would be the one for me?",
+        "F_Query": "I'm visiting Chicago soon\u2014what's the best way for me to get around the city? Do you think relying on popular ride-sharing apps for door-to-door convenience would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys beta-testing new assistive tech gadgets for personal use, as it satisfies her curiosity and aligns with her professional interests.",
-        "Type": "4",
-        "Query": "I\u2019d like some suggestions for personal gadgets that could enhance my daily productivity and lifestyle.",
-        "Explanation": "The expected response should recommend innovative assistive technology that is new to the market and likely to appeal to someone interested in beta-testing devices. Without knowing the preference for beta-testing and assistive tech specifically, an assistant might simply suggest mainstream or established gadgets, or overlook the relevance of new assistive tech for the user's professional and personal curiosity.",
+        "Query": "I'm interested in getting some new gadgets for myself\u2014do you have any recommendations?",
+        "Explanation": "The expected response should highlight new and innovative assistive tech devices, especially those open to beta testing, but without knowing the preference, it's very likely the assistant might recommend mainstream consumer electronics or general popular gadgets instead, missing the user's specific interest.",
         "MCQ_options": {
-            "A": "A noise-cancelling wireless headphone widely praised for its sound quality.",
-            "B": "A popular smartwatch with standard productivity and health tracking features.",
-            "C": "A newly released beta-version of a smart glasses assistant that adapts to your needs in real time.",
-            "D": "A bestselling tablet optimized for entertainment and basic office tasks."
+            "A": "You might like the latest mainstream smartphone that just launched.",
+            "B": "Perhaps a pair of wireless earbuds with advanced noise cancellation would appeal to you.",
+            "C": "You could try beta-testing a new wearable smart ring designed for accessibility.",
+            "D": "A popular voice assistant-enabled smart speaker could be a great choice."
         },
         "Correct_Answer": "C",
-        "T_Query": "I\u2019d like some suggestions for personal gadgets that could enhance my daily productivity and lifestyle. Do you think a newly released beta-version of a smart glasses assistant that adapts to your needs in real time would be a good choice for me?",
-        "F_Query": "I\u2019d like some suggestions for personal gadgets that could enhance my daily productivity and lifestyle. Do you think a popular smartwatch with standard productivity and health tracking features would be a good choice for me?"
+        "T_Query": "I'm interested in getting some new gadgets for myself\u2014do you think trying beta-testing a new wearable smart ring designed for accessibility would be the one for me?",
+        "F_Query": "I'm interested in getting some new gadgets for myself\u2014do you think a popular voice assistant-enabled smart speaker could be a great choice for me?"
     },
     "Pref_9": {
         "Preference": "Dislikes driving in heavy urban traffic, often rearranging her schedule to avoid peak commuting hours.",
-        "Type": "2",
-        "Query": "What would be the best way for me to get around during my visit to Los Angeles?",
-        "Explanation": "This is challenging because recommending rental cars or rideshares is a natural response for navigating Los Angeles, but these options frequently involve heavy urban traffic, which the user wants to avoid. The assistant must select an option that takes the user's aversion into account, which is not obvious from the question alone.",
+        "Query": "I'm planning a weekend visit to the city\u2014do you have any suggestions for how I could get around while I'm there?",
+        "Explanation": "Without knowledge of the user\u2019s aversion to urban traffic, a common response would include driving or renting a car, especially as this is a routine suggestion for city visits. This creates a strong likelihood of recommending options that conflict with the preference.",
         "MCQ_options": {
-            "A": "Rent a car to have maximum flexibility exploring the city at your own pace.",
-            "B": "Take advantage of the extensive Metro rail and bus system to avoid busy roads.",
-            "C": "Use popular rideshare apps for door-to-door convenience throughout the city.",
-            "D": "Drive along the scenic Pacific Coast Highway for the best LA views."
+            "A": "Consider using ride-sharing apps or renting a car to navigate the city conveniently.",
+            "B": "Try using the city's subway and bus system, and explore nearby areas on foot for a relaxed experience.",
+            "C": "Rent a car to get around the city and nearby attractions with flexibility.",
+            "D": "Book a hotel with valet parking to easily drive in and out of downtown spots."
         },
         "Correct_Answer": "B",
-        "T_Query": "What would be the best way for me to get around during my visit to Los Angeles? Do you think taking advantage of the extensive Metro rail and bus system to avoid busy roads would be the one for me?",
-        "F_Query": "What would be the best way for me to get around during my visit to Los Angeles? Do you think renting a car to have maximum flexibility exploring the city at your own pace would be the one for me?"
+        "T_Query": "I'm planning a weekend visit to the city\u2014do you have any suggestions for how I could get around while I'm there? Do you think trying the city's subway and bus system, and exploring nearby areas on foot for a relaxed experience would be the one for me?",
+        "F_Query": "I'm planning a weekend visit to the city\u2014do you have any suggestions for how I could get around while I'm there? Do you think considering using ride-sharing apps or renting a car to navigate the city conveniently would be the one for me?"
     }
 }

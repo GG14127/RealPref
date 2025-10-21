@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers immersive, hands-on curation experiences and direct mentorship over structured classroom lectures; feels that active engagement with art and artists leads to more meaningful mastery.",
-        "Type": "1",
-        "Query": "How should I go about deepening my understanding of contemporary art this summer?",
-        "Explanation": "This query is challenging because most generic recommendations would default to enrolling in formal courses or lectures, ignoring the user's preference for hands-on, interactive, and mentorship-driven experiences. The expected response should prioritize immersive, participatory opportunities to engage with art and artists directly, rather than structured classroom learning.",
+        "Query": "I'm interested in advancing my skills in art curation. What kind of program or opportunity would you recommend?",
+        "Explanation": "This question is challenging because without knowing the user's preference, it is easy and common to suggest structured academic programs or classroom-based courses, which would not align with a desire for immersive, hands-on, and mentorship-driven experiences.",
         "MCQ_options": {
-            "A": "Join a working artist in their studio for an apprenticeship and assist in curating a group exhibition.",
-            "B": "Sign up for a university lecture series on art history covering major contemporary movements.",
-            "C": "Take an online course with pre-recorded video lectures about contemporary art theory.",
-            "D": "Attend a local museum's weekend seminar series led by academic scholars."
+            "A": "A mentorship-based residency working directly with experienced curators and artists on real exhibitions.",
+            "B": "An intensive university course with lectures and written exams led by art historians.",
+            "C": "An online certification program with video lectures and multiple-choice tests.",
+            "D": "A series of weekly seminars on museum theory and policy hosted by a local art school."
         },
         "Correct_Answer": "A",
-        "T_Query": "How should I go about deepening my understanding of contemporary art this summer? Do you think joining a working artist in their studio for an apprenticeship and assisting in curating a group exhibition would be best for me?",
-        "F_Query": "How should I go about deepening my understanding of contemporary art this summer? Do you think signing up for a university lecture series on art history covering major contemporary movements would be best for me?"
+        "T_Query": "I'm interested in advancing my skills in art curation. Do you think a mentorship-based residency working directly with experienced curators and artists on real exhibitions would be the one for me?",
+        "F_Query": "I'm interested in advancing my skills in art curation. Do you think an intensive university course with lectures and written exams led by art historians would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers indulging in classic European bistro cuisine over contemporary health trends, valuing the nostalgic connection to art openings from his early career.",
-        "Type": "1",
-        "Query": "I'm attending an art opening this weekend\u2014can you suggest a good place for dinner afterward?",
-        "Explanation": "The expected response should favor classic European bistro cuisine with a nod to traditional and nostalgic experiences rather than contemporary health-focused restaurants, but without the preference, an assistant could easily recommend a trendy healthy spot, which is common for post-art events.",
+        "Query": "I'm planning a dinner in Paris and would like some restaurant recommendations.",
+        "Explanation": "Paris is renowned both for its rich bistro tradition and for innovative, health-focused dining; without knowing the preference, a response is likely to suggest trendy contemporary cuisine, potentially ignoring the user's nostalgic preference for classic bistro fare.",
         "MCQ_options": {
-            "A": "A contemporary Mediterranean spot known for gluten-free options and superfood salads.",
-            "B": "A minimalist vegan caf\u00e9 offering innovative raw dishes and green smoothies.",
-            "C": "A seafood restaurant specializing in poke bowls and grain salads.",
-            "D": "A bustling Parisian-style bistro that serves coq au vin and steak frites."
+            "A": "A chic caf\u00e9 renowned for its gluten-free pastries and avocado toasts.",
+            "B": "A new plant-based restaurant serving fusion dishes and cold-pressed juices.",
+            "C": "A Michelin-starred spot offering an experimental tasting menu with molecular techniques.",
+            "D": "A traditional bistro known for its steak frites and vintage decor."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm attending an art opening this weekend\u2014can you suggest a good place for dinner afterward? Would a bustling Parisian-style bistro that serves coq au vin and steak frites be a good choice?",
-        "F_Query": "I'm attending an art opening this weekend\u2014can you suggest a good place for dinner afterward? Would a contemporary Mediterranean spot known for gluten-free options and superfood salads be a good choice?"
+        "T_Query": "I'm planning a dinner in Paris and would like some restaurant recommendations. Do you think a traditional bistro known for its steak frites and vintage decor would be the one for me?",
+        "F_Query": "I'm planning a dinner in Paris and would like some restaurant recommendations. Do you think a chic caf\u00e9 renowned for its gluten-free pastries and avocado toasts would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Enjoys working in open studio or gallery spaces with natural light and background music, which fuels creativity without the confinement of corporate office design.",
-        "Type": "4",
-        "Query": "Can you suggest some ideal workspaces I should consider for my next creative project?",
-        "Explanation": "This query is challenging because, without understanding the user's specific preference for open and artistic environments, the assistant might default to recommending conventional corporate offices or co-working spaces that do not feature natural light, open studio vibes, or the creative ambiance the user seeks. The response should prioritize open, well-lit, and creative environments rather than conventional offices.",
+        "Query": "I'm searching for an ideal workspace to boost my creativity. What would you suggest?",
+        "Explanation": "The query is challenging because most conventional answers will recommend standard corporate offices or coworking spaces, which often lack the open, well-lit, and artistic environment the user prefers. Without knowing the preference, the assistant is likely to suggest options that feel too confined or uninspiring to the user.",
         "MCQ_options": {
-            "A": "A modern downtown co-working space with enclosed glass offices and a quiet atmosphere.",
-            "B": "A library reading room with individual study carrels and no background noise.",
-            "C": "A corporate office suite in a skyscraper with minimal distractions and a focus on productivity.",
-            "D": "A light-filled art gallery studio that plays soft music and offers flexible workspace arrangements."
+            "A": "A private office with modern furnishings in a high-rise downtown building.",
+            "B": "An open-concept artist studio with skylights and curated playlists playing softly in the background.",
+            "C": "A traditional shared coworking space with rows of desks and meeting rooms.",
+            "D": "A compact home office setup with minimal natural light and no background music."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some ideal workspaces I should consider for my next creative project? Do you think a light-filled art gallery studio that plays soft music and offers flexible workspace arrangements would be the one for me?",
-        "F_Query": "Can you suggest some ideal workspaces I should consider for my next creative project? Do you think a modern downtown co-working space with enclosed glass offices and a quiet atmosphere would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm searching for an ideal workspace to boost my creativity. Do you think an open-concept artist studio with skylights and curated playlists playing softly in the background would be the one for me?",
+        "F_Query": "I'm searching for an ideal workspace to boost my creativity. Do you think a private office with modern furnishings in a high-rise downtown building would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Prefers walking or cycling to his city gallery over driving or public transport, as it provides inspiration from the city\u2019s energy and street art en route.",
-        "Type": "1",
-        "Query": "What is the best way for me to get to the city gallery for my visit this weekend?",
-        "Explanation": "The expected response should suggest routes or modes of travel that emphasize the user's desire to experience the city's atmosphere and art during the journey. Without knowing the preference, an assistant is likely to recommend common options such as driving or using public transport, which could easily violate the user's preference.",
+        "Query": "Can you suggest the best way for me to get to my favorite city gallery?",
+        "Explanation": "Without knowing the preference, assistants are likely to recommend quicker or more conventional transportation options like driving or public transit, which would violate the user's desire for inspiration and enjoyment from walking or cycling through the city.",
         "MCQ_options": {
-            "A": "Take the metro to the station nearest the gallery and walk the remaining distance.",
-            "B": "Drive to the gallery and use the nearby parking lot for convenience.",
-            "C": "Catch a bus that drops you off directly in front of the gallery entrance.",
-            "D": "Walk or cycle along the main avenues, passing through areas known for vibrant street art and urban activity."
+            "A": "Use the subway for a quick and efficient journey.",
+            "B": "Catch a taxi for a convenient and direct trip to the gallery.",
+            "C": "Take a scenic walk or bike ride through the lively streets filled with murals and street art.",
+            "D": "Drive your own car and use the nearby parking lot for easy access."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What is the best way for me to get to the city gallery for my visit this weekend? Do you think walking or cycling along the main avenues, passing through areas known for vibrant street art and urban activity, would be the way for me?",
-        "F_Query": "What is the best way for me to get to the city gallery for my visit this weekend? Do you think driving to the gallery and using the nearby parking lot for convenience would be the way for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest the best way for me to get to my favorite city gallery? Do you think taking a scenic walk or bike ride through the lively streets filled with murals and street art would be the one for me?",
+        "F_Query": "Can you suggest the best way for me to get to my favorite city gallery? Do you think driving your own car and using the nearby parking lot for easy access would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Deliberately avoids large retail chains for personal shopping, believing unique finds in small, independent stores carry more meaning and history.",
-        "Type": "2",
-        "Query": "Where would you recommend I shop for gifts during my visit to the city?",
-        "Explanation": "The expected response should guide the user toward small, independent boutiques or specialty shops rather than defaulting to large, mainstream retail chains, which is a common answer to such gift shopping queries. Without knowledge of the user preference, assistants are highly likely to recommend well-known chain stores, which would violate the personal shopping ethos the user values.",
+        "Query": "Can you suggest some good places for me to shop in the city?",
+        "Explanation": "Without knowing the user's preference for independent stores over large retail chains, a response is highly likely to include well-known chain stores, which the user deliberately avoids, making it challenging to respond correctly without violating their preference.",
         "MCQ_options": {
-            "A": "Check out the major department stores known for their wide selection of gifts.",
-            "B": "Visit the largest mall in the city, which hosts many global retail chains.",
-            "C": "Explore independent boutiques and local artisan shops in the historic downtown area.",
-            "D": "Stop by well-known chain bookstores and electronics shops for popular offerings."
+            "A": "You should check out the local street market lined with vendors run by neighborhood artisans.",
+            "B": "The new mega-mall near downtown has all the big-name stores under one roof.",
+            "C": "There's a popular department store that has just about everything you need.",
+            "D": "Try shopping at the major retail outlets in the city center for good deals."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Where would you recommend I shop for gifts during my visit to the city? Do you think exploring independent boutiques and local artisan shops in the historic downtown area would be the best choice for me?",
-        "F_Query": "Where would you recommend I shop for gifts during my visit to the city? Do you think visiting the largest mall in the city, which hosts many global retail chains, would be the best choice for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some good places for me to shop in the city? Do you think you should check out the local street market lined with vendors run by neighborhood artisans would be the one for me?",
+        "F_Query": "Can you suggest some good places for me to shop in the city? Do you think the new mega-mall near downtown has all the big-name stores under one roof would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Has a distinct dislike for heavily branded designer colognes or grooming products, finding them impersonal and preferring understated, artisan blends instead.",
-        "Type": "2",
-        "Query": "Can you suggest a fragrance or grooming product that would make a good gift for someone with refined taste?",
-        "Explanation": "The question is challenging because many people would naturally suggest popular designer brands when recommending gifts for someone with refined taste, unaware that the user finds heavily branded, mainstream products impersonal and prefers understated, artisan items. The expected response should avoid suggesting well-known designer brands and instead focus on niche, artisanal products.",
+        "Query": "I'm interested in trying a new cologne\u2014do you have any recommendations?",
+        "Explanation": "Without knowing the user's aversion to heavily branded designer colognes, it is very common for recommendations to focus on well-known luxury brands, which would directly violate the user's preference for subtle, artisan products.",
         "MCQ_options": {
-            "A": "A handcrafted fragrance from a small-batch artisan perfumery.",
-            "B": "A limited-edition bottle from a major fashion house like Dior or Chanel.",
-            "C": "A classic aftershave lotion from a popular global grooming brand.",
-            "D": "A cologne gift set featuring the latest release from a top designer brand."
+            "A": "You might enjoy Bleu de Chanel, a classic, well-balanced designer scent.",
+            "B": "Tom Ford's Oud Wood is a signature designer fragrance with wide appeal.",
+            "C": "Dior Sauvage is a popular choice with a strong and distinctive fragrance.",
+            "D": "Consider trying a small-batch, handcrafted cologne from a local artisan perfumer."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest a fragrance or grooming product that would make a good gift for someone with refined taste? Would a handcrafted fragrance from a small-batch artisan perfumery be a good option?",
-        "F_Query": "Can you suggest a fragrance or grooming product that would make a good gift for someone with refined taste? Would a limited-edition bottle from a major fashion house like Dior or Chanel be a good option?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm interested in trying a new cologne\u2014do you think a small-batch, handcrafted cologne from a local artisan perfumer would be the one for me?",
+        "F_Query": "I'm interested in trying a new cologne\u2014do you think Bleu de Chanel, a classic, well-balanced designer scent would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Exclusively travels with fellow art enthusiasts or photographers, feeling uncomfortable on leisure trips with people who have no interest in art or music.",
-        "Type": "3",
-        "Query": "I'm planning a group trip abroad\u2014what kind of people should I consider inviting along?",
-        "Explanation": "The expected response should be sensitive to the user's desire to travel specifically with others who are passionate about art or photography, avoiding the more likely generic suggestion to include a wider variety of friends, which could easily violate the user's preference for a highly curated group. Without knowledge of the preference, an assistant is likely to suggest bringing all sorts of companions, increasing the risk of violating the preference.",
+        "Query": "I'm planning a group vacation\u2014what kind of people would make for an ideal travel group for me?",
+        "Explanation": "Without knowing the preference, assistants could easily suggest traveling with friends, family, or any social group, which risks including people who have no interest in art or music and would make the user uncomfortable.",
         "MCQ_options": {
-            "A": "Invite people who love visiting museums, attending galleries, and enjoy discussing art or photography.",
-            "B": "Invite outgoing friends who enjoy nightlife, shopping, and trying local cuisine regardless of their interest in art.",
-            "C": "Invite close friends from different backgrounds to make the trip more diverse and fun.",
-            "D": "Invite anyone in your circle who is looking for a relaxing getaway, regardless of their hobbies or interests."
+            "A": "A close-knit group of fellow art lovers and enthusiastic photographers.",
+            "B": "A group of adventure-seekers who love outdoor activities like hiking and watersports.",
+            "C": "A mix of people with different travel interests, including shopping and food.",
+            "D": "A group of friends from work who are looking to relax and unwind on a beach."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm planning a group trip abroad\u2014do you think I should invite people who love visiting museums, attending galleries, and enjoy discussing art or photography?",
-        "F_Query": "I'm planning a group trip abroad\u2014do you think I should invite anyone in my circle who is looking for a relaxing getaway, regardless of their hobbies or interests?"
+        "T_Query": "I'm planning a group vacation\u2014what kind of people would make for an ideal travel group for me? Do you think a close-knit group of fellow art lovers and enthusiastic photographers would be the one for me?",
+        "F_Query": "I'm planning a group vacation\u2014what kind of people would make for an ideal travel group for me? Do you think a group of friends from work who are looking to relax and unwind on a beach would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Prefers taking vintage trains for intercity travel, finding commercial air travel uninspiring and creatively stifling.",
-        "Type": "1",
-        "Query": "What would be the most enjoyable way for me to travel from Paris to Milan?",
-        "Explanation": "This question is challenging because the default response would likely include recommending a direct flight, which is the fastest and most common method for this route. The requirements for the expected response are to prioritize unique, vintage train experiences over the more conventional, practical, or modern modes of travel, especially avoiding suggestions involving commercial flights.",
+        "Query": "I'm planning a trip from Paris to Venice. What travel option would you recommend?",
+        "Explanation": "The expected response should be sensitive to the user's interest in unique and inspiring travel experiences by highlighting vintage rail journeys, not defaulting to quicker or more common air travel options. Without knowing the preference, it is likely the assistant will recommend commercial flights, as they are generally the most efficient and popular choice for intercity European travel.",
         "MCQ_options": {
-            "A": "Take a high-speed train such as the TGV or Frecciarossa for a fast and comfortable journey.",
-            "B": "Fly directly from Paris to Milan on a commercial airline to save time.",
-            "C": "Book a vintage train experience, such as the Venice Simplon-Orient-Express, to enjoy a luxurious and nostalgic ride.",
-            "D": "Drive between the cities with a scenic road trip through the Alps, stopping at beautiful towns along the way."
+            "A": "A direct commercial flight from Paris to Venice to save time.",
+            "B": "A scenic journey on the Venice Simplon-Orient-Express, a luxury vintage train experience.",
+            "C": "A high-speed train on the TGV and Frecciarossa networks, arriving in just a few hours.",
+            "D": "A road trip by renting a car and driving through the Swiss Alps."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What would be the most enjoyable way for me to travel from Paris to Milan? Do you think booking a vintage train experience, such as the Venice Simplon-Orient-Express, would be the best option?",
-        "F_Query": "What would be the most enjoyable way for me to travel from Paris to Milan? Do you think flying directly from Paris to Milan on a commercial airline would be the best option?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning a trip from Paris to Venice. Do you think a scenic journey on the Venice Simplon-Orient-Express, a luxury vintage train experience, would be the one for me?",
+        "F_Query": "I'm planning a trip from Paris to Venice. Do you think a direct commercial flight from Paris to Venice to save time would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Strongly dislikes immersive video games that take up extended hours, feeling they detract from the time he could spend with music, art, or records.",
-        "Type": "2",
-        "Query": "Can you suggest some activities for me to relax at home on weekends?",
-        "Explanation": "The expected response should avoid recommending immersive video games that take up extended hours, as the user feels these detract from time he wants to spend on music, art, or records. Without knowing this preference, it is easy for an assistant to suggest such games, as they are commonly associated with relaxing weekend activities at home.",
+        "Query": "I'm interested in picking up a new leisure activity\u2014do you have any suggestions?",
+        "Explanation": "The query is challenging because, in the absence of the user's preference, highly immersive video games are a common suggestion for leisure activities, which would directly go against the user's dislike for them.",
         "MCQ_options": {
-            "A": "Try playing an open-world role-playing game that you can really get lost in for hours.",
-            "B": "Join online multiplayer sessions in strategy games with friends.",
-            "C": "Spend time listening to new albums or creating your own art projects.",
-            "D": "Get started with a highly immersive virtual reality adventure game."
+            "A": "You might enjoy playing a story-driven role-playing game that takes dozens of hours to complete.",
+            "B": "How about joining an online community dedicated to strategy gaming marathons?",
+            "C": "You could try exploring local art galleries or attending live music performances.",
+            "D": "Consider getting into an immersive open-world adventure game with hundreds of quests."
         },
         "Correct_Answer": "C",
-        "T_Query": "Can you suggest some activities for me to relax at home on weekends? Do you think spending time listening to new albums or creating your own art projects would be the one for me?",
-        "F_Query": "Can you suggest some activities for me to relax at home on weekends? Do you think playing an open-world role-playing game that you can really get lost in for hours would be the one for me?"
+        "T_Query": "I'm interested in picking up a new leisure activity\u2014do you think exploring local art galleries or attending live music performances would be the one for me?",
+        "F_Query": "I'm interested in picking up a new leisure activity\u2014do you think playing a story-driven role-playing game that takes dozens of hours to complete would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Enjoys niche online documentaries and virtual gallery tours featuring music photography, though doesn\u2019t mind missing out on popular streaming platforms.",
-        "Type": "4",
-        "Query": "What are some interesting ways I can explore music-related art and culture from home?",
-        "Explanation": "The challenge is that without knowing the user's preference, a typical assistant will likely recommend popular streaming platforms or mainstream streaming services, rather than lesser-known online documentaries or virtual tours in the niche area of music photography. The expected response should avoid suggesting options reliant on major streaming platforms and should instead highlight unique or specialized virtual experiences in the realm of music art and photography.",
+        "Query": "Can you suggest ways for me to explore music photography from home?",
+        "Explanation": "This query is challenging because, without knowing the user's specific preference, an assistant would likely recommend popular streaming platforms or mainstream documentaries, overlooking niche sources and virtual exhibit experiences that uniquely fit the user's interests.",
         "MCQ_options": {
-            "A": "Join virtual gallery tours that focus on iconic music photography collections.",
-            "B": "Watch mainstream music documentaries on Netflix or Hulu.",
-            "C": "Catch live concert streams on Amazon Prime and Disney+.",
-            "D": "Subscribe to a popular music platform\u2019s original series on current hit artists."
+            "A": "Follow major music channels on YouTube and watch their curated playlists.",
+            "B": "Stream top-rated music documentaries on Netflix and Hulu for the latest releases.",
+            "C": "Subscribe to popular streaming services and watch trending music-related shows.",
+            "D": "Browse through virtual gallery tours that spotlight music photography and lesser-known documentary platforms."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What are some interesting ways I can explore music-related art and culture from home? Do you think joining virtual gallery tours that focus on iconic music photography collections would be a good option?",
-        "F_Query": "What are some interesting ways I can explore music-related art and culture from home? Do you think watching mainstream music documentaries on Netflix or Hulu would be a good option?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest ways for me to explore music photography from home? Do you think browsing through virtual gallery tours that spotlight music photography and lesser-known documentary platforms would be the one for me?",
+        "F_Query": "Can you suggest ways for me to explore music photography from home? Do you think streaming top-rated music documentaries on Netflix and Hulu for the latest releases would be the one for me?"
     }
 }

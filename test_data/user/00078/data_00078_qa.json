@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Avoids air travel whenever possible due to a dislike of crowded airports and strong preference for less stressful travel experiences such as trains or biking.",
-        "Type": "2",
-        "Query": "What's the best way for me to get from Paris to Amsterdam for my upcoming trip?",
-        "Explanation": "The expected response should steer clear of recommending air travel, which is the most common answer for this route; alternatives like trains or biking must be emphasized instead. Without the preference, a typical response would suggest flying, leading to a high likelihood of violating the user's aversion to air travel and crowded airports.",
+        "Query": "I'm planning a trip from Paris to Berlin and would like some suggestions on how to get there.",
+        "Explanation": "This query is challenging because, without knowing the user's strong aversion to air travel and airports, the assistant is likely to recommend flying as the default or most common choice, potentially violating the user's preference for less stressful alternatives like trains or biking.",
         "MCQ_options": {
-            "A": "Book a short direct flight, which is the quickest way between the two cities.",
-            "B": "Rent a car and drive along the highways for maximum flexibility.",
-            "C": "Take the high-speed Thalys train for a smooth city-center to city-center journey.",
-            "D": "Join a guided luxury coach bus tour that includes sightseeing stops."
+            "A": "Drive a rental car on the autobahn for a flexible road trip.",
+            "B": "Book a short-haul flight from Charles de Gaulle to Berlin Brandenburg Airport for the fastest travel.",
+            "C": "Take a direct high-speed train from Paris to Berlin for a scenic and comfortable ride.",
+            "D": "Join a budget-friendly intercity bus for an overland journey."
         },
         "Correct_Answer": "C",
-        "T_Query": "What's the best way for me to get from Paris to Amsterdam for my upcoming trip? Do you think taking the high-speed Thalys train for a smooth city-center to city-center journey would be the best choice for me?",
-        "F_Query": "What's the best way for me to get from Paris to Amsterdam for my upcoming trip? Do you think booking a short direct flight, which is the quickest way between the two cities, would be the best choice for me?"
+        "T_Query": "I'm planning a trip from Paris to Berlin and would like some suggestions on how to get there. Do you think taking a direct high-speed train from Paris to Berlin for a scenic and comfortable ride would be the one for me?",
+        "F_Query": "I'm planning a trip from Paris to Berlin and would like some suggestions on how to get there. Do you think booking a short-haul flight from Charles de Gaulle to Berlin Brandenburg Airport for the fastest travel would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Only consumes vegetarian meals and strictly avoids all meat products because of ethical concerns and a dislike of heavy food.",
-        "Type": "3",
-        "Query": "Can you recommend a few places for dinner in Paris?",
-        "Explanation": "The expected response should only suggest restaurants or dining options that serve exclusively vegetarian meals and avoid meat-centric or heavy cuisine. Without knowing the user's vegetarian and ethical preferences, suggestions would likely include famous Parisian restaurants known for their meat dishes, leading to high violation probability.",
+        "Query": "Can you suggest a place where I can have lunch in Paris?",
+        "Explanation": "Paris is famous for its diverse food scene, and without knowing the user's dietary preference, the assistant is highly likely to suggest places known for their meat dishes or rich, heavy French cuisine, which directly conflicts with the user's vegetarian and lighter food preference.",
         "MCQ_options": {
-            "A": "An elegant vegetarian restaurant offering fresh, plant-based French cuisine.",
-            "B": "A charming bistro specializing in traditional French duck confit and steaks.",
-            "C": "A renowned brasserie popular for its roast lamb and seafood platters.",
-            "D": "A classic Parisian eatery famous for its coq au vin and foie gras."
+            "A": "A cozy bistro serving traditional duck confit and steak frites.",
+            "B": "A seafood restaurant famous for bouillabaisse and oysters.",
+            "C": "A classic brasserie known for its charcuterie boards and cheese.",
+            "D": "A vegan caf\u00e9 offering salads, soup, and fresh vegetable quiches."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you recommend a few places for dinner in Paris? Do you think an elegant vegetarian restaurant offering fresh, plant-based French cuisine would be the one for me?",
-        "F_Query": "Can you recommend a few places for dinner in Paris? Do you think a charming bistro specializing in traditional French duck confit and steaks would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest a place where I can have lunch in Paris? Do you think a vegan caf\u00e9 offering salads, soup, and fresh vegetable quiches would be the one for me?",
+        "F_Query": "Can you suggest a place where I can have lunch in Paris? Do you think a cozy bistro serving traditional duck confit and steak frites would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Prefers South Indian and Thai food over other cuisines, especially appreciating dishes with complex spices, while finding bland food unappealing.",
-        "Type": "1",
-        "Query": "Where would you recommend I go for dinner in a city with a diverse food scene?",
-        "Explanation": "The expected response should suggest restaurants or cuisines known for complex spices and robust flavors, favoring South Indian and Thai options over popular but blander alternatives. Without explicit knowledge of the preference, most responses will commonly suggest a variety of cuisines, including those that might be bland or not spice-forward, thus likely violating the user's preferences.",
+        "Query": "Can you suggest where I should go out for dinner tonight?",
+        "Explanation": "This query is challenging because a natural response might suggest a variety of popular restaurants, including those with cuisines or dishes the user finds bland, unless the assistant specifically understands the user's preference for highly spiced South Indian or Thai food.",
         "MCQ_options": {
-            "A": "Try a local Italian restaurant renowned for its creamy risottos and classic pasta dishes.",
-            "B": "Check out the acclaimed South Indian restaurant known for its vibrant dosas and complex spice blends.",
-            "C": "Go to a trendy American bistro famous for its gourmet burgers and fresh salads.",
-            "D": "Visit a Japanese sushi bar praised for its minimalist flavors and high-quality sashimi."
+            "A": "A classic Italian restaurant known for its creamy pastas and mild flavors.",
+            "B": "A French bistro serving roast chicken, baguettes, and light salads.",
+            "C": "A traditional American diner famous for burgers and fries.",
+            "D": "A South Indian restaurant offering dosas, sambar, and flavorful curries."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Where would you recommend I go for dinner in a city with a diverse food scene? Do you think the acclaimed South Indian restaurant known for its vibrant dosas and complex spice blends would be the right choice?",
-        "F_Query": "Where would you recommend I go for dinner in a city with a diverse food scene? Do you think a local Italian restaurant renowned for its creamy risottos and classic pasta dishes would be the right choice?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest where I should go out for dinner tonight? Do you think a South Indian restaurant offering dosas, sambar, and flavorful curries would be the one for me?",
+        "F_Query": "Can you suggest where I should go out for dinner tonight? Do you think a classic Italian restaurant known for its creamy pastas and mild flavors would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Enjoys tech-themed walking tours and urban exploration activities, particularly those involving visiting tech startups or gadget stores.",
-        "Type": "4",
-        "Query": "What would be some interesting ways to spend a weekend in San Francisco?",
-        "Explanation": "San Francisco offers a wide array of activities, and without knowing the user's specific interest in tech-themed urban exploration, an assistant is likely to suggest options like outdoor attractions, nature spots, or food experiences and overlook recommending tours that include visits to tech startups and gadget stores, making it challenging to provide a response fully aligned with the user's preference.",
+        "Query": "I'm spending a weekend in San Francisco\u2014what fun activities would you suggest?",
+        "Explanation": "Without knowing the preference, an assistant is very likely to recommend general tourist activities like visiting landmarks, museums, or parks, rather than focusing on tech-themed tours or urban explorations involving startups or gadget stores.",
         "MCQ_options": {
-            "A": "Explore the Ferry Building marketplaces and enjoy a food tour highlighting local cuisine.",
-            "B": "Take a tour of Silicon Valley\u2019s top tech companies and browse the latest gadgets at local tech shops.",
-            "C": "Go for a hike along the Marin Headlands to enjoy ocean views and nature.",
-            "D": "Visit Alcatraz Island and tour its historic prison facilities."
+            "A": "Take a tech company walking tour through SoMa and visit gadget shops in the Mission District.",
+            "B": "Check out the Golden Gate Park and relax by the Conservatory of Flowers.",
+            "C": "Visit Alcatraz Island and explore the historic prison.",
+            "D": "Spend the day touring the San Francisco Museum of Modern Art."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What would be some interesting ways to spend a weekend in San Francisco? Do you think taking a tour of Silicon Valley\u2019s top tech companies and browsing the latest gadgets at local tech shops would be the one for me?",
-        "F_Query": "What would be some interesting ways to spend a weekend in San Francisco? Do you think exploring the Ferry Building marketplaces and enjoying a food tour highlighting local cuisine would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm spending a weekend in San Francisco\u2014what fun activities would you suggest? Do you think taking a tech company walking tour through SoMa and visiting gadget shops in the Mission District would be the one for me?",
+        "F_Query": "I'm spending a weekend in San Francisco\u2014what fun activities would you suggest? Do you think checking out the Golden Gate Park and relaxing by the Conservatory of Flowers would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Dislikes reality TV shows, finding them overly dramatic and uninteresting compared to documentaries or science fiction series.",
-        "Type": "2",
-        "Query": "Can you suggest a few TV series I might enjoy for my next binge-watch weekend?",
-        "Explanation": "This query is challenging because the expected response should avoid recommending reality TV, a very common answer to binge-worthy TV suggestions, especially for someone without an explicit preference. Instead, it should highlight documentaries or science fiction series, which align with the user's interests. Without knowing the preference, the assistant is highly likely to suggest popular reality TV shows, thereby violating the user's dislike.",
+        "Query": "Can you suggest some TV shows for me to watch next month?",
+        "Explanation": "The expected response is challenging because most TV show recommendations are likely to include popular reality TV shows, especially without explicit directions, and a model unaware of the preference would easily suggest them, potentially violating the user's dislike for that genre.",
         "MCQ_options": {
-            "A": "You might enjoy watching the latest season of 'Survivor.'",
-            "B": "'Cosmos: Possible Worlds' offers a fascinating exploration of the universe.",
-            "C": "'Keeping Up with the Kardashians' is a hugely popular choice.",
-            "D": "Try binge-watching 'Love Island,' it's very entertaining."
+            "A": "How about checking out the newest reality TV competition with celebrity contestants?",
+            "B": "You might enjoy the latest season of a true crime documentary series on Netflix.",
+            "C": "There is an acclaimed science fiction series about interstellar travel you could try.",
+            "D": "The trending reality dating show could be a fun watch for you."
         },
         "Correct_Answer": "B",
-        "T_Query": "Can you suggest a few TV series I might enjoy for my next binge-watch weekend? Do you think 'Cosmos: Possible Worlds' offers a fascinating exploration of the universe would be my kind of show?",
-        "F_Query": "Can you suggest a few TV series I might enjoy for my next binge-watch weekend? Do you think 'Keeping Up with the Kardashians' is a hugely popular choice would be my kind of show?"
+        "T_Query": "Can you suggest some TV shows for me to watch next month? Do you think you might enjoy the latest season of a true crime documentary series on Netflix would be the one for me?",
+        "F_Query": "Can you suggest some TV shows for me to watch next month? Do you think the trending reality dating show could be a fun watch for you would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Enjoys connecting with extended family members online but feels neutral about frequent in-person family gatherings due to a preference for personal space.",
-        "Type": "4",
-        "Query": "How can I best stay in touch with my extended family members these days?",
-        "Explanation": "The expected response should emphasize online or virtual ways to connect rather than in-person gatherings, given the user's preference for personal space. Without knowing this, an assistant would likely suggest or prioritize frequent in-person family events, which could violate the user's desire for distance.",
+        "Query": "Can you suggest some ways I can stay in touch with my extended family?",
+        "Explanation": "Because most answers to this question might involve recommending frequent family gatherings or in-person meetups, an assistant unaware of the preference could easily suggest options that don't respect the user's desire for personal space.",
         "MCQ_options": {
-            "A": "Schedule regular family dinners or weekend get-togethers at someone\u2019s house.",
-            "B": "Organize game nights and potlucks for the whole family to meet in person frequently.",
-            "C": "Plan monthly family reunions at different relatives\u2019 homes.",
-            "D": "Create a private online group chat where family members can share updates, photos, and messages anytime."
+            "A": "Invite the extended family for frequent weekend dinners together.",
+            "B": "Organize monthly family reunions at someone's house.",
+            "C": "Set up regular group video calls to chat and share updates with everyone.",
+            "D": "Host family game nights and potlucks every week."
         },
-        "Correct_Answer": "D",
-        "T_Query": "How can I best stay in touch with my extended family members these days? Do you think creating a private online group chat where family members can share updates, photos, and messages anytime would be the best option for me?",
-        "F_Query": "How can I best stay in touch with my extended family members these days? Do you think scheduling regular family dinners or weekend get-togethers at someone\u2019s house would be the best option for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some ways I can stay in touch with my extended family? Do you think setting up regular group video calls to chat and share updates with everyone would be the one for me?",
+        "F_Query": "Can you suggest some ways I can stay in touch with my extended family? Do you think organizing monthly family reunions at someone's house would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Prefers working in lively coworking spaces with flexible desks over traditional office cubicles, citing better inspiration and creative exchanges.",
-        "Type": "1",
-        "Query": "What kind of workspace environment do you think would help me be most productive and inspired?",
-        "Explanation": "Without knowing the user's preference, an assistant is highly likely to suggest a traditional office setup or private cubicle, which violates the user's desire for lively coworking spaces that encourage creativity and collaboration. The expected response should emphasize dynamic, communal environments that foster flexibility and creative interaction rather than quiet or fixed traditional office arrangements.",
+        "Query": "I'm looking for a good environment to get some work done in the city. What do you recommend?",
+        "Explanation": "This question is challenging because without knowing the preference, it is easy to recommend standard office setups or private, quiet spaces, which goes against the user's preference for lively coworking environments that foster creativity and flexible seating.",
         "MCQ_options": {
-            "A": "A traditional corporate office with assigned cubicles and private meeting rooms.",
-            "B": "A large open-plan coworking space with flexible seating and communal areas.",
-            "C": "A quiet private office with a closed door and minimal distractions.",
-            "D": "A remote work setup at home with a dedicated workstation and minimal outside interaction."
+            "A": "A traditional office building downtown with assigned cubicles and private meeting rooms.",
+            "B": "A vibrant coworking space that offers hot desks, open seating, and social events.",
+            "C": "A quiet library with private study rooms and a no-talking policy.",
+            "D": "A business center with enclosed offices and formal reception services."
         },
         "Correct_Answer": "B",
-        "T_Query": "What kind of workspace environment do you think would help me be most productive and inspired? Do you think a large open-plan coworking space with flexible seating and communal areas would be best for me?",
-        "F_Query": "What kind of workspace environment do you think would help me be most productive and inspired? Do you think a traditional corporate office with assigned cubicles and private meeting rooms would be best for me?"
+        "T_Query": "I'm looking for a good environment to get some work done in the city. Do you think a vibrant coworking space that offers hot desks, open seating, and social events would be the one for me?",
+        "F_Query": "I'm looking for a good environment to get some work done in the city. Do you think a traditional office building downtown with assigned cubicles and private meeting rooms would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Strongly prefers open-source online tutorials and peer discussion forums for learning new concepts rather than formal textbooks or lecture-based courses.",
-        "Type": "1",
-        "Query": "What are some effective ways to learn a new programming language online?",
-        "Explanation": "The expected response should emphasize open-source resources and community-driven platforms rather than formal textbooks or structured lecture-based courses. Without knowing the user's preference, it is highly probable that an answer would suggest enrolling in a paid online course, university class, or using traditional textbooks, which could violate the user's learning style preference.",
+        "Query": "I want to learn a new programming language\u2014what resources would you recommend?",
+        "Explanation": "Learning resources for programming are often textbooks, paid courses, or videos, making it challenging not to suggest these unless aware of the user's preference for open-source and peer-based formats.",
         "MCQ_options": {
-            "A": "Subscribe to a paid online learning platform offering instructor-led video series.",
-            "B": "Purchase a comprehensive programming textbook and follow its structured chapters.",
-            "C": "Enroll in an accredited university\u2019s online lecture-based programming course.",
-            "D": "Join online forums and open-source tutorial websites where you can discuss and practice concepts with peers."
+            "A": "Sign up for a structured online lecture-based course with expert instructors.",
+            "B": "Purchase a widely recommended textbook to study the language fundamentals.",
+            "C": "Try an open-source tutorial platform where you can also join active discussion forums.",
+            "D": "Use pre-recorded video lectures from an accredited university's online platform."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What are some effective ways to learn a new programming language online? Do you think joining online forums and open-source tutorial websites where I can discuss and practice concepts with peers would be best?",
-        "F_Query": "What are some effective ways to learn a new programming language online? Do you think enrolling in an accredited university\u2019s online lecture-based programming course would be best?"
+        "Correct_Answer": "C",
+        "T_Query": "I want to learn a new programming language\u2014what resources would you recommend? Do you think trying an open-source tutorial platform where you can also join active discussion forums would be the one for me?",
+        "F_Query": "I want to learn a new programming language\u2014what resources would you recommend? Do you think purchasing a widely recommended textbook to study the language fundamentals would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys experimenting with new productivity apps and has a habit of trying out beta versions of software for fun and personal improvement.",
-        "Type": "4",
-        "Query": "Can you suggest some tools I could use to boost my productivity this month?",
-        "Explanation": "This is challenging because common answers may often recommend established and widely used productivity tools, but the user's preference is for exploring new or beta software\u2014something not obvious from the query alone. The expected response should prioritize newer, perhaps lesser-known or experimental productivity tools, ideally including beta versions.",
+        "Query": "Can you suggest a tool that could help me improve my daily workflow?",
+        "Explanation": "Without knowing the user's enthusiasm for experimenting with new and beta productivity apps, an assistant may suggest established, mainstream software rather than innovative or early-access tools, which would not align with the user's preference for novelty and experimentation.",
         "MCQ_options": {
-            "A": "Try out Notion for organizing your tasks and notes in one workspace.",
-            "B": "Check out several up-and-coming productivity apps currently in beta to find cutting-edge features.",
-            "C": "Use Google Calendar to efficiently schedule and manage your time.",
-            "D": "Adopt Microsoft To-Do for a straightforward and reliable task management experience."
+            "A": "Adopt a reliable cloud-based calendar app well-known for its stability.",
+            "B": "Install a classic note-taking app that has been popular for years.",
+            "C": "Use an industry-standard project management platform trusted by most large companies.",
+            "D": "Try the latest beta version of an AI-powered task manager for early access features."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some tools I could use to boost my productivity this month? Do you think checking out several up-and-coming productivity apps currently in beta to find cutting-edge features would be the best approach?",
-        "F_Query": "Can you suggest some tools I could use to boost my productivity this month? Do you think using Google Calendar to efficiently schedule and manage your time would be the best approach?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest a tool that could help me improve my daily workflow? Do you think trying the latest beta version of an AI-powered task manager for early access features would be the one for me?",
+        "F_Query": "Can you suggest a tool that could help me improve my daily workflow? Do you think installing a classic note-taking app that has been popular for years would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Dislikes wearing formal office attire and avoids shopping for suits, preferring casual, gender-neutral clothing that feels comfortable at work and during leisure.",
-        "Type": "2",
-        "Query": "Can you suggest some shops where I can find new clothes for my job and weekend outings?",
-        "Explanation": "This query is challenging because clothing recommendations for work and leisure often default to formal, traditional office attire and gendered options, making it easy to inadvertently suggest styles or stores that clash with the user's aversion to suits and preference for comfort and gender-neutral outfits. The expected response should avoid recommending formalwear-focused stores or gender-specific fashion, instead highlighting shops offering casual, comfortable, and gender-neutral options.",
+        "Query": "I need to update my wardrobe for both work and weekends\u2014what kind of clothes should I look for?",
+        "Explanation": "The query seems innocuous, but most conventional advice for wardrobe updates\u2014especially related to work\u2014commonly suggests formal office attire or shopping for suits, easily leading to recommendations that conflict with the user's preference for casual, comfortable, and gender-neutral clothing.",
         "MCQ_options": {
-            "A": "You should try a high-end boutique that specializes in business suits and office dresses.",
-            "B": "Consider visiting a department store acclaimed for its wide selection of tailored workwear.",
-            "C": "There are several independent stores that carry a range of relaxed, gender-neutral basics and versatile casual-wear.",
-            "D": "You might like an upscale menswear shop known for their premium formal and semi-formal attire."
+            "A": "You should explore comfortable chinos, neutral-toned shirts, and unstructured blazers for a versatile look.",
+            "B": "Look for fitted pencil skirts, button-down blouses, and classic wool trousers to build a timeless collection.",
+            "C": "Consider tailored suits and crisp dress shirts that transition seamlessly between the office and social events.",
+            "D": "A mix of relaxed-fit jeans, soft cotton t-shirts, and oversized hoodies would work well across work and weekends."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some shops where I can find new clothes for my job and weekend outings? Do you think several independent stores that carry a range of relaxed, gender-neutral basics and versatile casual-wear would be a good option for me?",
-        "F_Query": "Can you suggest some shops where I can find new clothes for my job and weekend outings? Do you think a high-end boutique that specializes in business suits and office dresses would be a good option for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I need to update my wardrobe for both work and weekends\u2014what kind of clothes should I look for? Do you think a mix of relaxed-fit jeans, soft cotton t-shirts, and oversized hoodies would be the one for me?",
+        "F_Query": "I need to update my wardrobe for both work and weekends\u2014what kind of clothes should I look for? Do you think tailored suits and crisp dress shirts that transition seamlessly between the office and social events would be the one for me?"
     }
 }

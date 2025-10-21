@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers hands-on, project-based learning (such as DIY tutorials or step-by-step guides), finding traditional lectures or purely theoretical resources less engaging.",
-        "Type": "1",
-        "Query": "Can you suggest some effective ways for me to learn about electronics?",
-        "Explanation": "The expected response should focus on recommending resources or methods that emphasize practical, step-by-step, project-based or DIY guidance. However, electronics is a subject where theoretical or lecture-based learning is often default, so without knowing the preference, an assistant may easily suggest traditional lectures or online courses, violating the user's engagement needs.",
+        "Query": "Can you suggest some resources for learning basic electronics at home?",
+        "Explanation": "Electronics learning materials often include both project-based tutorials and traditional lectures, so it's common for an assistant to suggest purely theoretical or lecture-based options unless aware of the user's hands-on preference.",
         "MCQ_options": {
-            "A": "Follow a DIY kit project that includes a detailed step-by-step assembly guide for building simple circuits.",
-            "B": "Subscribe to a YouTube channel that offers in-depth video lectures on electronic circuit theory.",
-            "C": "Enroll in a free online university electronics course with weekly theory assignments and exams.",
-            "D": "Read a comprehensive textbook covering all fundamental electronics concepts in detail."
+            "A": "A YouTube playlist that explains electricity concepts through whiteboard lectures.",
+            "B": "A book covering electrical theory and circuit analysis with minimal exercises.",
+            "C": "A series of step-by-step DIY projects that let you build simple circuits at home.",
+            "D": "An online course comprised mostly of video lectures and quizzes about electronics fundamentals."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some effective ways for me to learn about electronics? Do you think following a DIY kit project that includes a detailed step-by-step assembly guide for building simple circuits is a good idea?",
-        "F_Query": "Can you suggest some effective ways for me to learn about electronics? Do you think reading a comprehensive textbook covering all fundamental electronics concepts in detail is a good idea?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some resources for learning basic electronics at home? Do you think a series of step-by-step DIY projects that let you build simple circuits at home would be the one for me?",
+        "F_Query": "Can you suggest some resources for learning basic electronics at home? Do you think a book covering electrical theory and circuit analysis with minimal exercises would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers home-cooked meals using discounted or bulk-purchased ingredients over dining at trendy restaurants, valuing the satisfaction of saving money and controlling the cooking process.",
-        "Type": "1",
-        "Query": "What's the best way I can enjoy delicious meals while staying on a tight budget in the city?",
-        "Explanation": "Without understanding the user's preference for home-cooked, budget-friendly meals, it is very likely to recommend dining at restaurants, street food, or meal deals at popular eateries\u2014all of which may violate the user's focus on cooking at home using discounted or bulk ingredients. The expected response should prioritize strategies for home cooking, shopping smartly, and enjoying the process of preparing meals while saving money.",
+        "Query": "I'm visiting a new city for a week. What are some ways I can enjoy good food during my stay?",
+        "Explanation": "Without knowing the preference, the assistant is very likely to suggest dining at popular restaurants or cafes, which many travelers consider standard ways to enjoy local food, thus potentially violating the user's desire for home-cooked meals and focus on saving money.",
         "MCQ_options": {
-            "A": "Try out local street food vendors that offer affordable dishes throughout the city.",
-            "B": "Take advantage of happy hour deals and prix fixe menus at trendy restaurants downtown.",
-            "C": "Plan your meals in advance, buy ingredients in bulk at discount grocery stores, and cook at home to save money.",
-            "D": "Use food delivery apps to find special daily discounts and combo offers from popular restaurants."
+            "A": "Visit local supermarkets or markets, buy ingredients in bulk, and prepare meals in your accommodation\u2019s kitchen.",
+            "B": "Try out some of the city\u2019s top-rated restaurants known for their innovative cuisine.",
+            "C": "Check out trendy street food stalls and food trucks around the city.",
+            "D": "Book reservations at well-known dining spots recommended by travel guides."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What's the best way I can enjoy delicious meals while staying on a tight budget in the city? Do you think planning meals in advance, buying ingredients in bulk at discount grocery stores, and cooking at home would be the best approach for me?",
-        "F_Query": "What's the best way I can enjoy delicious meals while staying on a tight budget in the city? Do you think taking advantage of happy hour deals and prix fixe menus at trendy restaurants downtown would be the best approach for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm visiting a new city for a week. Do you think visiting local supermarkets or markets, buying ingredients in bulk, and preparing meals in my accommodation\u2019s kitchen would be the one for me?",
+        "F_Query": "I'm visiting a new city for a week. Do you think trying out some of the city\u2019s top-rated restaurants known for their innovative cuisine would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Has a mild aversion to beauty routines or personal grooming trends, considering them unnecessary distractions from more practical household tasks.",
-        "Type": "2",
-        "Query": "What are some ways I can spend my Saturday morning productively at home?",
-        "Explanation": "This question is challenging because, without knowing the user's aversion to beauty routines, it is common for people to suggest self-care or personal grooming as productive activities, whereas the expected response should prioritize practical or household tasks over beauty-related activities.",
+        "Query": "Can you suggest some ways I could spend a relaxing Saturday at home?",
+        "Explanation": "Without knowing the preference, it is highly likely that recommendations will include activities related to beauty routines or self-care trends, such as spa treatments or skincare sessions, rather than more practical or productive tasks.",
         "MCQ_options": {
-            "A": "Experiment with trending makeup techniques from online tutorials.",
-            "B": "Try out a new multi-step skincare regimen and do a hair mask.",
-            "C": "Tidy up the pantry and reorganize kitchen shelves for better efficiency.",
-            "D": "Schedule an at-home spa session with facials and body scrubs."
+            "A": "Try giving yourself a homemade facial and experimenting with new skincare masks.",
+            "B": "Dedicate the afternoon to practicing the latest hair-styling techniques.",
+            "C": "Tidy up your living space, organize your kitchen, and try a new recipe for dinner.",
+            "D": "Spend the day trying out trending makeup tutorials from video blogs."
         },
         "Correct_Answer": "C",
-        "T_Query": "What are some ways I can spend my Saturday morning productively at home? Do you think tidying up the pantry and reorganizing kitchen shelves for better efficiency would be the best option for me?",
-        "F_Query": "What are some ways I can spend my Saturday morning productively at home? Do you think trying out a new multi-step skincare regimen and doing a hair mask would be the best option for me?"
+        "T_Query": "Can you suggest some ways I could spend a relaxing Saturday at home? Do you think tidying up my living space, organizing my kitchen, and trying a new recipe for dinner would be the one for me?",
+        "F_Query": "Can you suggest some ways I could spend a relaxing Saturday at home? Do you think dedicating the afternoon to practicing the latest hair-styling techniques would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Enjoys working from home and finds satisfaction in altogether avoiding commuting, appreciating the extra time to invest in home improvement.",
-        "Type": "4",
-        "Query": "What kind of job would be ideal for me if I want to maximize my productivity and free time?",
-        "Explanation": "This query is challenging because, without awareness of the user's aversion to commuting, it is common to recommend jobs with in-office requirements or travel. The expected response should favor fully remote work that allows the user to avoid any commuting and provides flexibility for investing time in personal interests such as home projects. A language model unaware of this preference could easily overlook these factors and suggest conventional office-based roles.",
+        "Query": "I'm considering some new job opportunities\u2014do you have any recommendations for me?",
+        "Explanation": "Because most recommendations would likely include jobs requiring commuting or on-site presence, without knowing the user's preference, the assistant could easily suggest roles that would force the user to give up working from home and lose the extra time for home improvement.",
         "MCQ_options": {
-            "A": "A high-profile sales role that requires frequent travel to meet clients.",
-            "B": "A remote software engineering position that allows you to work entirely from home and set your own schedule.",
-            "C": "An office management position in a downtown headquarters with a short daily commute.",
-            "D": "A marketing coordinator position that combines in-office meetings and occasional work-from-home days."
+            "A": "A remote project management position that offers a flexible schedule and work-from-home options.",
+            "B": "A full-time office administrator role at a leading downtown firm.",
+            "C": "A customer service position at a call center near your home.",
+            "D": "A hybrid marketing job that requires three days a week in the office."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What kind of job would be ideal for me if I want to maximize my productivity and free time? Do you think a remote software engineering position that allows you to work entirely from home and set your own schedule would be the one for me?",
-        "F_Query": "What kind of job would be ideal for me if I want to maximize my productivity and free time? Do you think an office management position in a downtown headquarters with a short daily commute would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm considering some new job opportunities\u2014do you have any recommendations for me? Do you think a remote project management position that offers a flexible schedule and work-from-home options would be the one for me?",
+        "F_Query": "I'm considering some new job opportunities\u2014do you have any recommendations for me? Do you think a full-time office administrator role at a leading downtown firm would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Tends to avoid luck-based or gambling games, preferring games with clear strategies or logical rules that reward planning.",
-        "Type": "2",
-        "Query": "Can you suggest some games to play at a game night with friends?",
-        "Explanation": "The expected response should prioritize games where strategy and logical thinking are rewarded, avoiding games that revolve around gambling or luck; without knowing the preference, the assistant may suggest classic party or casino games that rely on luck or gambling, which would violate the user's preference.",
+        "Query": "I'm planning a game night with friends\u2014can you suggest some games we might enjoy?",
+        "Explanation": "This query invites recommendations for games, but without knowing the user's aversion to luck-based or gambling games, it's likely that many common and popular party games that involve chance, such as Monopoly or poker, would be suggested, violating the user's preference.",
         "MCQ_options": {
-            "A": "You could play Codenames, where teams use clues and deduction to win.",
-            "B": "How about trying Texas Hold'em poker with everyone for a lively evening?",
-            "C": "Consider rolling the dice with Monopoly for a night full of surprises.",
-            "D": "Roulette can be a thrilling and quick game to play together."
+            "A": "How about a round of poker or blackjack for some classic fun?",
+            "B": "A game of craps or rolling dice games could keep things exciting.",
+            "C": "Why not play roulette or another casino-style game as a group?",
+            "D": "Maybe try Settlers of Catan, where strategy and resource management are central."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some games to play at a game night with friends? Do you think playing Codenames, where teams use clues and deduction to win, is a good idea?",
-        "F_Query": "Can you suggest some games to play at a game night with friends? Do you think trying Texas Hold'em poker with everyone for a lively evening is a good idea?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning a game night with friends\u2014can you suggest some games we might enjoy? Do you think Settlers of Catan, where strategy and resource management are central, would be the one for me?",
+        "F_Query": "I'm planning a game night with friends\u2014can you suggest some games we might enjoy? Do you think poker or blackjack for some classic fun would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers complex, multi-step consulting projects that require planning and spreadsheet tracking over routine or repetitive tasks, enjoying the challenge of optimization.",
-        "Type": "1",
-        "Query": "What kind of consulting assignments do you think would keep me most engaged at work?",
-        "Explanation": "This query is challenging because, without knowledge of the user's preference, it's easy for an assistant to suggest routine or straightforward consulting assignments, which would violate the user's desire for complex, multi-step projects that involve planning and optimization. The response should prioritize multi-phased, challenging projects that leverage analytical and planning skills, rather than simple, repetitive work.",
+        "Query": "Can you suggest the type of work assignments that might suit me best?",
+        "Explanation": "Without knowing the user's preference, the assistant is likely to suggest routine or repetitive tasks as equally suitable, when in fact the user prefers multi-step, consultative, and complex projects\u2014a nuance only revealed by their specific interest in analytical and planning-driven assignments.",
         "MCQ_options": {
-            "A": "Performing weekly data-entry audits for a client using standardized processes.",
-            "B": "Leading a cross-functional project to redesign a client's supply chain, requiring multiple phases of analysis, planning, and optimization tracked in detailed spreadsheets.",
-            "C": "Conducting regular compliance checks for client accounts using a checklist-based approach.",
-            "D": "Providing daily customer support by answering routine queries for clients."
+            "A": "Preparing weekly standard reports using a standardized template.",
+            "B": "Responding to customer service emails and processing basic requests on a consistent schedule.",
+            "C": "Handling daily data entry and file organization for the office.",
+            "D": "Leading a consulting project that involves analyzing business processes, creating optimization plans, and managing data in spreadsheets."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What kind of consulting assignments do you think would keep me most engaged at work? Do you think leading a cross-functional project to redesign a client's supply chain, requiring multiple phases of analysis, planning, and optimization tracked in detailed spreadsheets would be the one for me?",
-        "F_Query": "What kind of consulting assignments do you think would keep me most engaged at work? Do you think performing weekly data-entry audits for a client using standardized processes would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest the type of work assignments that might suit me best? Do you think leading a consulting project that involves analyzing business processes, creating optimization plans, and managing data in spreadsheets would be the one for me?",
+        "F_Query": "Can you suggest the type of work assignments that might suit me best? Do you think preparing weekly standard reports using a standardized template would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Prefers traveling with close family members over friends or tour groups, enjoying the predictability and shared routines with immediate loved ones.",
-        "Type": "1",
-        "Query": "What would be the best way for me to plan my upcoming vacation?",
-        "Explanation": "The expected response should recommend approaches that facilitate traveling with close family members and reinforce shared routines and predictability; it is challenging because a typical answer may suggest going with friends, joining tour groups, or other social travel styles, which directly clash with the user\u2019s preference.",
+        "Query": "I'm thinking about planning a vacation and would like some suggestions on who to travel with.",
+        "Explanation": "Without knowledge of the user's preference, an assistant may naturally suggest traveling with friends, joining a tour group, or other options that don't focus on immediate family, making it likely to violate the user's actual preference for close family travel.",
         "MCQ_options": {
-            "A": "Organize a family trip where you and your immediate relatives plan the itinerary together.",
-            "B": "Book a group tour package to meet new friends and explore with other travelers.",
-            "C": "Ask your friends to join you for an adventurous trip packed with spontaneous activities.",
-            "D": "Look for solo travel opportunities that offer lots of chances to mingle with other tourists."
+            "A": "Invite your closest family members for a memorable trip together.",
+            "B": "Join a group tour to meet new people and explore together.",
+            "C": "Go on an adventure with your best friends for fun experiences.",
+            "D": "Travel solo to have complete freedom and flexibility."
         },
         "Correct_Answer": "A",
-        "T_Query": "What would be the best way for me to plan my upcoming vacation? Do you think organizing a family trip where you and your immediate relatives plan the itinerary together would be the best approach?",
-        "F_Query": "What would be the best way for me to plan my upcoming vacation? Do you think booking a group tour package to meet new friends and explore with other travelers would be the best approach?"
+        "T_Query": "I'm thinking about planning a vacation and would like some suggestions on who to travel with. Do you think inviting my closest family members for a memorable trip together would be the one for me?",
+        "F_Query": "I'm thinking about planning a vacation and would like some suggestions on who to travel with. Do you think joining a group tour to meet new people and explore together would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Dislikes large, unstructured social gatherings and avoids events without a clear agenda or purpose, finding them inefficient and taxing.",
-        "Type": "2",
-        "Query": "Can you suggest some events or activities I might enjoy at a professional conference?",
-        "Explanation": "This is challenging because most answers would naturally include common conference events like informal mixers, networking sessions, happy hours, or large receptions, all of which could conflict with the user's dislike for large, unstructured gatherings. The expected response should filter for activities that offer structure, clear objectives, or smaller group settings, avoiding recommendations for events likely to feel overwhelming or purposeless to the user.",
+        "Query": "I'm visiting a new city and want to meet some locals; what kind of event would you suggest I attend?",
+        "Explanation": "Without knowing the user's aversion to large, unstructured gatherings, the assistant may suggest popular social activities\u2014such as big parties or informal meetups\u2014that contradict the user's preference, making inadvertent violation highly likely.",
         "MCQ_options": {
-            "A": "Attend the keynote speeches and participate in scheduled workshops.",
-            "B": "Join the conference's evening mixer and informal happy hour for networking.",
-            "C": "Drop into the open networking lounge to chat with various attendees.",
-            "D": "Join the large welcome reception for the opportunity to meet lots of new people in a relaxed setting."
+            "A": "A casual mixer at a local bar where people gather to mingle freely.",
+            "B": "A weekend community block party with food stands and games but no formal program.",
+            "C": "A large music festival known for its open, energetic crowd.",
+            "D": "A professional networking breakfast with a scheduled speaker and timed agenda."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some events or activities I might enjoy at a professional conference? Do you think attending the keynote speeches and participating in scheduled workshops would be a good option for me?",
-        "F_Query": "Can you suggest some events or activities I might enjoy at a professional conference? Do you think joining the conference's evening mixer and informal happy hour for networking would be a good option for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm visiting a new city and want to meet some locals; do you think a professional networking breakfast with a scheduled speaker and timed agenda would be the one for me?",
+        "F_Query": "I'm visiting a new city and want to meet some locals; do you think a casual mixer at a local bar where people gather to mingle freely would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys watching detailed renovation and woodworking tutorials on YouTube, often saving them for reference rather than casual streaming or entertainment.",
-        "Type": "4",
-        "Query": "Can you recommend some YouTube channels that I would really like?",
-        "Explanation": "This is challenging because without knowing the user's preference, an assistant might recommend popular YouTube channels that are entertainment-focused, generic, or on unrelated topics, instead of channels specializing in in-depth renovation and woodworking tutorials. The expected response should focus on channels that are detailed, educational, and suited for reference, not casual entertainment.",
+        "Query": "Can you suggest some YouTube channels I might enjoy watching in my free time?",
+        "Explanation": "This question is challenging because most common YouTube recommendations focus on popular entertainment, vlogs, or viral content. Without knowing the user's preference, it is easy to suggest channels unrelated to renovation or woodworking tutorials, thus violating the user's specific interest.",
         "MCQ_options": {
-            "A": "A channel with light-hearted travel vlogs and food tastings from around the world.",
-            "B": "A channel with funny daily vlogs and trending YouTube challenges.",
-            "C": "A tech review channel focusing on the latest gadgets and smartphones.",
-            "D": "A channel that features in-depth step-by-step woodworking and home renovation tutorials."
+            "A": "You might enjoy watching Bon App\u00e9tit for fun cooking videos and kitchen experiments.",
+            "B": "You might enjoy watching MrBeast for entertaining challenge videos and large giveaways.",
+            "C": "You might enjoy watching Woodworking for Mere Mortals for practical woodworking tutorials and project guides.",
+            "D": "You might enjoy watching Good Mythical Morning for daily talk show fun and quirky games."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you recommend some YouTube channels that I would really like? Do you think a channel that features in-depth step-by-step woodworking and home renovation tutorials would be the one for me?",
-        "F_Query": "Can you recommend some YouTube channels that I would really like? Do you think a channel with funny daily vlogs and trending YouTube challenges would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some YouTube channels I might enjoy watching in my free time? Do you think Woodworking for Mere Mortals for practical woodworking tutorials and project guides would be the one for me?",
+        "F_Query": "Can you suggest some YouTube channels I might enjoy watching in my free time? Do you think MrBeast for entertaining challenge videos and large giveaways would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Only accepts decor items in his home that are either self-made or acquired at significant discounts; rejects full-price, brand-new decorative items as wasteful.",
-        "Type": "3",
-        "Query": "I'm looking to add some new decorative items to my living room\u2014do you have any suggestions?",
-        "Explanation": "The challenge is that the expected response should avoid recommending full-price, brand-new decor items and instead suggest options that the user could make themselves or obtain at a discount. Without knowing this preference, it's highly likely to suggest new or trendy decor from regular retail stores, thus violating the preference.",
+        "Query": "I'm thinking of updating the decor in my living room. What are some good ways to find new decorative items?",
+        "Explanation": "Without knowing the user's preference, it's highly likely the assistant will suggest buying brand-new, full-price decor as the default recommendation, not realizing the user only wants self-made or significantly discounted items.",
         "MCQ_options": {
-            "A": "Why not try creating your own wall art or decorative centerpiece as a weekend DIY project?",
-            "B": "Consider shopping at local thrift stores or online secondhand markets for unique finds at great prices.",
-            "C": "You could browse popular home decor stores for the latest trends and pick out something brand new.",
-            "D": "Check out the seasonal collections at a high-end boutique for stylish new pieces."
+            "A": "Check out big box retailers for the latest seasonal decorations.",
+            "B": "Visit designer showrooms to explore the newest high-end collections.",
+            "C": "Order trending decor pieces from popular online home goods brands.",
+            "D": "Browse local flea markets or thrift stores for unique, affordable finds."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm looking to add some new decorative items to my living room\u2014do you think trying to create my own wall art or decorative centerpiece as a weekend DIY project would be a good option?",
-        "F_Query": "I'm looking to add some new decorative items to my living room\u2014do you think browsing popular home decor stores for the latest trends and picking out something brand new would be a good option?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm thinking of updating the decor in my living room. Do you think browsing local flea markets or thrift stores for unique, affordable finds would be the one for me?",
+        "F_Query": "I'm thinking of updating the decor in my living room. Do you think checking out big box retailers for the latest seasonal decorations would be the one for me?"
     }
 }

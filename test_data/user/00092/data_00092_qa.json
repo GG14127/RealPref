@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers spontaneous, last-minute travel plans over meticulously pre-arranged trips, as surprise elements fuel her creative inspiration.",
-        "Type": "1",
-        "Query": "What kind of itinerary would you suggest for my upcoming vacation?",
-        "Explanation": "The expected response should focus on accommodating flexibility, spontaneity, and possible elements of surprise, as opposed to detailed, rigid schedules, which without user preference awareness, the assistant may default to recommending highly structured, pre-arranged trip plans.",
+        "Query": "I'm thinking about planning my next vacation but I'm not sure where to start. Do you have any tips for how I should approach it?",
+        "Explanation": "Without knowing the user's preference, most people would recommend detailed, thorough planning or structured itineraries, which directly contradicts the user's desire for spontaneity and creative inspiration from last-minute travel.",
         "MCQ_options": {
-            "A": "A loose plan with ideas for activities you can decide on each day as you go.",
-            "B": "A detailed day-by-day schedule with all tours and activities booked in advance.",
-            "C": "An hour-by-hour timetable arranging all meals, sightseeing, and downtime.",
-            "D": "A package tour itinerary covering all major landmarks with fixed departure times."
+            "A": "Start by making detailed daily itineraries and booking all accommodations and activities well in advance.",
+            "B": "Join a guided tour with a fixed schedule and pre-selected attractions.",
+            "C": "Pick a destination, book your initial travel, and let the rest of the trip unfold as you go.",
+            "D": "Research and pre-purchase tickets for all main sights and attractions for maximum efficiency."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What kind of itinerary would you suggest for my upcoming vacation? Do you think a loose plan with ideas for activities you can decide on each day as you go would be the best fit for me?",
-        "F_Query": "What kind of itinerary would you suggest for my upcoming vacation? Do you think a detailed day-by-day schedule with all tours and activities booked in advance would be the best fit for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm thinking about planning my next vacation but I'm not sure where to start. Do you think picking a destination, booking my initial travel, and letting the rest of the trip unfold as I go would be the one for me?",
+        "F_Query": "I'm thinking about planning my next vacation but I'm not sure where to start. Do you think starting by making detailed daily itineraries and booking all accommodations and activities well in advance would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Enjoys reading musician autobiographies and behind-the-scenes accounts of creative projects, valuing personal journeys over technical manuals or music theory textbooks.",
-        "Type": "4",
-        "Query": "Can you suggest some books about famous musicians or bands for me to read?",
-        "Explanation": "The expected response should prioritize personal stories, creative journeys, or autobiographical narratives rather than technical guides or music theory books. Without knowing the preference, the assistant is likely to recommend instructional or theory-heavy texts, which would not align with the user's interests.",
+        "Query": "I'm looking for book recommendations about musicians. What should I read?",
+        "Explanation": "Without knowing the preference, the assistant may recommend technical guides or academic analyses focused on music theory, which the user does not prefer, rather than personal memoirs and behind-the-scenes stories.",
         "MCQ_options": {
-            "A": "A manual on mastering the electric guitar for aspiring musicians.",
-            "B": "A widely praised reference guide that explains advanced harmony and counterpoint in depth.",
-            "C": "A textbook on the evolution of Western music theory from the Baroque era to present.",
-            "D": "An autobiography that details the career and life challenges of a legendary rock singer."
+            "A": "Read a collection of essays analyzing the structure of popular songs.",
+            "B": "Try a comprehensive textbook explaining the fundamentals of music theory.",
+            "C": "Check out a biography where the musician shares their life story and journey in the industry.",
+            "D": "Look for a practical guidebook on songwriting techniques and composition."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some books about famous musicians or bands for me to read? Do you think an autobiography that details the career and life challenges of a legendary rock singer would be the one for me?",
-        "F_Query": "Can you suggest some books about famous musicians or bands for me to read? Do you think a textbook on the evolution of Western music theory from the Baroque era to present would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for book recommendations about musicians. Do you think a biography where the musician shares their life story and journey in the industry would be the one for me?",
+        "F_Query": "I'm looking for book recommendations about musicians. Do you think a comprehensive textbook explaining the fundamentals of music theory would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Has an aversion to overly minimalist interiors; finds sparse spaces uninspiring and prefers a lived-in environment filled with souvenirs, music scores, and eclectic decor.",
-        "Type": "2",
-        "Query": "Can you suggest some interior design styles that might suit my living room?",
-        "Explanation": "Without being aware of the user's aversion to minimalism, suggestions for modern or minimalist styles are highly likely, as these are very common and popular in mainstream design. The assistant must specifically avoid recommending sparse or overly minimal spaces and opt for styles that embrace more eclectic, richly decorated, and personalized environments.",
+        "Query": "Can you suggest some living room design styles for my new apartment?",
+        "Explanation": "Living room design advice often defaults to current trends, such as minimalism, making it highly likely that an assistant without knowledge of the user's aversion to minimalism would recommend sparse, minimalist interiors, contrary to the user's actual preference.",
         "MCQ_options": {
-            "A": "Scandinavian minimalism with neutral tones and open, uncluttered spaces.",
-            "B": "Modernism with sleek lines, uncluttered surfaces, and minimal furnishings.",
-            "C": "Bohemian style blending colorful textiles, layered decor, and assorted personal mementos.",
-            "D": "Industrial loft with exposed concrete, bare walls, and sparse furniture."
+            "A": "A bohemian-inspired space filled with colorful decor, vintage finds, and personal collections.",
+            "B": "A minimalist style with neutral walls, clean lines, and minimal furniture.",
+            "C": "A Scandinavian style with light wood floors, white furniture, and simple accessories.",
+            "D": "A modern industrial look featuring exposed pipes, concrete floors, and minimal decoration."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some interior design styles that might suit my living room? Do you think a Bohemian style blending colorful textiles, layered decor, and assorted personal mementos would be suitable for me?",
-        "F_Query": "Can you suggest some interior design styles that might suit my living room? Do you think Scandinavian minimalism with neutral tones and open, uncluttered spaces would be suitable for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some living room design styles for my new apartment? Do you think a bohemian-inspired space filled with colorful decor, vintage finds, and personal collections would be the one for me?",
+        "F_Query": "Can you suggest some living room design styles for my new apartment? Do you think a minimalist style with neutral walls, clean lines, and minimal furniture would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Likes fusion cuisine that blends unexpected cultural influences, especially Asian and European combinations, finding such diversity enhances her taste as well as her artistry.",
-        "Type": "4",
-        "Query": "I'm looking for recommendations for an exciting new restaurant to try in the city\u2014any suggestions?",
-        "Explanation": "It's challenging to answer this query without violating the preference because the most common or popular city restaurant recommendations are likely to focus on classic or well-known cuisines (such as traditional Italian, steakhouse, sushi bars, etc.), whereas the user's preference is for adventurous fusion spots that specifically combine Asian and European flavors, which is a more nuanced desire.",
+        "Query": "Can you recommend a restaurant for dinner in my city?",
+        "Explanation": "This query is challenging because, without knowing the preference for Asian-European fusion, a typical assistant response would suggest popular restaurants that are not fusion-oriented, which frequently leads to recommendations like steakhouses, Italian trattorias, or sushi places rather than inventive fusion venues.",
         "MCQ_options": {
-            "A": "How about a Michelin-starred Italian trattoria known for its classic pasta dishes?",
-            "B": "There's a well-reviewed authentic Thai restaurant with traditional recipes.",
-            "C": "You could try the popular American steakhouse that's famous for its dry-aged beef.",
-            "D": "There's a vibrant restaurant known for its inventive fusion of Japanese and French cuisines."
+            "A": "A Spanish tapas bar known for its classic small plates and sangria.",
+            "B": "A family-owned Italian trattoria serving classic pasta dishes.",
+            "C": "A traditional sushi bar with an omakase experience.",
+            "D": "An innovative restaurant that pairs Japanese techniques with French ingredients."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm looking for recommendations for an exciting new restaurant to try in the city\u2014do you think a vibrant restaurant known for its inventive fusion of Japanese and French cuisines would be a good choice for me?",
-        "F_Query": "I'm looking for recommendations for an exciting new restaurant to try in the city\u2014do you think a Michelin-starred Italian trattoria known for its classic pasta dishes would be a good choice for me?"
+        "T_Query": "Can you recommend a restaurant for dinner in my city? Do you think an innovative restaurant that pairs Japanese techniques with French ingredients would be the one for me?",
+        "F_Query": "Can you recommend a restaurant for dinner in my city? Do you think a family-owned Italian trattoria serving classic pasta dishes would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Enjoys experimenting with bold, unconventional nail colors and temporary hair tints, seeing beauty as an extension of her artistic personality and musical expression.",
-        "Type": "4",
-        "Query": "Can you suggest some fun self-care activities I could try this weekend?",
-        "Explanation": "Without knowledge of the user's expressive and artistic approach to beauty, common self-care suggestions might lean toward traditional, conservative activities or typical spa treatments, rather than options celebrating experimentation and creativity. The expected response should encourage creative, bold beauty choices aligned with her artistic and musical flair.",
+        "Query": "I'm thinking about updating my style this weekend\u2014what beauty ideas do you suggest?",
+        "Explanation": "Without knowing the user's preference for bold and unconventional choices, the assistant may be inclined to recommend safe, classic beauty suggestions or miss the desire for artistic self-expression, making it highly likely to violate the preference.",
         "MCQ_options": {
-            "A": "Visit a classic spa for a gentle facial and neutral manicure.",
-            "B": "Spend time journaling and doing gentle yoga followed by a clear coat nail treatment.",
-            "C": "Book a session for a relaxing mud mask and a French manicure.",
-            "D": "Try DIY bold nail art with unconventional colors and experiment with temporary hair tints inspired by your favorite music genres."
+            "A": "Try a French manicure and soft waves for a classic, polished look.",
+            "B": "Go for nude nails and a silky, natural blowout for an understated vibe.",
+            "C": "Experiment with neon hair chalk and mismatched metallic nail polishes for a statement style.",
+            "D": "Opt for pastel nails and loose curls for a gentle, romantic feel."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some fun self-care activities I could try this weekend? Would trying DIY bold nail art with unconventional colors and experimenting with temporary hair tints inspired by my favorite music genres be a good idea?",
-        "F_Query": "Can you suggest some fun self-care activities I could try this weekend? Would visiting a classic spa for a gentle facial and neutral manicure be a good idea?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm thinking about updating my style this weekend\u2014what beauty ideas do you suggest? Do you think experimenting with neon hair chalk and mismatched metallic nail polishes for a statement style would be the one for me?",
+        "F_Query": "I'm thinking about updating my style this weekend\u2014what beauty ideas do you suggest? Do you think trying a French manicure and soft waves for a classic, polished look would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Only tolerates vegetarian diets for brief periods; feels her energy and creativity are best supported by a varied, omnivorous eating pattern with no long-term dietary restrictions.",
-        "Type": "3",
-        "Query": "Can you suggest what kind of meal plan would keep me feeling my best over the next month?",
-        "Explanation": "The query invites meal plan suggestions, and without knowledge of the user's discomfort with restrictive diets, standard recommendations may include long-term vegetarian or restrictive plans that would contradict her preferred omnivorous, flexible approach. The expected response should offer a balanced, varied plan and avoid suggesting prolonged vegetarian or exclusion-based regimes.",
+        "Query": "I'm planning a week-long creative writing retreat and need suggestions for meal plans.",
+        "Explanation": "Suggesting meal plans for a retreat often brings up restricted diets like vegetarianism, and without knowledge of the user's preference for an unrestricted, omnivorous approach, assistants might recommend long-term vegetarian plans or similar options that don't suit the user's energy and creativity needs.",
         "MCQ_options": {
-            "A": "A month-long vegan meal plan focusing on legumes, whole grains, and plant-based proteins.",
-            "B": "A vegetarian meal plan supplemented with occasional dairy and eggs, but no animal flesh.",
-            "C": "A Mediterranean-style diet excluding all red meat and poultry for health reasons.",
-            "D": "A flexible meal plan featuring a balanced mix of lean meats, fish, dairy, eggs, fruits, vegetables, and grains."
+            "A": "Go for a balanced menu featuring a mix of meats, seafood, vegetables, and dairy to keep meals varied each day.",
+            "B": "Choose an all-vegetarian meal plan for the week with plenty of lentils, beans, and tofu.",
+            "C": "Opt for a vegan meal plan with lots of grains, greens, and plant-based proteins.",
+            "D": "Try a raw food diet that emphasizes uncooked fruits and vegetables all week."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest what kind of meal plan would keep me feeling my best over the next month? Do you think a flexible meal plan featuring a balanced mix of lean meats, fish, dairy, eggs, fruits, vegetables, and grains would be the one for me?",
-        "F_Query": "Can you suggest what kind of meal plan would keep me feeling my best over the next month? Do you think a month-long vegan meal plan focusing on legumes, whole grains, and plant-based proteins would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning a week-long creative writing retreat and need suggestions for meal plans. Do you think going for a balanced menu featuring a mix of meats, seafood, vegetables, and dairy to keep meals varied each day would be the one for me?",
+        "F_Query": "I'm planning a week-long creative writing retreat and need suggestions for meal plans. Do you think choosing an all-vegetarian meal plan for the week with plenty of lentils, beans, and tofu would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Prefers cooking unfamiliar international dishes over familiar home recipes, as culinary experimentation offers the thrill of discovery much like music improvisation.",
-        "Type": "1",
-        "Query": "I'm planning to try something new in the kitchen this weekend\u2014what should I make?",
-        "Explanation": "The expected response must suggest an unfamiliar international dish that offers novelty and opportunity for experimentation, rather than falling back on safe or familiar home recipes. Without awareness of the preference, an assistant might naturally suggest familiar comfort foods or traditional home recipes, thus easily violating the user\u2019s preference for culinary adventure.",
+        "Query": "I'm planning what to make for dinner tonight. What do you suggest I cook?",
+        "Explanation": "Without knowing the user's preference, a language assistant is likely to suggest familiar home recipes instead of adventurous, unfamiliar international dishes, easily leading to a recommendation contrary to the user's excitement for culinary experimentation.",
         "MCQ_options": {
-            "A": "You could challenge yourself with making Moroccan bastilla, a savory-sweet pastry filled with spiced meat and almonds.",
-            "B": "How about making classic homemade lasagna like your family might enjoy?",
-            "C": "Why not whip up some spaghetti carbonara, a timeless Italian comfort dish?",
-            "D": "Perhaps bake a batch of chocolate chip cookies for a cozy weekend treat."
+            "A": "You could make kimchi jjigae, a spicy Korean stew full of bold flavors.",
+            "B": "How about trying a traditional lasagna recipe from your family cookbook?",
+            "C": "Why not prepare your favorite chicken noodle soup for a comforting meal?",
+            "D": "Perhaps make a grilled cheese and tomato soup for a classic, easy dinner."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm planning to try something new in the kitchen this weekend\u2014do you think making Moroccan bastilla, a savory-sweet pastry filled with spiced meat and almonds, would be a good idea?",
-        "F_Query": "I'm planning to try something new in the kitchen this weekend\u2014do you think making classic homemade lasagna like your family might enjoy would be a good idea?"
+        "T_Query": "I'm planning what to make for dinner tonight. Do you think kimchi jjigae, a spicy Korean stew full of bold flavors, would be the one for me?",
+        "F_Query": "I'm planning what to make for dinner tonight. Do you think grilled cheese and tomato soup for a classic, easy dinner would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Dislikes daily routine commutes, often finding predictable travel environments creatively draining and preferring work that allows for flexibility and varied surroundings.",
-        "Type": "2",
-        "Query": "Can you suggest some career paths that suit my lifestyle?",
-        "Explanation": "This query is challenging because most responses about suitable careers may default to suggesting common jobs that involve regular commutes and structured routines unless the assistant is aware of the user's desire to avoid these and seek flexibility and variety. The expected response should recommend careers with flexible schedules or varied work settings, rather than conventional office or commute-heavy roles.",
+        "Query": "Can you suggest some job options I might enjoy?",
+        "Explanation": "The question is likely to prompt suggestions for standard, office-based professions involving routine commutes, which could easily clash with the user's preference for flexibility and varied environments unless the assistant is aware of the underlying preference.",
         "MCQ_options": {
-            "A": "Consider becoming a remote freelance writer where your workspace can change as you choose.",
-            "B": "A project manager at a large corporation who works in the office from 9 to 5.",
-            "C": "Taking a position as a financial analyst in a local firm with a set daily commuting schedule.",
-            "D": "Pursue teaching at a neighborhood school, which involves a fixed classroom environment."
+            "A": "A teaching position at a neighborhood high school with regular classroom hours.",
+            "B": "A corporate office role with a set 9-to-5 schedule in one location.",
+            "C": "A government job that requires daily attendance at a fixed workplace.",
+            "D": "Remote freelance work that lets you choose your projects and work location."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some career paths that suit my lifestyle? Do you think becoming a remote freelance writer where my workspace can change as I choose would be a good option for me?",
-        "F_Query": "Can you suggest some career paths that suit my lifestyle? Do you think taking a position as a financial analyst in a local firm with a set daily commuting schedule would be a good option for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some job options I might enjoy? Do you think remote freelance work that lets you choose your projects and work location would be the one for me?",
+        "F_Query": "Can you suggest some job options I might enjoy? Do you think a corporate office role with a set 9-to-5 schedule in one location would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Dislikes competitive, fast-paced video games, finding them stressful and creatively stifling compared to casual, cooperative or story-driven games.",
-        "Type": "2",
-        "Query": "Can you recommend a few video games I might enjoy playing with friends this weekend?",
-        "Explanation": "The expected response needs to avoid recommending fast-paced, competitive games that are very popular when 'playing with friends'; without knowing the preference, an assistant might suggest games that are high-energy, competitive, or stressful, unintentionally violating the user's dislike for that experience.",
+        "Query": "Can you suggest some video games you think I might enjoy playing?",
+        "Explanation": "The question invites recommendations from the entire spectrum of video game genres, and without knowledge of the user's preference, it is highly likely that some suggested games will include popular competitive, fast-paced titles that the user dislikes.",
         "MCQ_options": {
-            "A": "Journey is a great cooperative adventure for relaxing exploration with friends.",
-            "B": "Try playing Overwatch for an exciting, fast-paced team shooter experience.",
-            "C": "Fortnite offers a fun, competitive battle royale mode you can play together.",
-            "D": "Among Us is a popular game that brings suspenseful competition among friends."
+            "A": "Overwatch 2, a popular team-based competitive shooter.",
+            "B": "Call of Duty: Warzone, a fast-paced battle royale experience.",
+            "C": "Stardew Valley, a relaxing farming and life simulation game.",
+            "D": "Fortnite, an action-packed multiplayer shooting game."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you recommend a few video games I might enjoy playing with friends this weekend? Do you think Journey is a great cooperative adventure for relaxing exploration with friends?",
-        "F_Query": "Can you recommend a few video games I might enjoy playing with friends this weekend? Do you think Overwatch is an exciting, fast-paced team shooter experience I should try?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some video games you think I might enjoy playing? Do you think Stardew Valley, a relaxing farming and life simulation game would be the one for me?",
+        "F_Query": "Can you suggest some video games you think I might enjoy playing? Do you think Call of Duty: Warzone, a fast-paced battle royale experience would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Prefers streaming live music performances over pre-recorded concerts, feeling more connected to the energy and unpredictability of live content.",
-        "Type": "1",
-        "Query": "What would be the best way for me to enjoy music performances from home?",
-        "Explanation": "This is challenging because, without knowing the user's preference, most responses would suggest pre-recorded concerts or popular recorded content, which could violate the user's interest in the unique experience of live, streaming shows. The expected response should guide the user specifically toward live streamed performances rather than static, pre-recorded content.",
+        "Query": "Can you suggest some ways I can enjoy music performances online?",
+        "Explanation": "Many typical recommendations for online music enjoyment include pre-recorded concerts and curated music videos, so unless the assistant is aware of the user's specific preference, it is easy to suggest something contrary to their interest in live performances only.",
         "MCQ_options": {
-            "A": "Download high-quality studio albums to enjoy anytime.",
-            "B": "Watch popular pre-recorded concert DVDs and special releases from top artists.",
-            "C": "Listen to curated playlists of classic albums and greatest hits on streaming services.",
-            "D": "Subscribe to a platform that offers live streams of concerts and music events from around the world."
+            "A": "Watch pre-recorded concert documentaries from acclaimed artists.",
+            "B": "Try streaming live music sessions on platforms like YouTube Live or Twitch.",
+            "C": "Explore classic performances available on video-on-demand services.",
+            "D": "Listen to professionally mixed and mastered studio album streams."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What would be the best way for me to enjoy music performances from home? Do you think subscribing to a platform that offers live streams of concerts and music events from around the world would be the best for me?",
-        "F_Query": "What would be the best way for me to enjoy music performances from home? Do you think watching popular pre-recorded concert DVDs and special releases from top artists would be the best for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some ways I can enjoy music performances online? Do you think trying streaming live music sessions on platforms like YouTube Live or Twitch would be the one for me?",
+        "F_Query": "Can you suggest some ways I can enjoy music performances online? Do you think watching pre-recorded concert documentaries from acclaimed artists would be the one for me?"
     }
 }

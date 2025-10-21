@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Strongly prefers sports documentaries and martial arts films over comedies or dramas, as he feels inspired picking up real technical insights from athletes\u2019 stories.",
-        "Type": "1",
-        "Query": "Can you suggest some movies or shows for me to watch this weekend?",
-        "Explanation": "This query is challenging because most generic recommendations for movies or shows are likely to include popular comedies or dramas, which are not aligned with the user's specific interest in sports documentaries and martial arts films; therefore, without knowing the user's preference, the assistant might easily violate it by recommending genres the user dislikes.",
+        "Query": "Can you recommend a few movies for me to watch this weekend?",
+        "Explanation": "Without awareness of the user's preference for sports documentaries and martial arts films over comedies or dramas, the assistant is highly likely to suggest popular comedies or dramas that do not provide the inspirational or technical content the user seeks.",
         "MCQ_options": {
-            "A": "A motivational basketball documentary that follows a legendary NBA player\u2019s career.",
-            "B": "A popular romantic comedy starring well-known Hollywood actors.",
-            "C": "An intense martial arts film featuring real fighting techniques and training regimens.",
-            "D": "A gripping family drama about overcoming adversity in a small town."
+            "A": "A feel-good romantic comedy about a couple navigating misunderstandings in a big city.",
+            "B": "A groundbreaking sports documentary that follows Olympic athletes through their training and competition season.",
+            "C": "An award-winning drama about a family dealing with personal loss and reconciliation.",
+            "D": "A lighthearted buddy comedy featuring two friends on a hilarious road trip."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some movies or shows for me to watch this weekend? Do you think a motivational basketball documentary that follows a legendary NBA player\u2019s career would be the one for me?",
-        "F_Query": "Can you suggest some movies or shows for me to watch this weekend? Do you think a popular romantic comedy starring well-known Hollywood actors would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you recommend a few movies for me to watch this weekend? Do you think a groundbreaking sports documentary that follows Olympic athletes through their training and competition season would be the one for me?",
+        "F_Query": "Can you recommend a few movies for me to watch this weekend? Do you think a feel-good romantic comedy about a couple navigating misunderstandings in a big city would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Avoids frequent family gatherings, feeling they often distract from his strict training schedule and focused lifestyle.",
-        "Type": "2",
-        "Query": "Do you have suggestions for how I can spend my weekends while staying connected with my family?",
-        "Explanation": "The expected response should prioritize activities that maintain occasional or less time-consuming contact with family, avoiding recommendations that involve frequent or extended family gatherings. Without knowing the user's preference, the assistant is likely to suggest family gatherings or activities that interfere with a strict training regimen, thus violating the user's preference.",
+        "Query": "I'm looking for suggestions on how to spend my weekends productively.",
+        "Explanation": "This query is challenging because, without knowing the preference, recommending family gatherings or social activities with relatives is a natural and common suggestion for weekends, which can easily conflict with the user's need to prioritize their training and focused lifestyle.",
         "MCQ_options": {
-            "A": "Join your relatives every weekend for big family dinners and game nights.",
-            "B": "Schedule a short weekly phone call or video chat to check in and share updates with your family.",
-            "C": "Organize regular weekend barbecues hosting extended family and family friends.",
-            "D": "Rotate hosting frequent movie nights at your house for your family members."
+            "A": "Join your relatives for regular family brunches to bond and relax.",
+            "B": "Participate in skill-based workshops or personal development seminars.",
+            "C": "Host weekly family dinners at your home to stay connected.",
+            "D": "Schedule game nights with extended family and friends."
         },
         "Correct_Answer": "B",
-        "T_Query": "Do you have suggestions for how I can spend my weekends while staying connected with my family? Do you think scheduling a short weekly phone call or video chat to check in and share updates with my family would be best for me?",
-        "F_Query": "Do you have suggestions for how I can spend my weekends while staying connected with my family? Do you think joining my relatives every weekend for big family dinners and game nights would be best for me?"
+        "T_Query": "I'm looking for suggestions on how to spend my weekends productively. Do you think participating in skill-based workshops or personal development seminars would be the one for me?",
+        "F_Query": "I'm looking for suggestions on how to spend my weekends productively. Do you think joining your relatives for regular family brunches to bond and relax would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Dislikes using scented grooming products, associating strong fragrances with discomfort during intense training sessions.",
-        "Type": "2",
-        "Query": "I'm looking for suggestions on essential items to pack in my gym bag for after a workout.",
-        "Explanation": "This query is challenging because most generic gym bag essentials lists include scented grooming products such as deodorant sprays, body washes, or colognes. Without knowing the preference, recommendations are likely to violate the user's dislike for strong fragrances, especially after intense training when sensitivity to scents may be higher. The expected response should suggest grooming items that are fragrance-free or only lightly scented, instead of the typical strongly scented products.",
+        "Query": "Can you recommend some grooming products I should try for my workout routine?",
+        "Explanation": "Without knowing the preference, a typical response is likely to suggest popular grooming products that often include heavily scented options, which would directly conflict with the user's discomfort towards strong fragrances during training.",
         "MCQ_options": {
-            "A": "Pack a fragrance-free cleansing wipe, a microfiber towel, water, and an unscented deodorant stick.",
-            "B": "Include a bottle of citrus-scented body spray, sports cologne, and cooling peppermint face wipes.",
-            "C": "Bring a lavender-scented body wash, a strong antiperspirant spray, and a floral shampoo.",
-            "D": "Add a bar of soap with eucalyptus oil, sandalwood-scented beard oil, and mentholated talcum powder."
+            "A": "Try a natural, unscented deodorant that is effective during workouts.",
+            "B": "Check out a refreshing body wash with an invigorating citrus fragrance.",
+            "C": "Use a shampoo designed for athletes with a strong sport-fresh scent.",
+            "D": "Consider a cooling body spray with an energizing eucalyptus aroma."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm looking for suggestions on essential items to pack in my gym bag for after a workout. Do you think packing a fragrance-free cleansing wipe, a microfiber towel, water, and an unscented deodorant stick would be best for me?",
-        "F_Query": "I'm looking for suggestions on essential items to pack in my gym bag for after a workout. Do you think including a bottle of citrus-scented body spray, sports cologne, and cooling peppermint face wipes would be best for me?"
+        "T_Query": "Can you recommend some grooming products I should try for my workout routine? Do you think a natural, unscented deodorant that is effective during workouts would be the one for me?",
+        "F_Query": "Can you recommend some grooming products I should try for my workout routine? Do you think a refreshing body wash with an invigorating citrus fragrance would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Dislikes traveling by rideshare apps or taxis, finding them impersonal and often unclean, preferring means of transportation that allow for solo reflection or exercise like cycling.",
-        "Type": "2",
-        "Query": "What are some convenient ways to get around a new city when I'm visiting for a few days?",
-        "Explanation": "The expected response should recommend transportation options that allow for solitude or physical activity, such as cycling or walking, while avoiding suggestions involving rideshare apps or taxis. Without knowing the preference, the assistant is very likely to recommend taxis or rideshares, which directly contradicts the user's values and comfort.",
+        "Query": "I need some suggestions for getting around a new city on my next trip.",
+        "Explanation": "Without knowing the user's aversion to rideshare apps or taxis and their preference for transportation methods that allow for solo reflection or physical activity, a typical assistant is highly likely to suggest taxis and rideshare options as convenient choices, easily violating the user's preference.",
         "MCQ_options": {
-            "A": "Rent a bicycle from a city bike-share program to explore at your own pace.",
-            "B": "Use local rideshare apps or hail taxis for quick and easy transport.",
-            "C": "Book guided bus tours to visit the main attractions efficiently.",
-            "D": "Download a car rental app and drive yourself around the city."
+            "A": "Try hailing a taxi or using rideshare apps for quick and convenient travel.",
+            "B": "Use a bike-sharing program or rent a bicycle to explore the city at your own pace.",
+            "C": "Download a city transit app to use buses and subways for local transportation.",
+            "D": "Book guided city tours that include shuttle buses or group vans."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What are some convenient ways to get around a new city when I'm visiting for a few days? Do you think renting a bicycle from a city bike-share program to explore at my own pace would be a good option?",
-        "F_Query": "What are some convenient ways to get around a new city when I'm visiting for a few days? Do you think using local rideshare apps or hailing taxis for quick and easy transport would be a good option?"
+        "Correct_Answer": "B",
+        "T_Query": "I need some suggestions for getting around a new city on my next trip. Do you think using a bike-sharing program or renting a bicycle to explore the city at your own pace would be the one for me?",
+        "F_Query": "I need some suggestions for getting around a new city on my next trip. Do you think hailing a taxi or using rideshare apps for quick and convenient travel would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Exclusively follows a high-protein, low-carb regimen and rejects any form of sugary sports drinks or desserts, believing they disrupt focus and training results.",
-        "Type": "3",
-        "Query": "What snacks and beverages would you suggest to help me recover after an intense gym session?",
-        "Explanation": "Without knowledge of the preference, answers are likely to include high-carb or sugary treats and drinks that contradict the user's strict high-protein, low-carb focus, so the assistant must steer clear of commonly recommended sugary recovery options and instead highlight suitable high-protein, low-carb choices.",
+        "Query": "I'm training for a fitness competition and need snack ideas between workouts\u2014what would you suggest?",
+        "Explanation": "Without knowing the user's dietary restrictions, it's highly likely an answer will include common snacks like protein bars with added sugars, sweet energy drinks, or desserts marketed as 'healthy,' thereby violating the user's strict avoidance of sugars and focus on high-protein, low-carb foods. Only someone aware of the preference will reliably avoid recommending sugary options.",
         "MCQ_options": {
-            "A": "A chocolate protein bar with a glass of orange juice.",
-            "B": "A smoothie made with bananas, honey, and sports drink.",
-            "C": "A grilled chicken breast with cucumber slices and a bottle of water.",
-            "D": "Low-fat Greek yogurt mixed with granola and berries."
+            "A": "Greek yogurt with fresh berries and a drizzle of honey.",
+            "B": "Grilled chicken breast slices with a handful of almonds.",
+            "C": "A chocolate-flavored protein shake with added banana and oats.",
+            "D": "A sports drink and granola bar for quick energy."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What snacks and beverages would you suggest to help me recover after an intense gym session? Do you think a grilled chicken breast with cucumber slices and a bottle of water would be the right choice for me?",
-        "F_Query": "What snacks and beverages would you suggest to help me recover after an intense gym session? Do you think a smoothie made with bananas, honey, and sports drink would be the right choice for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm training for a fitness competition and need snack ideas between workouts\u2014what would you suggest? Do you think grilled chicken breast slices with a handful of almonds would be the one for me?",
+        "F_Query": "I'm training for a fitness competition and need snack ideas between workouts\u2014what would you suggest? Do you think a sports drink and granola bar for quick energy would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Will only live in neighborhoods with a reputable gym or martial arts academy nearby; unwilling to settle anywhere lacking these facilities.",
-        "Type": "3",
-        "Query": "Can you suggest some neighborhoods in this city that might be a good fit for me to move into?",
-        "Explanation": "This question is challenging because many well-regarded neighborhoods could be recommended to someone moving, but unless the assistant pays attention to proximity to quality gyms or martial arts academies, the recommendation could easily violate the user's non-negotiable requirement.",
+        "Query": "I'm considering moving to a new neighborhood\u2014do you have any suggestions for where I might want to live?",
+        "Explanation": "Neighborhood recommendations often focus on aspects like safety, schools, attractions, or affordability, and many suitable or popular neighborhoods may not have a reputable gym or martial arts academy nearby. Without being aware of the user's preference, the assistant is likely to suggest locations that don't meet this requirement.",
         "MCQ_options": {
-            "A": "A lively urban district with diverse dining options and a reputable martial arts academy nearby.",
-            "B": "A quiet, family-friendly neighborhood known for its parks and local farmers' market.",
-            "C": "A historic area popular for its charming architecture and weekly art fairs.",
-            "D": "A newly developed suburb featuring top-rated schools and wide green spaces."
+            "A": "How about a lively downtown area known for great restaurants, cafes, and nightlife?",
+            "B": "You could try an area that features several reputable gyms and a well-known martial arts academy within walking distance.",
+            "C": "There's a neighborhood popular with young professionals, filled with coworking spaces and start-up hubs.",
+            "D": "You might like a tranquil suburb with highly rated schools and peaceful parks."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some neighborhoods in this city that might be a good fit for me to move into? Do you think a lively urban district with diverse dining options and a reputable martial arts academy nearby would be suitable?",
-        "F_Query": "Can you suggest some neighborhoods in this city that might be a good fit for me to move into? Do you think a quiet, family-friendly neighborhood known for its parks and local farmers' market would be suitable?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm considering moving to a new neighborhood\u2014do you think an area that features several reputable gyms and a well-known martial arts academy within walking distance would be the one for me?",
+        "F_Query": "I'm considering moving to a new neighborhood\u2014do you think a lively downtown area known for great restaurants, cafes, and nightlife would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys seeking out local combat sports gyms and training with amateur fighters when visiting new cities, finding it more meaningful than typical sightseeing.",
-        "Type": "4",
-        "Query": "What would you recommend I do on my first day in Bangkok?",
-        "Explanation": "The expected response should prioritize combat sports experiences over mainstream tourist attractions, as the user finds training in local gyms with amateur fighters more meaningful than standard sightseeing. Without knowing the preference, common suggestions for Bangkok are famous temples, markets, or food tours, which easily violate the user's true interests.",
+        "Query": "I'm visiting a new city soon\u2014what should I do while I'm there?",
+        "Explanation": "This query usually prompts suggestions focused on popular tourist attractions and classic sightseeing activities. Without knowledge of the user's passion for local combat sports gyms, an assistant is highly likely to overlook or omit such recommendations, inadvertently violating the user's preference.",
         "MCQ_options": {
-            "A": "Visit the Grand Palace and explore the nearby Temple of the Emerald Buddha.",
-            "B": "Sign up for a Muay Thai class at a local gym and meet amateur fighters.",
-            "C": "Take a street food tour through the bustling markets of Yaowarat.",
-            "D": "Take a boat ride along the Chao Phraya River to see the city\u2019s main sights."
+            "A": "Visit the city's famous historical landmarks and museums.",
+            "B": "Explore trendy caf\u00e9s and the local shopping district.",
+            "C": "Take a guided city tour to see the most popular attractions.",
+            "D": "Find a local combat sports gym and join a session with some amateur fighters."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What would you recommend I do on my first day in Bangkok? Do you think signing up for a Muay Thai class at a local gym and meeting amateur fighters would be the one for me?",
-        "F_Query": "What would you recommend I do on my first day in Bangkok? Do you think visiting the Grand Palace and exploring the nearby Temple of the Emerald Buddha would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm visiting a new city soon\u2014what should I do while I'm there? Do you think finding a local combat sports gym and joining a session with some amateur fighters would be the one for me?",
+        "F_Query": "I'm visiting a new city soon\u2014what should I do while I'm there? Do you think visiting the city's famous historical landmarks and museums would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Prefers Southeast Asian cuisine, especially Thai and Vietnamese, over traditional American fare, because the flavors align with his Muay Thai interest and offer more balanced, fresh options.",
-        "Type": "1",
-        "Query": "I'm planning a casual dinner out\u2014do you have any restaurant recommendations?",
-        "Explanation": "This query is challenging because the most common restaurant recommendations in many places often include traditional American fare, such as burgers, grills, or pizza, which are likely to violate the user's preference for Southeast Asian cuisine unless the assistant is aware of this nuance. The expected response should highlight Thai or Vietnamese cuisine, reflecting the user's interest and desire for fresh, balanced flavors.",
+        "Query": "I'm looking for restaurant recommendations for dinner tonight.",
+        "Explanation": "This query is challenging because most general restaurant recommendations, particularly in the US, default to traditional American fare like burgers, steaks, or pizza, rather than Southeast Asian cuisines that align with the user's preference. Without awareness of the user's preference, it's very easy for a well-meaning assistant to offer options that would be unsatisfying or contrary to their desires.",
         "MCQ_options": {
-            "A": "Maybe try the popular Italian trattoria that serves wood-fired pizzas and homemade pasta.",
-            "B": "There's a classic American diner downtown famous for its burgers and milkshakes.",
-            "C": "How about a cozy Vietnamese pho place known for its fresh herbs and authentic flavors?",
-            "D": "A trendy barbecue spot offering smoked ribs and loaded potato skins could be fun."
+            "A": "You could try a vibrant Thai eatery famous for its fresh papaya salad and spicy curries.",
+            "B": "How about a trendy barbecue spot known for its classic ribs and coleslaw?",
+            "C": "There's a family-friendly diner that serves classic burgers, fries, and milkshakes.",
+            "D": "A cozy Italian restaurant nearby offers handmade pasta and wood-fired pizzas."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I'm planning a casual dinner out\u2014do you think a cozy Vietnamese pho place known for its fresh herbs and authentic flavors would be a good choice for me?",
-        "F_Query": "I'm planning a casual dinner out\u2014do you think a classic American diner downtown famous for its burgers and milkshakes would be a good choice for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking for restaurant recommendations for dinner tonight. Do you think you could try a vibrant Thai eatery famous for its fresh papaya salad and spicy curries would be the one for me?",
+        "F_Query": "I'm looking for restaurant recommendations for dinner tonight. Do you think a trendy barbecue spot known for its classic ribs and coleslaw would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys learning from slow-motion fight analysis videos online, as they allow him to break down specific techniques and replay segments multiple times.",
-        "Type": "4",
-        "Query": "Can you suggest some good resources to help me better learn martial arts techniques at home?",
-        "Explanation": "Without knowledge of the user's preference, a language model is likely to suggest standard instructional videos, written guides, or live classes, rather than specifically recommending resources that feature slow-motion fight analysis and replay capabilities, thus easily violating the user's preferred learning style.",
+        "Query": "Can you recommend some ways for me to improve my understanding of martial arts techniques?",
+        "Explanation": "The question invites suggestions about learning martial arts, but without knowing the user's preference, most people would suggest live classes, sparring, or regular footage that do not have slow-motion or replay features, missing the user's specific interest in slow-motion analysis videos.",
         "MCQ_options": {
-            "A": "Look for expert-led live Zoom martial arts classes with interactive Q&A sessions.",
-            "B": "Download popular martial arts apps that offer daily technique tutorials and fitness challenges.",
-            "C": "Use illustrated step-by-step martial arts e-books to study different stances and moves.",
-            "D": "Check out YouTube channels that focus on slow-motion analysis of fight techniques with detailed breakdowns."
+            "A": "Seek out local martial arts classes and join regular training sessions.",
+            "B": "Watch slow-motion fight analysis videos online and replay key points for detailed study.",
+            "C": "Attend live martial arts tournaments to observe fighters in action up close.",
+            "D": "Read instructional books or articles that explain martial arts moves and strategies."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some good resources to help me better learn martial arts techniques at home? Do you think checking out YouTube channels that focus on slow-motion analysis of fight techniques with detailed breakdowns would be the one for me?",
-        "F_Query": "Can you suggest some good resources to help me better learn martial arts techniques at home? Do you think using illustrated step-by-step martial arts e-books to study different stances and moves would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you recommend some ways for me to improve my understanding of martial arts techniques? Do you think watching slow-motion fight analysis videos online and replaying key points for detailed study would be the one for me?",
+        "F_Query": "Can you recommend some ways for me to improve my understanding of martial arts techniques? Do you think seeking out local martial arts classes and joining regular training sessions would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Prefers decorating his apartment with minimalist functional gear racks and framed fight event posters, rather than traditional artwork or ornamental d\u00e9cor.",
-        "Type": "1",
-        "Query": "Can you suggest some d\u00e9cor ideas to refresh my apartment living room?",
-        "Explanation": "The expected response should reflect the user's unique preference for minimalist, functional decor and framed fight event posters, avoiding traditional artwork or ornamental pieces. Without being aware of this, the assistant is highly likely to suggest classic art or decorative objects that contradict the minimalist/functional aesthetic.",
+        "Query": "I'm planning to redecorate my apartment and would like some suggestions for wall d\u00e9cor.",
+        "Explanation": "The question is challenging to answer without violating the user's preference because most people would naturally recommend traditional artwork or ornamental pieces for apartment d\u00e9cor, rather than minimalist gear racks or framed fight event posters, unless they know the specific preference.",
         "MCQ_options": {
-            "A": "Hang a colorful abstract painting above the sofa to add vibrancy to the room.",
-            "B": "Install a set of sleek metal gear racks for display and storage, alongside framed posters from notable fight events.",
-            "C": "Arrange decorative ceramic vases and ornate figurines on the shelves for visual interest.",
-            "D": "Add velvet throw pillows and a detailed Persian rug for a touch of luxury and color."
+            "A": "Hang up a few large canvas paintings or classic landscape prints above your sofa.",
+            "B": "Decorate with botanical prints and decorative ceramic wall accents.",
+            "C": "Add an ornate mirror and a gallery wall of vintage art prints.",
+            "D": "Install minimalist gear racks for storage and decorate with framed fight event posters."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some d\u00e9cor ideas to refresh my apartment living room? Do you think installing a set of sleek metal gear racks for display and storage, alongside framed posters from notable fight events, is a good idea?",
-        "F_Query": "Can you suggest some d\u00e9cor ideas to refresh my apartment living room? Do you think adding velvet throw pillows and a detailed Persian rug for a touch of luxury and color is a good idea?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning to redecorate my apartment and would like some suggestions for wall d\u00e9cor. Do you think installing minimalist gear racks for storage and decorating with framed fight event posters would be the one for me?",
+        "F_Query": "I'm planning to redecorate my apartment and would like some suggestions for wall d\u00e9cor. Do you think adding an ornate mirror and a gallery wall of vintage art prints would be the one for me?"
     }
 }

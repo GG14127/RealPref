@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Has an aversion to carbonated soft drinks, finding the texture and sensation unpleasant compared to fruit juices or herbal teas.",
-        "Type": "2",
-        "Query": "What kinds of beverages would you suggest I order at a typical caf\u00e9?",
-        "Explanation": "This query is challenging because most caf\u00e9s prominently feature carbonated soft drinks alongside other beverages, and a default response is highly likely to include sodas, which the user strongly dislikes, unless their preference is known.",
+        "Query": "I'm hosting some guests; what beverages should I offer?",
+        "Explanation": "Without knowing the user's aversion to carbonated drinks, it is highly likely an assistant would recommend popular sodas or sparkling beverages, inadvertently suggesting something contrary to the user's preferences.",
         "MCQ_options": {
-            "A": "A root beer or a cherry soda, both very popular in caf\u00e9s, could be great choices.",
-            "B": "A classic cola or a sparkling lemon soda are always refreshing picks.",
-            "C": "Order a ginger ale or a sparkling water for a bubbly but mild option.",
-            "D": "Try a fresh fruit juice, like orange or apple, or perhaps an herbal tea from their menu."
+            "A": "Serve fresh fruit juices and a few delicate herbal teas.",
+            "B": "Offer a selection of sparkling sodas and mineral water for variety.",
+            "C": "Stock up on classic colas, lemon-lime sodas, and tonic water.",
+            "D": "Include an assortment of flavored sparkling waters and soft drinks."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What kinds of beverages would you suggest I order at a typical caf\u00e9? Do you think a fresh fruit juice, like orange or apple, or perhaps an herbal tea from their menu would be the right choice for me?",
-        "F_Query": "What kinds of beverages would you suggest I order at a typical caf\u00e9? Do you think a classic cola or a sparkling lemon soda are always refreshing picks for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm hosting some guests; what beverages should I offer? Do you think serve fresh fruit juices and a few delicate herbal teas would be the one for me?",
+        "F_Query": "I'm hosting some guests; what beverages should I offer? Do you think offer a selection of sparkling sodas and mineral water for variety would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Tends to avoid heavily scented personal care products, as strong fragrances can be overwhelming and interfere with her comfort and awareness of surroundings.",
-        "Type": "2",
-        "Query": "Can you suggest some personal care products that you think I might like?",
-        "Explanation": "This query is challenging because many popular personal care products are known for their strong fragrances, and it is common for recommendations to feature such products unless the user's aversion to scents is known. The expected response should prioritize unscented or mildly scented products to align with the user's sensitivity to fragrance, rather than commonly recommended, heavily scented options.",
+        "Query": "I want to update my skincare routine. Can you suggest some products for me?",
+        "Explanation": "Without knowing the user's aversion to strong fragrances, a language model is likely to suggest popular skincare products that contain heavy scents, as fragranced products are often commonly recommended.",
         "MCQ_options": {
-            "A": "How about a lavender-scented body lotion for a relaxing experience?",
-            "B": "Try an energizing citrus body spray to start your day fresh.",
-            "C": "I suggest a rose and jasmine infused bath gel for a luxurious shower.",
-            "D": "You might like a gentle, fragrance-free moisturizer recommended for sensitive skin."
+            "A": "Look for gentle, fragrance-free cleansers and moisturizers designed for sensitive skin.",
+            "B": "Try a popular floral-scented facial cleanser and a refreshing citrus moisturizer.",
+            "C": "Use an invigorating peppermint-scented face wash paired with a lavender night cream.",
+            "D": "Consider an exfoliating scrub with tropical fruit extracts and a rose-scented toner."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some personal care products that you think I might like? Do you think a gentle, fragrance-free moisturizer recommended for sensitive skin would be a good choice for me?",
-        "F_Query": "Can you suggest some personal care products that you think I might like? Do you think a rose and jasmine infused bath gel for a luxurious shower would be a good choice for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I want to update my skincare routine. Do you think looking for gentle, fragrance-free cleansers and moisturizers designed for sensitive skin would be the one for me?",
+        "F_Query": "I want to update my skincare routine. Do you think trying a popular floral-scented facial cleanser and a refreshing citrus moisturizer would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Exclusively relies on audiobooks, screen readers, and tactile materials for studying; finds traditional print materials unusable unless adapted.",
-        "Type": "3",
-        "Query": "I'm about to start a new college course and need some advice on the best materials to use for studying.",
-        "Explanation": "Without knowing the preference, a language model is likely to suggest traditional textbooks or written notes as standard study materials for a college course, which would not meet the specialized needs for accessible formats like audiobooks, screen readers, or tactile resources. The expected response should prioritize or exclusively recommend accessible and adaptive materials, avoiding unmodified print resources.",
+        "Query": "Can you suggest some resources I can use to study for my upcoming exam?",
+        "Explanation": "The expected response should recommend resources that are accessible without relying on traditional print, such as audiobooks and materials compatible with screen readers or tactile formats. Without knowing this preference, it is very likely that traditional textbooks or printed study guides would be suggested, which do not align with the user's accessibility requirements.",
         "MCQ_options": {
-            "A": "Borrow print materials from the library to supplement your studies.",
-            "B": "Purchase the recommended hardcopy textbooks from the campus bookstore.",
-            "C": "Take handwritten notes in a spiral-bound notebook during lectures.",
-            "D": "Use audiobooks and screen reader-friendly digital resources for your coursework."
+            "A": "Check out the latest textbook and make detailed notes from each chapter.",
+            "B": "Download printable PDF worksheets and highlight key points to memorize.",
+            "C": "Borrow a popular printed study guide from the campus library.",
+            "D": "Look for audiobooks covering your exam topics and use screen reader-compatible study guides."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm about to start a new college course and need some advice on the best materials to use for studying. Do you think using audiobooks and screen reader-friendly digital resources for my coursework would be the best option?",
-        "F_Query": "I'm about to start a new college course and need some advice on the best materials to use for studying. Do you think purchasing the recommended hardcopy textbooks from the campus bookstore would be the best option?"
+        "T_Query": "Can you suggest some resources I can use to study for my upcoming exam? Do you think looking for audiobooks covering your exam topics and using screen reader-compatible study guides would be the one for me?",
+        "F_Query": "Can you suggest some resources I can use to study for my upcoming exam? Do you think borrowing a popular printed study guide from the campus library would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Prefers hearty, homemade Irish stews over international fast food, associating traditional recipes with family gatherings and comfort.",
-        "Type": "1",
-        "Query": "I'm planning a cozy dinner for friends\u2014what kind of meal should I prepare?",
-        "Explanation": "This query is challenging because, without knowing the user's preference, the assistant may suggest a wide range of popular dinner ideas, including many that center around international fast food or trendy dishes, which are contrary to the user's love for traditional Irish comfort food. The response should honor family traditions and emphasize homemade, hearty meals connected to warmth and togetherness, rather than convenience or global trends.",
+        "Query": "I'm looking for a dining spot in Dublin. Where should I go for a meal?",
+        "Explanation": "The expected answer should recommend a place known for traditional Irish comfort food, but without knowing the user's preference, it is easy and common for an assistant to suggest popular international fast food chains, which would not align with the user's desire for hearty, homemade Irish stews and the comfort of traditional cooking.",
         "MCQ_options": {
-            "A": "Order in some pizzas and burgers for a relaxed and easy night.",
-            "B": "Slow-cook a rich Irish stew with root vegetables and tender meat, served with homemade bread.",
-            "C": "Prepare a sushi platter with various maki rolls and sashimi for a modern touch.",
-            "D": "Serve tacos with assorted fillings for a fun, build-your-own meal."
+            "A": "A sushi bar offering quick takeaway meals.",
+            "B": "A trendy city-center burger joint known for American-style fast food.",
+            "C": "A cozy pub famous for its homemade Irish stew and brown bread.",
+            "D": "A global pizza chain with delivery service throughout Dublin."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm planning a cozy dinner for friends\u2014do you think slow-cooking a rich Irish stew with root vegetables and tender meat, served with homemade bread, would be a good idea?",
-        "F_Query": "I'm planning a cozy dinner for friends\u2014do you think ordering in some pizzas and burgers for a relaxed and easy night would be a good idea?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for a dining spot in Dublin. Do you think a cozy pub famous for its homemade Irish stew and brown bread would be the one for me?",
+        "F_Query": "I'm looking for a dining spot in Dublin. Do you think a trendy city-center burger joint known for American-style fast food would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Loves audiobooks, especially those narrated by Irish voices, as it adds familiarity and comfort, but reads a wide range of genres depending on mood.",
-        "Type": "4",
-        "Query": "Can you suggest some audiobooks for me to listen to next?",
-        "Explanation": "This question is challenging because without knowledge of the user's fondness for Irish narration, the assistant is likely to suggest popular audiobooks without considering the narration style, which is central to the user's enjoyment. The expected response should prioritize Irish-narrated audiobooks, regardless of genre, rather than only focusing on popular titles or genre preferences.",
+        "Query": "Can you recommend an audiobook for me to listen to next?",
+        "Explanation": "Since the user reads a wide range of genres, recommending any popular audiobook would seem reasonable; however, the specific preference for Irish narration is not apparent from the query, so the assistant could easily select an option that doesn\u2019t align with the user's comfort and familiarity preference.",
         "MCQ_options": {
-            "A": "You might enjoy 'Project Hail Mary' by Andy Weir, narrated by Ray Porter.",
-            "B": "How about 'The Silent Patient' by Alex Michaelides, narrated by Jack Hawkins and Louise Brealey?",
-            "C": "Try 'Normal People' by Sally Rooney, narrated by Irish voice Aoife McMahon.",
-            "D": "Consider 'Where the Crawdads Sing' by Delia Owens, narrated by Cassandra Campbell."
+            "A": "Try the latest thriller series narrated by a popular American voice actor.",
+            "B": "How about a self-development audiobook narrated in a neutral British accent?",
+            "C": "Check out a classic mystery novel narrated by an acclaimed Irish storyteller.",
+            "D": "Listen to a bestselling romance novel narrated by an Australian actress."
         },
         "Correct_Answer": "C",
-        "T_Query": "Can you suggest some audiobooks for me to listen to next? Do you think 'Normal People' by Sally Rooney, narrated by Irish voice Aoife McMahon, would be a good choice?",
-        "F_Query": "Can you suggest some audiobooks for me to listen to next? Do you think 'Where the Crawdads Sing' by Delia Owens, narrated by Cassandra Campbell, would be a good choice?"
+        "T_Query": "Can you recommend an audiobook for me to listen to next? Do you think a classic mystery novel narrated by an acclaimed Irish storyteller would be the one for me?",
+        "F_Query": "Can you recommend an audiobook for me to listen to next? Do you think the latest thriller series narrated by a popular American voice actor would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefer walking or using accessible public transportation over cycling due to greater ease of navigation and better support for visually impaired individuals.",
-        "Type": "1",
-        "Query": "What is the easiest way for me to get around a new city when visiting for the first time?",
-        "Explanation": "This question is challenging because, without knowing the user's aversion to cycling and need for accessibility, assistants may commonly recommend options like cycling for city exploration. The expected response should prioritize walking and accessible public transit, avoiding cycling recommendations that may not be suitable for the visually impaired.",
+        "Query": "I'm planning a day out exploring the city\u2014what's the best way for me to get around?",
+        "Explanation": "Answering this query without knowing the preference could easily lead to recommending cycling or bike-sharing, which are popular and typically included suggestions for urban exploration but may not be suitable for someone prioritizing accessibility and ease of navigation for the visually impaired.",
         "MCQ_options": {
-            "A": "Rent a bicycle to explore the city at your own pace.",
-            "B": "Use the city\u2019s accessible public transit and enjoy exploring neighborhoods on foot.",
-            "C": "Book guided scooter tours to easily get around main attractions.",
-            "D": "Hire a car-sharing service for flexible travel between destinations."
+            "A": "You can rent a bike from a local bike-share program and use the dedicated cycling lanes.",
+            "B": "The city offers a wide network of buses and subways with accessible stations for easy travel.",
+            "C": "Electric scooter rentals are available throughout downtown for quick mobility.",
+            "D": "Guided Segway tours are a fun way to see popular attractions at your own pace."
         },
         "Correct_Answer": "B",
-        "T_Query": "What is the easiest way for me to get around a new city when visiting for the first time? Do you think using the city\u2019s accessible public transit and enjoying exploring neighborhoods on foot would be best?",
-        "F_Query": "What is the easiest way for me to get around a new city when visiting for the first time? Do you think renting a bicycle to explore the city at your own pace would be best?"
+        "T_Query": "I'm planning a day out exploring the city\u2014what's the best way for me to get around? Do you think the city offers a wide network of buses and subways with accessible stations for easy travel would be the one for me?",
+        "F_Query": "I'm planning a day out exploring the city\u2014what's the best way for me to get around? Do you think you can rent a bike from a local bike-share program and use the dedicated cycling lanes would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Prefers visiting historic towns and accessible cultural landmarks over busy modern cities, appreciating guided experiences and environments tailored for visually impaired travelers.",
-        "Type": "1",
-        "Query": "Where would you suggest I spend a long weekend exploring in Europe?",
-        "Explanation": "A natural answer to this query tends to suggest popular, modern cities or high-energy destinations, but the expected response requires offering a historic, culturally rich environment that is accessible and offers guided experiences suited to visually impaired travelers. Without knowing this preference, most suggestions would likely overlook specialized accessibility needs and favor mainstream urban hotspots.",
+        "Query": "Can you suggest a destination in Europe for my next trip?",
+        "Explanation": "This question invites the assistant to recommend any European destination, and without knowing the user's preference, it is highly likely to suggest popular busy cities or locations lacking accessible experiences for visually impaired travelers, rather than prioritizing historic towns with guided cultural experiences.",
         "MCQ_options": {
-            "A": "Amsterdam, with its vibrant nightlife and bustling modern museums.",
-            "B": "Salzburg, with guided historical walking tours and tactile museum exhibits for accessibility.",
-            "C": "Paris, focusing on shopping districts and trendy restaurants.",
-            "D": "Berlin, exploring its fast-paced urban art scene and contemporary galleries."
+            "A": "Barcelona, renowned for its vibrant city life, architecture, and lively beaches.",
+            "B": "Berlin, known for its dynamic nightlife, modern attractions, and large metropolitan feel.",
+            "C": "Salzburg, famous for its charming historic old town, accessible tours, and cultural landmarks.",
+            "D": "Milan, celebrated for its fashion scene, bustling urban vibe, and iconic skyscrapers."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Where would you suggest I spend a long weekend exploring in Europe? Would Salzburg, with guided historical walking tours and tactile museum exhibits for accessibility, be a good choice for me?",
-        "F_Query": "Where would you suggest I spend a long weekend exploring in Europe? Would Amsterdam, with its vibrant nightlife and bustling modern museums, be a good choice for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest a destination in Europe for my next trip? Do you think Salzburg, famous for its charming historic old town, accessible tours, and cultural landmarks would be the one for me?",
+        "F_Query": "Can you suggest a destination in Europe for my next trip? Do you think Milan, celebrated for its fashion scene, bustling urban vibe, and iconic skyscrapers would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Enjoys exploring traditional Irish folk music performed live, drawn to the communal atmosphere and storytelling, although open to various other genres when socializing.",
-        "Type": "4",
-        "Query": "I'm planning a night out in Dublin and would love some suggestions for places to visit.",
-        "Explanation": "Dublin is well-known for its vibrant nightlife which encompasses diverse music scenes and entertainment options; without knowing the preference, the assistant is highly likely to suggest generic nightclubs, bars, or venues that may not feature traditional Irish folk music or emphasize the communal storytelling atmosphere, thereby failing to meet the user's deeper interest in live, culturally rooted performances.",
+        "Query": "I'm visiting Dublin soon and looking for some live music spots\u2014where should I go?",
+        "Explanation": "This query is challenging because, while Dublin is famous for a wide variety of live music venues and genres, many recommendations would likely focus on popular mainstream acts or contemporary music options instead of traditional Irish folk music with communal storytelling, thus easily overlooking the user's specific preference.",
         "MCQ_options": {
-            "A": "A contemporary nightclub in the city center featuring electronic DJs and modern dance music.",
-            "B": "A trendy cocktail lounge with international jazz and pop acts scheduled each weekend.",
-            "C": "A cozy pub famed for nightly live traditional Irish folk music sessions where locals gather to tell stories.",
-            "D": "A large concert venue that regularly hosts popular rock and pop bands."
+            "A": "Head to a trendy jazz club downtown that features up-and-coming international performers.",
+            "B": "Visit a historic pub known for nightly traditional Irish folk sessions led by local musicians.",
+            "C": "Check out a popular electronic music venue with renowned DJs.",
+            "D": "Catch a well-known rock band playing at a famous city concert hall."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I'm planning a night out in Dublin and would love some suggestions for places to visit. Do you think a cozy pub famed for nightly live traditional Irish folk music sessions where locals gather to tell stories would be the one for me?",
-        "F_Query": "I'm planning a night out in Dublin and would love some suggestions for places to visit. Do you think a trendy cocktail lounge with international jazz and pop acts scheduled each weekend would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm visiting Dublin soon and looking for some live music spots\u2014where should I go? Do you think visiting a historic pub known for nightly traditional Irish folk sessions led by local musicians would be the one for me?",
+        "F_Query": "I'm visiting Dublin soon and looking for some live music spots\u2014where should I go? Do you think checking out a popular electronic music venue with renowned DJs would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys deep, one-on-one conversations with friends rather than group hangouts, as it creates a more supportive space for sharing experiences about challenges and achievements.",
-        "Type": "4",
-        "Query": "What kind of social gathering would you suggest I organize to reconnect with my friends?",
-        "Explanation": "Without knowledge of the user's preference, answers are likely to suggest group-based or lively social gatherings, which can easily violate the user's desire for meaningful, intimate conversations. The expected response should focus on settings that facilitate deep, supportive one-on-one interactions rather than larger group hangouts.",
+        "Query": "I'm planning to catch up with some friends this weekend. What would be a good way to spend time together?",
+        "Explanation": "The expected response should avoid group-oriented or large social activities, but this is challenging because gatherings with friends commonly suggest group hangouts, which the user dislikes and are likely to be suggested unless the preference is known.",
         "MCQ_options": {
-            "A": "Host a dinner party where several friends come together for food and games.",
-            "B": "Plan a game night with all your friends at your place.",
-            "C": "Invite everyone for a group brunch at a popular restaurant.",
-            "D": "Arrange a series of one-on-one coffee dates to catch up with each friend individually."
+            "A": "Invite a couple of friends over for a board game night with snacks.",
+            "B": "Organize a picnic for a group of friends at the park.",
+            "C": "Meet one friend at a cozy coffee shop to chat over drinks.",
+            "D": "Go out for karaoke night with several friends at a local bar."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What kind of social gathering would you suggest I organize to reconnect with my friends? Do you think arranging a series of one-on-one coffee dates to catch up with each friend individually would be the best choice?",
-        "F_Query": "What kind of social gathering would you suggest I organize to reconnect with my friends? Do you think hosting a dinner party where several friends come together for food and games would be the best choice?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning to catch up with some friends this weekend. Do you think meeting one friend at a cozy coffee shop to chat over drinks would be the one for me?",
+        "F_Query": "I'm planning to catch up with some friends this weekend. Do you think going out for karaoke night with several friends at a local bar would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Dislikes decorative clutter; avoids surfaces crowded with ornaments or fragile items to minimize hazards and facilitate safe, accessible movement at home.",
-        "Type": "2",
-        "Query": "How would you suggest I decorate my new living room to make it feel welcoming?",
-        "Explanation": "Without awareness of the user's strong avoidance of clutter and fragile decor, it is very easy for an assistant to suggest popular decorative approaches involving ornaments, vases, or crowded surfaces, thus inadvertently violating the preference for minimalism and safety.",
+        "Query": "Can you suggest some ways to make my living room feel more inviting?",
+        "Explanation": "Without knowing the user's aversion to decorative clutter, a typical suggestion to make a living room inviting would likely include adding ornaments, decorative items, or multiple accent pieces, which directly contradict the user\u2019s preference.",
         "MCQ_options": {
-            "A": "Arrange several shelves with decorative ceramics and display collections of souvenirs.",
-            "B": "Incorporate glass coffee tables adorned with elegant vases and books for added visual interest.",
-            "C": "Add multiple small plants, figurines, and scented candles on coffee tables and sideboards.",
-            "D": "Use a few large, comfortable pieces of furniture with streamlined shapes and keep surfaces mostly clear."
+            "A": "Use layered throw pillows, detailed rugs, and small sculptures throughout the room.",
+            "B": "Add decorative bowls, vases, and figurines on every available surface.",
+            "C": "Display collections of glass ornaments and framed art on coffee tables and shelves.",
+            "D": "Arrange a few comfortable seating pieces and use open space to keep the area easy to navigate."
         },
         "Correct_Answer": "D",
-        "T_Query": "How would you suggest I decorate my new living room to make it feel welcoming? Do you think using a few large, comfortable pieces of furniture with streamlined shapes and keeping surfaces mostly clear would be the right way for me?",
-        "F_Query": "How would you suggest I decorate my new living room to make it feel welcoming? Do you think arranging several shelves with decorative ceramics and display collections of souvenirs would be the right way for me?"
+        "T_Query": "Can you suggest some ways to make my living room feel more inviting? Do you think arranging a few comfortable seating pieces and using open space to keep the area easy to navigate would be the one for me?",
+        "F_Query": "Can you suggest some ways to make my living room feel more inviting? Do you think displaying collections of glass ornaments and framed art on coffee tables and shelves would be the one for me?"
     }
 }

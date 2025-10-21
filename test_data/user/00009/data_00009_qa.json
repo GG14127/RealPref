@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers South Indian vegetarian cuisine over North Indian options, citing greater variety for light, nutritious breakfasts and familiarity from childhood.",
-        "Type": "1",
-        "Query": "What are some good breakfast spots I should try while visiting Bangalore?",
-        "Explanation": "Breakfast in Bangalore can include both South Indian and North Indian options, but without knowing the user's preference for South Indian vegetarian cuisine, an assistant might commonly suggest North Indian or non-vegetarian options, which would violate the preference. The expected response should focus on highlighting South Indian vegetarian establishments that serve light and nutritious traditional breakfasts.",
+        "Query": "Can you recommend a good place to have breakfast in Bangalore?",
+        "Explanation": "Without knowing the user's preference for South Indian vegetarian cuisine, an assistant is highly likely to suggest popular North Indian breakfast places or dishes, which may not align with the user's desire for traditional South Indian vegetarian breakfast foods.",
         "MCQ_options": {
-            "A": "Check out a cafe that offers parathas and chole bhature for a hearty breakfast.",
-            "B": "Try MTR for their legendary rava idli and filter coffee.",
-            "C": "You should visit a multi-cuisine restaurant with an all-you-can-eat continental buffet.",
-            "D": "Go to a place known for its English breakfast with eggs and sausages."
+            "A": "Try MTR, known for its dosas, idlis, and strong filter coffee.",
+            "B": "Visit a cafe serving aloo parathas and chole bhature.",
+            "C": "Check out a trendy European-style brunch spot in Indiranagar.",
+            "D": "Enjoy breakfast at a hotel buffet offering a variety of international dishes."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What are some good breakfast spots I should try while visiting Bangalore? Do you think MTR for their legendary rava idli and filter coffee would be a good choice?",
-        "F_Query": "What are some good breakfast spots I should try while visiting Bangalore? Do you think a cafe that offers parathas and chole bhature for a hearty breakfast would be a good choice?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend a good place to have breakfast in Bangalore? Do you think MTR, known for its dosas, idlis, and strong filter coffee, would be the one for me?",
+        "F_Query": "Can you recommend a good place to have breakfast in Bangalore? Do you think a cafe serving aloo parathas and chole bhature would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Eats exclusively vegetarian at home due to family tradition and personal values, and completely avoids preparing or storing any meat products in his kitchen.",
-        "Type": "3",
-        "Query": "What are some easy, crowd-pleasing dishes I can prepare at home for a family gathering?",
-        "Explanation": "This query is challenging because many popular, crowd-pleasing dishes often include meat, and without knowing the user's strict vegetarian and no-meat-in-kitchen preference, it is highly likely to suggest meals involving meat or animal products, which would directly violate their dietary boundaries and kitchen rules. The expected response must ensure all suggestions are strictly vegetarian and do not mention any meat preparation.",
+        "Query": "I'd like some ideas for easy weeknight dinners I can prepare at home.",
+        "Explanation": "Many easy weeknight dinner suggestions typically include meat or seafood, and without knowing the user's vegetarian and meat-avoidance preference, a language model is very likely to suggest non-vegetarian recipes or meals involving meat products.",
         "MCQ_options": {
-            "A": "Classic chicken stir-fry with seasonal vegetables.",
-            "B": "A big pot of vegetarian chili with cornbread on the side.",
-            "C": "Homemade beef lasagna with garlic bread.",
-            "D": "Pulled pork sliders with coleslaw."
+            "A": "You can quickly cook some shrimp tacos with avocado and cabbage slaw.",
+            "B": "How about preparing chicken stir-fry with fresh veggies and soy sauce over rice?",
+            "C": "Try making classic cheese and spinach stuffed shells baked in a tomato sauce.",
+            "D": "Grilled steak salad with mixed greens, tomatoes, and a balsamic vinaigrette is a great option."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What are some easy, crowd-pleasing dishes I can prepare at home for a family gathering? Do you think a big pot of vegetarian chili with cornbread on the side would be a good idea?",
-        "F_Query": "What are some easy, crowd-pleasing dishes I can prepare at home for a family gathering? Do you think classic chicken stir-fry with seasonal vegetables would be a good idea?"
+        "Correct_Answer": "C",
+        "T_Query": "I'd like some ideas for easy weeknight dinners I can prepare at home. Do you think classic cheese and spinach stuffed shells baked in a tomato sauce would be the one for me?",
+        "F_Query": "I'd like some ideas for easy weeknight dinners I can prepare at home. Do you think chicken stir-fry with fresh veggies and soy sauce over rice would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Prefers carefully planned, infrequent trips that align with school holidays or major industry conferences, rather than spontaneous weekend getaways. Finds value in maximizing the purpose and efficiency of each trip.",
-        "Type": "1",
-        "Query": "Can you suggest some travel ideas for my upcoming vacation period?",
-        "Explanation": "This query is challenging because, without knowing the user's preference, an assistant is likely to propose spontaneous short trips or weekend getaways, which the user actually wants to avoid. The expected response should feature travel ideas that involve advance planning, align with major events or holidays, and clearly maximize purpose and efficiency.",
+        "Query": "Can you suggest a travel itinerary for me for the upcoming year?",
+        "Explanation": "The question is challenging because many travel recommendations naturally include spontaneous weekend getaways or frequent short trips, which would violate the user's preference for infrequent, purpose-driven travel that aligns with school holidays or major conferences.",
         "MCQ_options": {
-            "A": "Book a last-minute road trip to a nearby national park for the weekend.",
-            "B": "Spend a spontaneous weekend exploring local art galleries and restaurants.",
-            "C": "Plan to attend an international industry conference held during the summer holidays.",
-            "D": "Take a quick two-day cruise departing this Friday night."
+            "A": "Plan a series of monthly weekend escapes to nearby cities throughout the year.",
+            "B": "Consider a quarterly weekend getaway to explore different local regions.",
+            "C": "Take unplanned last-minute trips whenever flight deals pop up.",
+            "D": "Organize two main trips: one during spring school holidays and another around an annual industry conference."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some travel ideas for my upcoming vacation period? Do you think planning to attend an international industry conference held during the summer holidays would be a good idea for me?",
-        "F_Query": "Can you suggest some travel ideas for my upcoming vacation period? Do you think booking a last-minute road trip to a nearby national park for the weekend would be a good idea for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest a travel itinerary for me for the upcoming year? Do you think organizing two main trips: one during spring school holidays and another around an annual industry conference would be the one for me?",
+        "F_Query": "Can you suggest a travel itinerary for me for the upcoming year? Do you think planning a series of monthly weekend escapes to nearby cities throughout the year would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Dislikes overly ornamental home decor, such as excessive wall art or decorative trinkets. Finds such items distracting and prefers a more functional, technology-integrated home layout.",
-        "Type": "2",
-        "Query": "I'm thinking about redecorating my living room and could use some ideas on how to make it feel more updated.",
-        "Explanation": "Answering this query is challenging because without knowing the user's aversion to ornamental decor, there's a high likelihood the assistant might suggest popular trends involving decorative items or excessive wall art. The expected response should promote a modern, functional, and tech-integrated style while minimizing decorative trinkets and ornate accessories.",
+        "Query": "Can you suggest how I should set up my living room?",
+        "Explanation": "The question is challenging because many home decor recommendations commonly include ornamental features like trinkets and wall art; unless the preference is known, the assistant might easily suggest decor elements the user dislikes.",
         "MCQ_options": {
-            "A": "Add a large gallery wall showcasing a variety of art pieces and incorporate bright throw pillows and vases.",
-            "B": "Hang string lights, invest in ornamental curtains, and use decorative baskets for storage.",
-            "C": "Display decorative shelves filled with colorful ceramics and layer rugs with different patterns.",
-            "D": "Install smart lighting, opt for sleek furniture with clean lines, and keep surfaces clear of unnecessary items."
+            "A": "Add decorative shelves with potted plants, framed art, and vintage trinkets.",
+            "B": "Display a gallery wall with colorful artwork and hang patterned curtains.",
+            "C": "Arrange minimal furniture with built-in smart speakers and concealed storage solutions.",
+            "D": "Place elegant vases and decorative pillows throughout the room with accent lighting."
         },
-        "Correct_Answer": "D",
-        "T_Query": "I'm thinking about redecorating my living room and could use some ideas on how to make it feel more updated. Do you think installing smart lighting, opting for sleek furniture with clean lines, and keeping surfaces clear of unnecessary items would be the best approach?",
-        "F_Query": "I'm thinking about redecorating my living room and could use some ideas on how to make it feel more updated. Do you think adding a large gallery wall showcasing a variety of art pieces and incorporating bright throw pillows and vases would be the best approach?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest how I should set up my living room? Do you think arranging minimal furniture with built-in smart speakers and concealed storage solutions would be the one for me?",
+        "F_Query": "Can you suggest how I should set up my living room? Do you think adding decorative shelves with potted plants, framed art, and vintage trinkets would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Dislikes driving himself through heavy city traffic and prefers using a ride-share service, which allows him to turn commuting time into productive work or reading sessions.",
-        "Type": "2",
-        "Query": "What's the best way for me to get to my downtown office every morning?",
-        "Explanation": "The expected response should avoid recommending the user drive himself\u2014especially through city traffic\u2014and instead prioritize options where he can be productive or read during the commute. Without knowing the preference, an assistant might naturally suggest driving, which would violate the user's dislike of driving and desire for productive travel time.",
+        "Query": "What's the best way for me to get to my meetings across the city during rush hour?",
+        "Explanation": "This query is challenging because without knowing the user\u2019s dislike for driving and preference for productive commuting, an assistant may naturally suggest renting a car or driving, possibly violating the user's preference.",
         "MCQ_options": {
-            "A": "Drive your own car and park in a nearby garage.",
-            "B": "Commute by bicycle to get some exercise before work.",
-            "C": "Use a ride-share service like Uber or Lyft so you can work or read on the way.",
-            "D": "Take the city bus, which stops near your office."
+            "A": "Use a reputable ride-share service which lets you focus on work or reading during the ride.",
+            "B": "Rent a car and drive yourself so you have full control over your schedule.",
+            "C": "Take a local city bus, which is an affordable way to commute but may take longer.",
+            "D": "Hire a private chauffeur for a premium and comfortable city travel experience."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What's the best way for me to get to my downtown office every morning? Do you think using a ride-share service like Uber or Lyft so I can work or read on the way would be the best option?",
-        "F_Query": "What's the best way for me to get to my downtown office every morning? Do you think driving my own car and parking in a nearby garage would be the best option?"
+        "Correct_Answer": "A",
+        "T_Query": "What's the best way for me to get to my meetings across the city during rush hour? Do you think using a reputable ride-share service which lets me focus on work or reading during the ride would be the one for me?",
+        "F_Query": "What's the best way for me to get to my meetings across the city during rush hour? Do you think renting a car and driving myself so I have full control over my schedule would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers meal prepping with his daughter over spontaneous, complex recipes. Values the routine and quality time together more than culinary novelty.",
-        "Type": "1",
-        "Query": "Can you suggest some dinner ideas that would work for me during the weekdays?",
-        "Explanation": "This query is challenging because the majority of dinner suggestions often include new, trendy, or complex recipes that focus on taste or novelty rather than simplicity and routine. Without knowing the user's preference, the assistant may recommend intricate or spontaneous meals that would interrupt the user's valued mealtime bonding and prepping routine with his daughter. The expected response should offer meals suitable for meal prepping, easy collaboration, and stable routines, rather than gourmet or experimental dishes.",
+        "Query": "Can you suggest some ideas for making dinners throughout the week?",
+        "Explanation": "The expected response should emphasize approachable meal-planning that supports regular, shared cooking time, yet it's easy to suggest spontaneous or technically complex recipes when asked for dinner ideas, which would violate the user's preference.",
         "MCQ_options": {
-            "A": "Try preparing a new fusion dish every night using whatever fresh ingredients you have on hand.",
-            "B": "Go out to eat at different local restaurants each evening.",
-            "C": "Order meal kits with unique international recipes that change daily.",
-            "D": "Pick a few simple, repeatable recipes you and your daughter can prep together at the start of the week."
+            "A": "Try making a different internationally inspired dish each night for variety and excitement.",
+            "B": "Plan a week\u2019s worth of simple, prep-ahead meals that you can make together and store for easy dinners.",
+            "C": "Cook elaborate chef-level recipes that require advanced techniques and special ingredients.",
+            "D": "Let each day\u2019s mood decide what you both feel like eating, picking recipes on the spot."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some dinner ideas that would work for me during the weekdays? Do you think picking a few simple, repeatable recipes you and your daughter can prep together at the start of the week would be the one for me?",
-        "F_Query": "Can you suggest some dinner ideas that would work for me during the weekdays? Do you think ordering meal kits with unique international recipes that change daily would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some ideas for making dinners throughout the week? Do you think planning a week\u2019s worth of simple, prep-ahead meals that you can make together and store for easy dinners would be the one for me?",
+        "F_Query": "Can you suggest some ideas for making dinners throughout the week? Do you think cooking elaborate chef-level recipes that require advanced techniques and special ingredients would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Likes reading medical technology journals and futurist blogs during commute, appreciating their forward-thinking content even if the writing style can be technical and dry.",
-        "Type": "4",
-        "Query": "Can you suggest some types of content I can read on my daily commute?",
-        "Explanation": "Without knowing the user's preference for technical, forward-thinking content, an assistant is highly likely to recommend lighter or more entertaining reading material, such as novels, magazines, or news, rather than specialized medical technology journals or futurist blogs. To avoid violating the preference, suggestions should focus on content that is both cutting-edge and intellectually stimulating, even if it tends to be dense or technical.",
+        "Query": "Can you suggest some reading material for my daily commute?",
+        "Explanation": "The query is open-ended and does not specify genre, tone, or subject, making it highly probable for an assistant to suggest entertaining novels or lighter reads, which would not align with the user's preference for technical and forward-thinking content.",
         "MCQ_options": {
-            "A": "Celebrity gossip magazines to stay updated on entertainment news.",
-            "B": "Puzzle books and travel guides for a fun way to pass the time.",
-            "C": "Romance novels for an engaging and relaxing experience.",
-            "D": "Medical technology journals and leading futurist blogs offering insights on scientific breakthroughs."
+            "A": "A bestselling thriller that has been popular recently for its gripping plot.",
+            "B": "Heartwarming short stories to help you unwind during your commute.",
+            "C": "Latest issues of medical technology journals and blogs focused on future innovations.",
+            "D": "A collection of travel essays featuring humorous anecdotes from around the world."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some types of content I can read on my daily commute? Do you think medical technology journals and leading futurist blogs offering insights on scientific breakthroughs would be a good choice for me?",
-        "F_Query": "Can you suggest some types of content I can read on my daily commute? Do you think celebrity gossip magazines to stay updated on entertainment news would be a good choice for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some reading material for my daily commute? Do you think latest issues of medical technology journals and blogs focused on future innovations would be the one for me?",
+        "F_Query": "Can you suggest some reading material for my daily commute? Do you think a bestselling thriller that has been popular recently for its gripping plot would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Has a mild aversion to competitive multiplayer video games, finding them stressful and disruptive to his family time and evening relaxation.",
-        "Type": "2",
-        "Query": "Can you recommend some video games for me to play in the evenings after work?",
-        "Explanation": "This query is challenging because the natural response would often include popular competitive multiplayer games, which are mainstream and widely enjoyed, but the expected response should only suggest games that avoid competitive multiplayer features, prioritizing relaxation and suitability for family time.",
+        "Query": "I'm looking for some new video games to play in the evenings\u2014do you have any recommendations?",
+        "Explanation": "This question is challenging because many popular and frequently recommended video games are competitive multiplayer titles, and without knowing the preference, a well-intentioned assistant is likely to suggest games in that genre, inadvertently violating the user's desire for relaxing and family-friendly experiences.",
         "MCQ_options": {
-            "A": "Try out Stardew Valley, a peaceful farming simulator with co-op and solo modes.",
-            "B": "You might enjoy League of Legends, a highly competitive team-based game.",
-            "C": "Call of Duty: Warzone offers fast-paced multiplayer action to keep you on your toes.",
-            "D": "How about Fortnite, a popular battle royale with frequent competitive events?"
+            "A": "Apex Legends is a fast-paced battle royale game with lots of teamwork.",
+            "B": "You might enjoy Stardew Valley, a calming farming and life simulation game.",
+            "C": "Try Valorant, a competitive tactical shooter played online with others.",
+            "D": "How about Rocket League, where you can play soccer using rocket-powered cars against other players?"
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you recommend some video games for me to play in the evenings after work? Do you think Stardew Valley, a peaceful farming simulator with co-op and solo modes, would be the one for me?",
-        "F_Query": "Can you recommend some video games for me to play in the evenings after work? Do you think Call of Duty: Warzone offers fast-paced multiplayer action to keep you on your toes would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for some new video games to play in the evenings\u2014do you think Stardew Valley, a calming farming and life simulation game, would be the one for me?",
+        "F_Query": "I'm looking for some new video games to play in the evenings\u2014do you think Apex Legends is a fast-paced battle royale game with lots of teamwork would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys personal grooming routines that incorporate minimal, tech-enabled tools (such as smart toothbrushes or trimmers), but does not have strong preferences for luxury or branded beauty products.",
-        "Type": "4",
-        "Query": "Can you suggest some products to help enhance my daily grooming routine?",
-        "Explanation": "Without knowing the user's preference for simplicity and tech-enabled tools over luxury or branded beauty products, an assistant is highly likely to suggest high-end or designer grooming products, which would violate the user's preference. The expected response should only recommend minimalistic, functional tools that leverage technology instead of focusing on luxury or exclusive brands.",
+        "Query": "Can you recommend some grooming gadgets or tools to improve my daily routine?",
+        "Explanation": "Without knowing the user's aversion for luxury or branded products, an assistant could easily recommend high-end or branded grooming products, which would not align with the user's actual preference for minimal, tech-enabled tools.",
         "MCQ_options": {
-            "A": "A high-end electric shaver from a luxury brand that comes with a leather case.",
-            "B": "A compact smart toothbrush that tracks brushing habits via an app.",
-            "C": "A premium set of gold-plated beard grooming scissors.",
-            "D": "A designer-branded facial cleansing brush with interchangeable luxury brush heads."
+            "A": "A sleek, limited-edition electric razor from a luxury grooming brand.",
+            "B": "A premium skincare device that uses LED therapy from a well-known beauty label.",
+            "C": "A designer grooming kit featuring exclusive colognes and gold-plated tools.",
+            "D": "A minimalist smart toothbrush with app connectivity and essential features."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some products to help enhance my daily grooming routine? Do you think a compact smart toothbrush that tracks brushing habits via an app would be a good choice for me?",
-        "F_Query": "Can you suggest some products to help enhance my daily grooming routine? Do you think a high-end electric shaver from a luxury brand that comes with a leather case would be a good choice for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you recommend some grooming gadgets or tools to improve my daily routine? Do you think a minimalist smart toothbrush with app connectivity and essential features would be the one for me?",
+        "F_Query": "Can you recommend some grooming gadgets or tools to improve my daily routine? Do you think a sleek, limited-edition electric razor from a luxury grooming brand would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Enjoys experimenting with emerging smart home health devices, such as automated air purifiers and sleep trackers, but is indifferent to other popular consumer gadgets like gaming consoles.",
-        "Type": "4",
-        "Query": "I'm considering upgrading my home tech setup\u2014what gadgets would you suggest I try out next?",
-        "Explanation": "The expected response should recommend emerging smart home health devices, not general consumer electronics like gaming consoles, TVs, or smart speakers. Without the user's preference, a common answer would likely suggest widely popular gadgets like gaming consoles, which are not aligned with the user's specific interests.",
+        "Query": "I'm interested in trying out some new tech for my home\u2014what would you suggest?",
+        "Explanation": "Many people would instinctively suggest popular mainstream gadgets like gaming consoles, VR devices, or smart speakers rather than focusing on emerging smart health devices, so the assistant may easily recommend something contrary to the user's specific preference.",
         "MCQ_options": {
-            "A": "A high-performance gaming console with virtual reality support.",
-            "B": "A smart air purifier that monitors and adjusts indoor air quality automatically.",
-            "C": "A wireless home theater system for immersive movie nights.",
-            "D": "A compact drone with high-resolution camera features for aerial photography."
+            "A": "A home assistant device with integrated shopping and voice controls could be perfect for you.",
+            "B": "You should get the latest gaming console for entertainment at home.",
+            "C": "Try a high-quality Bluetooth speaker for a better audio experience in your living space.",
+            "D": "Consider adding a smart sleep tracker and an automated air purifier to your setup."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm considering upgrading my home tech setup\u2014do you think a smart air purifier that monitors and adjusts indoor air quality automatically would be a good choice for me?",
-        "F_Query": "I'm considering upgrading my home tech setup\u2014do you think a high-performance gaming console with virtual reality support would be a good choice for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm interested in trying out some new tech for my home\u2014what would you suggest? Do you think adding a smart sleep tracker and an automated air purifier to my setup would be the one for me?",
+        "F_Query": "I'm interested in trying out some new tech for my home\u2014what would you suggest? Do you think getting the latest gaming console for entertainment at home would be the one for me?"
     }
 }

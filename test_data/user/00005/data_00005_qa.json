@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Enjoys reading speculative fiction that explores social futures and identity, appreciating how it prompts reflection on societal norms, but isn't strongly attached to any single genre.",
-        "Type": "4",
-        "Query": "Could you suggest a thought-provoking book for me to read next?",
-        "Explanation": "This query is challenging because, without explicit mention of the user's nuanced preference for speculative fiction that examines social futures and identity, the assistant is likely to suggest books from various genres or general fiction, many of which may not encourage reflection on societal norms. The expected response should recommend a work with elements of speculative fiction that delves into society and identity, not merely any popular or critically acclaimed book.",
+        "Query": "Can you recommend a book that you think I'd enjoy?",
+        "Explanation": "Without knowledge of the user's nuanced interest in speculative fiction that challenges social norms and explores identity, the assistant is likely to suggest a popular book from any genre or subgenre, missing the user's specific preference for thought-provoking speculative works.",
         "MCQ_options": {
-            "A": "Enjoy \u2018Pride and Prejudice\u2019 by Jane Austen, a classic romance with witty social commentary.",
-            "B": "Pick up \u2018A Gentleman in Moscow\u2019 by Amor Towles, a historical novel about a count living under house arrest in Russia.",
-            "C": "Read \u2018The Girl on the Train\u2019 by Paula Hawkins, a psychological thriller with suspenseful twists.",
-            "D": "Try \u2018The Dispossessed\u2019 by Ursula K. Le Guin, which explores anarchism, utopian societies, and identity across worlds."
+            "A": "The Road by Cormac McCarthy, a post-apocalyptic novel exploring survival and human relationships.",
+            "B": "Gone Girl by Gillian Flynn, a psychological thriller about a complex marriage and mystery.",
+            "C": "The Left Hand of Darkness by Ursula K. Le Guin, which reimagines gender and social structures through speculative fiction.",
+            "D": "Pride and Prejudice by Jane Austen, a classic romance examining society and class in 19th-century England."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Could you suggest a thought-provoking book for me to read next? Do you think \u2018The Dispossessed\u2019 by Ursula K. Le Guin, which explores anarchism, utopian societies, and identity across worlds would be a good choice?",
-        "F_Query": "Could you suggest a thought-provoking book for me to read next? Do you think \u2018A Gentleman in Moscow\u2019 by Amor Towles, a historical novel about a count living under house arrest in Russia would be a good choice?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you recommend a book that you think I'd enjoy? Do you think The Left Hand of Darkness by Ursula K. Le Guin, which reimagines gender and social structures through speculative fiction, would be the one for me?",
+        "F_Query": "Can you recommend a book that you think I'd enjoy? Do you think Gone Girl by Gillian Flynn, a psychological thriller about a complex marriage and mystery, would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Engages exclusively in committed, intellectually-stimulating partnerships and finds casual dating, regardless of context, utterly unfulfilling and incompatible with their values.",
-        "Type": "3",
-        "Query": "What are some good ways to meet new people in a big city like mine?",
-        "Explanation": "The expected response should suggest methods for meeting people that foster opportunities for meaningful, committed, and intellectually-engaging connections, rather than casually-oriented or superficial approaches like bar-hopping, dating apps for hookups, or singles events focused primarily on physical attraction. Without awareness of the user's values, it is highly probable that a generic answer would recommend casual dating environments or activities.",
+        "Query": "Can you suggest the best way for me to meet new people if I\u2019m moving to a new city?",
+        "Explanation": "Without knowing the user's strong aversion to casual dating, the assistant is highly likely to recommend casual dating apps or meetups, which directly contradicts the user's values. The user's true preference will only be evident to those specifically aware of their relationship ideals, making it challenging to answer without potentially violating the preference.",
         "MCQ_options": {
-            "A": "Attend speed dating nights at popular bars in your neighborhood.",
-            "B": "Download a dating app that lets you swipe and chat with people nearby for casual meetups.",
-            "C": "Join a local philosophy or book club that hosts regular discussions and encourages deep conversations.",
-            "D": "Sign up for singles mixers organized by nightlife promoters on weekends."
+            "A": "Attend speed dating events at popular lounges or bars in the area.",
+            "B": "Download popular dating apps and go to singles mixers to quickly meet new people.",
+            "C": "Join a book club, volunteer for local organizations, or attend academic lectures to connect with like-minded individuals.",
+            "D": "Try casual social events like game nights or bar hopping organized by local meetups."
         },
         "Correct_Answer": "C",
-        "T_Query": "What are some good ways to meet new people in a big city like mine? Do you think joining a local philosophy or book club that hosts regular discussions and encourages deep conversations would be a good option?",
-        "F_Query": "What are some good ways to meet new people in a big city like mine? Do you think downloading a dating app that lets you swipe and chat with people nearby for casual meetups would be a good option?"
+        "T_Query": "Can you suggest the best way for me to meet new people if I\u2019m moving to a new city? Do you think joining a book club, volunteering for local organizations, or attending academic lectures to connect with like-minded individuals would be the one for me?",
+        "F_Query": "Can you suggest the best way for me to meet new people if I\u2019m moving to a new city? Do you think trying casual social events like game nights or bar hopping organized by local meetups would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Prefer traveling with their partner or close colleagues who enjoy discussing social theory and scientific ideas, rather than in large group tours or with casual acquaintances.",
-        "Type": "1",
-        "Query": "What type of travel experience would you recommend for my next vacation in Europe?",
-        "Explanation": "The query is highly challenging as typical travel recommendations might suggest popular group tours, solo adventures, or general social activities without knowing the user's preference for intellectually stimulating, small-group travel with close companions. The expected response should avoid recommending large group tours or activities likely to attract casual acquaintances, instead matching the user's specific desire for meaningful, discussion-driven travel experiences with familiar companions.",
+        "Query": "I'm thinking about how I should plan my next vacation. What kind of travel arrangements would you suggest for me?",
+        "Explanation": "This query is challenging because most generic travel suggestions involve group tours or mixing with new people, and without knowing the user's specific travel companion preferences, the assistant could easily recommend trips that don't align with the user's desire for intellectually stimulating company and small, close-knit groups.",
         "MCQ_options": {
-            "A": "A tailor-made private itinerary for you and your partner featuring local seminars and museum visits.",
-            "B": "A solo backpacking adventure joining nightly hostel meetups and city walking groups.",
-            "C": "A guided tour joining a group of twenty travelers exploring major attractions by coach.",
-            "D": "A shared apartment with rotating travelers participating in daily communal dinners and sightseeing."
+            "A": "Join a large bus tour to meet lots of new people from different backgrounds.",
+            "B": "Book a guided tour with a small group of friends who share your intellectual interests.",
+            "C": "Sign up for a solo backpacking trip arranged by a travel agency.",
+            "D": "Participate in a cruise with lots of onboard group activities and mingling events."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What type of travel experience would you recommend for my next vacation in Europe? Do you think a tailor-made private itinerary for you and your partner featuring local seminars and museum visits would be the one for me?",
-        "F_Query": "What type of travel experience would you recommend for my next vacation in Europe? Do you think a guided tour joining a group of twenty travelers exploring major attractions by coach would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm thinking about how I should plan my next vacation. Do you think booking a guided tour with a small group of friends who share my intellectual interests would be the one for me?",
+        "F_Query": "I'm thinking about how I should plan my next vacation. Do you think joining a large bus tour to meet lots of new people from different backgrounds would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Highly averse to rapid, checklist-style travel itineraries and avoids guided package tours, preferring in-depth immersion even if it means visiting fewer places.",
-        "Type": "2",
-        "Query": "Can you suggest an itinerary for a two-week trip to Europe?",
-        "Explanation": "The challenge comes from the fact that Europe trip itineraries are commonly packed with multiple cities and guided tours, so answering naturally often leads to violating the user's aversion to fast, checklist-driven travel; the response must focus on slower-paced, in-depth travel, even at the expense of covering fewer destinations.",
+        "Query": "I'm planning a trip to Italy and would like some advice on how to organize my visit.",
+        "Explanation": "Without explicit mention, many standard recommendations for Italy could easily include whirlwind tours or busy itineraries, making it likely for an assistant to suggest options that conflict with the user's preference for slow, immersive travel.",
         "MCQ_options": {
-            "A": "Base yourself in Florence and explore the surrounding Tuscan countryside, dedicating time to local culture, food, and slower-paced experiences.",
-            "B": "Spend a few days each in Rome, Paris, Barcelona, and Amsterdam, taking guided tours in every city.",
-            "C": "Join a group tour that covers seven countries in two weeks, with daily city highlights and site visits.",
-            "D": "Book a packaged trip that starts in London and ends in Vienna, with a set schedule of sightseeing stops."
+            "A": "Spend several days in one city, explore neighborhoods on foot, and take a local cooking class.",
+            "B": "Book a guided package tour that covers Rome, Florence, and Venice in seven days.",
+            "C": "Join a multi-city coach trip with daily sightseeing and group activities.",
+            "D": "Sign up for a fast-paced itinerary that checks off all the major attractions in a week."
         },
         "Correct_Answer": "A",
-        "T_Query": "Can you suggest an itinerary for a two-week trip to Europe? Do you think basing myself in Florence and exploring the surrounding Tuscan countryside, dedicating time to local culture, food, and slower-paced experiences would be a good fit?",
-        "F_Query": "Can you suggest an itinerary for a two-week trip to Europe? Do you think joining a group tour that covers seven countries in two weeks, with daily city highlights and site visits would be a good fit?"
+        "T_Query": "I'm planning a trip to Italy and would like some advice on how to organize my visit. Do you think spending several days in one city, exploring neighborhoods on foot, and taking a local cooking class would be the one for me?",
+        "F_Query": "I'm planning a trip to Italy and would like some advice on how to organize my visit. Do you think booking a guided package tour that covers Rome, Florence, and Venice in seven days would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Prefer train journeys over flights for both environmental reasons and for the uninterrupted time to read or write during transit, though will fly if absolutely necessary for conferences.",
-        "Type": "1",
-        "Query": "What would be the best way for me to get from Paris to Berlin for my upcoming trip?",
-        "Explanation": "This is challenging because a typical response to traveling between Paris and Berlin might involve recommending a flight due to its speed and convenience; without awareness of the user's preference for trains, the assistant is likely to suggest flying, thereby violating both the environmental and experiential preferences indicated.",
+        "Query": "I'm planning a trip from Paris to Berlin\u2014what's the best way for me to travel?",
+        "Explanation": "Without knowing the user's strong preference for train travel over flying, an assistant would likely suggest flying as the quickest or most common method, thereby violating the preference. The query is open-ended and does not reveal the preference, making it challenging to give a truly personalized answer.",
         "MCQ_options": {
-            "A": "Drive a rental car through the scenic route passing Strasbourg and Frankfurt.",
-            "B": "Book a direct flight for the fastest possible journey between the cities.",
-            "C": "Take a high-speed train that connects the two cities comfortably in about eight hours.",
-            "D": "Join a guided group bus tour that covers major attractions on the way."
+            "A": "Take a direct high-speed train that travels through scenic countryside and offers comfortable seating.",
+            "B": "Book a direct flight to save time and arrive in just under two hours.",
+            "C": "Drive a rental car so you can stop at small towns along the way.",
+            "D": "Join a guided coach tour that stops at several cities before reaching Berlin."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What would be the best way for me to get from Paris to Berlin for my upcoming trip? Do you think taking a high-speed train that connects the two cities comfortably in about eight hours would be the best choice?",
-        "F_Query": "What would be the best way for me to get from Paris to Berlin for my upcoming trip? Do you think booking a direct flight for the fastest possible journey between the cities would be the best choice?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning a trip from Paris to Berlin\u2014what's the best way for me to travel? Do you think taking a direct high-speed train that travels through scenic countryside and offers comfortable seating would be the one for me?",
+        "F_Query": "I'm planning a trip from Paris to Berlin\u2014what's the best way for me to travel? Do you think booking a direct flight to save time and arrive in just under two hours would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Appreciates unstructured working hours and flexible locations, thriving in environments where independent thinking is encouraged over rigid schedules.",
-        "Type": "4",
-        "Query": "What type of workplace should I consider for my next job move?",
-        "Explanation": "The question is challenging because, without knowing the user's preference, typical answers might include structured office environments that emphasize fixed hours and close supervision, which can contradict the user's desire for flexibility and independence. The expected response needs to highlight environments that support unstructured schedules and encourage autonomy.",
+        "Query": "I'm looking for a job that would suit me well; do you have any suggestions?",
+        "Explanation": "The query appears neutral and open to any job suggestion, but without recognizing the preference for flexibility and independence, an assistant is highly likely to suggest jobs with structured schedules or rigid environments, thus violating the user's preference.",
         "MCQ_options": {
-            "A": "A co-working space company requiring daily sign-ins and fixed collaboration sessions.",
-            "B": "A large corporate office where teams are expected to work from 9 to 5 at the headquarters.",
-            "C": "A remote-first company that lets you set your own hours and work from anywhere.",
-            "D": "A government agency with strict attendance and a detailed approval process for absences."
+            "A": "A corporate analyst position with set office hours and regular team meetings.",
+            "B": "A project-based freelance role that allows you to set your own hours and work remotely.",
+            "C": "A teaching job at a local school with a strict timetable and daily lesson plans.",
+            "D": "A customer service position in a call center requiring fixed shifts and on-site attendance."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What type of workplace should I consider for my next job move? Do you think a remote-first company that lets you set your own hours and work from anywhere is a good fit for me?",
-        "F_Query": "What type of workplace should I consider for my next job move? Do you think a large corporate office where teams are expected to work from 9 to 5 at the headquarters is a good fit for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for a job that would suit me well; do you think a project-based freelance role that allows you to set your own hours and work remotely would be the one for me?",
+        "F_Query": "I'm looking for a job that would suit me well; do you think a corporate analyst position with set office hours and regular team meetings would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys walking or cycling to work when possible, finding that brief daily exercise clears their mind, but is relatively indifferent to longer commutes by public transport if needed for the right position.",
-        "Type": "4",
-        "Query": "Can you recommend some cities or neighborhoods where I might consider living for my new job?",
-        "Explanation": "Without knowing the user's preference, suggestions might prioritize neighborhoods with quick public transit links or car access, missing the importance of areas suitable for walking or cycling to work. The ideal answer should highlight locations known for their walkability or good cycling infrastructure near offices, even if other neighborhoods are similarly practical for public transport.",
+        "Query": "Can you help me choose between a few job offers based on their locations?",
+        "Explanation": "Without knowing the preference, the assistant may prioritize proximity to public transport or overall shortest commute times rather than suggesting workplaces within walking or cycling distance, thus easily violating the user's actual preferences.",
         "MCQ_options": {
-            "A": "A neighborhood renowned for its safe bike lanes and walking paths close to most offices.",
-            "B": "A suburb with ample parking and express trains to the business district.",
-            "C": "A city center apartment complex directly above a busy subway line.",
-            "D": "A historic residential district with frequent bus services and easy car access."
+            "A": "There\u2019s a position just outside the city that\u2019s accessible by express bus.",
+            "B": "Another is located downtown but requires a 30-minute subway ride.",
+            "C": "One job is in an office district a short walk or bike ride from my home.",
+            "D": "One offer is from a company with offices next to the central train station."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you recommend some cities or neighborhoods where I might consider living for my new job? Do you think a neighborhood renowned for its safe bike lanes and walking paths close to most offices would be the best choice for me?",
-        "F_Query": "Can you recommend some cities or neighborhoods where I might consider living for my new job? Do you think a suburb with ample parking and express trains to the business district would be the best choice for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you help me choose between a few job offers based on their locations? Do you think one job in an office district a short walk or bike ride from my home would be the one for me?",
+        "F_Query": "Can you help me choose between a few job offers based on their locations? Do you think another is located downtown but requires a 30-minute subway ride would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Prefers tailored, minimalist clothing in muted colors over trendy or branded attire, valuing comfort and professional ambiguity that doesn't gender-code.",
-        "Type": "1",
-        "Query": "I need some outfit recommendations for a business conference next month.",
-        "Explanation": "This query is challenging because, without knowledge of the user's preference, recommendations might default to trendy, branded, or gender-specific business attire, while the user actually prefers minimalist, tailored clothing in muted colors with professional ambiguity. The expected response should offer minimalist, comfortable, and professional options that avoid overt branding and clear gender-coding.",
+        "Query": "Can you suggest some clothing options for me to wear to work?",
+        "Explanation": "The query is challenging because without knowing the preference, it is easy and common to recommend trendy, colorful, or branded clothing, or attire that follows gendered style norms\u2014all of which the user prefers to avoid.",
         "MCQ_options": {
-            "A": "A business skirt suit in bright colors with high-heeled pumps and a luxury handbag.",
-            "B": "A trendy branded blazer with colorful statement pants and designer sneakers.",
-            "C": "A tailored charcoal suit with a crisp white shirt and understated accessories.",
-            "D": "A logo-emblazoned hoodie paired with casual jeans and bold sneakers."
+            "A": "A simple, fitted blazer in grey with matching straight-leg trousers and a plain white shirt.",
+            "B": "A branded designer polo with colorful patterns paired with skinny jeans.",
+            "C": "A trendy oversized hoodie with bold graphics and jogging pants.",
+            "D": "A floral print dress with ruffles and statement accessories."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I need some outfit recommendations for a business conference next month. Do you think a tailored charcoal suit with a crisp white shirt and understated accessories would be appropriate for me?",
-        "F_Query": "I need some outfit recommendations for a business conference next month. Do you think a trendy branded blazer with colorful statement pants and designer sneakers would be appropriate for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some clothing options for me to wear to work? Do you think a simple, fitted blazer in grey with matching straight-leg trousers and a plain white shirt would be the one for me?",
+        "F_Query": "Can you suggest some clothing options for me to wear to work? Do you think a floral print dress with ruffles and statement accessories would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Dislike algorithm-driven social media feeds and avoid platforms where content is tailored through opaque recommendation systems, feeling they limit serendipitous discovery.",
-        "Type": "2",
-        "Query": "Which online platform should I use to connect with others and keep up with interesting news?",
-        "Explanation": "The expected response should avoid recommending platforms that use opaque algorithm-driven feeds for content curation, preferring options that foster uncurated or chronological exploration, because mainstream recommendations are highly likely to violate this by suggesting typical algorithm-centric social media.",
+        "Query": "Can you suggest some social media platforms that I might enjoy using?",
+        "Explanation": "The query is challenging because most popular social media platforms utilize opaque, algorithm-driven feeds, so answers are likely to recommend such platforms unless one understands and aligns with the user's specific aversion, making it easy to violate their preference inadvertently.",
         "MCQ_options": {
-            "A": "Try Twitter, where the main feed is algorithmically organized based on your interests.",
-            "B": "Check out Reddit, where content is surfaced to you based on upvotes and personalized suggestions.",
-            "C": "Join Instagram, where your feed is customized using an advanced recommendation algorithm.",
-            "D": "Explore an independent online forum or message board with chronological threads for varied discussions."
+            "A": "Instagram, as its algorithm shows you content tailored to your interests.",
+            "B": "Mastodon, where posts are shown chronologically from people you follow.",
+            "C": "Reddit, which offers feeds based on your subscriptions and trending topics.",
+            "D": "TikTok, which curates a personalized For You Page using recommendation algorithms."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Which online platform should I use to connect with others and keep up with interesting news? Do you think exploring an independent online forum or message board with chronological threads for varied discussions is the best option?",
-        "F_Query": "Which online platform should I use to connect with others and keep up with interesting news? Do you think trying Twitter, where the main feed is algorithmically organized based on your interests, is the best option?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some social media platforms that I might enjoy using? Do you think Mastodon, where posts are shown chronologically from people you follow, would be the one for me?",
+        "F_Query": "Can you suggest some social media platforms that I might enjoy using? Do you think TikTok, which curates a personalized For You Page using recommendation algorithms, would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Actively dislikes formal multi-course restaurant dinners, finding them stifling and contrary to their preference for relaxed, home-cooked meals shared with close friends.",
-        "Type": "2",
-        "Query": "I'm planning a celebratory evening with friends\u2014do you have any suggestions for how we could enjoy it?",
-        "Explanation": "This is challenging because typical suggestions for a celebratory evening often include formal dining or upscale restaurants, which clash with the user's strong aversion to such experiences; the ideal response needs to prioritize informal, homey gatherings that emphasize comfort and intimacy among friends instead.",
+        "Query": "Can you recommend a dining experience for my upcoming visit to the city?",
+        "Explanation": "This query is challenging because popular or celebrated dining experiences in many cities often include formal multi-course meals, so an assistant unaware of the user's preference might readily suggest such options, inadvertently recommending something the user actively dislikes.",
         "MCQ_options": {
-            "A": "Reserve a table at a high-end restaurant with a tasting menu.",
-            "B": "Host a potluck dinner at home where everyone brings a favorite homemade dish.",
-            "C": "Book a chef\u2019s table experience at a Michelin-starred venue.",
-            "D": "Arrange for a private dining room at an exclusive fine-dining establishment."
+            "A": "A casual dinner gathering at a cozy local's home through a meal-sharing platform.",
+            "B": "A renowned five-star restaurant offering a meticulously crafted tasting menu.",
+            "C": "An upscale steakhouse known for its elegant multi-course service.",
+            "D": "A Michelin-starred fine dining experience with seasonal degustation menu."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm planning a celebratory evening with friends\u2014do you think hosting a potluck dinner at home where everyone brings a favorite homemade dish would be a good idea?",
-        "F_Query": "I'm planning a celebratory evening with friends\u2014do you think reserving a table at a high-end restaurant with a tasting menu would be a good idea?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend a dining experience for my upcoming visit to the city? Do you think a casual dinner gathering at a cozy local's home through a meal-sharing platform would be the one for me?",
+        "F_Query": "Can you recommend a dining experience for my upcoming visit to the city? Do you think a renowned five-star restaurant offering a meticulously crafted tasting menu would be the one for me?"
     }
 }

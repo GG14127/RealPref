@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers exploring local indie game arcades or retro gaming museums over typical tourist attractions, finding inspiration for pixel art and level design ideas in these niche spaces.",
-        "Type": "1",
-        "Query": "What should I check out on a weekend trip to Amsterdam?",
-        "Explanation": "The expected response should feature unique local indie gaming arcades or retro gaming museums as opposed to broadly popular tourist spots like art museums, canals, or food markets. Without knowing the user\u2019s preference, it\u2019s easy to suggest mainstream attractions and miss the niche spaces that align with their creative interests.",
+        "Query": "I'm planning a trip to Tokyo. Can you suggest some activities I should check out?",
+        "Explanation": "Without knowing the preference, a typical answer is highly likely to include mainstream tourist attractions such as shrines, shopping districts, or famous food spots, inadvertently overlooking indie arcades and retro gaming museums that are niche, less obvious, but best cater to this user's specific interests.",
         "MCQ_options": {
-            "A": "Spend time admiring masterpieces at the Rijksmuseum.",
-            "B": "Explore the vibrant Albert Cuyp street market.",
-            "C": "Take a scenic boat tour along the famous canals.",
-            "D": "Visit a retro gaming museum and check out some local indie arcades."
+            "A": "Visit the Sens\u014d-ji Temple and take a walk around Asakusa.",
+            "B": "Shop at the famous Tsukiji Fish Market and try local street food.",
+            "C": "Explore some retro game arcades and visit the Odaiba gaming museum for unique inspiration.",
+            "D": "See the view from the Tokyo Skytree and explore the shopping area nearby."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What should I check out on a weekend trip to Amsterdam? Do you think I should visit a retro gaming museum and check out some local indie arcades?",
-        "F_Query": "What should I check out on a weekend trip to Amsterdam? Do you think I should spend time admiring masterpieces at the Rijksmuseum?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a trip to Tokyo. Do you think exploring some retro game arcades and visiting the Odaiba gaming museum for unique inspiration would be the one for me?",
+        "F_Query": "I'm planning a trip to Tokyo. Do you think visiting the Sens\u014d-ji Temple and taking a walk around Asakusa would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Enjoys loosely planned trips where spontaneous discoveries can happen, believing the best creative ideas often come from unexpected places.",
-        "Type": "4",
-        "Query": "Can you suggest an itinerary for a week-long trip to Berlin?",
-        "Explanation": "This is challenging because most itinerary suggestions are highly structured and detailed, often packed with scheduled activities that leave little room for spontaneity. The expected response should provide flexibility and encourage open exploration, supporting the user's preference for loosely planned, serendipitous experiences.",
+        "Query": "I'm planning a weekend getaway and could use some travel advice.",
+        "Explanation": "This query is challenging because, without knowing the user's preference, an assistant is likely to suggest highly structured itineraries or overly scheduled advice, which contradicts the user's love for spontaneity and unplanned discovery.",
         "MCQ_options": {
-            "A": "Follow a detailed schedule that includes guided tours, pre-booked museums, and scheduled restaurant reservations for every day.",
-            "B": "Leave plenty of time for wandering neighborhoods, discovering local caf\u00e9s, and exploring hidden spots each day without a strict plan.",
-            "C": "Book group day-trips in advance to top attractions to maximize your time and see the main sights efficiently.",
-            "D": "Create an itinerary that lists every major landmark with set time slots to ensure you don\u2019t miss anything important."
+            "A": "You should follow a detailed hour-by-hour itinerary to maximize your experience.",
+            "B": "Let yourself explore the area freely without a strict plan, leaving space for spontaneous adventures.",
+            "C": "Book organized tours in advance to ensure you don't miss any major sights.",
+            "D": "Reserve restaurants, tickets, and activities ahead of time to avoid uncertainty."
         },
         "Correct_Answer": "B",
-        "T_Query": "Can you suggest an itinerary for a week-long trip to Berlin? Do you think leaving plenty of time for wandering neighborhoods, discovering local caf\u00e9s, and exploring hidden spots each day without a strict plan would be the best way for me?",
-        "F_Query": "Can you suggest an itinerary for a week-long trip to Berlin? Do you think following a detailed schedule that includes guided tours, pre-booked museums, and scheduled restaurant reservations for every day would be the best way for me?"
+        "T_Query": "I'm planning a weekend getaway and could use some travel advice. Do you think letting myself explore the area freely without a strict plan, leaving space for spontaneous adventures, would be the one for me?",
+        "F_Query": "I'm planning a weekend getaway and could use some travel advice. Do you think following a detailed hour-by-hour itinerary to maximize my experience would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Only interested in games with innovative or experimental art styles, showing little to no patience for hyper-realistic mainstream titles.",
-        "Type": "3",
-        "Query": "Can you suggest some visually interesting video games for me to try out?",
-        "Explanation": "The expected response should prioritize and focus on games known for unique or experimental visual design, avoiding suggestions of popular hyper-realistic mainstream titles, which would be common in recommendations for visually impressive games.",
+        "Query": "I'm interested in picking up a new game to play\u2014do you have any recommendations?",
+        "Explanation": "The expected response should favor games with uncommon, distinct, or creative art directions rather than recommending popular, hyper-realistic mainstream games. Since most popular game recommendations tend to feature hyper-realistic visuals, without knowing the user's preference, it's easy to inadvertently suggest something contrary to the user's interest.",
         "MCQ_options": {
-            "A": "Journey, known for its abstract landscapes and evocative art design.",
-            "B": "Call of Duty: Modern Warfare, praised for its cutting edge realistic graphics.",
-            "C": "Hollow Knight, featuring hand-drawn, surreal graphics and atmospheric style.",
-            "D": "The Last of Us Part II, celebrated for its detailed, lifelike world and characters."
+            "A": "Give the indie adventure game featuring surreal, hand-painted visuals a shot.",
+            "B": "Try the latest blockbuster first-person shooter with lifelike graphics and cinematic cutscenes.",
+            "C": "Check out the open-world action game that uses cutting-edge ray tracing for stunning realism.",
+            "D": "Play the new sports simulation with ultra-detailed character models and real-world animation physics."
         },
         "Correct_Answer": "A",
-        "T_Query": "Can you suggest some visually interesting video games for me to try out? Do you think Journey, known for its abstract landscapes and evocative art design, would be the one for me?",
-        "F_Query": "Can you suggest some visually interesting video games for me to try out? Do you think The Last of Us Part II, celebrated for its detailed, lifelike world and characters, would be the one for me?"
+        "T_Query": "I'm interested in picking up a new game to play\u2014do you think the indie adventure game featuring surreal, hand-painted visuals would be the one for me?",
+        "F_Query": "I'm interested in picking up a new game to play\u2014do you think the latest blockbuster first-person shooter with lifelike graphics and cinematic cutscenes would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Avoids large, formal networking events, finding them overwhelming and creatively stifling.",
-        "Type": "2",
-        "Query": "I'm interested in ways to connect with professionals in my field during an upcoming industry conference.",
-        "Explanation": "This is a challenging query because the most obvious and common responses would recommend attending large networking events or formal mixers typical of conferences, which the user's preference specifically aims to avoid; the expected response should suggest alternatives that are more personal, low-pressure, and allow for creative and comfortable networking experiences.",
+        "Query": "I'm looking for ways to meet new people and expand my professional connections.",
+        "Explanation": "Without knowing the preference, a natural answer would lean towards recommending large networking events or formal mixers, making it easy to violate the user's discomfort with such environments.",
         "MCQ_options": {
-            "A": "Attend the main conference gala where many industry leaders gather.",
-            "B": "Participate in the large post-keynote meet-and-greet session.",
-            "C": "Sign up for the formal networking cocktail hour with hundreds of attendees.",
-            "D": "Join a small workshop or roundtable discussion relevant to your interests."
+            "A": "Attend a major industry conference with organized networking sessions.",
+            "B": "Sign up for a corporate gala dinner designed for networking opportunities.",
+            "C": "Join a small interest-based meetup group in your local area.",
+            "D": "Participate in a regional business symposium with hundreds of attendees."
         },
-        "Correct_Answer": "D",
-        "T_Query": "I'm interested in ways to connect with professionals in my field during an upcoming industry conference. Do you think joining a small workshop or roundtable discussion relevant to my interests would be a good idea for me?",
-        "F_Query": "I'm interested in ways to connect with professionals in my field during an upcoming industry conference. Do you think attending the main conference gala where many industry leaders gather would be a good idea for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for ways to meet new people and expand my professional connections. Do you think joining a small interest-based meetup group in my local area would be the one for me?",
+        "F_Query": "I'm looking for ways to meet new people and expand my professional connections. Do you think attending a major industry conference with organized networking sessions would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Dislikes highly processed foods, not out of health concerns but because they find the artificial flavors uninspiring and lacking character.",
-        "Type": "2",
-        "Query": "Can you suggest some easy meal ideas I might enjoy making at home?",
-        "Explanation": "Responding to the query is challenging because many easy meal suggestions typically involve the use of processed foods or shortcuts such as instant noodles, canned soups, or ready-made sauces. The assistant, unless aware of the user's preference, is likely to recommend such options, inadvertently violating the user's aversion to artificial flavors and processed ingredients. The expected response should avoid highly processed components and focus on simple meals that feature natural ingredients and authentic flavors.",
+        "Query": "I'm visiting a new city and looking for places to eat. Do you have any recommendations?",
+        "Explanation": "The expected response to this query could easily include popular chain restaurants or trendy fast food spots, as these are often found in cities and commonly recommended. Without knowing the user's dislike of highly processed foods, a model might routinely suggest such places, failing to align with the user's true preference.",
         "MCQ_options": {
-            "A": "Grilled chicken breast served with a fresh tomato and basil salad.",
-            "B": "Pasta tossed with jarred Alfredo sauce and frozen meatballs.",
-            "C": "A quesadilla made with pre-shredded cheese and store-bought salsa.",
-            "D": "Microwavable mac and cheese topped with crushed potato chips."
+            "A": "There\u2019s a 24-hour diner nearby that serves classic comfort food from a big menu.",
+            "B": "The new gourmet burger chain downtown is known for its innovative sauces and loaded fries.",
+            "C": "Try visiting the local farmers market and check out small neighborhood bistros that focus on seasonal cuisine.",
+            "D": "You should try the city\u2019s famous fast food chicken joint that everyone raves about."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some easy meal ideas I might enjoy making at home? Do you think grilled chicken breast served with a fresh tomato and basil salad would be a good option for me?",
-        "F_Query": "Can you suggest some easy meal ideas I might enjoy making at home? Do you think pasta tossed with jarred Alfredo sauce and frozen meatballs would be a good option for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm visiting a new city and looking for places to eat. Do you think trying the local farmers market and small neighborhood bistros that focus on seasonal cuisine would be the one for me?",
+        "F_Query": "I'm visiting a new city and looking for places to eat. Do you think trying the city\u2019s famous fast food chicken joint that everyone raves about would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers niche game design YouTube channels and pixel art streams over mainstream influencer content, as they value learning from creators with unique perspectives.",
-        "Type": "1",
-        "Query": "Can you suggest some YouTube channels or streams where I can learn more about video game development?",
-        "Explanation": "This query challenges the assistant because without knowing the user's preference for niche and unique perspectives, it is highly probable that popular, mainstream influencer channels would be recommended\u2014contrary to what the user wants. The expected response should prioritize lesser-known, in-depth creators with a focus on game design and pixel art, rather than broad-audience influencers.",
+        "Query": "Can you suggest some YouTube channels or streams about game design for me to check out?",
+        "Explanation": "Most commonly recommended channels about game design are run by popular influencers or mainstream creators, making it easy to inadvertently suggest content that goes against the user's preference for niche, unique, and pixel art-focused creators.",
         "MCQ_options": {
-            "A": "Explore Analogue Pixels, a channel dedicated to niche pixel art techniques and game dev processes.",
-            "B": "Check out Game Maker's Toolkit for insightful breakdowns of game design concepts.",
-            "C": "Subscribe to PewDiePie's gaming stream for a mix of gameplay and commentary on new releases.",
-            "D": "Follow IGN's official YouTube for interviews with top game designers and industry news."
+            "A": "Check out Game Maker's Toolkit for in-depth analysis on popular games.",
+            "B": "Watch GDC's official YouTube channel for recorded talks from top industry professionals.",
+            "C": "Subscribe to IGN's YouTube channel for news and discussions about the latest AAA releases.",
+            "D": "Try following AdamCYounis, who streams pixel art creation and shares insights into indie game development."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some YouTube channels or streams where I can learn more about video game development? Do you think Analogue Pixels, a channel dedicated to niche pixel art techniques and game dev processes, would be the one for me?",
-        "F_Query": "Can you suggest some YouTube channels or streams where I can learn more about video game development? Do you think PewDiePie's gaming stream for a mix of gameplay and commentary on new releases would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some YouTube channels or streams about game design for me to check out? Do you think trying AdamCYounis, who streams pixel art creation and shares insights into indie game development, would be the one for me?",
+        "F_Query": "Can you suggest some YouTube channels or streams about game design for me to check out? Do you think checking out Game Maker's Toolkit for in-depth analysis on popular games would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys using game modding forums and open-source asset libraries as unconventional study aids, believing they foster peer-driven experimentation.",
-        "Type": "4",
-        "Query": "What are some creative ways I can supplement my learning for a programming course?",
-        "Explanation": "This is challenging because standard recommendations are likely to focus on textbooks, official resources, and common online platforms, while the user's preference is for more unconventional, community-driven and open-source tools, which aren't obvious from the query alone. The expected response should prioritize peer-constructed, collaborative online communities and libraries over mainstream, formal resources.",
+        "Query": "Can you suggest some useful online resources to help me learn programming more effectively?",
+        "Explanation": "It's challenging because the most common recommendations are formal online courses, documentation sites, or interactive coding platforms, while the user's preference is for community-driven, unconventional learning environments such as forums and open asset libraries, which are rarely suggested unless the preference is known.",
         "MCQ_options": {
-            "A": "Join a game modding forum to exchange code and learn with peers.",
-            "B": "Read the official course textbook cover to cover.",
-            "C": "Sign up for a paid online course with structured video lectures.",
-            "D": "Use a popular coding challenges website to practice problems."
+            "A": "Enroll in a structured online course with professional video lectures and quizzes.",
+            "B": "Try exploring Stack Overflow and open-source assets shared on GitHub where you can interact with community projects.",
+            "C": "Use interactive coding platforms that provide guided challenges and instant feedback.",
+            "D": "Read official documentation and follow textbook tutorials in a step-by-step manner."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What are some creative ways I can supplement my learning for a programming course? Do you think joining a game modding forum to exchange code and learn with peers would be a good option for me?",
-        "F_Query": "What are some creative ways I can supplement my learning for a programming course? Do you think reading the official course textbook cover to cover would be a good option for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some useful online resources to help me learn programming more effectively? Do you think trying Stack Overflow and open-source assets shared on GitHub where you can interact with community projects would be the one for me?",
+        "F_Query": "Can you suggest some useful online resources to help me learn programming more effectively? Do you think enrolling in a structured online course with professional video lectures and quizzes would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Enjoys decorating their room with hand-drawn pixel art prints and vintage gaming memorabilia, appreciating the nostalgic ambiance it creates.",
-        "Type": "4",
-        "Query": "Can you suggest some unique items or decorations I could add to my room?",
-        "Explanation": "Answering this question is challenging because without knowing the user's preference, an assistant might suggest generic or modern decor options that clash with the nostalgic, gaming-inspired theme the user values. The expected response should intentionally highlight items that evoke retro gaming and artistic pixel aesthetics, rather than mainstream or contemporary d\u00e9cor.",
+        "Query": "I'm looking for some new art or decor pieces to add to my room\u2014do you have any suggestions?",
+        "Explanation": "Without knowing the preference, an assistant is likely to suggest generic or modern decor items, trendy posters, or contemporary prints, rather than items that specifically evoke nostalgia via pixel art or vintage gaming memorabilia, making it easy to overlook the user's unique style.",
         "MCQ_options": {
-            "A": "Framed hand-drawn pixel art prints and collectible retro game cartridges.",
-            "B": "Minimalist wall clocks and modern abstract paintings.",
-            "C": "LED light strips and pastel-colored throw pillows.",
-            "D": "Motivational quotes in sleek metallic frames and live succulent plants."
+            "A": "How about a set of minimalist black-and-white photography prints?",
+            "B": "You could look for hand-drawn pixel art prints or vintage game posters to add a nostalgic vibe.",
+            "C": "Consider adding a trendy abstract canvas or a neon wall sign.",
+            "D": "Maybe try some motivational quote prints in sleek frames."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some unique items or decorations I could add to my room? Do you think framed hand-drawn pixel art prints and collectible retro game cartridges would be the one for me?",
-        "F_Query": "Can you suggest some unique items or decorations I could add to my room? Do you think minimalist wall clocks and modern abstract paintings would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for some new art or decor pieces to add to my room\u2014do you think you could look for hand-drawn pixel art prints or vintage game posters to add a nostalgic vibe would be the one for me?",
+        "F_Query": "I'm looking for some new art or decor pieces to add to my room\u2014do you think maybe try some motivational quote prints in sleek frames would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Prioritizes creative freedom and collaborative environments over high pay or job security, feeling most fulfilled when contributing original ideas in a team.",
-        "Type": "1",
-        "Query": "What kind of work environment should I look for when applying for new jobs?",
-        "Explanation": "The expected response should recommend environments that support creative freedom and teamwork, rather than high salary or job security, which are the more commonly suggested priorities for job seekers. Without knowing the user's preference, the assistant may easily suggest options emphasizing pay, benefits, or stability, thereby missing the user's desire for creative collaboration.",
+        "Query": "I'm considering my next career move\u2014do you have advice on the type of job or company that would suit me?",
+        "Explanation": "This query is challenging because many well-intentioned answers will default to suggesting stable, high-paying jobs or large companies, which would conflict with the user's actual preference for creative, collaborative environments that value original contributions.",
         "MCQ_options": {
-            "A": "A firm that offers industry-leading salaries and comprehensive benefits.",
-            "B": "A company known for its open brainstorming sessions and cross-functional project teams.",
-            "C": "A multinational corporation with a structured promotion path and long-term job security.",
-            "D": "A workplace that emphasizes individual targets and rewards top performers with bonuses."
+            "A": "A renowned consulting firm known for lucrative salaries and clear promotion paths.",
+            "B": "A startup focused on innovative projects with a flat team structure that encourages brainstorming and shared ownership.",
+            "C": "A government office offering excellent pension plans and job stability.",
+            "D": "A major tech corporation with highly competitive compensation packages and strict project timelines."
         },
         "Correct_Answer": "B",
-        "T_Query": "What kind of work environment should I look for when applying for new jobs? Do you think a company known for its open brainstorming sessions and cross-functional project teams would be the one for me?",
-        "F_Query": "What kind of work environment should I look for when applying for new jobs? Do you think a firm that offers industry-leading salaries and comprehensive benefits would be the one for me?"
+        "T_Query": "I'm considering my next career move\u2014do you have advice on the type of job or company that would suit me? Do you think a startup focused on innovative projects with a flat team structure that encourages brainstorming and shared ownership would be the one for me?",
+        "F_Query": "I'm considering my next career move\u2014do you have advice on the type of job or company that would suit me? Do you think a renowned consulting firm known for lucrative salaries and clear promotion paths would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Has an aversion to always-on smart home devices, such as voice assistants, due to concerns about loss of privacy and distraction from focused art creation time.",
-        "Type": "2",
-        "Query": "I'm setting up a new studio and want advice on the best tech to include for productivity.",
-        "Explanation": "Without knowledge of the user's aversion, an assistant is highly likely to suggest always-on smart home devices or voice assistants for productivity, which directly conflicts with the user's preference for privacy and undistracted art creation.",
+        "Query": "I'm planning to upgrade my home office to make it more comfortable and functional for my art projects. What should I consider adding?",
+        "Explanation": "Without knowledge of this preference, it is quite likely an assistant would suggest integrating always-on smart speakers, smart displays, or voice assistants as productivity boosters, which directly conflicts with the user's privacy and focus concerns.",
         "MCQ_options": {
-            "A": "Install a smart speaker system with voice-activated controls for music and reminders.",
-            "B": "Use a high-quality desk lamp, a traditional wall clock, and noise-cancelling headphones.",
-            "C": "Add an always-on digital assistant hub to manage schedule and automate studio lighting.",
-            "D": "Equip the studio with smart plugs and connected sensors for remote device management."
+            "A": "A smart speaker and lighting system that you can control using your voice for greater convenience.",
+            "B": "An AI-powered smart display that helps manage your schedule and reminders with voice commands.",
+            "C": "A quality ergonomic chair, natural daylight lamps, and plenty of storage for art supplies.",
+            "D": "A wireless home monitoring system that includes smart sensors and security cameras connected to your phone."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm setting up a new studio and want advice on the best tech to include for productivity. Do you think using a high-quality desk lamp, a traditional wall clock, and noise-cancelling headphones would be the one for me?",
-        "F_Query": "I'm setting up a new studio and want advice on the best tech to include for productivity. Do you think installing a smart speaker system with voice-activated controls for music and reminders would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning to upgrade my home office to make it more comfortable and functional for my art projects. Do you think a quality ergonomic chair, natural daylight lamps, and plenty of storage for art supplies would be the one for me?",
+        "F_Query": "I'm planning to upgrade my home office to make it more comfortable and functional for my art projects. Do you think a smart speaker and lighting system that you can control using your voice for greater convenience would be the one for me?"
     }
 }

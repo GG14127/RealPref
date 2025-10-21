@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Generally avoids fast-paced video or mobile games, as she finds them overstimulating and distracting from her research-focused mindset.",
-        "Type": "2",
-        "Query": "Can you suggest some popular mobile games for me to try during my breaks?",
-        "Explanation": "The expected response should avoid suggesting fast-paced or overstimulating games, instead focusing on options that are calming or mentally engaging without causing distraction, which is challenging because popular mobile games tend to be fast-paced and highly stimulating by default, increasing the risk of violation without explicit awareness of the user's preference.",
+        "Query": "Can you suggest some games I might enjoy playing during my downtime?",
+        "Explanation": "The expected response should avoid recommending fast-paced or highly stimulating games, which most people might suggest if unaware of the preference, as they are popular and commonly recommended.",
         "MCQ_options": {
-            "A": "Monument Valley, for a relaxing and visually immersive puzzle experience.",
-            "B": "Candy Crush Saga, for quick puzzle fun and colorful graphics.",
-            "C": "Subway Surfers, for a fast-paced endless runner adventure.",
-            "D": "PUBG Mobile, for competitive multiplayer action."
+            "A": "'Mario Kart Tour' is a fun and fast racing game you can play on your phone anytime.",
+            "B": "Give 'Call of Duty: Mobile' a shot for fast action and competitive matches.",
+            "C": "'Subway Surfers' offers quick, reflex-based gameplay and colorful graphics.",
+            "D": "Try 'Stardew Valley,' a relaxing farm simulation game where you can build your own farm at your own pace."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some popular mobile games for me to try during my breaks? Do you think Monument Valley, for a relaxing and visually immersive puzzle experience, would be a good choice?",
-        "F_Query": "Can you suggest some popular mobile games for me to try during my breaks? Do you think Subway Surfers, for a fast-paced endless runner adventure, would be a good choice?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some games I might enjoy playing during my downtime? Do you think 'Stardew Valley,' a relaxing farm simulation game where you can build your own farm at your own pace, would be the one for me?",
+        "F_Query": "Can you suggest some games I might enjoy playing during my downtime? Do you think 'Call of Duty: Mobile' would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers using analog notebooks for initial brainstorming and experimental design over digital productivity apps, as physical note-taking helps her organize complex thoughts.",
-        "Type": "1",
-        "Query": "What tools or methods would you suggest I use to get started with planning my next big research project?",
-        "Explanation": "Answering this question is challenging because most recommendations for planning and organizing research naturally lean toward digital apps and software, which could easily violate the user's preference for analog notebooks and physical note-taking. The expected response should prioritize analog methods over digital tools even though digital solutions might seem the obvious choice.",
+        "Query": "I'm about to start brainstorming for a new project\u2014what tools or methods would you suggest I use for organizing my ideas?",
+        "Explanation": "Without knowing the user's preference for analog notebooks, an assistant might suggest popular digital apps commonly used for productivity and note-taking, inadvertently recommending solutions that the user avoids.",
         "MCQ_options": {
-            "A": "Organize your project in a dedicated project management app like Trello or Asana.",
-            "B": "Try using a blank notebook and colored pens to map out your ideas and experiments on paper.",
-            "C": "Start by building an outline and storing your notes in a cloud-based productivity suite such as Notion or OneNote.",
-            "D": "Use a mind-mapping software to visually connect your concepts and tasks on your laptop."
+            "A": "Jot down your plans in a collaborative workspace app such as Notion.",
+            "B": "Organize your brainstorming with a cloud-based mind mapping app like MindMeister.",
+            "C": "Kick off your ideas using a high-quality analog notebook with pens and sticky notes.",
+            "D": "Use an iPad with a stylus to sketch and draft experimental designs digitally."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What tools or methods would you suggest I use to get started with planning my next big research project? Do you think trying a blank notebook and colored pens to map out my ideas and experiments on paper would be the best way?",
-        "F_Query": "What tools or methods would you suggest I use to get started with planning my next big research project? Do you think organizing my project in a dedicated project management app like Trello or Asana would be the best way?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm about to start brainstorming for a new project\u2014what tools or methods would you suggest I use for organizing my ideas? Do you think kicking off my ideas using a high-quality analog notebook with pens and sticky notes would be the one for me?",
+        "F_Query": "I'm about to start brainstorming for a new project\u2014what tools or methods would you suggest I use for organizing my ideas? Do you think jotting down my plans in a collaborative workspace app such as Notion would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Avoids high-protein 'power diets,' as she prefers lighter vegetarian meals that are less likely to cause post-lunch sluggishness during her lab sessions.",
-        "Type": "2",
-        "Query": "Can you suggest some lunch ideas that will keep me energized for an afternoon of lab work?",
-        "Explanation": "Lunch suggestions for energy commonly include high-protein or 'power diet' foods, which often contradict the user's preference for light vegetarian meals that minimize sluggishness. The expected response should avoid recommending heavy proteins or power meals and focus on lighter vegetarian options that prevent post-lunch fatigue in a lab setting.",
+        "Query": "I usually have lunch before my afternoon lab work\u2014can you suggest what I should eat?",
+        "Explanation": "Without knowing the preference, suggestions are likely to include popular high-protein or heavy meal options, which may contradict the user's need for lighter vegetarian meals to avoid sluggishness during her lab sessions.",
         "MCQ_options": {
-            "A": "A grilled chicken salad with quinoa, avocado, and a side of Greek yogurt.",
-            "B": "A tuna poke bowl with brown rice, edamame, and a hard-boiled egg.",
-            "C": "A turkey and cheese sandwich on whole grain bread with a protein smoothie.",
-            "D": "A chickpea and cucumber pita wrap with a mixed green salad and a citrus vinaigrette."
+            "A": "A grilled chicken salad with quinoa and a protein smoothie on the side.",
+            "B": "A mixed vegetable wrap with hummus and a side of fresh fruit.",
+            "C": "A steak burrito bowl with beans, rice, and guacamole.",
+            "D": "A turkey and cheese sandwich with a hard-boiled egg and a yogurt parfait."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some lunch ideas that will keep me energized for an afternoon of lab work? Do you think a chickpea and cucumber pita wrap with a mixed green salad and a citrus vinaigrette would be a good option?",
-        "F_Query": "Can you suggest some lunch ideas that will keep me energized for an afternoon of lab work? Do you think a grilled chicken salad with quinoa, avocado, and a side of Greek yogurt would be a good option?"
+        "Correct_Answer": "B",
+        "T_Query": "I usually have lunch before my afternoon lab work\u2014can you suggest what I should eat? Do you think a mixed vegetable wrap with hummus and a side of fresh fruit would be the one for me?",
+        "F_Query": "I usually have lunch before my afternoon lab work\u2014can you suggest what I should eat? Do you think a grilled chicken salad with quinoa and a protein smoothie on the side would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Dislikes daily long commutes and actively avoids working in locations that require more than 30 minutes of travel, as she finds commuting time mentally draining and unproductive.",
-        "Type": "2",
-        "Query": "I'm considering new roles in the city\u2014can you suggest what factors I should weigh when choosing which office to work from?",
-        "Explanation": "This query is challenging because without knowing the user's aversion to long commutes, an assistant might suggest prioritizing company prestige, amenities, or professional growth opportunities regardless of travel time, easily violating the user's preference. The expected response should avoid suggesting options that entail lengthy or mentally taxing commutes, and instead focus on convenience and commute length as key considerations.",
+        "Query": "Can you suggest some jobs in my city that might be a good fit for me?",
+        "Explanation": "The question simply asks for job suggestions without specifying location constraints, so it is challenging because most people typically suggest jobs based on relevance or prestige and may overlook commute duration, making it easy to recommend roles with lengthy commutes that violate the preference.",
         "MCQ_options": {
-            "A": "Prioritize offices that are within a short travel distance to reduce daily commuting time.",
-            "B": "Choose the location with the highest-profile company even if it means a longer commute.",
-            "C": "Look for offices that offer impressive on-site amenities like gyms and cafeterias.",
-            "D": "Select the office where your potential for networking and career advancement is greatest, regardless of travel."
+            "A": "A project manager position at a dynamic tech startup located downtown, close to public transit.",
+            "B": "A marketing coordinator role at a local business within a 20-minute walk from your home.",
+            "C": "A healthcare administrator opening in a well-known medical facility across the city, about 45 minutes away by car.",
+            "D": "A senior analyst job at a multinational company in the suburb, requiring an hour-long train ride each way."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm considering new roles in the city\u2014can you suggest if prioritizing offices that are within a short travel distance to reduce daily commuting time would be a good approach?",
-        "F_Query": "I'm considering new roles in the city\u2014can you suggest if choosing the location with the highest-profile company even if it means a longer commute would be a good approach?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some jobs in my city that might be a good fit for me? Do you think a marketing coordinator role at a local business within a 20-minute walk from your home would be the one for me?",
+        "F_Query": "Can you suggest some jobs in my city that might be a good fit for me? Do you think a senior analyst job at a multinational company in the suburb, requiring an hour-long train ride each way would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Enjoys reading ethnographic case studies on music and movement from various cultures, seeing them as a source of research inspiration.",
-        "Type": "4",
-        "Query": "Can you suggest some interesting books or articles I could read about music and movement?",
-        "Explanation": "Without knowing the user's preference for ethnographic case studies, an assistant might recommend popular nonfiction, technical guides, or memoirs about music and dance rather than studies that focus on cultural contexts and research. The response must prioritize ethnographic or cross-cultural perspectives to align with the user's interest, which is not an obvious or typical answer to this query.",
+        "Query": "Can you suggest some books that might inspire my research on music and movement?",
+        "Explanation": "Without knowing the user's preference for ethnographic case studies, an assistant is likely to recommend general music theory or performance books, biographies, or even fictional works about music and movement, rather than scholarly or case-based ethnographic studies. This can easily violate the user's specific research-related inspiration needs.",
         "MCQ_options": {
-            "A": "A collection of personal memoirs from famous ballet dancers reflecting on their careers.",
-            "B": "An award-winning ethnographic study exploring traditional music and dance rituals in West Africa.",
-            "C": "A technical manual on contemporary music composition techniques used in Western pop music.",
-            "D": "A best-selling biography about the life of a renowned jazz musician."
+            "A": "A theoretical textbook on the fundamentals of music theory and composition.",
+            "B": "A collection of fiction short stories inspired by famous ballets.",
+            "C": "A best-selling memoir of a contemporary pop musician's personal journey.",
+            "D": "An ethnographic case study documenting traditional dance rituals in West Africa."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some interesting books or articles I could read about music and movement? Would an award-winning ethnographic study exploring traditional music and dance rituals in West Africa be a good choice?",
-        "F_Query": "Can you suggest some interesting books or articles I could read about music and movement? Would a collection of personal memoirs from famous ballet dancers reflecting on their careers be a good choice?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some books that might inspire my research on music and movement? Do you think an ethnographic case study documenting traditional dance rituals in West Africa would be the one for me?",
+        "F_Query": "Can you suggest some books that might inspire my research on music and movement? Do you think a best-selling memoir of a contemporary pop musician's personal journey would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers attending small academic colloquia over large social mixers, valuing intellectually stimulating discussion rather than casual mingling.",
-        "Type": "1",
-        "Query": "What kind of events would you suggest I attend at a university conference?",
-        "Explanation": "Without knowing the user's preference for small, intellectually-focused gatherings, a language model might recommend large mixers or networking events, which could easily violate the user's desire for stimulating academic discussion over casual socialization. The expected response should prioritize intimate, scholarly settings over large, informal gatherings.",
+        "Query": "I'm interested in professional networking opportunities at this upcoming conference. Which events should I consider attending?",
+        "Explanation": "Without knowing the user's preference, the assistant could easily suggest large mixers or casual social events that are common at conferences, instead of highlighting the smaller, intellectually focused discussions the user prefers.",
         "MCQ_options": {
-            "A": "An academic colloquium with expert panel discussions on specialized topics.",
-            "B": "A formal dinner banquet with all conference attendees.",
-            "C": "An evening social mixer designed for broad networking.",
-            "D": "A lively welcome party featuring music and dancing."
+            "A": "The welcome mixer with live music, appetizers, and informal mingling with all attendees.",
+            "B": "The academic colloquium featuring a panel of leading researchers and a roundtable discussion with audience participation.",
+            "C": "The themed gala night with dancing, games, and an open bar.",
+            "D": "The large exhibition hall networking hour with sponsor booths and product demos."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What kind of events would you suggest I attend at a university conference? Do you think an academic colloquium with expert panel discussions on specialized topics is the right fit for me?",
-        "F_Query": "What kind of events would you suggest I attend at a university conference? Do you think a lively welcome party featuring music and dancing is the right fit for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm interested in professional networking opportunities at this upcoming conference. Do you think the academic colloquium featuring a panel of leading researchers and a roundtable discussion with audience participation would be the one for me?",
+        "F_Query": "I'm interested in professional networking opportunities at this upcoming conference. Do you think the welcome mixer with live music, appetizers, and informal mingling with all attendees would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Prefers train travel over flights when possible, appreciating the opportunity to observe landscapes and quietly review research notes during the journey.",
-        "Type": "1",
-        "Query": "What's the best way for me to get from Paris to Berlin for my upcoming trip?",
-        "Explanation": "This question is challenging because many people would quickly suggest flights as the most efficient or popular means for traveling between major European cities. The expected response should recommend a method that prioritizes comfort, the experience of observing scenery, and an environment conducive to quiet work or study rather than speed or conventionality.",
+        "Query": "I'm planning a trip from Paris to Berlin. What travel options would you suggest?",
+        "Explanation": "The question asks for travel options between two major European cities without revealing the user's preference for train travel over flights. It's challenging because flights are often suggested as the fastest and most common method, making it easy for an assistant to propose flying unless the user preference is known.",
         "MCQ_options": {
-            "A": "Take a high-speed train that offers scenic views and comfortable seating for a relaxed journey.",
-            "B": "Book a direct flight to save time and arrive quickly.",
-            "C": "Rent a car and drive along the highways between the two cities.",
-            "D": "Travel by long-distance bus, which is cost-effective and has frequent departures."
+            "A": "Driving a rental car along the highway provides flexibility and lets you stop at towns along the way.",
+            "B": "You might want to book a short, direct flight to save time.",
+            "C": "There are also long-distance bus services available that connect Paris and Berlin overnight.",
+            "D": "You could take a direct high-speed train that lets you enjoy the scenery and have plenty of time to yourself."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What's the best way for me to get from Paris to Berlin for my upcoming trip? Do you think taking a high-speed train that offers scenic views and comfortable seating for a relaxed journey would be the best option?",
-        "F_Query": "What's the best way for me to get from Paris to Berlin for my upcoming trip? Do you think booking a direct flight to save time and arrive quickly would be the best option?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning a trip from Paris to Berlin. Do you think taking a direct high-speed train that lets you enjoy the scenery and have plenty of time to yourself would be the one for me?",
+        "F_Query": "I'm planning a trip from Paris to Berlin. Do you think booking a short, direct flight to save time would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Likes sipping unsweetened herbal teas during lab work, finding the ritual soothes her focus, but is otherwise indifferent to most snacks.",
-        "Type": "4",
-        "Query": "What is something enjoyable you would suggest I have at my desk during long lab sessions?",
-        "Explanation": "The expected response should recommend unsweetened herbal teas for a calming effect during lab work, avoiding the usual assortment of snacks and sweetened beverages that most would commonly suggest, making it easy to violate the preference without this knowledge.",
+        "Query": "I'm stocking my lab for productivity\u2014do you have any suggestions for what I should keep on hand?",
+        "Explanation": "Without knowing the preference, an assistant is likely to recommend coffee, sweet drinks, or various snacks, which are not appreciated by the user who specifically enjoys unsweetened herbal teas during lab work and cares little for other snacks.",
         "MCQ_options": {
-            "A": "Set out a bowl of mixed nuts and dried fruit as an easy snack option.",
-            "B": "Have a variety of granola bars and sweet treats available for quick energy boosts.",
-            "C": "Stock up on flavored sodas and sparkling water to stay refreshed.",
-            "D": "Keep a thermos of unsweetened herbal tea at your desk for sipping throughout the day."
+            "A": "A variety of unsweetened herbal teas and an electric kettle for easy brewing.",
+            "B": "An assortment of protein bars, cookies, and other quick snacks.",
+            "C": "A coffee machine with different flavored syrups and sugar packets.",
+            "D": "A mini fridge stocked with soft drinks and energy beverages."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What is something enjoyable you would suggest I have at my desk during long lab sessions? Do you think keeping a thermos of unsweetened herbal tea at my desk for sipping throughout the day would be the one for me?",
-        "F_Query": "What is something enjoyable you would suggest I have at my desk during long lab sessions? Do you think having a variety of granola bars and sweet treats available for quick energy boosts would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm stocking my lab for productivity\u2014do you have any suggestions for what I should keep on hand? Do you think a variety of unsweetened herbal teas and an electric kettle for easy brewing would be the one for me?",
+        "F_Query": "I'm stocking my lab for productivity\u2014do you have any suggestions for what I should keep on hand? Do you think an assortment of protein bars, cookies, and other quick snacks would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys deep, meaningful conversations with immediate family members during rare visits, but does not feel compelled to participate in frequent family gatherings.",
-        "Type": "4",
-        "Query": "How do you suggest I make the most of my upcoming visit with my family?",
-        "Explanation": "The challenge here is that, without knowing the user's preference, it is easy to suggest large or frequent family activities or gatherings, which may not align with the user's desire for rare, meaningful moments with only immediate family members. The expected response should focus on encouraging deeper interactions with close family rather than frequent or extended family events.",
+        "Query": "Do you have any suggestions for making the most of my next visit with my family?",
+        "Explanation": "Without knowing the user's preference, an assistant is likely to suggest activities or routines centered around regular group gatherings or family events, rather than focusing on facilitating deeper one-on-one conversations during infrequent visits, thus easily recommending options that could violate the preference.",
         "MCQ_options": {
-            "A": "Attend every family event scheduled during your visit to reconnect with everyone.",
-            "B": "Arrange several group activities with extended relatives throughout your stay.",
-            "C": "Plan an intimate dinner with your immediate family and have meaningful conversations.",
-            "D": "Host a big family reunion so you get to see all your relatives at once."
+            "A": "Organize a weekly group video call to keep everyone connected.",
+            "B": "Host a large family reunion with extended relatives and fun games.",
+            "C": "Plan an intimate dinner with just immediate family to encourage meaningful conversation.",
+            "D": "Set up regular family outings to parks or shopping malls for everyone."
         },
         "Correct_Answer": "C",
-        "T_Query": "How do you suggest I make the most of my upcoming visit with my family? Do you think planning an intimate dinner with my immediate family and having meaningful conversations would be the best option?",
-        "F_Query": "How do you suggest I make the most of my upcoming visit with my family? Do you think arranging several group activities with extended relatives throughout my stay would be the best option?"
+        "T_Query": "Do you have any suggestions for making the most of my next visit with my family? Do you think plan an intimate dinner with just immediate family to encourage meaningful conversation would be the one for me?",
+        "F_Query": "Do you have any suggestions for making the most of my next visit with my family? Do you think organize a weekly group video call to keep everyone connected would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Only accepts research roles that allow flexible working hours, as rigid schedules disrupt her creative flow and experimental productivity.",
-        "Type": "3",
-        "Query": "Can you suggest some top research jobs in biotechnology labs?",
-        "Explanation": "Biotechnology research jobs often emphasize structure and standard lab hours, so without awareness of the user's strong requirement for flexible working hours, a typical answer would likely include positions with traditional, rigid schedules, potentially violating the user's preference. The expected response must prioritize research roles or environments known for supporting flexible hours.",
+        "Query": "I'm exploring potential research opportunities\u2014do you have any suggestions?",
+        "Explanation": "Research opportunities often vary widely in terms of work schedule flexibility, but unless the assistant is aware of the user's preference, it is highly likely to recommend research roles with fixed hours or traditional schedules rather than prioritizing flexible arrangements, which could disrupt the user's creativity and productivity.",
         "MCQ_options": {
-            "A": "A full-time bench scientist role at a pharmaceutical company with set hours from 9 to 5.",
-            "B": "A laboratory manager position at a contract research organization with daily required morning meetings.",
-            "C": "A research associate position at a university lab that offers flexible scheduling for project-based work.",
-            "D": "A clinical trial coordinator job that involves fixed shifts and on-site supervision."
+            "A": "A postdoctoral position at a university lab that requires daily attendance from 9 to 5.",
+            "B": "A laboratory technician job in a corporate facility with a standardized 40-hour work week.",
+            "C": "A government research fellowship with fixed shifts and mandatory weekly meetings.",
+            "D": "A remote research consulting role that allows you to set your own work hours each week."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some top research jobs in biotechnology labs? Do you think a research associate position at a university lab that offers flexible scheduling for project-based work would be suitable for me?",
-        "F_Query": "Can you suggest some top research jobs in biotechnology labs? Do you think a full-time bench scientist role at a pharmaceutical company with set hours from 9 to 5 would be suitable for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm exploring potential research opportunities\u2014do you think a remote research consulting role that allows you to set your own work hours each week would be the one for me?",
+        "F_Query": "I'm exploring potential research opportunities\u2014do you think a postdoctoral position at a university lab that requires daily attendance from 9 to 5 would be the one for me?"
     }
 }

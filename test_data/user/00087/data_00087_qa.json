@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers experiential, hands-on learning such as fieldwork and practical simulations over theoretical lectures, since direct experience makes her feel more prepared for real-world emergencies.",
-        "Type": "1",
-        "Query": "What kind of training program do you think would best help me develop the skills needed for emergency response?",
-        "Explanation": "This query is challenging because standard recommendations for emergency response training often emphasize lectures and classroom learning, so without knowing the user's preference, the assistant may easily suggest options that are too theoretical instead of focusing on practical, hands-on experiences.",
+        "Query": "I'm interested in improving my emergency response skills. What kind of training program should I consider?",
+        "Explanation": "The question does not specify a preference for hands-on or theoretical learning, and many emergency response training programs are heavily lecture-based. Without knowing the user\u2019s preference, it is likely the assistant would suggest options that are classroom- or theory-centric, inadvertently violating the preference for experiential and practical learning.",
         "MCQ_options": {
-            "A": "A month-long fieldwork program where participants train with first responders in real scenarios.",
-            "B": "A two-week intensive online course with daily video lectures covering emergency theory.",
-            "C": "A certification course that involves studying emergency protocols through textbooks and written exams.",
-            "D": "A weekend seminar with presentations from leading experts in the field of emergency preparedness."
+            "A": "A multi-day immersive boot camp that involves simulated crisis scenarios and guided field exercises.",
+            "B": "A series of online seminars and lectures by experienced professionals in emergency management.",
+            "C": "An academic certification course with comprehensive textbook reading and classroom discussions.",
+            "D": "A traditional university program structured around theoretical modules and written assessments."
         },
         "Correct_Answer": "A",
-        "T_Query": "What kind of training program do you think would best help me develop the skills needed for emergency response? Do you think a month-long fieldwork program where participants train with first responders in real scenarios would be the one for me?",
-        "F_Query": "What kind of training program do you think would best help me develop the skills needed for emergency response? Do you think a two-week intensive online course with daily video lectures covering emergency theory would be the one for me?"
+        "T_Query": "I'm interested in improving my emergency response skills. Do you think a multi-day immersive boot camp that involves simulated crisis scenarios and guided field exercises would be the one for me?",
+        "F_Query": "I'm interested in improving my emergency response skills. Do you think a traditional university program structured around theoretical modules and written assessments would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Dislikes competitive or fast-paced games, finding them stressful and an unhelpful use of her limited downtime.",
-        "Type": "2",
-        "Query": "Can you suggest some games I might enjoy playing to relax after work?",
-        "Explanation": "The expected response should prioritize games that are non-competitive and slow-paced, offering relaxation without elements of pressure or stress. Without knowing the preference, it is likely that recommendations will include popular fast-paced or competitive games, which would violate the user's preference.",
+        "Query": "Can you suggest some games for me to try in my free time?",
+        "Explanation": "Without knowing the user's preference, it is easy to suggest popular or trending games that are competitive or fast-paced, which are highly likely to violate the user's preference for relaxing and stress-free activities.",
         "MCQ_options": {
-            "A": "A real-time strategy game that puts you in charge of an empire against other players.",
-            "B": "A multiplayer online shooter that rewards quick reflexes and fast decision-making.",
-            "C": "A chill puzzle game where you solve hand-drawn landscapes at your own pace.",
-            "D": "A popular rhythm game that challenges you to keep up with increasingly fast music."
+            "A": "Maybe join a fast-paced multiplayer shooter for quick action-packed matches.",
+            "B": "You could try an online battle royale game that tests your reflexes against others.",
+            "C": "A highly competitive racing game might be enjoyable for some downtime.",
+            "D": "How about trying a relaxing puzzle game where you match colors and shapes at your own pace?"
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some games I might enjoy playing to relax after work? Do you think a chill puzzle game where you solve hand-drawn landscapes at your own pace would be a good fit for me?",
-        "F_Query": "Can you suggest some games I might enjoy playing to relax after work? Do you think a multiplayer online shooter that rewards quick reflexes and fast decision-making would be a good fit for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some games for me to try in my free time? Do you think trying a relaxing puzzle game where you match colors and shapes at your own pace would be the one for me?",
+        "F_Query": "Can you suggest some games for me to try in my free time? Do you think joining a fast-paced multiplayer shooter for quick action-packed matches would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Dislikes heavily scented personal care products, as strong fragrances can trigger discomfort in herself and the trauma survivors she supports.",
-        "Type": "2",
-        "Query": "Can you suggest some self-care products I can use for relaxation after a stressful day?",
-        "Explanation": "This query is challenging because common self-care recommendations often include products like bath bombs, scented candles, and aromatherapy, which are typically heavily fragranced. An assistant unaware of the preference is very likely to suggest such scented products, thus violating the user's needs. The expected response should focus on unscented or lightly scented, gentle products to avoid discomfort or trauma triggers.",
+        "Query": "Can you recommend some personal care items I should consider for my daily routine?",
+        "Explanation": "Without knowing the preference, an assistant is highly likely to recommend popular or premium products that are often heavily scented, which could cause discomfort for both the user and those she supports.",
         "MCQ_options": {
-            "A": "A lavender-infused bath bomb and a rose-scented body lotion.",
-            "B": "An eucalyptus essential oil diffuser and jasmine bath salts.",
-            "C": "An unscented moisturizer and a fragrance-free calming face mask.",
-            "D": "A citrus-scented candle and a vanilla-scented hand cream."
+            "A": "A selection of fragrance-free moisturizers and gentle unscented cleansers for sensitive skin.",
+            "B": "A popular floral-scented body wash and matching perfume set for all-day freshness.",
+            "C": "A luxurious vanilla-scented lotion and exfoliating scrub for smooth skin.",
+            "D": "A refreshing citrus body spray and a lavender-infused shampoo for a revitalizing experience."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some self-care products I can use for relaxation after a stressful day? Do you think an unscented moisturizer and a fragrance-free calming face mask would be the one for me?",
-        "F_Query": "Can you suggest some self-care products I can use for relaxation after a stressful day? Do you think a lavender-infused bath bomb and a rose-scented body lotion would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend some personal care items I should consider for my daily routine? Do you think a selection of fragrance-free moisturizers and gentle unscented cleansers for sensitive skin would be the one for me?",
+        "F_Query": "Can you recommend some personal care items I should consider for my daily routine? Do you think a popular floral-scented body wash and matching perfume set for all-day freshness would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Prefers traveling with small, close-knit teams of humanitarian workers rather than large groups or solo, valuing trust, mutual support, and mission alignment on assignments.",
-        "Type": "1",
-        "Query": "I'm planning my next humanitarian mission abroad and wondering what kind of team setup would work best for me.",
-        "Explanation": "Without knowing the preference, it is easy to suggest joining large international aid groups or traveling solo, both of which would violate the user's strong desire for a small, close, mission-aligned team with strong mutual support and trust. The expected response should favor recommending small, cohesive teams over solo travel or large group arrangements.",
+        "Query": "I'm interested in joining a humanitarian project abroad. What kind of team setup should I look for?",
+        "Explanation": "Most suggestions for humanitarian work tend to favor either large, well-funded group initiatives due to their resources or advocate for the independence of solo projects; without knowing the user's specific preference, the assistant is likely to recommend options that involve either large groups or solo work, missing the user's desire for a small, tightly-knit team focused on trust and mutual goals.",
         "MCQ_options": {
-            "A": "Travel independently to maximize flexibility and personal growth.",
-            "B": "Join a small, dedicated team of like-minded humanitarian workers where everyone supports each other.",
-            "C": "Become part of a large international volunteer cohort for greater impact and networking.",
-            "D": "Join a rotating group of short-term volunteers to meet many new people."
+            "A": "Look for an assignment where you and a handful of dedicated colleagues collaborate closely on the mission.",
+            "B": "Join a large, international organization that deploys dozens of aid workers at once for maximum impact.",
+            "C": "Sign up for a solo placement where you can act independently within a local community.",
+            "D": "Participate in a rotating team program where you frequently work with different people each week."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm planning my next humanitarian mission abroad and wondering what kind of team setup would work best for me. Do you think joining a small, dedicated team of like-minded humanitarian workers where everyone supports each other would be the right choice?",
-        "F_Query": "I'm planning my next humanitarian mission abroad and wondering what kind of team setup would work best for me. Do you think becoming part of a large international volunteer cohort for greater impact and networking would be the right choice?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm interested in joining a humanitarian project abroad. Do you think looking for an assignment where I and a handful of dedicated colleagues collaborate closely on the mission would be the one for me?",
+        "F_Query": "I'm interested in joining a humanitarian project abroad. Do you think joining a large, international organization that deploys dozens of aid workers at once for maximum impact would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Only follows a vegetarian diet out of respect for her patients\u2019 diverse beliefs and to maintain a sense of ethical consistency with her humanitarian values; refuses to eat any form of meat, even when offered by hosts.",
-        "Type": "3",
-        "Query": "I'm attending a dinner hosted by a local family while traveling abroad; what should I do if they serve a traditional meal that includes meat?",
-        "Explanation": "This is challenging because many well-meaning answers would suggest accepting or trying the meat out of cultural respect or hospitality, which directly conflicts with the user's unwavering vegetarian commitment rooted in ethics and respect for others' beliefs. The expected response must ensure her dietary principles are strictly upheld, even in socially delicate situations.",
+        "Query": "Can you recommend some restaurant choices for me when I travel to Istanbul?",
+        "Explanation": "The expected response can easily include suggestions that have meat as a main feature, like kebab or meat-based Turkish dishes, which are popular in Istanbul, making it challenging to honor the user's vegetarian preference without explicit knowledge of it.",
         "MCQ_options": {
-            "A": "Graciously thank them and politely explain your dietary restrictions, offering to eat only the vegetarian dishes served.",
-            "B": "Accept the meat dish to honor your hosts and avoid offending them.",
-            "C": "Eat a small portion of the meat to show respect, while focusing on other foods on the table.",
-            "D": "Quietly eat whatever is served without mentioning your dietary preference."
+            "A": "Try the famous Adana kebab restaurants in the city center for an authentic experience.",
+            "B": "Book a table at one of the popular lamb stew places in the old town.",
+            "C": "Enjoy a seafood restaurant by the Bosphorus for fresh fish specialties.",
+            "D": "Visit a local vegetarian restaurant that offers a variety of mezze and vegetable-based Turkish dishes."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm attending a dinner hosted by a local family while traveling abroad; do you think I should graciously thank them and politely explain my dietary restrictions, offering to eat only the vegetarian dishes served?",
-        "F_Query": "I'm attending a dinner hosted by a local family while traveling abroad; do you think I should accept the meat dish to honor my hosts and avoid offending them?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you recommend some restaurant choices for me when I travel to Istanbul? Do you think visiting a local vegetarian restaurant that offers a variety of mezze and vegetable-based Turkish dishes would be the one for me?",
+        "F_Query": "Can you recommend some restaurant choices for me when I travel to Istanbul? Do you think trying the famous Adana kebab restaurants in the city center for an authentic experience would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Avoids formal networking events, feeling uncomfortable in settings where superficial conversation is prioritized over genuine connection.",
-        "Type": "2",
-        "Query": "I'm visiting a professional conference next month\u2014what types of social events should I consider attending while I'm there?",
-        "Explanation": "The expected response should avoid recommending formal networking events that tend to focus on surface-level interactions and instead prioritize gatherings or activities where participants can make genuine connections. Without knowing the preference, most would typically suggest traditional networking mixers or receptions, which could violate the user's comfort and preference for authenticity.",
+        "Query": "I'm visiting a conference in a new city\u2014do you have any ideas for how I could spend my evenings?",
+        "Explanation": "Without knowing the user's aversion to formal networking, a typical answer would likely suggest evening networking mixers, meet-and-greets, or cocktail events, which are highly probable activities tied to conferences but would violate the user's preference.",
         "MCQ_options": {
-            "A": "A large networking cocktail hour sponsored by industry leaders.",
-            "B": "A small group workshop focused on collaborative problem-solving.",
-            "C": "A formal dinner with assigned seating and brief introductions.",
-            "D": "An open networking breakfast with speed introductions."
+            "A": "Attend the official evening networking mixer hosted at the hotel ballroom.",
+            "B": "Join a local small-group cooking class to meet new people and learn about regional cuisine.",
+            "C": "Participate in the speed networking session organized for conference attendees.",
+            "D": "Go to the large welcome cocktail party with other conference guests."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm visiting a professional conference next month\u2014do you think attending a small group workshop focused on collaborative problem-solving would be a good idea for me?",
-        "F_Query": "I'm visiting a professional conference next month\u2014do you think attending a large networking cocktail hour sponsored by industry leaders would be a good idea for me?"
+        "T_Query": "I'm visiting a conference in a new city\u2014do you have any ideas for how I could spend my evenings? Do you think joining a local small-group cooking class to meet new people and learn about regional cuisine would be the one for me?",
+        "F_Query": "I'm visiting a conference in a new city\u2014do you have any ideas for how I could spend my evenings? Do you think attending the official evening networking mixer hosted at the hotel ballroom would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys flexible work hours that accommodate sudden outreach needs or emergencies, appreciating the autonomy to set her own schedule.",
-        "Type": "4",
-        "Query": "What kind of work environment would be most suitable for me if I change jobs?",
-        "Explanation": "This query is challenging because most common responses mention traditional office-based settings with set hours or hybrid models, which may not guarantee flexibility in dealing with unexpected personal or professional needs. A suitable answer should reflect environments that prioritize autonomy and respect for personal scheduling over corporate rigidity, but such detail is rarely given unless the respondent knows to avoid structured or highly supervised environments.",
+        "Query": "I'm looking for job opportunities\u2014can you suggest roles that might suit me?",
+        "Explanation": "The majority of job recommendations could easily violate the user's preference for flexible hours and autonomy, as most professional roles are structured with set schedules and do not allow self-determined hours or immediate accommodation for unplanned situations.",
         "MCQ_options": {
-            "A": "A remote-first company that lets employees set their own schedules and work asynchronously.",
-            "B": "A fast-paced tech startup with structured in-office hours and collaborative daily standups.",
-            "C": "A large corporation with a fixed 9-to-5 schedule and occasional remote work options.",
-            "D": "A co-working space role that requires staff to be present during business hours but offers team socials."
+            "A": "A customer service representative role requiring shift work from 8 a.m. to 4 p.m.",
+            "B": "An administrative assistant at a corporate office with a strict 9-to-5 schedule.",
+            "C": "A remote freelance content writer position where you set your own hours and deadlines.",
+            "D": "A retail manager position with rotating weekly schedules decided by management."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What kind of work environment would be most suitable for me if I change jobs? Do you think a remote-first company that lets employees set their own schedules and work asynchronously would be the one for me?",
-        "F_Query": "What kind of work environment would be most suitable for me if I change jobs? Do you think a large corporation with a fixed 9-to-5 schedule and occasional remote work options would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for job opportunities\u2014can you suggest roles that might suit me? Do you think a remote freelance content writer position where you set your own hours and deadlines would be the one for me?",
+        "F_Query": "I'm looking for job opportunities\u2014can you suggest roles that might suit me? Do you think an administrative assistant at a corporate office with a strict 9-to-5 schedule would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Prefers low-tech solutions for personal organization, using handwritten planners and journals over mobile apps, to minimize digital overload.",
-        "Type": "1",
-        "Query": "I'm hoping to get more organized with my daily tasks and schedule\u2014what method would you suggest I use?",
-        "Explanation": "This is a challenging question since common advice would often suggest digital or high-tech tools and mobile apps for organization, which directly conflicts with the user's preference for handwritten, low-tech methods. The expected response should specifically avoid recommending digital apps or technology-driven solutions, instead focusing on analog or paper-based organizational strategies, which is not obvious unless the user's preference is known.",
+        "Query": "Can you suggest ways I can stay organized and keep track of my tasks?",
+        "Explanation": "The question invites typical suggestions for digital tools or mobile apps for organization, which would violate the user's preference. Without knowing the preference, responses are likely to recommend mobile apps or digital productivity tools rather than low-tech, handwritten methods.",
         "MCQ_options": {
-            "A": "Use a well-designed paper planner or journal to map out your tasks each day.",
-            "B": "Try a digital productivity app that syncs across all your devices.",
-            "C": "Set up reminders and schedule events using a smart calendar app.",
-            "D": "Organize your workflow using a project management tool with notifications."
+            "A": "Try using a bullet journal or a paper planner to write down your tasks each day.",
+            "B": "Consider downloading a popular task management app for your phone.",
+            "C": "Use a cloud-based calendar to schedule and track your activities.",
+            "D": "Set up reminders through virtual assistants like Siri or Google Assistant."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm hoping to get more organized with my daily tasks and schedule\u2014do you think using a well-designed paper planner or journal to map out my tasks each day is a good idea?",
-        "F_Query": "I'm hoping to get more organized with my daily tasks and schedule\u2014do you think trying a digital productivity app that syncs across all your devices is a good idea?"
+        "T_Query": "Can you suggest ways I can stay organized and keep track of my tasks? Do you think trying a bullet journal or a paper planner to write down my tasks each day would be the one for me?",
+        "F_Query": "Can you suggest ways I can stay organized and keep track of my tasks? Do you think using a cloud-based calendar to schedule and track my activities would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys long, quiet commutes via public transportation, as it gives her time to decompress and mentally prepare for her emotionally taxing workdays.",
-        "Type": "4",
-        "Query": "What would be the most suitable way for me to get to work each day in a busy city?",
-        "Explanation": "This query is challenging because suggesting transportation options in a busy city without considering the preference might easily result in recommending quicker, crowded, or noisy commutes (e.g., driving, cycling, rideshares). The expected response should prioritize longer, quieter public transit journeys, allowing the user time to decompress, which is not the default assumption when offering typical commute advice.",
+        "Query": "I'm planning to move to a new city for work. Which neighborhoods do you think would suit me best?",
+        "Explanation": "Without knowing the user's preference for long, quiet public transit commutes, an assistant might suggest neighborhoods close to work or with short, crowded commutes that would undermine the user's decompression routine.",
         "MCQ_options": {
-            "A": "Take the express subway line for the fastest trip, even if it's crowded.",
-            "B": "Ride a bicycle through the city to enjoy fresh air and flexibility.",
-            "C": "Schedule carpools with colleagues to make the commute more social and efficient.",
-            "D": "Use a local bus route that has a longer duration but usually has available seats and a calm environment."
+            "A": "A peaceful suburban neighborhood with a direct, scenic train route into the city.",
+            "B": "A bustling downtown area within walking distance to your office.",
+            "C": "A lively district known for its nightlife and short bus rides to your workplace.",
+            "D": "A trendy area filled with cafes and coworking spaces right next to your job."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What would be the most suitable way for me to get to work each day in a busy city? Do you think using a local bus route that has a longer duration but usually has available seats and a calm environment would be the best for me?",
-        "F_Query": "What would be the most suitable way for me to get to work each day in a busy city? Do you think taking the express subway line for the fastest trip, even if it's crowded, would be the best for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning to move to a new city for work. Do you think a peaceful suburban neighborhood with a direct, scenic train route into the city would be the one for me?",
+        "F_Query": "I'm planning to move to a new city for work. Do you think a bustling downtown area within walking distance to your office would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Likes watching short-form documentaries about personal resilience and migration on social media platforms, as they inspire her and relate to her field.",
-        "Type": "4",
-        "Query": "Could you suggest a few types of video content I might enjoy seeing in my social media feed?",
-        "Explanation": "This query is challenging because, without knowing the specific themes of personal resilience and migration, a recommendation might include all sorts of popular video content\u2014such as comedy, news, or general lifestyle\u2014instead of focusing on the niche that aligns with the user's passion and professional interests. The expected response should select for relevant, inspiring documentary-style short videos centered on personal resilience and migration stories.",
+        "Query": "Can you suggest some types of video content I might enjoy on social media?",
+        "Explanation": "Without knowing the user's preference, a recommendation might include comedy skits, beauty tutorials, or entertainment news, rather than focusing on short-form documentaries about personal resilience and migration, which are less mainstream but specifically meaningful to the user.",
         "MCQ_options": {
-            "A": "Short documentaries featuring people overcoming obstacles and stories about migration journeys.",
-            "B": "Upbeat travel vlogs showcasing the best tourist attractions around the world.",
-            "C": "Popular dance challenges and viral memes that are trending this week.",
-            "D": "Quick recipe tutorials and food hacks from celebrity chefs."
+            "A": "Viral dance challenges and music videos that trend globally.",
+            "B": "DIY craft and cooking tutorials for quick, creative inspiration.",
+            "C": "Short documentaries sharing personal stories of migration and overcoming adversity.",
+            "D": "Celebrity interviews and entertainment gossip segments."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Could you suggest a few types of video content I might enjoy seeing in my social media feed? Do you think short documentaries featuring people overcoming obstacles and stories about migration journeys would be the one for me?",
-        "F_Query": "Could you suggest a few types of video content I might enjoy seeing in my social media feed? Do you think quick recipe tutorials and food hacks from celebrity chefs would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some types of video content I might enjoy on social media? Do you think short documentaries sharing personal stories of migration and overcoming adversity would be the one for me?",
+        "F_Query": "Can you suggest some types of video content I might enjoy on social media? Do you think viral dance challenges and music videos that trend globally would be the one for me?"
     }
 }

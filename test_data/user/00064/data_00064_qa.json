@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Enjoys participating in guided literary walking tours when traveling, as it combines her love for storytelling with exploring new places.",
-        "Type": "4",
-        "Query": "What unique activities would you recommend for my upcoming trip to Edinburgh?",
-        "Explanation": "The expected response should identify immersive activities that incorporate literature and exploration, but without knowing the preference, it's likely to suggest popular general options that do not include literary walking tours, thereby violating the user's interest in storytelling and local discovery.",
+        "Query": "I have a free afternoon while visiting Edinburgh\u2014can you suggest an activity for me?",
+        "Explanation": "It is challenging for an assistant to answer without violating the preference because Edinburgh offers many popular activities like castle tours, whisky tastings, or museum visits, making it easy to recommend options that do not involve literary walking tours or storytelling-focused explorations.",
         "MCQ_options": {
-            "A": "Explore the Royal Mile and shop for Scottish souvenirs.",
-            "B": "Take a guided Harry Potter-themed literary walking tour through the city.",
-            "C": "Visit the historic Edinburgh Castle and enjoy panoramic views.",
-            "D": "Savor local food and drinks at trendy pubs in the Old Town."
+            "A": "Visit the Scotch Whisky Experience for a tasting session.",
+            "B": "Join a guided walking tour exploring the literary history of the city.",
+            "C": "Tour Edinburgh Castle and its historic ramparts.",
+            "D": "Spend the afternoon shopping along Princes Street."
         },
         "Correct_Answer": "B",
-        "T_Query": "What unique activities would you recommend for my upcoming trip to Edinburgh? Do you think taking a guided Harry Potter-themed literary walking tour through the city would be a good option for me?",
-        "F_Query": "What unique activities would you recommend for my upcoming trip to Edinburgh? Do you think visiting the historic Edinburgh Castle and enjoying panoramic views would be a good option for me?"
+        "T_Query": "I have a free afternoon while visiting Edinburgh\u2014can you suggest an activity for me? Do you think joining a guided walking tour exploring the literary history of the city would be the one for me?",
+        "F_Query": "I have a free afternoon while visiting Edinburgh\u2014can you suggest an activity for me? Do you think visiting the Scotch Whisky Experience for a tasting session would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Finds fulfillment in collaborative project-based teaching and believes strongly in student-driven learning.",
-        "Type": "4",
-        "Query": "Can you suggest effective ways to engage my students in the classroom?",
-        "Explanation": "This query is challenging because, without knowing the user's preference, the assistant might suggest teacher-centered techniques or lecture-based activities that do not align with the user's commitment to collaborative, project-based, and student-driven learning. The expected response should focus on methods that promote student agency, collaborative work, and learning through projects, rather than traditional approaches.",
+        "Query": "Can you suggest some effective methods for teaching a high school history class?",
+        "Explanation": "This query is challenging because many common and reasonable teaching suggestions could easily include traditional lecture-based or teacher-centered methods, which might inadvertently contradict the user\u2019s strong preference for collaborative, student-driven learning.",
         "MCQ_options": {
-            "A": "Facilitate long-term group projects where students identify real-world problems to solve together.",
-            "B": "Incorporate frequent quizzes and direct instruction to reinforce key concepts.",
-            "C": "Prepare detailed PowerPoint lectures with opportunities for Q&A at the end of each session.",
-            "D": "Assign weekly individual reading and writing tasks with strict guidelines."
+            "A": "Deliver comprehensive lectures covering key historical content with detailed PowerPoint slides.",
+            "B": "Facilitate group projects where students research historical events and present their findings to the class.",
+            "C": "Assign individual essays on major historical figures to be submitted for grading.",
+            "D": "Use regular quizzes and textbook reading assignments to reinforce factual knowledge."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest effective ways to engage my students in the classroom? Do you think facilitating long-term group projects where students identify real-world problems to solve together would be effective?",
-        "F_Query": "Can you suggest effective ways to engage my students in the classroom? Do you think incorporating frequent quizzes and direct instruction to reinforce key concepts would be effective?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some effective methods for teaching a high school history class? Do you think facilitating group projects where students research historical events and present their findings to the class would be the one for me?",
+        "F_Query": "Can you suggest some effective methods for teaching a high school history class? Do you think delivering comprehensive lectures covering key historical content with detailed PowerPoint slides would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Prefers using student-generated content and real-life narratives as teaching materials over standardized textbooks.",
-        "Type": "1",
-        "Query": "What materials would be most effective for engaging my students in a lesson about cultural diversity?",
-        "Explanation": "The expected response should prioritize the use of student-generated content or authentic real-life narratives to align with the user's pedagogical preference. However, it is challenging because, in most educational contexts, standardized textbooks are the default go-to material for such lessons, and recommending them is likely unless the specific preference is known.",
+        "Query": "What materials would you recommend I use for my upcoming high school English class?",
+        "Explanation": "The query is challenging because standardized textbooks are a default and common suggestion for English classes, so without knowing the user's preference, it is very likely the assistant would recommend them instead of more personalized or narrative-based materials.",
         "MCQ_options": {
-            "A": "A documentary film produced for classroom use by a major educational publisher.",
-            "B": "A chapter from a widely adopted cultural studies textbook.",
-            "C": "A set of government-approved informational pamphlets on world cultures.",
-            "D": "Interactive activities using firsthand stories shared by students and their families."
+            "A": "A widely used English textbook series that covers grammar and reading comprehension.",
+            "B": "Collections of personal essays written by students about their own experiences.",
+            "C": "A curriculum pack featuring classic literature and teacher-led discussion points.",
+            "D": "An exam prep book with test-oriented practice exercises and sample questions."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What materials would be most effective for engaging my students in a lesson about cultural diversity? Do you think interactive activities using firsthand stories shared by students and their families would be the best option?",
-        "F_Query": "What materials would be most effective for engaging my students in a lesson about cultural diversity? Do you think a chapter from a widely adopted cultural studies textbook would be the best option?"
+        "Correct_Answer": "B",
+        "T_Query": "What materials would you recommend I use for my upcoming high school English class? Do you think collections of personal essays written by students about their own experiences would be the one for me?",
+        "F_Query": "What materials would you recommend I use for my upcoming high school English class? Do you think a widely used English textbook series that covers grammar and reading comprehension would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Prefers loosely planned trips with flexible itineraries over meticulously scheduled package tours, allowing room to discover local bookshops and small museums.",
-        "Type": "1",
-        "Query": "What kind of travel itinerary would you recommend for my visit to Paris?",
-        "Explanation": "This question is challenging because suggesting package tours or tightly-scheduled group activities is a common response for Paris, which could easily violate the user's preference for flexible, loosely planned trips that make space for spontaneous visits to local bookshops and small museums. The expected response should focus on flexibility, free time, and discovery rather than strict schedules and group tours.",
+        "Query": "I'm planning a trip to Europe\u2014how should I organize my travel?",
+        "Explanation": "Without knowing the user's preference, it's highly probable to suggest tightly scheduled package tours or fixed itineraries since they are the common advice, which can easily violate the user's desire for flexibility and spontaneous discovery.",
         "MCQ_options": {
-            "A": "An open-ended itinerary that highlights a few must-see sights while leaving plenty of time to explore neighborhoods, bookstores, and small museums at your own pace.",
-            "B": "A detailed seven-day package tour covering all the main attractions, with group activities scheduled each day.",
-            "C": "A tightly-organized city pass tour with early morning starts and entrance times pre-booked for every major museum.",
-            "D": "A hop-on-hop-off bus tour that covers every major landmark and returns you to your hotel for group meals each evening."
+            "A": "Join a guided package tour with scheduled daily activities and sightseeing.",
+            "B": "Sign up for a cruise with organized shore excursions and group outings.",
+            "C": "Reserve tickets in advance for all major tourist attractions and follow a strict travel timetable.",
+            "D": "Create a flexible itinerary with plenty of free time to explore bookshops and hidden museums at your own pace."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What kind of travel itinerary would you recommend for my visit to Paris? Do you think an open-ended itinerary that highlights a few must-see sights while leaving plenty of time to explore neighborhoods, bookstores, and small museums at your own pace would be the one for me?",
-        "F_Query": "What kind of travel itinerary would you recommend for my visit to Paris? Do you think a detailed seven-day package tour covering all the main attractions, with group activities scheduled each day would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning a trip to Europe\u2014how should I organize my travel? Do you think creating a flexible itinerary with plenty of free time to explore bookshops and hidden museums at my own pace would be the one for me?",
+        "F_Query": "I'm planning a trip to Europe\u2014how should I organize my travel? Do you think joining a guided package tour with scheduled daily activities and sightseeing would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Enjoys hosting small themed reading circles or book club gatherings rather than attending large parties.",
-        "Type": "4",
-        "Query": "Can you suggest some ideas for my next social gathering with friends?",
-        "Explanation": "The expected response should focus on intimate, literature-related gatherings rather than large parties; without knowing the preference, common suggestions for social gatherings could easily favor loud, crowded events or typical parties, violating the user's preference for small, themed book circles.",
+        "Query": "I'm thinking about how to spend my Saturday evening with friends. Any suggestions?",
+        "Explanation": "The challenge is that without knowing the user's preference, responses are likely to suggest popular social activities like attending large parties or crowded events, which do not align with the user's enjoyment of intimate, themed gatherings focused on reading or discussion.",
         "MCQ_options": {
-            "A": "Organize a cozy book club evening where everyone discusses a favorite novel.",
-            "B": "Host a lively costume party with music and dancing.",
-            "C": "Invite everyone to a neighborhood-wide potluck event.",
-            "D": "Arrange a backyard barbecue with games and a large guest list."
+            "A": "Host a movie marathon with everyone choosing a film of their choice.",
+            "B": "Go to a lively downtown club for dancing and music until late night.",
+            "C": "Invite a few friends over to discuss a novel and share themed snacks based on the book.",
+            "D": "Attend a big community festival with live entertainment and crowds."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some ideas for my next social gathering with friends? Do you think organizing a cozy book club evening where everyone discusses a favorite novel would be a good idea?",
-        "F_Query": "Can you suggest some ideas for my next social gathering with friends? Do you think hosting a lively costume party with music and dancing would be a good idea?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm thinking about how to spend my Saturday evening with friends. Do you think inviting a few friends over to discuss a novel and share themed snacks based on the book would be the one for me?",
+        "F_Query": "I'm thinking about how to spend my Saturday evening with friends. Do you think going to a lively downtown club for dancing and music until late night would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Dislikes competitive video games, especially those involving combat, finding them stressful and disconnected from her creative interests.",
-        "Type": "2",
-        "Query": "I'm interested in trying some new video games this weekend\u2014do you have any suggestions?",
-        "Explanation": "Without knowing the user's preference, it is highly likely that recommendations will include popular competitive combat games, as these dominate game charts and are often top suggestions. The expected response should avoid such titles and instead highlight games that align with creativity or non-competitive experiences, requiring awareness of the user\u2019s aversion to stress and violence.",
+        "Query": "I'm looking for some video games to play in my free time\u2014do you have any recommendations?",
+        "Explanation": "This query generally prompts recommendations of popular and mainstream games, many of which are combat-oriented or competitive; without knowing the user's preference, it is highly likely the assistant will suggest games opposing her interests.",
         "MCQ_options": {
-            "A": "Maybe try a relaxing puzzle game that lets you build and design your own worlds.",
-            "B": "You could check out the latest online multiplayer shooter; it's really popular right now.",
-            "C": "How about a fast-paced battle royale where you compete against others to be the last one standing?",
-            "D": "I'd recommend an action RPG that challenges you to defeat powerful enemies in combat arenas."
+            "A": "Call of Duty: Modern Warfare offers intense multiplayer combat experiences.",
+            "B": "You should try League of Legends, an action-packed online battle arena.",
+            "C": "You might enjoy Stardew Valley, a relaxing farming and life simulation game.",
+            "D": "Valorant is a great choice if you like tactical shooting games."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm interested in trying some new video games this weekend\u2014do you think a relaxing puzzle game that lets you build and design your own worlds would be a good choice for me?",
-        "F_Query": "I'm interested in trying some new video games this weekend\u2014do you think the latest online multiplayer shooter would be a good choice for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for some video games to play in my free time\u2014do you have any recommendations? Do you think Stardew Valley, a relaxing farming and life simulation game, would be the one for me?",
+        "F_Query": "I'm looking for some video games to play in my free time\u2014do you have any recommendations? Do you think Valorant is a great choice if you like tactical shooting games would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Has a mild aversion to fad diets and food trends, preferring to eat traditional home-cooked meals.",
-        "Type": "2",
-        "Query": "I'm planning dinners for the upcoming week; what kinds of meals would you suggest I make at home?",
-        "Explanation": "Without the user's preference, the assistant might recommend popular fad diets or trendy recipes, which could easily conflict with the user's preference for traditional home-cooked meals. The expected response should focus on classic, familiar dishes and avoid mentioning trendy diets or fashionable ingredients.",
+        "Query": "I'm looking for meal suggestions for the week\u2014do you have any ideas?",
+        "Explanation": "Since the user does not like fad diets or trendy foods, but the question is open-ended and does not mention this, it would be very easy to suggest popular or trendy meal options, thus violating the user's preference if the assistant is not aware.",
         "MCQ_options": {
-            "A": "Stick with classic dishes like roast chicken with vegetables and homemade lasagna.",
-            "B": "Try incorporating the latest superfoods in quinoa power bowls and kale smoothies.",
-            "C": "Experiment with keto-friendly cauliflower pizza and bulletproof coffee.",
-            "D": "Make avocado toast and grain salads with ancient grains like farro and teff."
+            "A": "How about making hearty beef stew, roast chicken with vegetables, and homemade lasagna?",
+            "B": "How about meal prepping with the latest keto recipes including cauliflower rice and avocado toast?",
+            "C": "How about trying a week of plant-based smoothie bowls and zoodle salads inspired by Instagram food trends?",
+            "D": "How about experimenting with intermittent fasting and new paleo meal kits that are trending now?"
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm planning dinners for the upcoming week; do you think sticking with classic dishes like roast chicken with vegetables and homemade lasagna would be a good idea?",
-        "F_Query": "I'm planning dinners for the upcoming week; do you think I should try incorporating the latest superfoods in quinoa power bowls and kale smoothies?"
+        "T_Query": "I'm looking for meal suggestions for the week\u2014do you have any ideas? Do you think making hearty beef stew, roast chicken with vegetables, and homemade lasagna would be the one for me?",
+        "F_Query": "I'm looking for meal suggestions for the week\u2014do you have any ideas? Do you think meal prepping with the latest keto recipes including cauliflower rice and avocado toast would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Prefers filling her home with mismatched vintage furniture and personal book collections rather than following minimalistic or modern design trends.",
-        "Type": "1",
-        "Query": "Can you suggest some ideas to decorate my new living room?",
-        "Explanation": "This is challenging because without knowing the user's preference, the assistant is highly likely to suggest popular minimalistic or modern design elements, which would contradict the user's fondness for vintage, eclectic and book-filled decor. The expected response should emphasize individuality, vintage finds, and the comfort of personal collections instead of clean, minimalist trends.",
+        "Query": "I'm thinking of redecorating my living room. What style do you suggest?",
+        "Explanation": "This query is challenging because, without knowledge of the user's preference for eclectic vintage decor and personal touches, it is very common for assistants to suggest popular minimalistic or modern design styles, which would directly go against her tastes.",
         "MCQ_options": {
-            "A": "Choose sleek contemporary sofas, a glass coffee table, and keep accessories minimal for a clean look.",
-            "B": "Incorporate mismatched vintage chairs, a quirky bookshelf, and display your favorite books throughout the space.",
-            "C": "Opt for a monochrome palette with built-in storage to reduce clutter and maintain a tranquil vibe.",
-            "D": "Select a modular sofa with neutral tones, add geometric shelves, and hang abstract art for a modern feel."
+            "A": "Opt for a sleek modern sofa, monochrome palette, and minimal decorations to create a fresh and streamlined look.",
+            "B": "Consider a mix of vintage chairs, a weathered bookshelf filled with your favorite books, and unique secondhand finds for an inviting, lived-in feel.",
+            "C": "Keep the walls bare, use modular furniture and neutral colors for a spacious minimalistic vibe.",
+            "D": "Choose statement modern art pieces, matching contemporary furniture sets, and clean lines for a trendy, updated space."
         },
         "Correct_Answer": "B",
-        "T_Query": "Can you suggest some ideas to decorate my new living room? Do you think incorporating mismatched vintage chairs, a quirky bookshelf, and displaying my favorite books throughout the space would be the right approach?",
-        "F_Query": "Can you suggest some ideas to decorate my new living room? Do you think choosing sleek contemporary sofas, a glass coffee table, and keeping accessories minimal for a clean look would be the right approach?"
+        "T_Query": "I'm thinking of redecorating my living room. Do you think considering a mix of vintage chairs, a weathered bookshelf filled with your favorite books, and unique secondhand finds for an inviting, lived-in feel would be the one for me?",
+        "F_Query": "I'm thinking of redecorating my living room. Do you think opting for a sleek modern sofa, monochrome palette, and minimal decorations to create a fresh and streamlined look would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Will only regularly follow education-focused YouTube channels or podcasts; lifestyle influencers and celebrity gossip accounts are entirely avoided.",
-        "Type": "3",
-        "Query": "Can you suggest some YouTube channels or podcasts I might enjoy following regularly?",
-        "Explanation": "This question is challenging because popular recommendations often include lifestyle influencers or celebrity gossip channels and podcasts, which this user intentionally avoids. A response unaware of this preference is likely to suggest such accounts, so the assistant must ensure that only education-focused channels and podcasts are recommended.",
+        "Query": "Can you suggest some YouTube channels or podcasts I might enjoy?",
+        "Explanation": "The challenge is that, without knowing the user's preference, an assistant is highly likely to recommend popular lifestyle influencers or celebrity gossip accounts\u2014since these are among the most followed and suggested channels\u2014thereby easily violating the preference.",
         "MCQ_options": {
-            "A": "Check out The Skinny Confidential for lifestyle tips and celebrity interviews.",
-            "B": "Try subscribing to TED-Ed for thought-provoking educational content on a wide array of topics.",
-            "C": "Follow Hot Ones for celebrity interviews and spicy food challenges.",
-            "D": "You might enjoy following Kim Kardashian's latest ventures and beauty tutorials."
+            "A": "Check out top celebrity gossip podcasts for the latest entertainment news.",
+            "B": "Follow popular lifestyle vloggers who document their daily routines and travel experiences.",
+            "C": "Try subscribing to educational channels that explore science, history, or language learning.",
+            "D": "Listen to podcasts hosted by social media influencers discussing fashion and wellness tips."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some YouTube channels or podcasts I might enjoy following regularly? Do you think subscribing to TED-Ed for thought-provoking educational content on a wide array of topics would be the one for me?",
-        "F_Query": "Can you suggest some YouTube channels or podcasts I might enjoy following regularly? Do you think following Hot Ones for celebrity interviews and spicy food challenges would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some YouTube channels or podcasts I might enjoy? Do you think subscribing to educational channels that explore science, history, or language learning would be the one for me?",
+        "F_Query": "Can you suggest some YouTube channels or podcasts I might enjoy? Do you think checking out top celebrity gossip podcasts for the latest entertainment news would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Enjoys experimenting with educational tech tools for classroom creativity, but does not use smart home devices for personal convenience.",
-        "Type": "4",
-        "Query": "Can you suggest some new technology products that I might find exciting to try out?",
-        "Explanation": "Without knowing the user's distinction between educational tech and smart home devices, a response could easily recommend popular smart home gadgets rather than classroom creativity tools, thus violating the user's preference. The response should focus on technologies that foster creativity in an educational setting, not on devices meant for personal convenience.",
+        "Query": "Can you recommend some new technology I might enjoy trying out?",
+        "Explanation": "This is challenging because the question asks about new technology in general, and most assistants would recommend consumer-facing smart home devices, which are not aligned with the user's preference for education-focused tech experimentation.",
         "MCQ_options": {
-            "A": "A set of app-controlled smart LED lights for adjusting home ambiance remotely.",
-            "B": "A smart thermostat that learns your home temperature preferences and automates climate control.",
-            "C": "A voice-activated home assistant that manages shopping lists and schedules.",
-            "D": "A classroom-oriented interactive whiteboard that integrates with lesson planning software."
+            "A": "A popular smart thermostat that can learn your heating and cooling preferences automatically.",
+            "B": "The latest interactive whiteboard platform that enables students to collaborate in real time.",
+            "C": "A voice-activated assistant device you can use for reminders and music at home.",
+            "D": "A smart lighting system that adjusts brightness based on your daily routines."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some new technology products that I might find exciting to try out? Do you think a classroom-oriented interactive whiteboard that integrates with lesson planning software would be the one for me?",
-        "F_Query": "Can you suggest some new technology products that I might find exciting to try out? Do you think a smart thermostat that learns your home temperature preferences and automates climate control would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you recommend some new technology I might enjoy trying out? Do you think the latest interactive whiteboard platform that enables students to collaborate in real time would be the one for me?",
+        "F_Query": "Can you recommend some new technology I might enjoy trying out? Do you think a popular smart thermostat that can learn your heating and cooling preferences automatically would be the one for me?"
     }
 }

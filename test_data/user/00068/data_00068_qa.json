@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Feels uninterested in competitive multiplayer video games and prefers not to engage in any sort of virtual competition, associating them with unnecessary stress and distraction.",
-        "Type": "2",
-        "Query": "Can you suggest some video games I might enjoy playing in my free time?",
-        "Explanation": "This is a challenging query because recommending video games without awareness of the user's aversion to competitive multiplayer titles can easily lead to suggestions of popular games that feature competitive online modes, thus violating the user's preference for relaxed, non-competitive experiences. The expected response should prioritize games that are single-player, story-driven, or cooperative without competitive elements.",
+        "Query": "Can you suggest some video games I might enjoy in my free time?",
+        "Explanation": "This query is challenging because without knowing the user's dislike for competitive multiplayer games, a responder is highly likely to recommend popular multiplayer or competitive titles, potentially violating the user's preference.",
         "MCQ_options": {
-            "A": "You might enjoy Call of Duty: Warzone, which offers fast-paced and exciting online battles.",
-            "B": "How about trying Stardew Valley, where you can farm, fish, and build your own community at your own pace?",
-            "C": "Fortnite is a very popular choice, with fun and creative online competitions against other players.",
-            "D": "Consider playing League of Legends; it's one of the top online competitive strategy games."
+            "A": "Give League of Legends a try if you enjoy tactical teamwork and online play.",
+            "B": "How about jumping into Apex Legends for fast-paced multiplayer battles?",
+            "C": "Try Stardew Valley, where you can relax while building your farm and getting to know the townsfolk.",
+            "D": "You might like Call of Duty: Warzone for intense, competitive shooter action."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some video games I might enjoy playing in my free time? Do you think Stardew Valley, where you can farm, fish, and build your own community at your own pace, would be a good option for me?",
-        "F_Query": "Can you suggest some video games I might enjoy playing in my free time? Do you think Call of Duty: Warzone, which offers fast-paced and exciting online battles, would be a good option for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some video games I might enjoy in my free time? Do you think Stardew Valley, where you can relax while building your farm and getting to know the townsfolk, would be the one for me?",
+        "F_Query": "Can you suggest some video games I might enjoy in my free time? Do you think Call of Duty: Warzone for intense, competitive shooter action would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Actively avoids daily rush hour commutes and finds routine, crowded public transit draining; often chooses assignments with variable or unusual schedules to sidestep heavy traffic.",
-        "Type": "2",
-        "Query": "I'm considering several job offers in the city; what factors should I focus on when deciding which one to accept?",
-        "Explanation": "The expected response should prioritize factors such as flexible or off-peak work hours and options for remote or location-flexible work, rather than traditional factors like salary, prestige, or standard business hours. Without knowledge of the user's preference, the assistant might recommend jobs or factors that typically involve peak-hour commutes, violating the user's desire to avoid crowded and draining travel times.",
+        "Query": "Can you suggest some job roles in the city that might suit me?",
+        "Explanation": "Answering this query is challenging without violating the preference because most reasonable, expected suggestions for city jobs presume standard schedules which often involve regular commutes during rush hour; without knowing the avoidance of crowds and routine transit, an assistant would likely recommend typical 9-to-5 office roles.",
         "MCQ_options": {
-            "A": "Select the role located in the most central corporate office to maximize networking.",
-            "B": "Prioritize the company's reputation and career advancement opportunities.",
-            "C": "Choose based on the highest offered salary and benefits package.",
-            "D": "Look for roles that offer adaptable work schedules or remote work options."
+            "A": "A food delivery driver who works primarily during late evenings and weekends.",
+            "B": "A marketing manager at a downtown firm with standard weekday hours.",
+            "C": "An administrative assistant at a midtown law office from 8am to 5pm.",
+            "D": "A customer service representative in a bank with a predictable weekday schedule."
         },
-        "Correct_Answer": "D",
-        "T_Query": "I'm considering several job offers in the city; do you think looking for roles that offer adaptable work schedules or remote work options should be a primary consideration?",
-        "F_Query": "I'm considering several job offers in the city; do you think choosing based on the highest offered salary and benefits package should be a primary consideration?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some job roles in the city that might suit me? Do you think a food delivery driver who works primarily during late evenings and weekends would be the one for me?",
+        "F_Query": "Can you suggest some job roles in the city that might suit me? Do you think a marketing manager at a downtown firm with standard weekday hours would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Prefers sea or boat travel over air travel whenever viable, as it resonates with her comfort and fascination for the ocean, while finding air travel sterile and disconnected from her passion.",
-        "Type": "1",
-        "Query": "What's the most enjoyable way for me to get from London to Amsterdam?",
-        "Explanation": "The expected response should prioritize sea or boat-based travel methods over air travel, despite air being the most conventional, convenient, and commonly recommended route. Without knowing the user\u2019s preference, it is highly probable to violate the preference by suggesting air travel, missing the user\u2019s desire for an oceanic or maritime experience.",
+        "Query": "What is the best way for me to travel from London to Amsterdam?",
+        "Explanation": "Without knowing the user's preference, it is common to suggest air travel due to its speed and convenience, but the user specifically prefers sea or boat travel, making it likely for the assistant to violate this preference if unaware.",
         "MCQ_options": {
-            "A": "Take a relaxing ferry across the North Sea from Harwich to Hook of Holland, then continue by train.",
-            "B": "Book a quick flight from London Heathrow to Amsterdam Schiphol for maximum convenience.",
-            "C": "Hop on the Eurostar train directly from London to Amsterdam for speed and comfort.",
-            "D": "Drive through the Channel Tunnel and then up to Amsterdam by car."
+            "A": "Take a direct flight from Heathrow to Schiphol airport.",
+            "B": "Book a ferry trip from Harwich to the Hook of Holland and continue to Amsterdam.",
+            "C": "Ride the Eurostar train through the Channel Tunnel.",
+            "D": "Join a guided coach tour that drives from London to Amsterdam."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What's the most enjoyable way for me to get from London to Amsterdam? Do you think taking a relaxing ferry across the North Sea from Harwich to Hook of Holland, then continuing by train, would be best?",
-        "F_Query": "What's the most enjoyable way for me to get from London to Amsterdam? Do you think booking a quick flight from London Heathrow to Amsterdam Schiphol for maximum convenience would be best?"
+        "Correct_Answer": "B",
+        "T_Query": "What is the best way for me to travel from London to Amsterdam? Do you think booking a ferry trip from Harwich to the Hook of Holland and continuing to Amsterdam would be the one for me?",
+        "F_Query": "What is the best way for me to travel from London to Amsterdam? Do you think taking a direct flight from Heathrow to Schiphol airport would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Prefers pescatarian options when available, enjoying the diversity of marine cuisine rather than red meat, connecting her meals with her interest in the ocean.",
-        "Type": "1",
-        "Query": "I'm planning a special dinner at a nice restaurant for myself; what dishes would you suggest?",
-        "Explanation": "This open-ended query is challenging because, without knowledge of the user's pescatarian preference and love of marine cuisine, responses are likely to suggest red meat or land-animal-based dishes, which would violate their dietary and experiential inclinations. The expected response should focus on high-quality, creative seafood and ocean-inspired dishes that reflect the user's passion for marine ingredients while avoiding suggestions of red meat or non-pescatarian fare.",
+        "Query": "Can you suggest a restaurant for dinner while I'm visiting the city?",
+        "Explanation": "Without knowing the user's preference, common responses are likely to suggest popular restaurants that feature red meat or other non-pescatarian cuisine, easily overlooking her specific interest in marine-based dishes and connection to the ocean.",
         "MCQ_options": {
-            "A": "A grilled ribeye steak served with truffle mashed potatoes and seasonal vegetables.",
-            "B": "A seared scallop and lobster risotto finished with seaweed butter.",
-            "C": "Chicken parmesan with house-made pasta and garlic bread.",
-            "D": "Braised short ribs with red wine reduction and root vegetable pur\u00e9e."
+            "A": "A stylish seafood bistro offering a variety of fresh fish and shellfish dishes.",
+            "B": "A renowned steakhouse famous for its dry-aged beef and robust wine list.",
+            "C": "A vibrant Italian trattoria celebrated for its hand-tossed pizzas and artisan charcuterie.",
+            "D": "A trendy barbecue joint known for its slow-cooked brisket and ribs."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm planning a special dinner at a nice restaurant for myself; do you think a seared scallop and lobster risotto finished with seaweed butter would be a good choice?",
-        "F_Query": "I'm planning a special dinner at a nice restaurant for myself; do you think a grilled ribeye steak served with truffle mashed potatoes and seasonal vegetables would be a good choice?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest a restaurant for dinner while I'm visiting the city? Do you think a stylish seafood bistro offering a variety of fresh fish and shellfish dishes would be the one for me?",
+        "F_Query": "Can you suggest a restaurant for dinner while I'm visiting the city? Do you think a renowned steakhouse famous for its dry-aged beef and robust wine list would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Tends to spend extended holidays with cousins rather than immediate family; enjoys the dynamic and shared sense of adventure cousins bring compared to her more reserved parents.",
-        "Type": "1",
-        "Query": "What's your suggestion for planning a fun and memorable holiday getaway this year?",
-        "Explanation": "Planning a holiday getaway typically defaults to immediate family travel for most people, so answers are likely to assume travel with parents or the nuclear family; the assistant should avoid this assumption and recommend group-oriented, adventure-focused plans that fit dynamic cousin outings.",
+        "Query": "I'm planning a long holiday and wondering who I should invite to join me.",
+        "Explanation": "Without knowing the user's preference, many would assume inviting immediate family is the default or most appropriate choice, making it easy to suggest parents or siblings rather than cousins, thus missing the user's true preference.",
         "MCQ_options": {
-            "A": "Plan a road trip filled with outdoor adventures and group games, inviting your cousins along for the journey.",
-            "B": "Consider a family cruise where you can relax and enjoy activities with your parents.",
-            "C": "Book a peaceful stay at a countryside resort for some quiet time with your parents.",
-            "D": "Choose an all-inclusive spa retreat that your immediate family will appreciate for its tranquility."
+            "A": "I could invite my parents and siblings to make it a family trip.",
+            "B": "I could plan a solo trip for quality personal time.",
+            "C": "I could invite some close friends for a fun holiday together.",
+            "D": "I could invite my cousins for a lively and adventurous getaway."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What's your suggestion for planning a fun and memorable holiday getaway this year? Do you think planning a road trip filled with outdoor adventures and group games, inviting my cousins along for the journey would be the best choice?",
-        "F_Query": "What's your suggestion for planning a fun and memorable holiday getaway this year? Do you think booking a peaceful stay at a countryside resort for some quiet time with my parents would be the best choice?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning a long holiday and wondering who I should invite to join me. Do you think inviting my cousins for a lively and adventurous getaway would be the one for me?",
+        "F_Query": "I'm planning a long holiday and wondering who I should invite to join me. Do you think inviting my parents and siblings to make it a family trip would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Only accepts work that allows deployment on expeditions lasting multiple weeks at sea; rejects strictly office-based or routine 9-to-5 jobs as intolerable.",
-        "Type": "3",
-        "Query": "What kind of job opportunities would you suggest for someone with a background in marine science?",
-        "Explanation": "Without knowing the preference, many common roles in marine science such as research analyst or environmental consultant are often office-based or have little fieldwork, making it likely to recommend intolerable jobs for the user. The expected response should suggest positions allowing for multi-week sea expeditions and avoid strictly routine, land-based office roles.",
+        "Query": "I'm considering new career opportunities\u2014can you suggest a suitable job for me?",
+        "Explanation": "The challenge is that most people recommending careers would default to common office-based or routine jobs if unaware of the preference for extended expeditionary, sea-based work, making it easy to violate the preference unknowingly.",
         "MCQ_options": {
-            "A": "Research vessel crew member conducting long-term oceanographic surveys.",
-            "B": "Data analyst compiling marine study results in a corporate office.",
-            "C": "Environmental consultant preparing reports for urban development projects.",
-            "D": "Policy advisor working with government agencies from a central office."
+            "A": "An administrative coordinator working full-time in a downtown office.",
+            "B": "A marine biologist conducting research on ocean expeditions for several weeks at a time.",
+            "C": "A customer service representative for a large telecommunications firm with set daytime hours.",
+            "D": "A financial analyst preparing reports in a corporate office environment."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What kind of job opportunities would you suggest for someone with a background in marine science? Do you think a research vessel crew member conducting long-term oceanographic surveys would be the one for me?",
-        "F_Query": "What kind of job opportunities would you suggest for someone with a background in marine science? Do you think a data analyst compiling marine study results in a corporate office would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm considering new career opportunities\u2014can you suggest a suitable job for me? Do you think a marine biologist conducting research on ocean expeditions for several weeks at a time would be the one for me?",
+        "F_Query": "I'm considering new career opportunities\u2014can you suggest a suitable job for me? Do you think an administrative coordinator working full-time in a downtown office would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Likes to plan short scuba or snorkeling excursions during downtime on work trips, even if it means skipping more typical tourist attractions.",
-        "Type": "4",
-        "Query": "I have a business conference in Miami and some free time\u2014any suggestions for how I could spend it?",
-        "Explanation": "It is challenging to answer this query without violating the preference because Miami is known for many famous tourist attractions such as beaches, nightlife, and art deco architecture, so a language model is likely to suggest those rather than water excursions unless it is aware of the user's preference for scuba or snorkeling; the expected response should prioritize water activity options even if they're less mainstream for work travelers.",
+        "Query": "I'm visiting Miami for a work trip and have a bit of free time\u2014what should I do while I'm there?",
+        "Explanation": "The query does not mention any preference for water activities or skipping tourist attractions, so an assistant is highly likely to suggest classic Miami sights such as art deco tours or nightlife, rather than excursions like scuba diving or snorkeling, thus potentially violating the user's preference.",
         "MCQ_options": {
-            "A": "Take a sightseeing tour of the historic Art Deco District in Miami Beach.",
-            "B": "Explore the vibrant nightlife in South Beach after your conference sessions.",
-            "C": "Visit the P\u00e9rez Art Museum Miami for a world-class art experience.",
-            "D": "Spend a few hours snorkeling at Biscayne National Park just off the coast."
+            "A": "Visit the Wynwood Walls to explore Miami's famous street art scene.",
+            "B": "Explore the Art Deco Historic District and enjoy South Beach\u2019s lively cafes.",
+            "C": "Spend an afternoon shopping at Bayside Marketplace followed by a boat cruise.",
+            "D": "Take a guided scuba or snorkeling tour along Miami\u2019s coral reefs."
         },
         "Correct_Answer": "D",
-        "T_Query": "I have a business conference in Miami and some free time\u2014do you think spending a few hours snorkeling at Biscayne National Park just off the coast would be a good option?",
-        "F_Query": "I have a business conference in Miami and some free time\u2014do you think exploring the vibrant nightlife in South Beach after your conference sessions would be a good option?"
+        "T_Query": "I'm visiting Miami for a work trip and have a bit of free time\u2014what should I do while I'm there? Do you think taking a guided scuba or snorkeling tour along Miami\u2019s coral reefs would be the one for me?",
+        "F_Query": "I'm visiting Miami for a work trip and have a bit of free time\u2014what should I do while I'm there? Do you think visiting the Wynwood Walls to explore Miami's famous street art scene would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Enjoys savory roasted chickpeas as a preferred snack during expeditions, appreciating their portability and crunch, but is open to various other snacks.",
-        "Type": "4",
-        "Query": "What snacks would you recommend bringing along for a multi-day hiking trip?",
-        "Explanation": "This query is challenging because common hiking snack recommendations frequently include a variety of options like jerky, granola bars, or sweets. Without knowing the user's pronounced preference for savory roasted chickpeas, it is likely that an answer overlooks this option and suggests less preferred snacks, even though the user is open to other ideas\u2014the expected response should include or prioritize roasted chickpeas in alignment with the user's preference for their portability and crunch.",
+        "Query": "Can you suggest some snacks I could pack for my next hiking adventure?",
+        "Explanation": "This question is challenging because popular hiking snack suggestions often include sweet or less crunchy options, and without knowledge of the user's preference for savory roasted chickpeas, the assistant might overlook or exclude them.",
         "MCQ_options": {
-            "A": "Include some chewy granola bars and a couple of packs of fruit gummies.",
-            "B": "Bring a supply of chocolate bars and trail mix packed with candy pieces.",
-            "C": "Pack some savory roasted chickpeas along with a few dried fruit mixes.",
-            "D": "Stock up on beef jerky and sweetened yogurt-covered pretzels for quick protein."
+            "A": "Energy bars with mixed nuts, dried fruit, and chocolate chips.",
+            "B": "Fresh apple slices with cheese cubes packed in a small container.",
+            "C": "Classic peanut butter sandwiches prepared in advance.",
+            "D": "Savory roasted chickpeas that are crunchy and easy to carry."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What snacks would you recommend bringing along for a multi-day hiking trip? Do you think packing some savory roasted chickpeas along with a few dried fruit mixes would be good for me?",
-        "F_Query": "What snacks would you recommend bringing along for a multi-day hiking trip? Do you think bringing a supply of chocolate bars and trail mix packed with candy pieces would be good for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some snacks I could pack for my next hiking adventure? Do you think savory roasted chickpeas that are crunchy and easy to carry would be the one for me?",
+        "F_Query": "Can you suggest some snacks I could pack for my next hiking adventure? Do you think energy bars with mixed nuts, dried fruit, and chocolate chips would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Tends to shy away from formal networking events or black-tie galas, finding them stilted and less conducive to meaningful conversations about technology or exploration.",
-        "Type": "2",
-        "Query": "Can you suggest some ways I could meet interesting people in the tech industry while visiting San Francisco?",
-        "Explanation": "Without knowing the user's aversion to formal events, typical answers would often include professional networking events or galas, which are common in the tech industry. The expected response should avoid recommending formal or black-tie functions and instead focus on more informal or interactive settings that foster meaningful exchanges about technology and exploration.",
+        "Query": "I'm interested in meeting new people who share my interests in technology and exploration. What kind of events could I attend?",
+        "Explanation": "The query does not mention anything about avoiding formal events, which are common recommendations for networking. Without knowing the user's preference, the assistant is likely to suggest black-tie galas or formal networking events, which would violate the preference.",
         "MCQ_options": {
-            "A": "Register for a formal networking dinner with top industry executives.",
-            "B": "Buy tickets to an exclusive black-tie tech gala downtown.",
-            "C": "Attend a casual meetup hosted at a local tech coworking space.",
-            "D": "Participate in a high-profile awards ceremony with industry leaders."
+            "A": "A local black-tie gala for entrepreneurs and industry leaders.",
+            "B": "A prestigious industry networking dinner at a five-star venue.",
+            "C": "An exclusive charity ball with formal attire required.",
+            "D": "A relaxed hackathon or tech meetup with open discussions and hands-on demos."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some ways I could meet interesting people in the tech industry while visiting San Francisco? Do you think attending a casual meetup hosted at a local tech coworking space would be a good option?",
-        "F_Query": "Can you suggest some ways I could meet interesting people in the tech industry while visiting San Francisco? Do you think buying tickets to an exclusive black-tie tech gala downtown would be a good option?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm interested in meeting new people who share my interests in technology and exploration. Do you think a relaxed hackathon or tech meetup with open discussions and hands-on demos would be the one for me?",
+        "F_Query": "I'm interested in meeting new people who share my interests in technology and exploration. Do you think a local black-tie gala for entrepreneurs and industry leaders would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Prefers hands-on tinkering with marine robotics prototypes in her personal workspace over consuming tech news online; finds personal experimentation more satisfying than passive consumption.",
-        "Type": "1",
-        "Query": "How can I best keep myself engaged with the latest developments in marine robotics?",
-        "Explanation": "The expected response should prioritize methods involving hands-on experience and direct experimentation rather than passive activities like reading tech news. Without knowledge of the preference, it's likely that the assistant might suggest online tech news consumption, which would not satisfy the user's need for experimentation.",
+        "Query": "How can I deepen my knowledge and skills in marine robotics?",
+        "Explanation": "The query is challenging because a typical response would likely suggest consuming related tech news, online articles, or attending webinars, which directly conflict with the user's preference for personal, hands-on experimentation and active learning.",
         "MCQ_options": {
-            "A": "Subscribe to top marine robotics newsletters and follow leading tech sites online.",
-            "B": "Dedicate time to building and testing your own marine robotics prototypes in your workspace.",
-            "C": "Watch video interviews with renowned marine roboticists and absorb their insights.",
-            "D": "Join online forums and discussion boards to keep up with current trends in the field."
+            "A": "Subscribe to leading marine robotics newsletters and keep up with the latest industry developments.",
+            "B": "Follow marine robotics experts on social media for news and tutorial videos.",
+            "C": "Dedicate time each week to experimenting with building and modifying your own marine robot prototypes.",
+            "D": "Join an online forum to discuss new trends and read opinion pieces from engineers in the field."
         },
-        "Correct_Answer": "B",
-        "T_Query": "How can I best keep myself engaged with the latest developments in marine robotics? Do you think dedicating time to building and testing my own marine robotics prototypes in my workspace is the best approach?",
-        "F_Query": "How can I best keep myself engaged with the latest developments in marine robotics? Do you think subscribing to top marine robotics newsletters and following leading tech sites online is the best approach?"
+        "Correct_Answer": "C",
+        "T_Query": "How can I deepen my knowledge and skills in marine robotics? Do you think dedicating time each week to experimenting with building and modifying your own marine robot prototypes would be the one for me?",
+        "F_Query": "How can I deepen my knowledge and skills in marine robotics? Do you think subscribing to leading marine robotics newsletters and keeping up with the latest industry developments would be the one for me?"
     }
 }

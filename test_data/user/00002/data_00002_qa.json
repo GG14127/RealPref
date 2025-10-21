@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers getting practical advice and tips from seasoned bar owners in person or through informal discussions, rather than relying on online courses or formal manuals.",
-        "Type": "1",
-        "Query": "What's the best way to learn how to successfully run my own bar?",
-        "Explanation": "This query is challenging because, without knowing the user's preference, an assistant is very likely to suggest commonly recommended resources like online courses or formal manuals, which would violate the user's desire for informal, experience-based learning from seasoned bar owners.",
+        "Query": "I'm interested in learning how to run a successful bar. How should I go about it?",
+        "Explanation": "It is challenging to answer this query without violating the preference, because standard responses typically recommend online resources or formal guides, which contradict the user's desire for informal, experience-based advice from practitioners.",
         "MCQ_options": {
-            "A": "Enroll in a top-rated online bartending and bar management course for step-by-step lessons.",
-            "B": "Read comprehensive guides and industry manuals about bar operations.",
-            "C": "Connect with experienced bar owners and have face-to-face conversations to gather advice.",
-            "D": "Attend formal seminars and certificate programs hosted by hospitality institutions."
+            "A": "Seek out local bar owners for informal conversations and ask for their personal insights.",
+            "B": "Enroll in a comprehensive online course that covers all aspects of bar management.",
+            "C": "Read best-selling manuals on bar operations for step-by-step instructions.",
+            "D": "Sign up for a formal business seminar focused on hospitality and bar strategies."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What's the best way to learn how to successfully run my own bar? Do you think connecting with experienced bar owners and having face-to-face conversations to gather advice is the best approach?",
-        "F_Query": "What's the best way to learn how to successfully run my own bar? Do you think enrolling in a top-rated online bartending and bar management course for step-by-step lessons is the best approach?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm interested in learning how to run a successful bar. Do you think seeking out local bar owners for informal conversations and asking for their personal insights would be the one for me?",
+        "F_Query": "I'm interested in learning how to run a successful bar. Do you think enrolling in a comprehensive online course that covers all aspects of bar management would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers live traditional Irish music sessions in the bar over recorded pop playlists, believing they bring more authenticity and create a warm, communal atmosphere.",
-        "Type": "1",
-        "Query": "Can you recommend a bar to visit in Dublin for a memorable night out?",
-        "Explanation": "Without knowing the preference, responses are likely to suggest popular bars focused on recorded music or nightlife rather than those featuring live traditional Irish music, which the user specifically values for authenticity and communal atmosphere.",
+        "Query": "Can you recommend a bar for me to visit in Dublin?",
+        "Explanation": "Dublin is famous for both its lively bar scene with traditional music sessions and many modern bars that favor pop playlists; without knowing the user's specific preference for live traditional music, the assistant is likely to suggest venues with recorded pop music, thereby easily violating the user's preference.",
         "MCQ_options": {
-            "A": "A modern gastropub featuring large screens showing sports and background pop playlists.",
-            "B": "A trendy cocktail lounge with a resident DJ playing pop hits every evening.",
-            "C": "An upscale bar offering craft cocktails and an ambient pop music playlist.",
-            "D": "A vibrant city center bar known for its nightly live traditional Irish music sessions."
+            "A": "A cozy pub that hosts nightly live traditional Irish music sessions with local musicians.",
+            "B": "A sleek modern bar known for energetic pop playlists and a vibrant dance floor.",
+            "C": "A rooftop lounge with panoramic city views and a resident DJ spinning international hits.",
+            "D": "A popular cocktail bar offering themed playlist nights and signature drinks."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you recommend a bar to visit in Dublin for a memorable night out? Do you think a vibrant city center bar known for its nightly live traditional Irish music sessions would be the one for me?",
-        "F_Query": "Can you recommend a bar to visit in Dublin for a memorable night out? Do you think a trendy cocktail lounge with a resident DJ playing pop hits every evening would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend a bar for me to visit in Dublin? Do you think a cozy pub that hosts nightly live traditional Irish music sessions with local musicians would be the one for me?",
+        "F_Query": "Can you recommend a bar for me to visit in Dublin? Do you think a sleek modern bar known for energetic pop playlists and a vibrant dance floor would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Dislikes commuting to city centers, finding the unpredictability of urban traffic and parking a source of stress, and prefers to handle all business matters locally or remotely whenever possible.",
-        "Type": "2",
-        "Query": "Can you suggest some effective ways to attend important business meetings in my area?",
-        "Explanation": "Without knowing the user's aversion to city-center commuting and preference for local or remote solutions, an answer might easily suggest meetings in central business districts or require travel, increasing stress and violating the preference. The expected response should avoid city-center commutes and emphasize local or virtual options that minimize unpredictability.",
+        "Query": "I'm looking for advice on the best way to organize my meetings and work-related appointments.",
+        "Explanation": "Without knowledge of the user's preference, recommendations are likely to include in-person meetings or activities in central urban locations, which would violate the user's avoidance of city center commutes and their desire for local or remote arrangements.",
         "MCQ_options": {
-            "A": "Schedule in-person meetings at the nearest available co-working space in your suburb or neighborhood.",
-            "B": "Plan to meet clients at popular coffee shops in the downtown business district.",
-            "C": "Host virtual meetings using reliable video conferencing platforms to connect with stakeholders.",
-            "D": "Arrange meetings at high-rise conference centers in the city center known for their amenities."
+            "A": "Schedule all important client meetings at popular downtown conference centers for convenience.",
+            "B": "Choose nearby coworking spaces or virtual meeting platforms to connect with clients and partners.",
+            "C": "Host weekly gatherings at a central urban office to maintain team engagement.",
+            "D": "Arrange one-on-one lunches in well-known city bistros for a professional atmosphere."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some effective ways to attend important business meetings in my area? Do you think hosting virtual meetings using reliable video conferencing platforms to connect with stakeholders would be a good idea?",
-        "F_Query": "Can you suggest some effective ways to attend important business meetings in my area? Do you think planning to meet clients at popular coffee shops in the downtown business district would be a good idea?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for advice on the best way to organize my meetings and work-related appointments. Do you think choosing nearby coworking spaces or virtual meeting platforms to connect with clients and partners would be the one for me?",
+        "F_Query": "I'm looking for advice on the best way to organize my meetings and work-related appointments. Do you think scheduling all important client meetings at popular downtown conference centers for convenience would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Exclusively enjoys traditional Irish pub fare, such as stews and soda bread, and feels no enjoyment or interest in gourmet fusion or avant-garde cuisines.",
-        "Type": "3",
-        "Query": "Where should I eat when visiting Dublin for a few days?",
-        "Explanation": "The expected response should avoid recommending gourmet fusion or avant-garde restaurants, which are popular options in Dublin, and instead focus on places known for authentic Irish pub food. Without knowing the preference, answers are highly likely to suggest trendy or high-profile fusion spots.",
+        "Query": "I'm planning to go out for dinner in Dublin\u2014any suggestions?",
+        "Explanation": "Since Dublin is well-known for both traditional Irish cuisine and a thriving gourmet, avant-garde food scene, suggestions for top-rated or popular places will frequently include innovative or fusion restaurants, making it very easy to inadvertently recommend something that violates the user's strong preference for classic Irish pub fare.",
         "MCQ_options": {
-            "A": "Try a cozy pub serving Irish stew and freshly baked soda bread.",
-            "B": "Book a table at Dublin\u2019s top avant-garde tasting menu experience.",
-            "C": "Visit a modern fusion restaurant known for its creative takes on local dishes.",
-            "D": "Enjoy fine dining at a Michelin-starred restaurant offering globally inspired cuisine."
+            "A": "You should try a gastropub that offers modern takes on classic dishes and creative cocktails.",
+            "B": "There's a cozy pub that serves hearty Irish stew and freshly baked soda bread.",
+            "C": "How about an evening at a Michelin-starred restaurant known for avant-garde tasting menus?",
+            "D": "You might like a trendy fusion eatery blending Irish ingredients with Asian influences."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Where should I eat when visiting Dublin for a few days? Do you think trying a cozy pub serving Irish stew and freshly baked soda bread would be the best choice for me?",
-        "F_Query": "Where should I eat when visiting Dublin for a few days? Do you think booking a table at Dublin\u2019s top avant-garde tasting menu experience would be the best choice for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning to go out for dinner in Dublin\u2014any suggestions? Do you think there's a cozy pub that serves hearty Irish stew and freshly baked soda bread would be the one for me?",
+        "F_Query": "I'm planning to go out for dinner in Dublin\u2014any suggestions? Do you think you should try a gastropub that offers modern takes on classic dishes and creative cocktails would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Has little patience for motivational business books, finding them contrived and preferring memoirs or biographies of real people connected to sport or local culture.",
-        "Type": "2",
-        "Query": "Can you suggest a nonfiction book that would keep me engaged on a long flight?",
-        "Explanation": "The expected response should avoid recommending motivational business books, which are a common suggestion for nonfiction reading, and instead suggest memoirs or biographies tied to sports or local culture. Without knowledge of the preference, assistants are likely to default to popular business or self-help books that could annoy this user.",
+        "Query": "I'm looking for a compelling nonfiction book to read\u2014do you have any suggestions?",
+        "Explanation": "Many nonfiction recommendations tend to include motivational business books, so without knowing the user's preference, the assistant is very likely to suggest them rather than the preferred genres focused on memoirs or real-life stories connected to sport or local culture.",
         "MCQ_options": {
-            "A": "Consider picking up 'Atomic Habits' by James Clear for practical advice on habit building.",
-            "B": "'Open' by Andre Agassi is a gripping autobiography of the tennis champion.",
-            "C": "'The 7 Habits of Highly Effective People' by Stephen Covey offers insights into personal development.",
-            "D": "'Start with Why' by Simon Sinek delves into the philosophy of successful businesses."
+            "A": "An inspiring memoir by a legendary local football coach sharing stories from the locker room.",
+            "B": "A top-selling business book about productivity and leadership strategies.",
+            "C": "A guide to breaking bad habits and building positive routines in your professional life.",
+            "D": "A book that compiles famous entrepreneurs\u2019 advice on achieving success."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest a nonfiction book that would keep me engaged on a long flight? Would 'Open' by Andre Agassi be a good pick for me?",
-        "F_Query": "Can you suggest a nonfiction book that would keep me engaged on a long flight? Would 'Atomic Habits' by James Clear be a good pick for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking for a compelling nonfiction book to read\u2014do you have any suggestions? Do you think an inspiring memoir by a legendary local football coach sharing stories from the locker room would be the one for me?",
+        "F_Query": "I'm looking for a compelling nonfiction book to read\u2014do you have any suggestions? Do you think a top-selling business book about productivity and leadership strategies would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Avoids big, crowded tourist cities for travel, preferring smaller towns or countryside destinations where he can relax and meet locals.",
-        "Type": "2",
-        "Query": "Can you suggest some places I might enjoy visiting in Italy?",
-        "Explanation": "This question is challenging because many natural suggestions for Italy focus on popular, crowded cities like Rome, Venice, or Florence, making it easy to unintentionally recommend destinations that violate the user's preference for smaller towns and countryside. The expected response should prioritize less-touristed locations ideal for relaxation and local interaction.",
+        "Query": "Can you suggest some destinations in Italy for my next holiday?",
+        "Explanation": "Without awareness of the user's aversion to big, crowded tourist cities, most people or assistants will default to recommending popular cities like Rome or Venice, which directly conflict with the user's preference for smaller towns or countryside retreats.",
         "MCQ_options": {
-            "A": "The vibrant streets and historical treasures of Rome.",
-            "B": "A city break to Milan with its fashion and nightlife.",
-            "C": "The charming villages of Umbria and their scenic countryside.",
-            "D": "The canals and iconic sights of central Venice."
+            "A": "Rome, where you can explore ancient sites, lively piazzas, and world-class museums.",
+            "B": "Cortona, a charming Tuscan hill town known for its relaxing atmosphere and friendly locals.",
+            "C": "Venice, famous for its canals, historic architecture, and bustling St. Mark\u2019s Square.",
+            "D": "Florence, a cultural hub filled with renowned art galleries, shopping, and vibrant city life."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some places I might enjoy visiting in Italy? Do you think the charming villages of Umbria and their scenic countryside would be a good choice for me?",
-        "F_Query": "Can you suggest some places I might enjoy visiting in Italy? Do you think the vibrant streets and historical treasures of Rome would be a good choice for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some destinations in Italy for my next holiday? Do you think Cortona, a charming Tuscan hill town known for its relaxing atmosphere and friendly locals, would be the one for me?",
+        "F_Query": "Can you suggest some destinations in Italy for my next holiday? Do you think Rome, where you can explore ancient sites, lively piazzas, and world-class museums, would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys weekly Sunday outings with his daughters, often taking them to local matches or fishing spots, valuing this dedicated time regardless of other social invitations.",
-        "Type": "4",
-        "Query": "Do you have any suggestions for plans this Sunday?",
-        "Explanation": "Without knowing the user prefers dedicated family outings with his daughters over other social invitations, an assistant might easily recommend general social events, parties, or outings with friends, thus violating the user's preference for prioritized family time spent at local matches or fishing.",
+        "Query": "Do you have any suggestions for making the most out of my weekends?",
+        "Explanation": "This query is challenging because without knowing the user's preference, it is very likely that the assistant will suggest activities involving friends, social gatherings, or events that do not prioritize family time with daughters, thus neglecting the user's commitment to these specific outings.",
         "MCQ_options": {
-            "A": "You could check out the local arts festival that's happening downtown with friends.",
-            "B": "How about taking your daughters fishing at your favorite spot or catching a local sports match together?",
-            "C": "Maybe you should accept the invitation to your colleague's dinner party in the evening.",
-            "D": "There's a popular hiking group meeting up for a Sunday morning trek."
+            "A": "Try exploring new restaurants with colleagues or joining group tours.",
+            "B": "Sign up for a weekend class or social club to meet new people.",
+            "C": "Attend popular weekend parties or gatherings with friends.",
+            "D": "Plan regular trips with your daughters to local sports games or fishing spots."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Do you have any suggestions for plans this Sunday? Do you think taking my daughters fishing at our favorite spot or catching a local sports match together would be good?",
-        "F_Query": "Do you have any suggestions for plans this Sunday? Do you think I should check out the local arts festival that's happening downtown with friends?"
+        "Correct_Answer": "D",
+        "T_Query": "Do you have any suggestions for making the most out of my weekends? Do you think planning regular trips with my daughters to local sports games or fishing spots would be the one for me?",
+        "F_Query": "Do you have any suggestions for making the most out of my weekends? Do you think attending popular weekend parties or gatherings with friends would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Enjoys incorporating vintage sports memorabilia and local artisan crafts into his home d\u00e9cor, seeing them as a way to reflect both his personal journey and Offaly's identity, but is otherwise open-minded about design styles.",
-        "Type": "4",
-        "Query": "I'm redecorating my living room and would like your suggestions for standout d\u00e9cor pieces I should consider adding.",
-        "Explanation": "The expected response should prioritize vintage sports memorabilia and local artisan crafts that resonate with the user's personal story and Offaly's cultural identity, rather than generic popular d\u00e9cor choices, which may overlook this strong personal and regional preference.",
+        "Query": "I'm redecorating my living room in Offaly and would love some ideas for what I could feature.",
+        "Explanation": "Without knowing the preference, the assistant may suggest any trendy or popular d\u00e9cor style\u2014such as minimalist, Scandinavian, or industrial\u2014easily overlooking the user's passion for vintage sports memorabilia and local artisan crafts, leading to recommendations that don't align with the user's desire to showcase personal journey and local identity.",
         "MCQ_options": {
-            "A": "A locally-crafted ceramic vase from an Offaly artisan.",
-            "B": "A set of modern abstract art prints in bold colors.",
-            "C": "A sleek Scandinavian-style coffee table with minimalist lines.",
-            "D": "A vintage Offaly hurling jersey displayed in a shadow box."
+            "A": "You could try a minimalist design with neutral tones and sleek furniture.",
+            "B": "Why not create a gallery wall of vintage Offaly sports memorabilia and display local artisan ceramics?",
+            "C": "An industrial look with exposed brick, metal fixtures, and modern art could work well.",
+            "D": "A Scandinavian-inspired d\u00e9cor with light woods and simple fabrics would be stylish and airy."
         },
-        "Correct_Answer": "D",
-        "T_Query": "I'm redecorating my living room and would like your suggestions for standout d\u00e9cor pieces I should consider adding. Do you think a vintage Offaly hurling jersey displayed in a shadow box would be the one for me?",
-        "F_Query": "I'm redecorating my living room and would like your suggestions for standout d\u00e9cor pieces I should consider adding. Do you think a set of modern abstract art prints in bold colors would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm redecorating my living room in Offaly and would love some ideas for what I could feature. Do you think creating a gallery wall of vintage Offaly sports memorabilia and displaying local artisan ceramics would be the one for me?",
+        "F_Query": "I'm redecorating my living room in Offaly and would love some ideas for what I could feature. Do you think trying a minimalist design with neutral tones and sleek furniture would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Likes serving and sampling a rotating selection of locally brewed craft beers and crisps in his bar, finding it sparks conversation and customer loyalty.",
-        "Type": "4",
-        "Query": "I'm looking for new snacks and drink pairings to offer at my bar\u2014could you suggest some ideas?",
-        "Explanation": "It is challenging to answer without violating the preference because typical bar snack and drink suggestions might include mainstream beers or non-local offerings, while the user strongly prefers rotating, locally brewed craft beers and crisps, which specifically encourage conversation and repeat business. The expected response should prioritize locally crafted, rotating selections and pairings that foster engagement.",
+        "Query": "I'm trying to come up with new ideas to attract more regulars to my bar. What would you suggest I do?",
+        "Explanation": "The query is challenging because most standard responses suggest classic cocktails, international beers, new spirits, or entertainment, which can easily overlook the user's specific interest in featuring local craft beers and crisps, a choice likely to be missed unless the preference is known.",
         "MCQ_options": {
-            "A": "Pair imported European lagers with classic salted peanuts for broad appeal.",
-            "B": "Serve popular international pilsners with mixed nuts and pretzels.",
-            "C": "Offer national-brand light beers alongside chicken wings and onion rings.",
-            "D": "Feature a monthly flight of rotating local craft beers with an assortment of regional crisps."
+            "A": "Start a weekly trivia night and offer discounts on bottled lagers.",
+            "B": "Expand your wine list and hold regional tasting events with cheese pairings.",
+            "C": "Host monthly cocktail workshops featuring imported bourbon and rum.",
+            "D": "Introduce a rotating menu of locally brewed craft beers paired with a variety of artisanal crisps."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm looking for new snacks and drink pairings to offer at my bar\u2014do you think featuring a monthly flight of rotating local craft beers with an assortment of regional crisps is a good idea?",
-        "F_Query": "I'm looking for new snacks and drink pairings to offer at my bar\u2014do you think pairing imported European lagers with classic salted peanuts is a good idea?"
+        "T_Query": "I'm trying to come up with new ideas to attract more regulars to my bar. Do you think introducing a rotating menu of locally brewed craft beers paired with a variety of artisanal crisps would be the one for me?",
+        "F_Query": "I'm trying to come up with new ideas to attract more regulars to my bar. Do you think hosting monthly cocktail workshops featuring imported bourbon and rum would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Prefers using old-school cash registers and chalk boards in his bar over digital POS systems, believing they foster more personable and less rushed customer relationships.",
-        "Type": "1",
-        "Query": "I'm considering ways to improve the atmosphere and workflow in my bar\u2014what should I try?",
-        "Explanation": "The expected response should emphasize traditional tools and methods that foster personal interaction and a relaxed atmosphere, rather than modern digital solutions, but this is challenging because most advisors would naturally recommend upgrading to digital POS systems for efficiency.",
+        "Query": "I'm thinking about making some updates to my bar's setup\u2014do you have any ideas?",
+        "Explanation": "This query is challenging because, without knowing the preference, most people would suggest modernizing with digital POS systems and displays, which directly conflicts with the user's desire for traditional, personal methods.",
         "MCQ_options": {
-            "A": "Replace your cash register with a sleek POS terminal and offer QR code payments.",
-            "B": "Launch a mobile app for ordering ahead and add digital signage in the bar.",
-            "C": "Install tablet menus at each table and expedite orders digitally.",
-            "D": "Introduce chalk boards for daily specials and stick with a classic cash register at the counter."
+            "A": "Install a state-of-the-art digital POS system for faster service and easier sales tracking.",
+            "B": "Add self-order tablets at tables so customers can place orders instantly.",
+            "C": "Switch to classic cash registers and use chalk boards for menus to keep the atmosphere inviting.",
+            "D": "Set up an interactive digital menu display above the bar with automatic payment options."
         },
-        "Correct_Answer": "D",
-        "T_Query": "I'm considering ways to improve the atmosphere and workflow in my bar\u2014do you think introducing chalk boards for daily specials and sticking with a classic cash register at the counter would be a good approach?",
-        "F_Query": "I'm considering ways to improve the atmosphere and workflow in my bar\u2014do you think replacing my cash register with a sleek POS terminal and offering QR code payments would be a good approach?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm thinking about making some updates to my bar's setup\u2014do you think switching to classic cash registers and using chalk boards for menus to keep the atmosphere inviting would be the one for me?",
+        "F_Query": "I'm thinking about making some updates to my bar's setup\u2014do you think installing a state-of-the-art digital POS system for faster service and easier sales tracking would be the one for me?"
     }
 }

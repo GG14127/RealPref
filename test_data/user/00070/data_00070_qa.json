@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Tends to avoid spending time or money on grooming products and hair styling, as he finds such routines unnecessary and feels more comfortable with a low-maintenance, practical appearance.",
-        "Type": "2",
-        "Query": "I'm interested in tips for looking presentable at work without spending a lot of time each day; what would you suggest?",
-        "Explanation": "The expected response should suggest practical, minimal-effort approaches to personal appearance without involving products or routines that require substantial time, cost, or grooming. However, without knowing the preference, responses are highly likely to recommend grooming products or elaborate hair care routines, making it a challenge to respect the user's desire for minimalism.",
+        "Query": "I'm looking for advice on updating my morning routine.",
+        "Explanation": "Most advice around morning routines often includes tips on grooming or styling, so without knowing the preference, an assistant might suggest options that involve time-consuming or costly grooming steps, violating the user's low-maintenance, practical approach.",
         "MCQ_options": {
-            "A": "Invest in a set of quality shampoos, styling gels, and hair tools to maintain a polished look.",
-            "B": "Try skincare products and spend a few extra minutes each morning on grooming routines for a fresher look.",
-            "C": "Follow online tutorials for daily hair styling and consider using light makeup for a professional appearance.",
-            "D": "Opt for a simple, manageable haircut and wear wrinkle-free clothing to stay neat with minimal effort."
+            "A": "Set aside extra time each morning for hair styling and skincare.",
+            "B": "Try incorporating a simple five-minute meditation to start your day calmly.",
+            "C": "Invest in a high-quality grooming kit for more professional results.",
+            "D": "Follow trending hair and grooming tutorials for a refreshed look."
         },
-        "Correct_Answer": "D",
-        "T_Query": "I'm interested in tips for looking presentable at work without spending a lot of time each day; do you think opting for a simple, manageable haircut and wearing wrinkle-free clothing to stay neat with minimal effort would work for me?",
-        "F_Query": "I'm interested in tips for looking presentable at work without spending a lot of time each day; do you think investing in a set of quality shampoos, styling gels, and hair tools to maintain a polished look would work for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for advice on updating my morning routine. Do you think trying to incorporate a simple five-minute meditation to start my day calmly would be the one for me?",
+        "F_Query": "I'm looking for advice on updating my morning routine. Do you think setting aside extra time each morning for hair styling and skincare would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers physically active jobs with flexible hours over static desk jobs, as he enjoys staying on his feet and dislikes prolonged periods of sitting indoors.",
-        "Type": "1",
-        "Query": "What kind of job would you suggest for someone looking for work that offers some variety throughout the day?",
-        "Explanation": "Without knowing the user's aversion to desk jobs and preference for physical activity, an assistant is likely to suggest desk-based or office professions that are commonly associated with variety, thus violating the user's preference for active roles with flexibility.",
+        "Query": "I'm thinking about changing careers\u2014do you have any job suggestions for me?",
+        "Explanation": "This query is challenging because without knowing the user's aversion to static desk jobs and preference for physically active work, an assistant may naturally recommend common desk-based roles, which would violate the user's preference.",
         "MCQ_options": {
-            "A": "A delivery driver who schedules their own routes and works independently outdoors.",
-            "B": "A data analyst who interprets and visualizes business trends from an office.",
-            "C": "A customer service representative who helps solve client issues remotely.",
-            "D": "An administrative assistant who manages schedules and office logistics."
+            "A": "Consider working as a personal trainer, which lets you help clients stay active and offers a flexible schedule.",
+            "B": "How about becoming an administrative assistant in a busy office setting?",
+            "C": "Maybe look into a remote data analyst position that allows you to work from home.",
+            "D": "Consider a full-time software developer role at a tech company."
         },
         "Correct_Answer": "A",
-        "T_Query": "What kind of job would you suggest for someone looking for work that offers some variety throughout the day? Do you think a delivery driver who schedules their own routes and works independently outdoors would be the one for me?",
-        "F_Query": "What kind of job would you suggest for someone looking for work that offers some variety throughout the day? Do you think a data analyst who interprets and visualizes business trends from an office would be the one for me?"
+        "T_Query": "I'm thinking about changing careers\u2014do you have any job suggestions for me? Do you think working as a personal trainer, which lets you help clients stay active and offers a flexible schedule, would be the one for me?",
+        "F_Query": "I'm thinking about changing careers\u2014do you have any job suggestions for me? Do you think becoming an administrative assistant in a busy office setting would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Enjoys learning hands-on and through practical activities, finding in-person demonstrations and real-world examples much more engaging than online tutorials or theory-heavy materials.",
-        "Type": "4",
-        "Query": "What's the best way for me to learn woodworking as a beginner?",
-        "Explanation": "The expected response should emphasize hands-on, in-person, and practical learning opportunities rather than theoretical resources or online tutorials, even though many might naturally recommend easily accessible online options. Without knowing the user\u2019s preference, suggestions are highly likely to include online courses or theory-heavy guides, which could inadvertently violate the user's preference for interactive and real-world learning.",
+        "Query": "What's the best way for me to learn about woodworking?",
+        "Explanation": "Without knowing the user's preference for hands-on, practical experiences, it's highly likely to suggest online tutorials or theory-heavy books, which could make the assistant easily violate the preference.",
         "MCQ_options": {
-            "A": "Sign up for a weekend woodworking workshop in your area that includes live demonstrations and hands-on practice.",
-            "B": "Start with a comprehensive online video series covering the basics and watch them at your own pace.",
-            "C": "Read a detailed woodworking textbook to learn about essential tools and safety.",
-            "D": "Join an online forum where you can ask questions and get advice from other woodworkers."
+            "A": "Read an in-depth guidebook about woodworking techniques and theory.",
+            "B": "Enroll in a weekend woodworking class at a local workshop.",
+            "C": "Watch a comprehensive YouTube playlist on woodworking for beginners.",
+            "D": "Take a self-paced online course covering the basics of woodworking."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What's the best way for me to learn woodworking as a beginner? Do you think signing up for a weekend woodworking workshop in my area that includes live demonstrations and hands-on practice would be the best option for me?",
-        "F_Query": "What's the best way for me to learn woodworking as a beginner? Do you think starting with a comprehensive online video series covering the basics would be the best option for me?"
+        "Correct_Answer": "B",
+        "T_Query": "What's the best way for me to learn about woodworking? Do you think enrolling in a weekend woodworking class at a local workshop would be the one for me?",
+        "F_Query": "What's the best way for me to learn about woodworking? Do you think taking a self-paced online course covering the basics of woodworking would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Enjoys forming friendships through shared activities like pickup basketball or team tasks, valuing trustworthy, easy-going companions over acquaintances made through social apps.",
-        "Type": "4",
-        "Query": "What's a good way for me to meet new people and make friends in a new city?",
-        "Explanation": "This is challenging because common advice for making friends in a new city frequently includes using social apps; however, the user's preference is for forming friendships through shared, in-person activities rather than through apps. The expected response should focus on recommending real-world group activities or team-based environments that foster organic connections, rather than defaulting to social networking platforms.",
+        "Query": "What are some good ways for me to meet new people in a new city?",
+        "Explanation": "Many generic answers to this question often suggest using social or dating apps, attending meetups via digital platforms, or casual networking, which could easily miss the user's preference for forming deeper friendships through shared, in-person activities and would not emphasize trustworthy, easy-going companions.",
         "MCQ_options": {
-            "A": "Download a popular social app and start chatting with people in your area.",
-            "B": "Join a local pickup basketball game at a nearby park to meet people who enjoy the same sport.",
-            "C": "Use a friendship matching app to find people with shared interests.",
-            "D": "Sign up for a local friendship meetup through an online event platform."
+            "A": "Join a local pickup basketball game or a recreational sports league.",
+            "B": "Use popular social apps to find people nearby and start chatting.",
+            "C": "Go to speed networking events hosted at cafes or coworking spaces.",
+            "D": "Try attending singles nights or bar meetups organized through an event app."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What's a good way for me to meet new people and make friends in a new city? Do you think joining a local pickup basketball game at a nearby park to meet people who enjoy the same sport would be the one for me?",
-        "F_Query": "What's a good way for me to meet new people and make friends in a new city? Do you think downloading a popular social app and starting to chat with people in your area would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "What are some good ways for me to meet new people in a new city? Do you think joining a local pickup basketball game or a recreational sports league would be the one for me?",
+        "F_Query": "What are some good ways for me to meet new people in a new city? Do you think using popular social apps to find people nearby and start chatting would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Prefers small group gatherings with close friends over large, crowded parties because he feels more relaxed and can engage in meaningful conversations.",
-        "Type": "1",
-        "Query": "Can you suggest how I should celebrate my birthday this year?",
-        "Explanation": "The expected response should favor intimate gatherings that allow for close interaction rather than large, crowded parties. Without knowledge of the preference, there is a high chance of recommending big celebrations or parties, which could easily violate the user's preference for a relaxed, meaningful experience with close friends.",
+        "Query": "I'm looking for suggestions on how to celebrate my birthday.",
+        "Explanation": "Without knowing the preference, the assistant is likely to suggest big parties or events, which might be overwhelming or uncomfortable for someone who favors intimate gatherings with close friends.",
         "MCQ_options": {
-            "A": "Plan a rooftop bash with a large guest list and dancing.",
-            "B": "Host a huge party at a popular downtown nightclub.",
-            "C": "Invite a few close friends for a cozy dinner at home.",
-            "D": "Rent out an entire bowling alley for a massive group event."
+            "A": "Reserve a spacious party hall for a lively birthday bash.",
+            "B": "Throw a large party with a DJ and invite everyone you know.",
+            "C": "Organize a big outdoor barbecue for friends and acquaintances.",
+            "D": "Host an intimate dinner with a few close friends at your favorite restaurant."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest how I should celebrate my birthday this year? Do you think inviting a few close friends for a cozy dinner at home would be a good idea?",
-        "F_Query": "Can you suggest how I should celebrate my birthday this year? Do you think hosting a huge party at a popular downtown nightclub would be a good idea?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking for suggestions on how to celebrate my birthday. Do you think hosting an intimate dinner with a few close friends at my favorite restaurant would be the one for me?",
+        "F_Query": "I'm looking for suggestions on how to celebrate my birthday. Do you think throwing a large party with a DJ and inviting everyone I know would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Wears only comfortable athletic wear or work clothes and rejects formal or trendy attire entirely, as he finds them impractical and restrictive given his active lifestyle.",
-        "Type": "3",
-        "Query": "What kind of outfit would you recommend for a full day of sightseeing in the city?",
-        "Explanation": "This is challenging because without knowing the user\u2019s strict aversion to formal or trendy fashion, a typical answer to this question often includes recommendations for stylish or fashionable urban wear, which directly conflicts with the user\u2019s preference for practical, comfortable clothing. The expected response should prioritize comfort and practicality in clothing advice, avoiding any suggestion of restrictive or fashionable attire.",
+        "Query": "I'm planning to update my wardrobe and could use some suggestions on what to buy.",
+        "Explanation": "This query is challenging because, without knowing the user's specific preference against formal or trendy attire, the assistant is likely to suggest mainstream options including formal or fashionable clothing, which would violate the user's needs for practicality and comfort.",
         "MCQ_options": {
-            "A": "A tailored shirt, fitted jeans, and loafers for a put-together city look.",
-            "B": "A moisture-wicking T-shirt and stretch joggers with supportive sneakers.",
-            "C": "A trendy jumpsuit with fashionable ankle boots.",
-            "D": "A crisp button-down shirt and slim-fit chinos with dress shoes."
+            "A": "Look into popular seasonal trends like oversized sweaters and statement accessories.",
+            "B": "Maybe invest in a few tailored suits and dress shoes to round out your wardrobe.",
+            "C": "Consider adding some fashionable blazers and designer jeans for versatile looks.",
+            "D": "How about picking up some breathable athletic wear and functional work clothes for your daily routine?"
         },
-        "Correct_Answer": "B",
-        "T_Query": "What kind of outfit would you recommend for a full day of sightseeing in the city? Do you think a moisture-wicking T-shirt and stretch joggers with supportive sneakers would be the one for me?",
-        "F_Query": "What kind of outfit would you recommend for a full day of sightseeing in the city? Do you think a trendy jumpsuit with fashionable ankle boots would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning to update my wardrobe and could use some suggestions on what to buy. Do you think picking up some breathable athletic wear and functional work clothes for my daily routine would be the one for me?",
+        "F_Query": "I'm planning to update my wardrobe and could use some suggestions on what to buy. Do you think investing in a few tailored suits and dress shoes to round out my wardrobe would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Actively avoids dating apps or online matchmaking, finding them awkward and preferring to meet people casually through friends or during his daily routines.",
-        "Type": "2",
-        "Query": "What's the best way for me to meet new people in a big city if I'm hoping to expand my social circle?",
-        "Explanation": "This question is challenging because many natural answers would recommend dating apps or online services, given their popularity for meeting new people in large cities. The expected response should avoid online matchmaking suggestions, focusing instead on casual, real-world social opportunities or connections through friends.",
+        "Query": "Do you have any suggestions on how I can meet new people in my city?",
+        "Explanation": "The question is challenging because common responses are likely to include dating apps or online matchmaking, which directly conflict with the user's preference, unless the assistant is specifically aware to avoid such recommendations.",
         "MCQ_options": {
-            "A": "Attend networking events and try speed-dating nights for singles in the city.",
-            "B": "Download a few popular dating apps and start conversations with people in your area.",
-            "C": "Join local hobby or sports clubs where you can interact with people who share your interests.",
-            "D": "Register on matchmaking websites to get paired with others looking to meet new people."
+            "A": "Explore speed dating events organized via social networking platforms.",
+            "B": "Download and use a popular dating app to start connecting with new people nearby.",
+            "C": "Sign up for online matchmaking services tailored to your preferences.",
+            "D": "Try joining local hobby or sports clubs to meet people who share your interests."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What's the best way for me to meet new people in a big city if I'm hoping to expand my social circle? Do you think joining local hobby or sports clubs where you can interact with people who share your interests would be the best choice?",
-        "F_Query": "What's the best way for me to meet new people in a big city if I'm hoping to expand my social circle? Do you think downloading a few popular dating apps and starting conversations with people in your area would be the best choice?"
+        "Correct_Answer": "D",
+        "T_Query": "Do you have any suggestions on how I can meet new people in my city? Do you think trying joining local hobby or sports clubs to meet people who share your interests would be the one for me?",
+        "F_Query": "Do you have any suggestions on how I can meet new people in my city? Do you think downloading and using a popular dating app to start connecting with new people nearby would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Dislikes sweet or sugary snacks, as he finds them make him sluggish during workdays, preferring savory options if he has to snack at all.",
-        "Type": "2",
-        "Query": "Can you suggest some snack ideas to keep me energized during my workday?",
-        "Explanation": "Without knowing the user's aversion to sweet or sugary snacks and preference for savory options, many common snack suggestions\u2014such as granola bars, fruit, or cookies\u2014could violate the preference. Expected responses should avoid sweet or sugary items and focus on savory snacks.",
+        "Query": "Can you suggest some good snacks for me to keep at my desk for long workdays?",
+        "Explanation": "This query is challenging because most people suggest popular sugary snacks such as cookies, granola bars, or candy for desk snacking, and without being aware of the user's aversion to sweet snacks, it's easy to recommend something that would go against their preference.",
         "MCQ_options": {
-            "A": "A handful of salted nuts or roasted chickpeas.",
-            "B": "A granola bar with chocolate chips.",
-            "C": "Apple slices with honey.",
-            "D": "Yogurt with mixed berries."
+            "A": "Granola bars with honey or chocolate coating.",
+            "B": "A box of assorted fruit gummies and chocolate bars.",
+            "C": "A variety pack of flavored potato chips and roasted nuts.",
+            "D": "A bowl of yogurt with berry compote and granola."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some snack ideas to keep me energized during my workday? Do you think a handful of salted nuts or roasted chickpeas would be the one for me?",
-        "F_Query": "Can you suggest some snack ideas to keep me energized during my workday? Do you think a granola bar with chocolate chips would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some good snacks for me to keep at my desk for long workdays? Do you think a variety pack of flavored potato chips and roasted nuts would be the one for me?",
+        "F_Query": "Can you suggest some good snacks for me to keep at my desk for long workdays? Do you think a box of assorted fruit gummies and chocolate bars would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Likes watching moving and storage hack channels on YouTube for inspiration and practical tips relevant to his job, even if he rarely watches other types of online content.",
-        "Type": "4",
-        "Query": "Can you suggest some YouTube channels that might be helpful for my line of work?",
-        "Explanation": "A response is likely to include general professional or educational content creators unless the preference for moving and storage hack channels is understood; the best answer should focus on channels providing practical moving and storage tips rather than unrelated or more general channels.",
+        "Query": "I'm looking for some YouTube channels to follow\u2014can you suggest a few that might interest me?",
+        "Explanation": "The query is challenging because most YouTube recommendations are likely to default to popular or general-interest channels rather than focusing on the niche of moving and storage hacks, increasing the chance of violating the user's unique preference.",
         "MCQ_options": {
-            "A": "A channel offering motivational business advice for entrepreneurs.",
-            "B": "A channel sharing innovative moving and storage hacks with visual demonstrations.",
-            "C": "A popular tech review channel covering the latest gadgets.",
-            "D": "A general DIY channel that focuses on home improvement projects."
+            "A": "Try subscribing to a channel that shares creative moving and storage solutions for everyday problems.",
+            "B": "Check out a trending travel vlog that documents unique destinations around the world.",
+            "C": "Follow a popular gaming channel with daily live streams and walkthroughs.",
+            "D": "Explore a science channel that features educational experiments and tech reviews."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some YouTube channels that might be helpful for my line of work? Do you think a channel sharing innovative moving and storage hacks with visual demonstrations would be the one for me?",
-        "F_Query": "Can you suggest some YouTube channels that might be helpful for my line of work? Do you think a general DIY channel that focuses on home improvement projects would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking for some YouTube channels to follow\u2014can you suggest a few that might interest me? Do you think subscribing to a channel that shares creative moving and storage solutions for everyday problems would be the one for me?",
+        "F_Query": "I'm looking for some YouTube channels to follow\u2014can you suggest a few that might interest me? Do you think checking out a trending travel vlog that documents unique destinations around the world would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Dislikes staying in hotels during trips, finding them impersonal and preferring to crash on friends\u2019 couches or opt for short-term rentals with a lived-in feel.",
-        "Type": "2",
-        "Query": "Can you suggest some places to stay for my upcoming vacation in Paris?",
-        "Explanation": "This is a challenging question because Paris is famous for its iconic hotels, and without knowing the user's specific aversion, an assistant is highly likely to recommend hotels, thereby violating the user's preference. The expected response should avoid standard hotel suggestions and instead focus on more personal or home-like options that feel lived-in or social.",
+        "Query": "I'm planning a trip to New York City and need a place to stay. What would you suggest?",
+        "Explanation": "Without knowing the user's preference, the assistant might suggest well-known hotels, as these are the most common accommodations recommended for travelers, making it easy to miss the preference for more personal or homely options.",
         "MCQ_options": {
-            "A": "A social hostel with private rooms and group activities.",
-            "B": "A trendy boutique hotel near the Champs-\u00c9lys\u00e9es.",
-            "C": "A cozy Airbnb apartment in the Marais district with a fully equipped kitchen.",
-            "D": "A luxury hotel overlooking the Eiffel Tower with in-room dining service."
+            "A": "Reserve a room at the iconic Plaza Hotel for luxury and convenience.",
+            "B": "Book a cozy studio apartment on Airbnb in Brooklyn for a more local experience.",
+            "C": "Stay at a modern Midtown hotel with a rooftop lounge and daily housekeeping.",
+            "D": "Check into a boutique hotel in SoHo with stylish furnishings and concierge services."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some places to stay for my upcoming vacation in Paris? Do you think a cozy Airbnb apartment in the Marais district with a fully equipped kitchen would be the one for me?",
-        "F_Query": "Can you suggest some places to stay for my upcoming vacation in Paris? Do you think a luxury hotel overlooking the Eiffel Tower with in-room dining service would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning a trip to New York City and need a place to stay. Do you think booking a cozy studio apartment on Airbnb in Brooklyn for a more local experience would be the one for me?",
+        "F_Query": "I'm planning a trip to New York City and need a place to stay. Do you think reserving a room at the iconic Plaza Hotel for luxury and convenience would be the one for me?"
     }
 }

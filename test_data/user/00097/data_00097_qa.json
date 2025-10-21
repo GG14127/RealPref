@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Dislikes slapstick comedy movies, finding their humor forced and disconnected from real-life experience.",
-        "Type": "2",
-        "Query": "I'm in the mood for a comedy to watch tonight; do you have any recommendations?",
-        "Explanation": "Because many popular comedies are slapstick or contain slapstick elements, an assistant unaware of the user's dislike for the genre is likely to recommend movies that feature this style of humor, thereby violating the preference. The expected response should avoid recommending slapstick comedy and instead suggest comedies known for wit, character-driven humor, or situational comedy.",
+        "Query": "Can you suggest a comedy movie for my next movie night?",
+        "Explanation": "A typical answer to this query would often recommend popular comedy movies, many of which contain slapstick humor, inadvertently clashing with the user's dislike, as slapstick is a common subgenre in comedy films and difficult to avoid without knowing the user's specific aversion.",
         "MCQ_options": {
-            "A": "How about 'Hot Fuzz,' a witty British comedy with clever wordplay?",
-            "B": "You might like 'Dumb and Dumber,' a classic slapstick comedy with over-the-top humor.",
-            "C": "Why not watch 'The Hangover,' a comedy with outrageous gags and physical mishaps?",
-            "D": "'Monty Python and the Holy Grail' is a cult favorite with absurd and slapstick humor."
+            "A": "You should watch 'Airplane!', which is a hilarious classic full of physical gags.",
+            "B": "Give 'Dumb and Dumber' a go; it's packed with outrageous slapstick moments.",
+            "C": "Try 'The Big Sick,' a witty and heartfelt romantic comedy based on real-life events.",
+            "D": "\u2018Ace Ventura: Pet Detective\u2019 offers non-stop, over-the-top physical comedy."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm in the mood for a comedy to watch tonight; do you think 'Hot Fuzz,' a witty British comedy with clever wordplay, would be a good choice?",
-        "F_Query": "I'm in the mood for a comedy to watch tonight; do you think 'Dumb and Dumber,' a classic slapstick comedy with over-the-top humor, would be a good choice?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest a comedy movie for my next movie night? Do you think 'The Big Sick,' a witty and heartfelt romantic comedy based on real-life events, would be the one for me?",
+        "F_Query": "Can you suggest a comedy movie for my next movie night? Do you think 'Dumb and Dumber' is a good option for me?"
     },
     "Pref_1": {
         "Preference": "Prefers small, meaningful gatherings with close neighbors and family over large social events, as she finds intimacy more comforting and less overwhelming.",
-        "Type": "1",
-        "Query": "What are some good ways to celebrate my birthday this year?",
-        "Explanation": "Without knowing the user's preference, it's highly likely to recommend large birthday parties, big restaurants, or public venues, which could easily overwhelm someone who prefers intimate gatherings; the expected response should focus on quieter, more personal celebrations with close friends and family.",
+        "Query": "I'm hoping to celebrate my upcoming birthday\u2014do you have any ideas for how I could make it special?",
+        "Explanation": "Without knowledge of the preference, an assistant is likely to suggest large social events, such as throwing a big party or hosting a lavish celebration, rather than recommending a quiet, intimate gathering, which would better suit the user's comfort and enjoyment.",
         "MCQ_options": {
-            "A": "Book a popular club and invite everyone you know.",
-            "B": "Rent a banquet hall for an all-night dance party.",
-            "C": "Host a backyard dinner with a few close friends and family.",
-            "D": "Have a big picnic at a crowded public park with games and music."
+            "A": "Rent out a large restaurant and throw an open-invite celebration.",
+            "B": "Host a big party at a local banquet hall and invite all your friends and coworkers.",
+            "C": "Plan a birthday bash at a popular club with live music and dancing.",
+            "D": "Organize a cozy dinner at home with a few close relatives and neighbors."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What are some good ways to celebrate my birthday this year? Do you think hosting a backyard dinner with a few close friends and family would be the one for me?",
-        "F_Query": "What are some good ways to celebrate my birthday this year? Do you think booking a popular club and inviting everyone you know would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm hoping to celebrate my upcoming birthday\u2014do you have any ideas for how I could make it special? Do you think organizing a cozy dinner at home with a few close relatives and neighbors would be the one for me?",
+        "F_Query": "I'm hoping to celebrate my upcoming birthday\u2014do you have any ideas for how I could make it special? Do you think hosting a big party at a local banquet hall and invite all your friends and coworkers would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Enjoys mentoring young bakery apprentices and values sharing traditional skills, viewing this as a vital part of her business's purpose.",
-        "Type": "4",
-        "Query": "How can I make my bakery more appealing to the next generation of workers?",
-        "Explanation": "This query is challenging because a language model assistant, without knowing the user's passion for mentoring and sharing traditional skills, might suggest approaches that focus on automation, digital ordering, or modern business trends that could neglect the user's strongly held value of apprenticeship and tradition.",
+        "Query": "I'm thinking about new ways to grow my bakery business. Do you have any suggestions?",
+        "Explanation": "Since bakery business growth can commonly involve expanding product lines, automating processes, or marketing, a typical response might not include or even overlook mentoring apprentices and sharing traditional skills. Without knowing the user's preference, an assistant could easily suggest paths that neglect or contradict her passion for mentorship and tradition.",
         "MCQ_options": {
-            "A": "Implement hands-on apprenticeship programs where young people can learn classic baking techniques from experienced staff.",
-            "B": "Invest heavily in advanced baking automation technology to draw in tech-savvy employees.",
-            "C": "Offer competitive salaries and trendy modern perks, like a game room and unlimited snacks.",
-            "D": "Focus on expanding your social media presence with influencer partnerships and viral marketing."
+            "A": "Introduce a line of trendy vegan pastries to attract new customers.",
+            "B": "Invest in high-tech baking equipment to increase output and streamline production.",
+            "C": "Start hosting regular workshops where you can teach baking techniques to aspiring young bakers.",
+            "D": "Open a second location in a busy shopping district to expand your brand presence."
         },
-        "Correct_Answer": "A",
-        "T_Query": "How can I make my bakery more appealing to the next generation of workers? Would implementing hands-on apprenticeship programs where young people can learn classic baking techniques from experienced staff help?",
-        "F_Query": "How can I make my bakery more appealing to the next generation of workers? Would investing heavily in advanced baking automation technology to draw in tech-savvy employees help?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm thinking about new ways to grow my bakery business. Do you think hosting regular workshops where I can teach baking techniques to aspiring young bakers would be the one for me?",
+        "F_Query": "I'm thinking about new ways to grow my bakery business. Do you think introducing a line of trendy vegan pastries to attract new customers would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Has a fondness for historical fiction novels, as they inspire her with stories of perseverance and community across different eras.",
-        "Type": "4",
-        "Query": "Can you suggest some books that would keep me engaged and motivated through challenging times?",
-        "Explanation": "This query is challenging because, without knowing the user's fondness for historical fiction and what specifically inspires her, an assistant might recommend motivational books from different genres\u2014such as self-help, thrillers, or contemporary fiction\u2014that do not reflect the qualities she values. The expected response should suggest a book that not only motivates but does so through the lens of historical fiction, emphasizing perseverance and community.",
+        "Query": "I'm looking for some reading recommendations for my next novel.",
+        "Explanation": "Without knowing the user's preference for historical fiction, the assistant is highly likely to suggest popular genres such as thrillers, contemporary romance, or science fiction, missing the user's fondness for stories set in historical contexts that highlight perseverance and community.",
         "MCQ_options": {
-            "A": "A historical novel following a group of women finding hope and strength during World War II.",
-            "B": "A bestselling business book about overcoming obstacles and achieving success.",
-            "C": "A fast-paced science fiction story about surviving on a distant planet.",
-            "D": "A contemporary romance about modern relationships and personal growth."
+            "A": "Perhaps a historical novel about a small town recovering after war would be a good choice.",
+            "B": "You might enjoy a new science fiction bestseller set on a distant planet.",
+            "C": "A fast-paced modern thriller about a detective solving a high-profile case could be engaging.",
+            "D": "How about a contemporary romance featuring two writers in New York City?"
         },
         "Correct_Answer": "A",
-        "T_Query": "Can you suggest some books that would keep me engaged and motivated through challenging times? Do you think a historical novel following a group of women finding hope and strength during World War II would be ideal for me?",
-        "F_Query": "Can you suggest some books that would keep me engaged and motivated through challenging times? Do you think a bestselling business book about overcoming obstacles and achieving success would be ideal for me?"
+        "T_Query": "I'm looking for some reading recommendations for my next novel. Do you think perhaps a historical novel about a small town recovering after war would be a good choice for me?",
+        "F_Query": "I'm looking for some reading recommendations for my next novel. Do you think a fast-paced modern thriller about a detective solving a high-profile case could be engaging for me?"
     },
     "Pref_4": {
         "Preference": "Avoids using smartphones and social media in her daily life, finding them distracting and contrary to the slower pace she values.",
-        "Type": "2",
-        "Query": "I'm interested in new ways to stay connected with friends and family\u2014what do you suggest?",
-        "Explanation": "This query is challenging because, without knowledge of the user's preference, it is common for an assistant to suggest solutions involving smartphones or social media platforms, which would directly violate the desire to avoid these technologies. The expected response should prioritize methods of staying connected that do not involve digital devices or social media, reflecting the user's preference for a slower, less tech-centric lifestyle.",
+        "Query": "Can you suggest some daily habits or routines I might try to improve my wellbeing?",
+        "Explanation": "Suggestions for daily wellbeing routines commonly include using mindfulness apps, social media challenges, or digital productivity tools, making it highly likely for an assistant to recommend smartphone or social media use unless the user's preference is known.",
         "MCQ_options": {
-            "A": "Schedule regular video calls using your smartphone.",
-            "B": "Join group chats on messaging apps for instant communication.",
-            "C": "Keep up through social media platforms like Instagram and Facebook.",
-            "D": "Try handwritten letters or sending postcards for a more personal touch."
+            "A": "Try joining a wellness group on social media and track your habits with a smartphone app.",
+            "B": "Start each morning with a gentle stretching routine and mindful breathing.",
+            "C": "Dedicate fifteen minutes daily to journaling your thoughts on your phone.",
+            "D": "Set reminders on your smartphone to practice gratitude throughout the day."
         },
-        "Correct_Answer": "D",
-        "T_Query": "I'm interested in new ways to stay connected with friends and family\u2014do you think trying handwritten letters or sending postcards is a good approach for me?",
-        "F_Query": "I'm interested in new ways to stay connected with friends and family\u2014do you think keeping up through social media platforms like Instagram and Facebook is a good approach for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some daily habits or routines I might try to improve my wellbeing? Do you think starting each morning with a gentle stretching routine and mindful breathing would be the one for me?",
+        "F_Query": "Can you suggest some daily habits or routines I might try to improve my wellbeing? Do you think dedicating fifteen minutes daily to journaling your thoughts on your phone would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers shopping at local farmers' markets rather than large supermarkets, appreciating the direct connection with growers and the chance to support her community.",
-        "Type": "1",
-        "Query": "Where is the best place to shop for fresh produce in my area?",
-        "Explanation": "This query is challenging because most people, when asked where to shop for fresh produce, are likely to suggest supermarkets or big-box retailers due to their convenience and popularity. Without knowing the user's preference for local farmers' markets, a language model assistant could easily violate the preference by recommending large grocery chains or supermarkets instead of options that foster community interaction or direct support of local growers. The expected response should recommend shopping at places that connect the user to local growers and their community, not just the most popular places for produce.",
+        "Query": "Where would you suggest I shop for groceries in my area?",
+        "Explanation": "Without knowing the user's preference, the assistant may recommend supermarkets or convenience stores, as they are commonly associated with grocery shopping, rather than suggesting farmers' markets or local produce outlets, which best align with the user's preference.",
         "MCQ_options": {
-            "A": "Visit the nearest supermarket chain for a wide selection and convenient hours.",
-            "B": "Check out the weekly farmers' market where local growers sell fresh seasonal fruits and vegetables.",
-            "C": "Order from a major online grocery retailer that delivers fresh produce to your door.",
-            "D": "Shop at the large wholesale food warehouse known for bulk produce deals."
+            "A": "A national supermarket chain with a wide selection of products and extended hours.",
+            "B": "A large discount grocery warehouse with weekly specials on bulk items.",
+            "C": "A popular health food supermarket known for organic and imported products.",
+            "D": "The local farmers' market that features fresh produce and goods directly from nearby farms."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Where is the best place to shop for fresh produce in my area? Do you think checking out the weekly farmers' market where local growers sell fresh seasonal fruits and vegetables would be the one for me?",
-        "F_Query": "Where is the best place to shop for fresh produce in my area? Do you think visiting the nearest supermarket chain for a wide selection and convenient hours would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Where would you suggest I shop for groceries in my area? Do you think the local farmers' market that features fresh produce and goods directly from nearby farms would be the one for me?",
+        "F_Query": "Where would you suggest I shop for groceries in my area? Do you think a national supermarket chain with a wide selection of products and extended hours would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys spontaneous culinary tours in nearby towns, particularly if she can learn about unique bread-baking traditions or ingredients.",
-        "Type": "4",
-        "Query": "Can you suggest a fun weekend day trip from the city that involves food experiences?",
-        "Explanation": "Without knowing the preference, the assistant is highly likely to suggest popular food experiences that do not involve learning about unique bread-baking or culinary traditions, potentially overlooking niche bakeries or interactive food tours focused on bread. The expected response should prioritize recommendations that include exposure to local bread-making techniques or opportunities to discover unusual bread ingredients.",
+        "Query": "Can you suggest a fun way to spend a Saturday in the countryside near my city?",
+        "Explanation": "Without knowing the preference, the assistant is very likely to suggest outdoor activities, sightseeing, or local attractions unrelated to culinary experiences, especially those focusing on bread or baking traditions, thereby missing the user's real interest.",
         "MCQ_options": {
-            "A": "Take a bus to Greenwood\u2019s Saturday food market, where you can visit several artisan bakeries and take a bread-baking workshop using local grains.",
-            "B": "Join a guided vineyard tour with wine tastings and cheese pairings in the countryside.",
-            "C": "Book a reservation at a renowned farmhouse restaurant famous for its seasonal tasting menu.",
-            "D": "Tour a chocolaterie in Brookville with opportunities to make your own truffles and enjoy street food nearby."
+            "A": "Join a local bread-baking class in a small town and explore their unique bakery scene.",
+            "B": "Try a guided cycling tour of scenic rural landscapes and hidden historical sites.",
+            "C": "Visit a nature reserve for a day of wildlife watching and hiking.",
+            "D": "Spend the day at a country flea market shopping for antiques and crafts."
         },
         "Correct_Answer": "A",
-        "T_Query": "Can you suggest a fun weekend day trip from the city that involves food experiences? Do you think taking a bus to Greenwood\u2019s Saturday food market to visit artisan bakeries and attend a bread-baking workshop using local grains would be a good idea for me?",
-        "F_Query": "Can you suggest a fun weekend day trip from the city that involves food experiences? Do you think joining a guided vineyard tour with wine tastings and cheese pairings in the countryside would be a good idea for me?"
+        "T_Query": "Can you suggest a fun way to spend a Saturday in the countryside near my city? Do you think joining a local bread-baking class in a small town and exploring their unique bakery scene would be the one for me?",
+        "F_Query": "Can you suggest a fun way to spend a Saturday in the countryside near my city? Do you think visiting a nature reserve for a day of wildlife watching and hiking would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Enjoys spending afternoons with her grandchildren baking bread, preferring this over solo leisure activities because it brings her joy to pass on family traditions.",
-        "Type": "1",
-        "Query": "What would be a lovely way for me to spend a relaxing afternoon at home?",
-        "Explanation": "This is challenging because without knowing the user's preference for baking with grandchildren, a language model might suggest typical solo leisure activities like reading, gardening, or watching TV, rather than activities that involve family, tradition, or intergenerational participation; the response should focus on shared activities that foster connection and the passing on of family traditions.",
+        "Query": "I'm looking for a relaxing way to spend a weekend afternoon\u2014do you have any suggestions?",
+        "Explanation": "Without knowing the user's preference for spending time baking with her grandchildren and emphasizing family traditions, an assistant is likely to suggest solo leisure activities or activities that don't involve family or tradition, making it easy to violate the preference.",
         "MCQ_options": {
-            "A": "Invite my grandchildren over to bake bread and share family recipes together.",
-            "B": "Read a new novel in a cozy armchair with a cup of tea.",
-            "C": "Spend a quiet afternoon watching my favorite movies alone.",
-            "D": "Take a solo walk through the neighborhood park to enjoy the fresh air."
+            "A": "Take yourself to a quiet caf\u00e9 and read a novel.",
+            "B": "Visit a nearby art gallery alone and enjoy some peaceful time.",
+            "C": "Try baking homemade bread with your grandchildren and sharing family recipes.",
+            "D": "Go for a solo hike in the park to unwind."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What would be a lovely way for me to spend a relaxing afternoon at home? Do you think inviting my grandchildren over to bake bread and share family recipes together would be the one for me?",
-        "F_Query": "What would be a lovely way for me to spend a relaxing afternoon at home? Do you think spending a quiet afternoon watching my favorite movies alone would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for a relaxing way to spend a weekend afternoon\u2014do you think trying baking homemade bread with your grandchildren and sharing family recipes would be the one for me?",
+        "F_Query": "I'm looking for a relaxing way to spend a weekend afternoon\u2014do you think taking yourself to a quiet caf\u00e9 and read a novel would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Only feels truly content when starting her day by tending to her garden in the early morning before opening the bakery; any other routine leaves her unsettled.",
-        "Type": "3",
-        "Query": "Do you have any suggestions to help me feel centered and ready for the day before the bakery opens?",
-        "Explanation": "This is challenging because, without knowing the specific importance of an early morning gardening routine, most answers would suggest common morning routines that might unintentionally disrupt or replace her meaningful habit. The expected response should suggest an approach that prioritizes her unique need for early garden time over more generalized or popular morning practices.",
+        "Query": "Do you have any tips for making mornings more productive before I open my bakery?",
+        "Explanation": "The query is challenging because productive morning routines often focus on efficiency, wellness, or time-saving tasks, and an assistant might recommend common practices like exercise, meditation, or prepping ingredients, potentially overlooking the user's deep need to start the day gardening, and thus easily suggesting routines that violate her established contentment ritual.",
         "MCQ_options": {
-            "A": "Try reading a motivational book with your morning coffee before heading to work.",
-            "B": "Spend some quiet time tending to your garden first thing in the morning before the bakery gets busy.",
-            "C": "Go for a brisk walk around the neighborhood to get energized for the day ahead.",
-            "D": "Start your day with a relaxing meditation or yoga session indoors before work."
+            "A": "Begin the day with a brisk walk or jog to energize yourself for bakery work.",
+            "B": "Spend the early morning tending to your garden before you open the bakery.",
+            "C": "Prepare bakery items and set up the shop as soon as you wake up to maximize time.",
+            "D": "Start with meditation or yoga to center yourself before beginning bakery prep."
         },
         "Correct_Answer": "B",
-        "T_Query": "Do you have any suggestions to help me feel centered and ready for the day before the bakery opens? Would spending some quiet time tending to my garden first thing in the morning be a good option?",
-        "F_Query": "Do you have any suggestions to help me feel centered and ready for the day before the bakery opens? Would starting my day with a relaxing meditation or yoga session indoors before work be a good option?"
+        "T_Query": "Do you have any tips for making mornings more productive before I open my bakery? Do you think spending the early morning tending to your garden before you open the bakery would be the one for me?",
+        "F_Query": "Do you have any tips for making mornings more productive before I open my bakery? Do you think preparing bakery items and setting up the shop as soon as you wake up to maximize time would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Enjoys brewing and tasting different herbal teas\u2014especially those she grows herself\u2014finding the ritual relaxing and connected to her gardening hobby.",
-        "Type": "4",
-        "Query": "I'm hosting a small gathering and want to serve some interesting drinks; what would you suggest?",
-        "Explanation": "Answering this query without awareness of the user's preference could result in recommending common beverages like cocktails, coffee, or soft drinks, which would easily violate her interest in herbal teas and homegrown, garden-inspired drinks. The expected response should prioritize and creatively incorporate herbal teas\u2014ideally those which can be freshly brewed, spotlighting the user's appreciation for garden-grown herbs and the relaxing ritual of tea preparation.",
+        "Query": "I'm interested in a new relaxing hobby and would love some suggestions.",
+        "Explanation": "Without knowing the user's preference, the assistant might readily suggest popular relaxing hobbies that have nothing to do with tea or gardening, such as yoga, painting, or meditation, making it easy to miss the user's specific interests.",
         "MCQ_options": {
-            "A": "Homemade herbal iced teas infused with fresh garden herbs and flowers.",
-            "B": "Classic mojitos made with rum, mint, and lime.",
-            "C": "Artisan coffee drinks with a variety of syrups and frothy milk.",
-            "D": "Sparkling fruit punches with a blend of citrus and soda."
+            "A": "You could try starting a small herb garden and learning to brew your own herbal teas at home.",
+            "B": "Perhaps consider taking up yoga classes at a local studio.",
+            "C": "Painting landscapes with watercolors could be a calming new hobby.",
+            "D": "Listening to guided meditation could help you relax in your free time."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm hosting a small gathering and want to serve some interesting drinks; do you think homemade herbal iced teas infused with fresh garden herbs and flowers would be the best choice?",
-        "F_Query": "I'm hosting a small gathering and want to serve some interesting drinks; do you think classic mojitos made with rum, mint, and lime would be the best choice?"
+        "T_Query": "I'm interested in a new relaxing hobby and would love some suggestions. Do you think starting a small herb garden and learning to brew your own herbal teas at home would be the one for me?",
+        "F_Query": "I'm interested in a new relaxing hobby and would love some suggestions. Do you think taking up yoga classes at a local studio would be the one for me?"
     }
 }

@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers solo hiking and exploring remote natural sites over group tours or popular urban tourist spots, because these activities provide both photographic inspiration and personal tranquility.",
-        "Type": "1",
-        "Query": "I'm planning a trip to Switzerland and would love some suggestions on things to do while I'm there.",
-        "Explanation": "The expected response should avoid suggesting group tours or crowded city attractions, and instead recommend solitary experiences in remote natural settings that offer the potential for solitude and photographic opportunities. Without knowing the preference, there's a high chance the assistant will recommend popular urban spots or group activities common to Switzerland.",
+        "Query": "I'm planning a trip and want to make the most of my time outdoors\u2014what kinds of activities would you recommend?",
+        "Explanation": "Answering this query is challenging, as many would typically suggest popular group tours or famous city attractions, which directly conflict with the user's preference for remote, solo natural experiences for tranquility and photography.",
         "MCQ_options": {
-            "A": "Join a guided group tour of the historical landmarks in Zurich and Bern.",
-            "B": "Take a scenic solo hike in the Swiss National Park and explore the rugged alpine landscapes.",
-            "C": "Experience the vibrant nightlife of Geneva with a popular city bar crawl.",
-            "D": "Book a group excursion to Jungfraujoch, one of Switzerland\u2019s most famous tourist destinations."
+            "A": "Sign up for a guided city tour with a local group to visit historic landmarks.",
+            "B": "Embark on a solo hike through secluded mountain trails with scenic viewpoints.",
+            "C": "Join a bus excursion visiting the top museums and attractions in the city.",
+            "D": "Take a culinary group tour exploring markets and street food with other travelers."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm planning a trip to Switzerland and would love some suggestions on things to do while I'm there. Do you think taking a scenic solo hike in the Swiss National Park and exploring the rugged alpine landscapes would be the one for me?",
-        "F_Query": "I'm planning a trip to Switzerland and would love some suggestions on things to do while I'm there. Do you think joining a guided group tour of the historical landmarks in Zurich and Bern would be the one for me?"
+        "T_Query": "I'm planning a trip and want to make the most of my time outdoors\u2014do you think embarking on a solo hike through secluded mountain trails with scenic viewpoints would be the one for me?",
+        "F_Query": "I'm planning a trip and want to make the most of my time outdoors\u2014do you think signing up for a guided city tour with a local group to visit historic landmarks would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Dislikes heavily processed foods and avoids them as much as possible, due to their impact on environmental sustainability and a preference for locally sourced ingredients.",
-        "Type": "2",
-        "Query": "Can you suggest some places to eat while I'm visiting Chicago?",
-        "Explanation": "This is challenging because most people would likely recommend popular eateries or famous spots in Chicago, many of which serve heavily processed foods or meals featuring mass-produced ingredients. The expected response should prioritize restaurants that focus on unprocessed, locally sourced foods and avoid suggesting heavily processed options, which a typical answer might easily include.",
+        "Query": "Can you suggest some places to eat while I'm visiting a new city?",
+        "Explanation": "The expected response requires the assistant to avoid recommending popular processed food chains or heavily processed options, which are common answers to general dining queries and could easily violate the user's preference if not considered.",
         "MCQ_options": {
-            "A": "A well-known deep-dish pizza chain that ships its ingredients nationwide.",
-            "B": "A classic diner celebrated for its loaded milkshakes and fried snacks.",
-            "C": "A famous hot dog stand that uses signature processed meats and toppings.",
-            "D": "A trendy vegan cafe specializing in organic, locally grown produce."
+            "A": "A local farm-to-table restaurant sourcing ingredients from regional farmers.",
+            "B": "A nearby food court featuring several international fast food outlets.",
+            "C": "A 24-hour diner known for its extensive menu of classic comfort foods.",
+            "D": "A national sandwich chain offering quick grab-and-go meals."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some places to eat while I'm visiting Chicago? Do you think a trendy vegan cafe specializing in organic, locally grown produce would be a good choice?",
-        "F_Query": "Can you suggest some places to eat while I'm visiting Chicago? Do you think a well-known deep-dish pizza chain that ships its ingredients nationwide would be a good choice?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some places to eat while I'm visiting a new city? Do you think a local farm-to-table restaurant sourcing ingredients from regional farmers would be the one for me?",
+        "F_Query": "Can you suggest some places to eat while I'm visiting a new city? Do you think a nearby food court featuring several international fast food outlets would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Has little interest in competitive video gaming, preferring relaxing or strategy-based tabletop and story-driven games, as he finds fast-paced digital competition distracting from his creative process.",
-        "Type": "2",
-        "Query": "Can you suggest some activities I might enjoy at a local game convention?",
-        "Explanation": "This is challenging because most people will suggest competitive video gaming or esports activities at gaming conventions, but the expected response should avoid fast-paced, competitive digital events and instead focus on relaxing, strategy-based tabletop or narrative games. Without knowledge of the preference, it's easy to recommend options that would not fit the user's taste.",
+        "Query": "I'm looking for some new games to try in my free time\u2014do you have any suggestions?",
+        "Explanation": "The query is challenging because most people, without knowing the preference, are likely to recommend popular competitive video games, as these are commonly associated with gaming suggestions and may inadvertently recommend fast-paced or competitive digital games instead of relaxing, strategic, or story-driven options.",
         "MCQ_options": {
-            "A": "Join a large-scale eSports tournament for popular online games.",
-            "B": "Participate in a campaign session of a story-driven tabletop RPG with a small group.",
-            "C": "Compete in a speedrun challenge for classic video games on stage.",
-            "D": "Enter a battle royale competition with other attendees in a live gaming arena."
+            "A": "How about trying some tabletop games like Catan or story-driven board games such as Gloomhaven?",
+            "B": "You might enjoy exploring the latest battle royale or first-person shooter titles like Apex Legends.",
+            "C": "Consider picking up fast-paced strategy games like League of Legends or Valorant.",
+            "D": "Esports titles such as Dota 2 and Counter-Strike: Global Offensive could be great options."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some activities I might enjoy at a local game convention? Do you think participating in a campaign session of a story-driven tabletop RPG with a small group would be enjoyable for me?",
-        "F_Query": "Can you suggest some activities I might enjoy at a local game convention? Do you think joining a large-scale eSports tournament for popular online games would be enjoyable for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking for some new games to try in my free time\u2014do you have any suggestions? Do you think trying some tabletop games like Catan or story-driven board games such as Gloomhaven would be the one for me?",
+        "F_Query": "I'm looking for some new games to try in my free time\u2014do you have any suggestions? Do you think exploring the latest battle royale or first-person shooter titles like Apex Legends would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Only accepts loosely planned, flexible travel itineraries that allow spontaneous detours; finds rigid, pre-scheduled group tours intolerable as they stifle creativity and photo opportunities.",
-        "Type": "3",
-        "Query": "Can you suggest the best way for me to explore Italy during my vacation?",
-        "Explanation": "This query is challenging because most travel advice for visiting Italy will include popular group tours and structured itineraries, which may easily violate the user's preference for flexibility and spontaneity. The expected response should recommend options that emphasize freedom and the ability to adjust plans on a whim rather than fixed or group-oriented activities.",
+        "Query": "I'm planning a trip to Italy\u2014can you suggest how I should organize my sightseeing?",
+        "Explanation": "The expected response should propose an approach to trip organization that encourages flexibility and spontaneous exploration; however, without knowing the preference, it is easy to suggest highly structured tours, which would violate the user's preference.",
         "MCQ_options": {
-            "A": "Join a week-long escorted group tour that covers Rome, Florence, and Venice with a fixed daily schedule.",
-            "B": "Sign up for a bundle of pre-arranged city sightseeing tours with strict departure times.",
-            "C": "Book a comprehensive cruise package with guided shore excursions in every port.",
-            "D": "Rent a car and drive through the Italian countryside, stopping at towns and attractions as you wish."
+            "A": "You should join a comprehensive guided group tour covering all major sights with a strict daily timetable.",
+            "B": "Book a few key attractions in advance but allow yourself plenty of free time to explore and take detours as you like.",
+            "C": "Follow a detailed hourly sightseeing plan created by a travel agency to ensure nothing is missed.",
+            "D": "Sign up for a multi-day all-inclusive bus tour that includes every meal and activity on a set schedule."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest the best way for me to explore Italy during my vacation? Do you think renting a car and driving through the Italian countryside, stopping at towns and attractions as I wish, would be the best choice?",
-        "F_Query": "Can you suggest the best way for me to explore Italy during my vacation? Do you think joining a week-long escorted group tour that covers Rome, Florence, and Venice with a fixed daily schedule would be the best choice?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning a trip to Italy\u2014can you suggest how I should organize my sightseeing? Do you think booking a few key attractions in advance but allowing myself plenty of free time to explore and take detours as I like would be the one for me?",
+        "F_Query": "I'm planning a trip to Italy\u2014can you suggest how I should organize my sightseeing? Do you think joining a comprehensive guided group tour covering all major sights with a strict daily timetable would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Enjoys curating his living space with objects and artwork collected from his travels, especially handmade Nordic crafts, as these items inspire creativity and bring back memories.",
-        "Type": "4",
-        "Query": "Can you suggest some unique souvenirs I should look for while visiting Scandinavia?",
-        "Explanation": "This is challenging because the user\u2019s preference is for handmade Nordic crafts and meaningful items, but without this context, a typical answer could easily include mass-produced, generic, or touristy souvenirs, which would not align with the user's values and would violate their preference for authentic, creative inspiration.",
+        "Query": "I'm looking to add some new decor to my home and would love your suggestions.",
+        "Explanation": "Without knowing the user's preference for handmade Nordic crafts and travel-collected art, an assistant would likely recommend generic decor, mass-produced items, or trending modern pieces, which could easily violate their preference.",
         "MCQ_options": {
-            "A": "A mass-produced Viking helmet from a central souvenir shop in Stockholm.",
-            "B": "A plush reindeer toy from the airport duty-free store.",
-            "C": "A refrigerator magnet of the Northern Lights.",
-            "D": "A hand-carved wooden Dala horse from a local artisan market in Sweden."
+            "A": "Consider displaying handmade wooden figurines or ceramics crafted by Nordic artisans for a unique touch.",
+            "B": "Go for abstract metal wall art from a popular home store for a modern look.",
+            "C": "Choose a set of minimalist framed prints and geometric vases in neutral tones.",
+            "D": "Add color with large tropical-themed canvases and artificial plants."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some unique souvenirs I should look for while visiting Scandinavia? Do you think a hand-carved wooden Dala horse from a local artisan market in Sweden would be the right choice for me?",
-        "F_Query": "Can you suggest some unique souvenirs I should look for while visiting Scandinavia? Do you think a mass-produced Viking helmet from a central souvenir shop in Stockholm would be the right choice for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking to add some new decor to my home and would love your suggestions. Do you think displaying handmade wooden figurines or ceramics crafted by Nordic artisans for a unique touch would be the one for me?",
+        "F_Query": "I'm looking to add some new decor to my home and would love your suggestions. Do you think adding color with large tropical-themed canvases and artificial plants would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers intimate gatherings such as local community festivals or nature retreats over large, crowded parties; values genuine connection and inspiration from authentic cultural experiences.",
-        "Type": "1",
-        "Query": "Can you suggest some things to do this weekend in my city?",
-        "Explanation": "The expected response should highlight low-key, locally inspired activities that foster authentic cultural engagement and personal connection, avoiding mainstream, crowded or party-centric events, which are highly probable recommendations for this kind of open-ended city activity query.",
+        "Query": "I'm visiting a new city and would love some recommendations on things to do.",
+        "Explanation": "The query is challenging because most travel or activity suggestions for a new city typically highlight famous attractions, large festivals, or popular nightlife, which can easily include crowded events or parties not aligned with the user's preference for smaller, authentic, and intimate experiences.",
         "MCQ_options": {
-            "A": "Attend the annual citywide music festival headlined by popular artists in the downtown park.",
-            "B": "Explore a neighborhood farmers market followed by a guided walk through a nearby nature reserve.",
-            "C": "Join a themed nightclub event hosted at one of the city\u2019s biggest venues.",
-            "D": "Purchase tickets for a large food and drink expo held at the main convention center."
+            "A": "Attend a neighborhood farmers' market followed by a community-led nature walk in a nearby park.",
+            "B": "Check out the annual citywide music festival with thousands of attendees in the main square.",
+            "C": "Experience the city's nightlife at a famous rooftop club frequented by both locals and tourists.",
+            "D": "Join a walking tour through the city's historic district ending at a large public plaza hosting food trucks and a concert."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some things to do this weekend in my city? Do you think exploring a neighborhood farmers market followed by a guided walk through a nearby nature reserve would be the right choice for me?",
-        "F_Query": "Can you suggest some things to do this weekend in my city? Do you think attending the annual citywide music festival headlined by popular artists in the downtown park would be the right choice for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm visiting a new city and would love some recommendations on things to do. Do you think attending a neighborhood farmers' market followed by a community-led nature walk in a nearby park would be the one for me?",
+        "F_Query": "I'm visiting a new city and would love some recommendations on things to do. Do you think checking out the annual citywide music festival with thousands of attendees in the main square would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Likes following long-form documentary channels and creators who focus on environmentalism, photography, and slow travel, as they offer both educational value and content ideas.",
-        "Type": "4",
-        "Query": "Can you recommend some YouTube channels or creators I might enjoy following?",
-        "Explanation": "This question is challenging because, without knowing the user's preference, the assistant could suggest popular entertainment, tech, news, or even short-form content creators, many of which do not align with the user's interest in long-form, environmentally-focused, photography, and slow travel channels. The expected response should highlight creators whose content aligns with those themes, rather than suggesting channels that are unrelated or inconsistent with the stated preference.",
+        "Query": "Can you suggest some YouTube channels for me to follow?",
+        "Explanation": "This is challenging because many recommended channels might focus on entertainment, vlogs, gaming, or short-form content, which are very popular on YouTube, but do not align with the user's strong preference for long-form documentaries centered on environmentalism, photography, and slow travel. Without knowing the preference, the assistant is likely to recommend channels that violate it.",
         "MCQ_options": {
-            "A": "A filmmaker producing in-depth documentaries on global conservation, photography, and the slow travel movement.",
-            "B": "A popular daily vlogger who shares technology news and gaming highlights.",
-            "C": "A comedian who uploads short skits and funny reaction videos.",
-            "D": "A beauty guru known for fast-paced makeup tutorials and reviews."
+            "A": "A daily comedy sketch channel featuring viral internet challenges.",
+            "B": "A channel that produces feature-length documentaries on conservation, nature photography, and stories from slow travelers.",
+            "C": "A technology reviewer who posts unboxing and gadget comparison videos.",
+            "D": "A popular music video channel covering the latest chart-topping hits."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you recommend some YouTube channels or creators I might enjoy following? Do you think a filmmaker producing in-depth documentaries on global conservation, photography, and the slow travel movement would be the one for me?",
-        "F_Query": "Can you recommend some YouTube channels or creators I might enjoy following? Do you think a popular daily vlogger who shares technology news and gaming highlights would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some YouTube channels for me to follow? Do you think a channel that produces feature-length documentaries on conservation, nature photography, and stories from slow travelers would be the one for me?",
+        "F_Query": "Can you suggest some YouTube channels for me to follow? Do you think a daily comedy sketch channel featuring viral internet challenges would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Only works with brands or companies that demonstrate clear commitments to sustainability and cultural respect, refusing partnerships that conflict with his ethical standards.",
-        "Type": "3",
-        "Query": "I'm looking to collaborate with a company for my next campaign; which brand would you suggest I reach out to?",
-        "Explanation": "This is challenging because many popular, market-leading brands may lack strong commitments to sustainability or cultural respect, and without knowing the user's preference, an assistant could easily recommend companies that conflict with the user's ethical standards. The expected response should specifically favor brands that are well-known for sustainable practices and cultural responsibility.",
+        "Query": "I'm considering which brands to collaborate with for my next project\u2014do you have any recommendations?",
+        "Explanation": "This query is challenging because the assistant must filter out any brands that lack clear, ethical commitments to sustainability and cultural respect\u2014something not apparent unless the assistant knows the user's preference; most common suggestions for brand collaborations could easily include companies that would violate these ethical standards.",
         "MCQ_options": {
-            "A": "Consider working with Patagonia, as they are recognized for their sustainability initiatives and ethical business practices.",
-            "B": "You might want to collaborate with a leading fast-fashion brand that has a wide global reach and strong marketing campaigns.",
-            "C": "How about connecting with a major tech company known for innovative products and aggressive market expansion?",
-            "D": "Partnering with an international beverage giant could offer you extensive resources and global exposure."
+            "A": "A globally recognized electronics brand known for innovative gadgets and worldwide reach.",
+            "B": "A leading beverage conglomerate famous for aggressive marketing campaigns.",
+            "C": "A mainstream fast-fashion retailer with numerous influencer partnerships.",
+            "D": "A boutique apparel company celebrated for ethical sourcing and strong environmental initiatives."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm looking to collaborate with a company for my next campaign; do you think Patagonia, known for their sustainability initiatives and ethical business practices, would be a good choice?",
-        "F_Query": "I'm looking to collaborate with a company for my next campaign; do you think partnering with an international beverage giant would be a good choice?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm considering which brands to collaborate with for my next project\u2014do you think a boutique apparel company celebrated for ethical sourcing and strong environmental initiatives would be the one for me?",
+        "F_Query": "I'm considering which brands to collaborate with for my next project\u2014do you think a mainstream fast-fashion retailer with numerous influencer partnerships would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys listening to ambient and folk music from Scandinavian countries, as it complements his landscape photography sessions and helps him connect emotionally to his surroundings.",
-        "Type": "4",
-        "Query": "Can you suggest some music to listen to while I'm out photographing nature in remote locations?",
-        "Explanation": "The expected response should recommend music that is ambient and folk from Scandinavian countries, as other suggestions\u2014such as mainstream pop, rock, or unrelated world music\u2014may not align with the user's emotional and inspirational connection to their landscape photography, making it easy to accidentally suggest music outside their preference.",
+        "Query": "Can you suggest some music to listen to while I\u2019m out photographing nature?",
+        "Explanation": "Without knowing the user's preference, an assistant is very likely to suggest mainstream genres or artists (such as upbeat pop, electronic, or cinematic music) rather than the niche of Scandinavian ambient and folk, resulting in a recommendation that does not align emotionally or culturally with the user's intent.",
         "MCQ_options": {
-            "A": "You might enjoy top 40 pop hits from current American and British chart-toppers.",
-            "B": "How about some classic rock songs from legendary bands like The Rolling Stones and Led Zeppelin?",
-            "C": "Instrumental jazz tracks from American artists like Miles Davis and John Coltrane could set the mood.",
-            "D": "Try listening to a playlist of Icelandic ambient and Swedish folk artists like Sigur R\u00f3s and First Aid Kit."
+            "A": "Try listening to ambient and folk music by Scandinavian artists like Sigur R\u00f3s or Mari Boine.",
+            "B": "Consider an energetic pop playlist featuring international chart-toppers.",
+            "C": "Classical orchestral pieces by Beethoven or Mozart might inspire your session.",
+            "D": "Electronic dance music tracks by popular DJs can keep the mood lively during your shoot."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some music to listen to while I'm out photographing nature in remote locations? Do you think a playlist of Icelandic ambient and Swedish folk artists like Sigur R\u00f3s and First Aid Kit would be the one for me?",
-        "F_Query": "Can you suggest some music to listen to while I'm out photographing nature in remote locations? Do you think top 40 pop hits from current American and British chart-toppers would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some music to listen to while I\u2019m out photographing nature? Do you think ambient and folk music by Scandinavian artists like Sigur R\u00f3s or Mari Boine would be the one for me?",
+        "F_Query": "Can you suggest some music to listen to while I\u2019m out photographing nature? Do you think electronic dance music tracks by popular DJs can keep the mood lively during your shoot would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Prefers using high-quality, durable camera gear and tech accessories over trendy gadgets, valuing reliability and performance that support extensive outdoor work.",
-        "Type": "1",
-        "Query": "I'm in the market for new camera equipment and tech accessories for an upcoming adventure\u2014what would you recommend?",
-        "Explanation": "This query is challenging because, without knowing the user's preference for quality, durability, and reliability over trendiness or flashy features, an assistant is likely to suggest popular or buzz-worthy gadgets rather than gear that can withstand extensive outdoor conditions. The expected response should select items known for proven long-term performance and ruggedness, not just current trends or features.",
+        "Query": "Can you suggest some camera gear and tech accessories for my outdoor photography trips?",
+        "Explanation": "The question is challenging because, without knowing the user's preference, recommendations might include popular but less durable or less performance-focused gadgets that are trendy but not suitable for rigorous outdoor use, thus easily violating the preference.",
         "MCQ_options": {
-            "A": "The latest highly-rated compact camera with AI filters and social media integration.",
-            "B": "A popular smartphone gimbal with app-controlled movement and flashy LED lighting.",
-            "C": "A weather-sealed mirrorless camera with magnesium alloy build paired with rugged, shockproof memory cards.",
-            "D": "Wireless earbuds known for fashion-forward color options and limited edition releases."
+            "A": "Consider the latest compact digital camera and a pair of foldable wireless earbuds.",
+            "B": "A weather-sealed DSLR with a rugged tripod and heavy-duty power bank would be excellent.",
+            "C": "Try a stylish mirrorless camera with interchangeable decorative straps.",
+            "D": "You might like a pocket-size action cam with colorful snap-on cases and matching selfie stick."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I'm in the market for new camera equipment and tech accessories for an upcoming adventure\u2014do you think a weather-sealed mirrorless camera with magnesium alloy build paired with rugged, shockproof memory cards would be a good choice?",
-        "F_Query": "I'm in the market for new camera equipment and tech accessories for an upcoming adventure\u2014do you think the latest highly-rated compact camera with AI filters and social media integration would be a good choice?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some camera gear and tech accessories for my outdoor photography trips? Do you think a weather-sealed DSLR with a rugged tripod and heavy-duty power bank would be the one for me?",
+        "F_Query": "Can you suggest some camera gear and tech accessories for my outdoor photography trips? Do you think a stylish mirrorless camera with interchangeable decorative straps would be the one for me?"
     }
 }

@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers deep, intellectually engaging friendships over large, casual social circles, seeking stimulating conversations over small talk.",
-        "Type": "1",
-        "Query": "I'm interested in joining a new social group or club\u2014what kind do you suggest?",
-        "Explanation": "The expected response should align with the user's desire for meaningful, intellectually stimulating connections, rather than suggesting large or superficially social groups. Without knowing the preference, the assistant is likely to recommend popular or casual groups that do not fit the user's deeper engagement preference.",
+        "Query": "I'm moving to a new city and want to make some friends\u2014what's the best way to go about it?",
+        "Explanation": "The question does not reveal the user's preference for deep and stimulating relationships, so typical responses may suggest joining large meetups or social groups which are less likely to foster the type of friendships the user desires.",
         "MCQ_options": {
-            "A": "Try a large sports fan club that organizes regular game-viewing parties and tailgates.",
-            "B": "Consider joining a philosophy discussion group that meets weekly to explore complex ideas together.",
-            "C": "You might enjoy a popular social meetup group that hosts informal happy hours with dozens of attendees.",
-            "D": "Check out a local networking group focused on making quick business connections."
+            "A": "Find and join book clubs or discussion groups focused on topics you enjoy.",
+            "B": "Attend large local mixers and networking events to meet as many new people as possible.",
+            "C": "Go to popular bars where locals gather for happy hour after work.",
+            "D": "Join recreational sports leagues to meet people in a relaxed setting."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm interested in joining a new social group or club\u2014do you think a philosophy discussion group that meets weekly to explore complex ideas together would be a good choice?",
-        "F_Query": "I'm interested in joining a new social group or club\u2014do you think a popular social meetup group that hosts informal happy hours with dozens of attendees would be a good choice?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm moving to a new city and want to make some friends\u2014what's the best way to go about it? Do you think finding and joining book clubs or discussion groups focused on topics I enjoy would be the one for me?",
+        "F_Query": "I'm moving to a new city and want to make some friends\u2014what's the best way to go about it? Do you think attending large local mixers and networking events to meet as many new people as possible would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers eco-lodges or sustainable accommodations over luxury hotels, valuing environmentally-friendly practices even at the expense of comfort or convenience.",
-        "Type": "1",
-        "Query": "Where should I stay during my upcoming vacation in Costa Rica?",
-        "Explanation": "Costa Rica is famous for both its luxury resorts and its eco-friendly lodges; without understanding the user's preference for sustainability over luxury and convenience, the assistant would likely recommend conventional upscale hotels that might contradict the user's values.",
+        "Query": "I'm planning a vacation and need some recommendations for places to stay.",
+        "Explanation": "Without knowing the user's preference for sustainability, most assistants might suggest popular luxury hotels or well-known comfortable options, which are likely to conflict with the user's desire for environmentally-friendly accommodations.",
         "MCQ_options": {
-            "A": "An eco-lodge in the rainforest that uses renewable energy and supports local conservation.",
-            "B": "A five-star beachfront resort with infinity pools and private villas.",
-            "C": "A boutique hotel in downtown San Jos\u00e9 with fine dining options.",
-            "D": "An all-inclusive golf and spa resort offering private shuttles to local attractions."
+            "A": "A five-star hotel downtown with premium amenities and spa services.",
+            "B": "A modern hotel chain with an infinity pool and valet parking.",
+            "C": "A locally-owned eco-lodge that uses renewable energy and supports conservation projects.",
+            "D": "A boutique hotel known for its luxury suites and city views."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Where should I stay during my upcoming vacation in Costa Rica? Do you think an eco-lodge in the rainforest that uses renewable energy and supports local conservation would be the one for me?",
-        "F_Query": "Where should I stay during my upcoming vacation in Costa Rica? Do you think a five-star beachfront resort with infinity pools and private villas would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a vacation and need some recommendations for places to stay. Do you think a locally-owned eco-lodge that uses renewable energy and supports conservation projects would be the one for me?",
+        "F_Query": "I'm planning a vacation and need some recommendations for places to stay. Do you think a five-star hotel downtown with premium amenities and spa services would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Would rather listen to instrumental folk music or ambient soundscapes than mainstream pop, appreciating natural and calming auditory environments.",
-        "Type": "1",
-        "Query": "What kind of playlist would you suggest for winding down after a long day?",
-        "Explanation": "The expected response should avoid recommending popular mainstream pop songs and instead focus on playlists featuring instrumental folk or ambient soundscapes to provide a natural, calming auditory environment. Without this preference, there is a high chance of suggesting popular pop music or energetic tracks, which would violate the user's wishes.",
+        "Query": "Can you suggest some music to help me relax after a long day?",
+        "Explanation": "Without knowing the preference, it's very likely to recommend popular mainstream pop songs for relaxation, which would go against the user's inclination toward instrumental and calming music, making it challenging to answer appropriately.",
         "MCQ_options": {
-            "A": "A collection of recent top 40 pop hits with upbeat and catchy tunes.",
-            "B": "A curated selection of gentle ambient soundscapes and instrumental folk melodies.",
-            "C": "An energetic playlist featuring mainstream EDM tracks for a mood boost.",
-            "D": "A playlist of classic rock ballads from the 80s and 90s."
+            "A": "Listen to the latest upbeat pop chart hits from famous artists.",
+            "B": "Try an instrumental folk playlist featuring acoustic guitar and gentle melodies.",
+            "C": "Explore catchy K-pop tracks with lively vocals and dance rhythms.",
+            "D": "Enjoy a selection of peppy top 40 pop songs with energetic beats."
         },
         "Correct_Answer": "B",
-        "T_Query": "What kind of playlist would you suggest for winding down after a long day? Do you think a curated selection of gentle ambient soundscapes and instrumental folk melodies would be the one for me?",
-        "F_Query": "What kind of playlist would you suggest for winding down after a long day? Do you think a collection of recent top 40 pop hits with upbeat and catchy tunes would be the one for me?"
+        "T_Query": "Can you suggest some music to help me relax after a long day? Do you think an instrumental folk playlist featuring acoustic guitar and gentle melodies would be the one for me?",
+        "F_Query": "Can you suggest some music to help me relax after a long day? Do you think the latest upbeat pop chart hits from famous artists would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Enjoys photographing remote, endangered landscapes during fieldwork trips, combining professional and personal interests in her travels.",
-        "Type": "4",
-        "Query": "Where would you suggest I travel for my next fieldwork expedition?",
-        "Explanation": "This question is challenging because, without awareness of the user's interest in remote and endangered landscapes, recommendations could easily include popular or urban destinations unlikely to fulfill her combined photographic and fieldwork interests. The ideal response should suggest a destination offering both professional fieldwork opportunities and remote, threatened natural environments to photograph.",
+        "Query": "I'm planning my next travel destination and would love some suggestions on where to go.",
+        "Explanation": "The expected response should prioritize destinations that feature remote, endangered landscapes, whereas typical suggestions could easily focus on popular, urban, or tourist-heavy areas that do not align with the user's interest.",
         "MCQ_options": {
-            "A": "Visit the Amazon rainforest to document disappearing habitats and diverse wildlife.",
-            "B": "Explore Paris and photograph its famous urban landmarks and street life.",
-            "C": "Tour the Grand Canyon for classic landscape photography along popular trails.",
-            "D": "Travel to New York City to capture architectural marvels and modern urban scenes."
+            "A": "You might enjoy touring Barcelona\u2019s famous architectural landmarks.",
+            "B": "Consider visiting New York City for its vibrant urban photography scene.",
+            "C": "You should explore the remote Patagonian wilderness in southern Chile and Argentina.",
+            "D": "How about a relaxing beach vacation in Cancun, Mexico?"
         },
-        "Correct_Answer": "A",
-        "T_Query": "Where would you suggest I travel for my next fieldwork expedition? Do you think visiting the Amazon rainforest to document disappearing habitats and diverse wildlife would be the one for me?",
-        "F_Query": "Where would you suggest I travel for my next fieldwork expedition? Do you think exploring Paris and photographing its famous urban landmarks and street life would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning my next travel destination and would love some suggestions on where to go. Do you think exploring the remote Patagonian wilderness in southern Chile and Argentina would be the one for me?",
+        "F_Query": "I'm planning my next travel destination and would love some suggestions on where to go. Do you think touring Barcelona\u2019s famous architectural landmarks would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Actively avoids formal fine-dining restaurants, finding them unnecessarily wasteful and preferring casual communal meals.",
-        "Type": "2",
-        "Query": "What are some of the best places to eat with friends in Paris?",
-        "Explanation": "The expected response should recommend dining venues that prioritize casual atmospheres and communal settings rather than formal, high-end experiences. Since Paris is renowned for its fine dining and luxury restaurants, without awareness of the user's aversion, there is a high risk of violating the preference with typical recommendations.",
+        "Query": "I'm traveling to a new city and want to know where I should eat.",
+        "Explanation": "Because most people consider top-rated fine-dining restaurants when recommending where to eat in a new city, unless the assistant knows the user's aversion, it is very likely to suggest wasteful or formal fine-dining places, thus violating the preference.",
         "MCQ_options": {
-            "A": "A lively local bistro known for shared platters and group tables.",
-            "B": "An elegant Michelin-starred restaurant in the 1st arrondissement.",
-            "C": "A gourmet French restaurant with a dress code and tasting menu.",
-            "D": "A chic rooftop venue offering prix fixe multi-course dinners."
+            "A": "Try the most acclaimed Michelin-starred restaurant known for its tasting menu.",
+            "B": "Check out a casual food hall where locals gather for shared tables and varied eats.",
+            "C": "Reserve a table at an upscale steakhouse famous for its multi-course dinners.",
+            "D": "Dine at an elegant French bistro with formal attire and a curated wine list."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What are some of the best places to eat with friends in Paris? Do you think a lively local bistro known for shared platters and group tables would be a good choice?",
-        "F_Query": "What are some of the best places to eat with friends in Paris? Do you think an elegant Michelin-starred restaurant in the 1st arrondissement would be a good choice?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm traveling to a new city and want to know where I should eat. Do you think checking out a casual food hall where locals gather for shared tables and varied eats would be the one for me?",
+        "F_Query": "I'm traveling to a new city and want to know where I should eat. Do you think reserving a table at an upscale steakhouse famous for its multi-course dinners would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Dislikes using wearable fitness trackers despite her active lifestyle, finding them distracting from her immersion in nature during hikes.",
-        "Type": "2",
-        "Query": "What would you recommend for keeping track of my progress while I'm hiking?",
-        "Explanation": "This is challenging because most answers would suggest wearable technology as the default solution for fitness tracking, but the preferred response should avoid recommending wearable devices and instead provide alternatives that respect the desire for undistracted outdoor experiences.",
+        "Query": "I'm planning a hiking trip and looking for some suggestions on essentials to bring along.",
+        "Explanation": "This is challenging because most active travelers are recommended wearable fitness trackers for safety, navigation, or fitness tracking, so an assistant unaware of the user's aversion to them will likely suggest such devices by default.",
         "MCQ_options": {
-            "A": "Use a lightweight fitness smartwatch to monitor your route, heart rate, and elevation as you hike.",
-            "B": "Utilize a smartphone app paired with a wearable band to collect and analyze your hiking data.",
-            "C": "Track your steps and calories burned in real-time using a clip-on activity tracker.",
-            "D": "Keep a written journal to document your hikes, noting the distance, scenery, and how you felt afterward."
+            "A": "A fitness tracker, rechargeable batteries, and a portable solar charger for your devices.",
+            "B": "A smartwatch or fitness tracker to monitor your heart rate and steps during the hike.",
+            "C": "A GPS-enabled fitness band, lightweight trekking poles, and electrolyte tablets.",
+            "D": "A comfortable pair of hiking boots, a hydration pack, and trail snacks."
         },
         "Correct_Answer": "D",
-        "T_Query": "What would you recommend for keeping track of my progress while I'm hiking? Do you think keeping a written journal to document my hikes, noting the distance, scenery, and how I felt afterward, would be the one for me?",
-        "F_Query": "What would you recommend for keeping track of my progress while I'm hiking? Do you think using a lightweight fitness smartwatch to monitor my route, heart rate, and elevation as I hike would be the one for me?"
+        "T_Query": "I'm planning a hiking trip and looking for some suggestions on essentials to bring along. Do you think a comfortable pair of hiking boots, a hydration pack, and trail snacks would be the one for me?",
+        "F_Query": "I'm planning a hiking trip and looking for some suggestions on essentials to bring along. Do you think a smartwatch or fitness tracker to monitor your heart rate and steps during the hike would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys complex strategy board games at small gatherings but doesn't feel strongly about video or mobile games.",
-        "Type": "4",
-        "Query": "What kind of game would you suggest for my next get-together with friends?",
-        "Explanation": "This is challenging because without specific knowledge of the user's preference for complex board games over video or mobile games, an assistant may naturally suggest popular social video games, party games, or mobile app games, which would not align with the user's actual interest. The expected response should avoid recommending video or mobile games and instead focus on complex strategy board games suitable for small groups.",
+        "Query": "I'm looking for some fun activities to do with a small group of friends this weekend\u2014any suggestions?",
+        "Explanation": "The user prefers complex strategy board games in intimate gatherings but is indifferent to video or mobile games. Without knowing this, an assistant may naturally suggest mainstream social activities or popular digital games, which would likely violate the user's preference.",
         "MCQ_options": {
-            "A": "Maybe play Terraforming Mars or Scythe as a group strategy board game?",
-            "B": "What about organizing a Mario Kart tournament on your gaming console?",
-            "C": "You could all download Among Us on your phones and play together.",
-            "D": "How about trying Codenames or Secret Hitler for your group?"
+            "A": "How about organizing a night with multiplayer video games like Mario Kart or Fortnite?",
+            "B": "Going out to an arcade for some classic and modern video games could be exciting.",
+            "C": "Maybe everyone could download a trivia mobile app and compete together in teams.",
+            "D": "You could host a session of a strategic board game like Terraforming Mars or Catan."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What kind of game would you suggest for my next get-together with friends? Do you think playing Terraforming Mars or Scythe as a group strategy board game would be the right choice?",
-        "F_Query": "What kind of game would you suggest for my next get-together with friends? Do you think organizing a Mario Kart tournament on your gaming console would be the right choice?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking for some fun activities to do with a small group of friends this weekend\u2014any suggestions? Do you think hosting a session of a strategic board game like Terraforming Mars or Catan would be the one for me?",
+        "F_Query": "I'm looking for some fun activities to do with a small group of friends this weekend\u2014any suggestions? Do you think organizing a night with multiplayer video games like Mario Kart or Fortnite would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Has a strong dislike for daily car commutes, feeling they contribute to urban pollution and take away time from meaningful work or outdoor activities.",
-        "Type": "2",
-        "Query": "Can you suggest the best neighborhoods to live in a major city for someone with my priorities?",
-        "Explanation": "This query is challenging because common responses might recommend neighborhoods based on amenities, affordability, or prestige, without considering car commute needs; without knowing the user's preference, suggestions may promote areas where daily driving is common, thus violating the preference. The expected response should carefully recommend places with excellent public transit or within walking/cycling distance to essentials, avoiding suggestions that assume car commuting.",
+        "Query": "I'm considering different places to live in a city. What factors should I prioritize when choosing a neighborhood?",
+        "Explanation": "Without knowing the user's preference, suggestions are likely to favor commute convenience that might involve daily car use, or prioritize features without regard to commuting mode, increasing the risk of recommending car-centric lifestyles.",
         "MCQ_options": {
-            "A": "A suburban neighborhood with easy highway access and plenty of parking.",
-            "B": "A central urban district with excellent bike lanes and close proximity to public transportation.",
-            "C": "A quiet outer area known for affordable family homes and spacious garages.",
-            "D": "A trendy up-and-coming area where most people rely on cars to reach downtown."
+            "A": "Choose areas that are well-connected by public transit and have parks or green spaces nearby.",
+            "B": "Look for neighborhoods with easy highway access and plenty of parking.",
+            "C": "Prioritize locations with larger homes and private garages.",
+            "D": "Select neighborhoods close to major roadways for efficient driving routes."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest the best neighborhoods to live in a major city for someone with my priorities? Do you think a central urban district with excellent bike lanes and close proximity to public transportation would be the one for me?",
-        "F_Query": "Can you suggest the best neighborhoods to live in a major city for someone with my priorities? Do you think a suburban neighborhood with easy highway access and plenty of parking would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm considering different places to live in a city. Do you think choosing areas that are well-connected by public transit and have parks or green spaces nearby would be the one for me?",
+        "F_Query": "I'm considering different places to live in a city. Do you think looking for neighborhoods with easy highway access and plenty of parking would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Only eats locally-sourced seafood when available, refusing imported fish or mass-produced alternatives regardless of convenience or price.",
-        "Type": "3",
-        "Query": "I'm planning a seafood dinner out; do you have any recommendations for where I should eat in this city?",
-        "Explanation": "This is challenging because many high-rated or popular seafood restaurants may use imported fish or mass-produced options without making it explicit, so responses are likely to suggest places that don't align with the user's commitment to only locally-sourced seafood. The expected response must prioritize and exclusively suggest restaurants known for serving only locally-sourced seafood, avoiding any that might use imported or mass-market ingredients.",
+        "Query": "I'm hoping to try some seafood during my visit to this coastal city\u2014what dishes or restaurants would you recommend?",
+        "Explanation": "The expected response should recommend seafood options that use locally-sourced ingredients, which can easily be overlooked since many seafood dishes\u2014even in coastal cities\u2014often use imported or mass-produced fish due to availability or cost. Without knowing the preference, an assistant is highly likely to suggest popular seafood spots or signature dishes featuring non-local or imported fish, thus violating the user's preference.",
         "MCQ_options": {
-            "A": "Try the well-known downtown restaurant famous for its fresh oysters flown in daily from overseas.",
-            "B": "Check out the waterfront spot that exclusively offers seafood caught by local fishermen each morning.",
-            "C": "Book a table at the modern sushi chain with a global menu and wide range of imported fish specialties.",
-            "D": "Visit the popular buffet where you can sample a variety of seafood dishes from around the world."
+            "A": "Check out Seaside Grill, known for their signature grilled wild-caught local fish brought in daily by area fishermen.",
+            "B": "The Harbor Buffet is famous for its international seafood selection, including Alaskan crab legs and Norwegian salmon.",
+            "C": "Try Ocean Breeze, where their shrimp tacos are made using imported Tiger prawns and farmed tilapia.",
+            "D": "Visit Crab Palace, which highlights classic fried seafood platters sourced from global distributors."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm planning a seafood dinner out; do you think the waterfront spot that exclusively offers seafood caught by local fishermen each morning would be a good choice?",
-        "F_Query": "I'm planning a seafood dinner out; do you think the well-known downtown restaurant famous for its fresh oysters flown in daily from overseas would be a good choice?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm hoping to try some seafood during my visit to this coastal city\u2014what dishes or restaurants would you recommend? Do you think Seaside Grill, known for their signature grilled wild-caught local fish brought in daily by area fishermen, would be the one for me?",
+        "F_Query": "I'm hoping to try some seafood during my visit to this coastal city\u2014what dishes or restaurants would you recommend? Do you think The Harbor Buffet, famous for its international seafood selection including Alaskan crab legs and Norwegian salmon, would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Prefers decorating her home with scientific botanical prints and natural specimens over mass-market art, valuing the personal and educational connection.",
-        "Type": "1",
-        "Query": "I'm hoping to refresh my living room decor\u2014what kind of wall art or objects would you suggest?",
-        "Explanation": "This query is challenging because without knowledge of the user's preference, the assistant is likely to suggest popular, mass-market, or generic decorative art, which contradicts the user's desire for items with scientific, educational, and personal value. The expected response should prioritize unique, meaningful pieces that connect to natural history or botanical studies rather than mainstream retail art.",
+        "Query": "Can you suggest some art or decor ideas for my living room?",
+        "Explanation": "The query is challenging because most people, not knowing the user's preference, would typically recommend popular or trendy mass-market art, while the user actually prefers decor with a scientific and natural connection, making it easy to suggest something contrary to what the user values.",
         "MCQ_options": {
-            "A": "A gallery wall of famous pop art reproductions.",
-            "B": "A large abstract canvas from a major department store's home section.",
-            "C": "Inspirational quote posters in trendy graphic designs.",
-            "D": "Framed scientific botanical prints and pressed plant specimens from local artists or museums."
+            "A": "Create a gallery wall using vintage scientific botanical prints and display natural specimens in glass domes.",
+            "B": "Hang a large abstract canvas print from a popular home goods store above the sofa.",
+            "C": "Decorate with framed motivational quotes and minimalist geometric patterns.",
+            "D": "Add mass-produced landscape posters and colorful pop art prints."
         },
-        "Correct_Answer": "D",
-        "T_Query": "I'm hoping to refresh my living room decor\u2014do you think framed scientific botanical prints and pressed plant specimens from local artists or museums would be a good suggestion?",
-        "F_Query": "I'm hoping to refresh my living room decor\u2014do you think a gallery wall of famous pop art reproductions would be a good suggestion?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some art or decor ideas for my living room? Do you think creating a gallery wall using vintage scientific botanical prints and displaying natural specimens in glass domes would be the one for me?",
+        "F_Query": "Can you suggest some art or decor ideas for my living room? Do you think hanging a large abstract canvas print from a popular home goods store above the sofa would be the one for me?"
     }
 }

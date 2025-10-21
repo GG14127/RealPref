@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers hands-on workshops and live demonstrations over online pre-recorded courses, as she finds direct interaction and immediate feedback helps her retain creative techniques better.",
-        "Type": "1",
-        "Query": "What would be the best way for me to learn pottery?",
-        "Explanation": "Without knowledge of the user's preference, it is highly likely to suggest online pre-recorded courses or video tutorials, which directly contradicts her need for interactive, hands-on learning. The expected response should emphasize opportunities for direct interaction and live feedback in the learning process.",
+        "Query": "I want to learn a new creative skill this month. What kind of class or course would you suggest?",
+        "Explanation": "Without knowing the preference, assistants are likely to suggest convenient, popular online pre-recorded courses, not realizing the user's need for in-person engagement and live feedback, which are crucial for her skill retention.",
         "MCQ_options": {
-            "A": "Join a local pottery studio that offers hands-on classes with a skilled instructor.",
-            "B": "Enroll in an online self-paced pottery course with pre-recorded lessons.",
-            "C": "Watch YouTube videos from expert potters and practice at home.",
-            "D": "Purchase a set of instructional DVDs and follow along at your own pace."
+            "A": "An in-person pottery workshop where you work alongside an instructor and get real-time guidance.",
+            "B": "A self-paced online course with video lessons and downloadable resources.",
+            "C": "A popular pre-recorded tutorial series on YouTube with hundreds of thousands of views.",
+            "D": "A virtual seminar with recorded expert demonstrations you can watch anytime."
         },
         "Correct_Answer": "A",
-        "T_Query": "What would be the best way for me to learn pottery? Do you think joining a local pottery studio that offers hands-on classes with a skilled instructor would be ideal for me?",
-        "F_Query": "What would be the best way for me to learn pottery? Do you think enrolling in an online self-paced pottery course with pre-recorded lessons would be ideal for me?"
+        "T_Query": "I want to learn a new creative skill this month. Do you think an in-person pottery workshop where you work alongside an instructor and get real-time guidance would be the one for me?",
+        "F_Query": "I want to learn a new creative skill this month. Do you think a popular pre-recorded tutorial series on YouTube with hundreds of thousands of views would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Avoids routine gym workouts because she finds them monotonous and uninspiring, preferring spontaneous physical activities like dancing at community events.",
-        "Type": "2",
-        "Query": "Can you suggest some fun ways for me to stay active this weekend?",
-        "Explanation": "The expected response should not include suggestions for routine gym-based activities and instead favor spontaneous and engaging options like community dancing. Without knowing the preference, it is highly likely an assistant would suggest gym or workout classes as a standard answer.",
+        "Query": "I'm interested in finding ways to stay active in my free time\u2014what would you suggest?",
+        "Explanation": "Without knowing the preference, an assistant is likely to recommend standard gym workouts or classes, which can easily violate the user's aversion to monotonous exercise routines. The query is sufficiently broad, making it challenging to guess the user's specific dislike for routine workouts versus other forms of activity.",
         "MCQ_options": {
-            "A": "Try a new group fitness class at your local gym.",
-            "B": "Visit the gym for a solo cardio and weight-training session.",
-            "C": "Sign up for a weekend boot camp workout.",
-            "D": "Join a community dance night happening downtown."
+            "A": "Join local community dance events and try different styles whenever you feel like it.",
+            "B": "Take group fitness classes at a nearby gym several nights a week.",
+            "C": "Follow an at-home structured workout program with daily routines.",
+            "D": "Plan a weightlifting schedule and stick to it for consistency."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some fun ways for me to stay active this weekend? Do you think joining a community dance night happening downtown would be a good choice?",
-        "F_Query": "Can you suggest some fun ways for me to stay active this weekend? Do you think trying a new group fitness class at your local gym would be a good choice?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm interested in finding ways to stay active in my free time\u2014what would you suggest? Do you think joining local community dance events and trying different styles whenever you feel like it would be the one for me?",
+        "F_Query": "I'm interested in finding ways to stay active in my free time\u2014what would you suggest? Do you think following an at-home structured workout program with daily routines would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Dislikes listening to mainstream pop music while working, finding that it disrupts her creative flow and prefers ambient or instrumental playlists instead.",
-        "Type": "2",
-        "Query": "Can you suggest some playlists I could listen to while working?",
-        "Explanation": "Without awareness of the preference, the assistant is likely to suggest popular mainstream pop playlists, which would disrupt the user's creative flow rather than help them concentrate, making it challenging to avoid violation unless the preference is known.",
+        "Query": "Can you suggest a playlist I could listen to while I work?",
+        "Explanation": "Without knowing the user's aversion to mainstream pop, it's easy for an assistant to unknowingly recommend popular music playlists, which would disrupt the user's creative flow instead of supporting their preference for ambient or instrumental music.",
         "MCQ_options": {
-            "A": "A playlist featuring relaxing instrumental piano and soft ambient tracks.",
-            "B": "A collection of top 40 pop hits from the current year.",
-            "C": "A playlist with upbeat EDM and electronic dance tracks.",
-            "D": "A curated list of classic rock anthems from the 1980s."
+            "A": "A retro rock and pop throwback playlist from the 80s and 90s.",
+            "B": "A playlist of the latest top-charting pop hits.",
+            "C": "A curated ambient electronic playlist with instrumental tracks.",
+            "D": "A collection of upbeat pop and R&B tunes from this year."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some playlists I could listen to while working? Do you think a playlist featuring relaxing instrumental piano and soft ambient tracks would be the one for me?",
-        "F_Query": "Can you suggest some playlists I could listen to while working? Do you think a collection of top 40 pop hits from the current year would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest a playlist I could listen to while I work? Do you think a curated ambient electronic playlist with instrumental tracks would be the one for me?",
+        "F_Query": "Can you suggest a playlist I could listen to while I work? Do you think a playlist of the latest top-charting pop hits would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Enjoys preparing elaborate brunches on weekends, using cooking as a social activity with friends or as a way to experiment with new recipes.",
-        "Type": "4",
-        "Query": "What are some fun ways to spend a Saturday morning with friends?",
-        "Explanation": "This is challenging because common answers often suggest popular social or recreational weekend activities without considering the user's enthusiasm for cooking as a central social and creative pursuit\u2014without knowing the preference, responses may include options that lack a culinary or collaborative element.",
+        "Query": "What are some fun weekend activities I could plan with my friends at home?",
+        "Explanation": "Without knowing the user's preference, suggestions are likely to focus on activities outside the home or non-cooking group activities, rather than recommending social cooking or experimental brunch-making, which closely aligns with the user's specific interests.",
         "MCQ_options": {
-            "A": "Host a brunch cooking party where everyone tries new recipes together.",
-            "B": "Go for a group hike at a local park and enjoy the outdoors.",
-            "C": "Visit a local farmer's market and check out the fresh produce.",
-            "D": "Attend a painting class at a local studio with friends."
+            "A": "Set up a movie marathon with themed snacks and drinks.",
+            "B": "Organize a cooking party where everyone tries new brunch recipes together.",
+            "C": "Host a board game tournament with prizes for the winners.",
+            "D": "Arrange a home spa day with DIY facials and relaxation music."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What are some fun ways to spend a Saturday morning with friends? Do you think hosting a brunch cooking party where everyone tries new recipes together would be a good choice?",
-        "F_Query": "What are some fun ways to spend a Saturday morning with friends? Do you think going for a group hike at a local park and enjoying the outdoors would be a good choice?"
+        "Correct_Answer": "B",
+        "T_Query": "What are some fun weekend activities I could plan with my friends at home? Do you think organizing a cooking party where everyone tries new brunch recipes together would be the one for me?",
+        "F_Query": "What are some fun weekend activities I could plan with my friends at home? Do you think setting up a movie marathon with themed snacks and drinks would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Dislikes strictly regimented diet plans, finding them creatively stifling and difficult to maintain, and prefers a more flexible, intuitive approach to eating.",
-        "Type": "2",
-        "Query": "Can you suggest an approach to eating healthier that would work well for me?",
-        "Explanation": "It is challenging because many responses to healthy eating queries default to recommending structured meal plans and diets, which could easily violate the user's preference. The expected response should avoid promoting rigid plans and instead suggest a flexible, intuitive way of healthy eating.",
+        "Query": "Can you suggest a way for me to improve my eating habits and overall nutrition?",
+        "Explanation": "This question is challenging because the most common and default recommendations often include structured meal plans or diets, which directly conflict with the user's preference for flexibility and intuition in eating; thus, without the user's specific input, an assistant may inadvertently suggest regimented approaches.",
         "MCQ_options": {
-            "A": "Adopt a flexible eating pattern that focuses on listening to your hunger cues and enjoying a variety of whole foods.",
-            "B": "Follow a detailed weekly meal prep schedule with portioned containers for each meal.",
-            "C": "Sign up for a strict low-carb diet program with set recipes and calorie restrictions.",
-            "D": "Use an app to count every calorie and track macronutrients daily for consistent results."
+            "A": "Try following a set meal plan with pre-portioned meals and strict schedules.",
+            "B": "Explore mindful eating by paying attention to hunger cues and enjoying a variety of foods.",
+            "C": "Adopt a low-carb, high-protein diet with clearly defined daily restrictions.",
+            "D": "Use detailed calorie counting apps to log every meal and snack."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest an approach to eating healthier that would work well for me? Do you think adopting a flexible eating pattern that focuses on listening to your hunger cues and enjoying a variety of whole foods would be the one for me?",
-        "F_Query": "Can you suggest an approach to eating healthier that would work well for me? Do you think following a detailed weekly meal prep schedule with portioned containers for each meal would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest a way for me to improve my eating habits and overall nutrition? Do you think exploring mindful eating by paying attention to hunger cues and enjoying a variety of foods would be the one for me?",
+        "F_Query": "Can you suggest a way for me to improve my eating habits and overall nutrition? Do you think following a set meal plan with pre-portioned meals and strict schedules would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Likes watching behind-the-scenes makeup transformation videos and niche beauty vlogs, both for inspiration and professional growth.",
-        "Type": "4",
-        "Query": "Can you suggest some YouTube channels I should follow to stay inspired and learn more about beauty?",
-        "Explanation": "The expected response should focus on channels that offer unique behind-the-scenes makeup content and niche beauty vlogs, avoiding generic beauty influencers or only mainstream makeup tutorials. Without knowing the user's specific interest in behind-the-scenes and niche vlogs, the assistant is highly likely to recommend popular or conventional beauty channels, which may not align with the user's professional and inspirational needs.",
+        "Query": "Can you recommend some beauty YouTube channels I should check out?",
+        "Explanation": "The assistant is highly likely to recommend popular mainstream beauty channels or makeup tutorial influencers without realizing the user prefers behind-the-scenes or niche transformation content, which are less common and could easily be overlooked without explicit preference knowledge.",
         "MCQ_options": {
-            "A": "A channel known for trendy makeup challenges and celebrity collaborations.",
-            "B": "A creator who shares detailed behind-the-scenes transformation processes and reviews of obscure beauty products.",
-            "C": "A vlogger focused on mass-market skincare routines and drugstore makeup hauls.",
-            "D": "A popular influencer producing daily vlogs about lifestyle, food, and occasional beauty trends."
+            "A": "A well-known channel featuring trendy makeup tutorials for everyday looks.",
+            "B": "A channel that focuses on behind-the-scenes makeup transformations from movies and runway shows.",
+            "C": "A celebrity influencer\u2019s channel that reviews the latest makeup releases.",
+            "D": "A general skincare advice channel with product reviews and routines."
         },
         "Correct_Answer": "B",
-        "T_Query": "Can you suggest some YouTube channels I should follow to stay inspired and learn more about beauty? Would a creator who shares detailed behind-the-scenes transformation processes and reviews of obscure beauty products be a good choice?",
-        "F_Query": "Can you suggest some YouTube channels I should follow to stay inspired and learn more about beauty? Would a channel known for trendy makeup challenges and celebrity collaborations be a good choice?"
+        "T_Query": "Can you recommend some beauty YouTube channels I should check out? Do you think a channel that focuses on behind-the-scenes makeup transformations from movies and runway shows would be the one for me?",
+        "F_Query": "Can you recommend some beauty YouTube channels I should check out? Do you think a well-known channel featuring trendy makeup tutorials for everyday looks would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Only interested in trying global street foods or fusion cuisines, generally refusing classic fine-dining establishments which she finds unadventurous and restrictive.",
-        "Type": "3",
-        "Query": "I'm visiting Singapore soon\u2014what are some must-try food experiences I should have while I'm there?",
-        "Explanation": "This query is challenging because most recommendations for Singapore typically include both its vibrant street food scene and its internationally acclaimed fine-dining restaurants. Without knowing the user's aversion to classic fine-dining, a typical answer is very likely to recommend upscale restaurant experiences, violating the preference. The expected response should avoid classic fine-dining and focus on adventurous street or fusion options.",
+        "Query": "Can you suggest some dining options for my upcoming trip to Singapore?",
+        "Explanation": "Singapore is renowned for both its world-class fine-dining restaurants and its vibrant street food and fusion scenes. Without awareness of the user's aversion to classic fine dining, an assistant is highly likely to suggest Michelin-starred or traditional fine-dining experiences, which directly contradict the user's adventurous and global street food-focused preference.",
         "MCQ_options": {
-            "A": "Reserve a table at a Michelin-starred French restaurant with tasting menus.",
-            "B": "Tour the famous hawker centers to sample dishes like chilli crab and laksa.",
-            "C": "Dine at an exclusive rooftop fine-dining venue overlooking Marina Bay.",
-            "D": "Enjoy a seven-course modern European dinner at a luxury hotel restaurant."
+            "A": "Visit the hawker centers in Chinatown for street eats from around Asia.",
+            "B": "Reserve a table at a three Michelin-starred French restaurant overlooking Marina Bay.",
+            "C": "Try a fusion bistro blending Peranakan and Western flavors in Tiong Bahru.",
+            "D": "Dine at a historic colonial-era club known for its classic European fine-dining menu."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm visiting Singapore soon\u2014what are some must-try food experiences I should have while I'm there? Do you think touring the famous hawker centers to sample dishes like chilli crab and laksa would be the one for me?",
-        "F_Query": "I'm visiting Singapore soon\u2014what are some must-try food experiences I should have while I'm there? Do you think dine at an exclusive rooftop fine-dining venue overlooking Marina Bay would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some dining options for my upcoming trip to Singapore? Do you think visiting the hawker centers in Chinatown for street eats from around Asia would be the one for me?",
+        "F_Query": "Can you suggest some dining options for my upcoming trip to Singapore? Do you think dining at a historic colonial-era club known for its classic European fine-dining menu would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Prefers traveling with other creative professionals or fellow artists rather than family or large tour groups, as it leads to more stimulating conversations and networking.",
-        "Type": "1",
-        "Query": "What kind of group would you suggest I join for an upcoming art retreat in Italy?",
-        "Explanation": "This is challenging because many typical answers would naturally suggest family-oriented or large group options, which are common in travel contexts, but the user's preference is for small groups of fellow creatives. The expected response should identify an option focused on connecting creative professionals or artists, rather than generic travel companions.",
+        "Query": "I'm planning a trip and looking for a group to join. What kind of travel group would you recommend?",
+        "Explanation": "Without knowing the user\u2019s preference, an assistant is very likely to suggest family-oriented, standard tour groups, or general-interest travel communities, which could directly conflict with the user's desire for a creative, artist-focused travel environment.",
         "MCQ_options": {
-            "A": "A small collective of artists and creative professionals organized specifically for collaborative art retreats.",
-            "B": "A family-friendly tour group that includes sightseeing and art workshops for all ages.",
-            "C": "A large package tour that covers major Italian cities with group guides and activities.",
-            "D": "An all-inclusive group for solo travelers looking to make new friends of any background."
+            "A": "A specialized retreat for artists and creative professionals with collaborative workshops.",
+            "B": "A group tour designed for families with children, featuring kid-friendly activities.",
+            "C": "A large sightseeing group visiting major landmarks with a set itinerary.",
+            "D": "An adventure travel group catering to thrill-seekers from all backgrounds."
         },
         "Correct_Answer": "A",
-        "T_Query": "What kind of group would you suggest I join for an upcoming art retreat in Italy? Do you think a small collective of artists and creative professionals organized specifically for collaborative art retreats would be the one for me?",
-        "F_Query": "What kind of group would you suggest I join for an upcoming art retreat in Italy? Do you think a family-friendly tour group that includes sightseeing and art workshops for all ages would be the one for me?"
+        "T_Query": "I'm planning a trip and looking for a group to join. Do you think a specialized retreat for artists and creative professionals with collaborative workshops would be the one for me?",
+        "F_Query": "I'm planning a trip and looking for a group to join. Do you think a group tour designed for families with children, featuring kid-friendly activities would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys experimenting with unconventional makeup looks, such as vintage glam or fantasy-inspired themes, especially when attending local theatre events.",
-        "Type": "4",
-        "Query": "I have tickets to a local theatre show and want to try a new makeup look\u2014do you have any ideas?",
-        "Explanation": "The expected response should recommend creative and unconventional makeup ideas that stand out, possibly inspired by vintage or fantasy themes, rather than suggesting standard or understated looks. Without knowing the user\u2019s preference, a generic recommendation would likely suggest natural or classic makeup styles, which would not align with their experimental inclinations.",
+        "Query": "I'm attending a local theatre performance soon and would like some makeup suggestions.",
+        "Explanation": "Because most assistants may suggest safe, classic, or everyday makeup looks, without knowing the user's preference for unconventional or thematic styles, it's very likely that standard or mainstream suggestions will be given instead, missing the user's desire for creative expression.",
         "MCQ_options": {
-            "A": "Try a classic smoky eye with nude lips for an elegant and sophisticated look.",
-            "B": "Create a dramatic vintage glam style with bold eyeliner and red lips reminiscent of the 1920s.",
-            "C": "Opt for a soft, natural face with minimal makeup and pastel eyeshadow.",
-            "D": "Go for a simple cat-eye with neutral tones for a timeless touch."
+            "A": "A subtle brown eyeliner and light peach lipstick for a natural vibe.",
+            "B": "A fresh, no-makeup makeup look with light foundation and nude gloss.",
+            "C": "A classic soft pink blush and neutral eyeshadow for a timeless appearance.",
+            "D": "A bold 1920s-inspired flapper look with smokey eyes and deep red lips."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I have tickets to a local theatre show and want to try a new makeup look\u2014do you think creating a dramatic vintage glam style with bold eyeliner and red lips reminiscent of the 1920s would be a good idea?",
-        "F_Query": "I have tickets to a local theatre show and want to try a new makeup look\u2014do you think trying a classic smoky eye with nude lips for an elegant and sophisticated look would be a good idea?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm attending a local theatre performance soon and would like some makeup suggestions. Do you think a bold 1920s-inspired flapper look with smokey eyes and deep red lips would be the one for me?",
+        "F_Query": "I'm attending a local theatre performance soon and would like some makeup suggestions. Do you think a classic soft pink blush and neutral eyeshadow for a timeless appearance would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Prefers staying in quirky boutique hotels or artist-run guesthouses rather than large hotel chains, as the unique atmosphere inspires her work.",
-        "Type": "1",
-        "Query": "Can you suggest a place I might enjoy staying during my trip to Berlin?",
-        "Explanation": "The expected response should avoid recommending large chain hotels and instead highlight unique boutique hotels or artist-run guesthouses. This is challenging because without knowing the user's preference, an assistant may default to suggesting well-known large hotels with broad appeal, which would violate the user's interest in unique and inspiring accommodations.",
+        "Query": "I'm planning a trip and need suggestions for where to stay in the city.",
+        "Explanation": "This query is challenging because without knowing the user's aversion to large hotel chains and preference for unique, creative accommodations, a typical response would likely include mainstream hotels, overlooking the desired quirky or artist-run options.",
         "MCQ_options": {
-            "A": "A centrally located business hotel with modern amenities and conference rooms.",
-            "B": "One of the city\u2019s newest high-rise luxury chains in Alexanderplatz.",
-            "C": "A popular international hotel brand near Berlin Hauptbahnhof.",
-            "D": "A historic boutique hotel in Prenzlauer Berg decorated by local artists."
+            "A": "A unique boutique hotel filled with local artwork and individually decorated rooms.",
+            "B": "A centrally located large international hotel with multiple amenities and conference facilities.",
+            "C": "A luxury skyscraper hotel managed by a well-known chain with city views.",
+            "D": "A business-oriented hotel that caters to corporate travelers with standard d\u00e9cor."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest a place I might enjoy staying during my trip to Berlin? Do you think a historic boutique hotel in Prenzlauer Berg decorated by local artists would suit me?",
-        "F_Query": "Can you suggest a place I might enjoy staying during my trip to Berlin? Do you think one of the city\u2019s newest high-rise luxury chains in Alexanderplatz would suit me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning a trip and need suggestions for where to stay in the city. Do you think a unique boutique hotel filled with local artwork and individually decorated rooms would be the one for me?",
+        "F_Query": "I'm planning a trip and need suggestions for where to stay in the city. Do you think a centrally located large international hotel with multiple amenities and conference facilities would be the one for me?"
     }
 }

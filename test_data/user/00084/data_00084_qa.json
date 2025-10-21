@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Enjoys maintaining a playful rivalry with his siblings, especially during family game nights, seeing it as a way to keep relationships lighthearted.",
-        "Type": "4",
-        "Query": "What are some fun ways I can make our next family game night more exciting with my siblings?",
-        "Explanation": "Since game nights often feature cooperative or casual games, an assistant unaware of the user's preference might recommend collaborative activities or ways to reduce competition, easily violating the user's desire for playful rivalry. The expected response should prioritize competitive, rivalry-driven elements that can foster fun, lighthearted competition between siblings.",
+        "Query": "Can you suggest some activities for my next family gathering?",
+        "Explanation": "Without knowing the user's preference, a model may suggest calm or collaborative family activities rather than those that foster playful competition or rivalry, which the user actually enjoys.",
         "MCQ_options": {
-            "A": "Introduce team-based trivia games where everyone works together.",
-            "B": "Plan a tournament-style setup with a playful prize for the winner.",
-            "C": "Include a cooperative escape room experience to encourage teamwork.",
-            "D": "Try out storytelling games that focus on group creativity."
+            "A": "An arts and crafts afternoon where everyone creates a group project.",
+            "B": "A family movie night with everyone watching a comedy together.",
+            "C": "A collaborative cooking session where everyone helps make dinner.",
+            "D": "Board games that encourage friendly competition among all participants."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What are some fun ways I can make our next family game night more exciting with my siblings? Do you think planning a tournament-style setup with a playful prize for the winner would be the one for me?",
-        "F_Query": "What are some fun ways I can make our next family game night more exciting with my siblings? Do you think introducing team-based trivia games where everyone works together would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some activities for my next family gathering? Do you think board games that encourage friendly competition among all participants would be the one for me?",
+        "F_Query": "Can you suggest some activities for my next family gathering? Do you think a collaborative cooking session where everyone helps make dinner would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers hands-on, practical problem-solving exercises over passive lectures, as he feels real scenarios sharpen his analytical thinking.",
-        "Type": "1",
-        "Query": "Can you suggest the best method for mastering complex concepts in a technical course?",
-        "Explanation": "Without knowledge of the user's preference, the assistant is likely to recommend passive study methods like watching lectures or reading textbooks\u2014which are common answers but would violate the user's desire for active, practical engagement. The expected response should center on engaging, scenario-based, or hands-on approaches.",
+        "Query": "I'm interested in improving my analytical thinking skills\u2014what kind of learning activity would you suggest?",
+        "Explanation": "Analytical thinking skills are often associated with lectures or theoretical study, so many would suggest traditional passive methods; without knowing the user's preference for hands-on, practical exercises, an assistant is likely to recommend lectures or similar passive activities that don't align with what the user actually wants.",
         "MCQ_options": {
-            "A": "Watch online lectures and review the provided slides regularly.",
-            "B": "Read comprehensive textbooks and take detailed notes during seminars.",
-            "C": "Attend interactive workshops where you work through real-world case studies.",
-            "D": "Listen to recorded lectures in your free time to reinforce the material."
+            "A": "Read a well-reviewed textbook that covers various problem-solving models.",
+            "B": "Attend a series of expert-led lectures on analytical thinking strategies.",
+            "C": "Watch a comprehensive video course about logical reasoning techniques.",
+            "D": "Enroll in an interactive workshop where you solve real-world case studies in teams."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest the best method for mastering complex concepts in a technical course? Do you think attending interactive workshops where you work through real-world case studies would be the best method for me?",
-        "F_Query": "Can you suggest the best method for mastering complex concepts in a technical course? Do you think watching online lectures and reviewing the provided slides regularly would be the best method for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm interested in improving my analytical thinking skills\u2014what kind of learning activity would you suggest? Do you think enrolling in an interactive workshop where you solve real-world case studies in teams would be the one for me?",
+        "F_Query": "I'm interested in improving my analytical thinking skills\u2014what kind of learning activity would you suggest? Do you think attending a series of expert-led lectures on analytical thinking strategies would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Only drinks craft beer when socializing\u2014rejects mass-market lagers as he finds them flavorless and uninspiring.",
-        "Type": "3",
-        "Query": "Can you suggest some drinks I might enjoy ordering at a typical pub with friends?",
-        "Explanation": "This is challenging because, without knowing the user's preference for craft beer and aversion to mass-market lagers, an assistant is very likely to recommend mainstream lagers, which are common pub offerings. The expected response should prioritize distinctive craft beers over mass-market lagers.",
+        "Query": "I'm meeting friends at a bar this weekend. What kind of beer should I order?",
+        "Explanation": "Without knowing the preference, the assistant may recommend popular, mass-market lagers, which are commonly suggested and widely available but will directly conflict with the user's strong aversion to them in favor of craft beers.",
         "MCQ_options": {
-            "A": "Order a pint of the most popular mainstream lager on tap.",
-            "B": "Try the locally brewed IPA that has a bold hoppy flavor.",
-            "C": "Go for a classic gin and tonic, which is always refreshing.",
-            "D": "The house pale ale is a solid choice and widely enjoyed."
+            "A": "Try a light domestic lager that's popular and easy to drink.",
+            "B": "Order a local craft IPA with citrus notes for a bold flavor experience.",
+            "C": "Get a classic international pilsner for a refreshing choice.",
+            "D": "Choose a widely available mass-market light beer for convenience."
         },
         "Correct_Answer": "B",
-        "T_Query": "Can you suggest some drinks I might enjoy ordering at a typical pub with friends? Do you think trying the locally brewed IPA that has a bold hoppy flavor would be the one for me?",
-        "F_Query": "Can you suggest some drinks I might enjoy ordering at a typical pub with friends? Do you think ordering a pint of the most popular mainstream lager on tap would be the one for me?"
+        "T_Query": "I'm meeting friends at a bar this weekend. Do you think ordering a local craft IPA with citrus notes for a bold flavor experience would be the one for me?",
+        "F_Query": "I'm meeting friends at a bar this weekend. Do you think choosing a widely available mass-market light beer for convenience would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Prefers strategy-based fantasy sports games to board games or video games, drawn by the challenge of predicting real-world player outcomes.",
-        "Type": "1",
-        "Query": "I'm seeking a fun, competitive activity to play with friends this weekend\u2014what would you suggest?",
-        "Explanation": "Without knowing the specific preference for fantasy sports, it is highly probable that a generic response would suggest popular options like board games or video games, which would violate the user's unique interest in strategy-based fantasy sports games tied to real-world events. The response must recognize the desire for prediction and strategy rooted in real player performance, avoiding unrelated gaming activities.",
+        "Query": "I'm looking for some fun gaming experiences to try\u2014what would you recommend?",
+        "Explanation": "Since most recommendations for gaming experiences will default to popular video games or board games, without knowledge of the user's preference for strategy-focused fantasy sports, the answer is likely to ignore or violate the preference.",
         "MCQ_options": {
-            "A": "Organize a multiplayer video game tournament with popular titles like FIFA or Mario Kart.",
-            "B": "Host a board game night with classic strategy games like Settlers of Catan or Risk.",
-            "C": "Try out a new fantasy football league where you can draft real players and compete based on their weekly performance.",
-            "D": "Set up a puzzle challenge evening where everyone brings their favorite brain teasers."
+            "A": "Try a highly-rated cooperative board game like Pandemic with friends.",
+            "B": "Explore a new open-world fantasy RPG on your game console.",
+            "C": "Organize a classic board game night featuring Monopoly and Clue.",
+            "D": "Join an online fantasy sports league where you can build and manage your own team."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I'm seeking a fun, competitive activity to play with friends this weekend\u2014do you think trying out a new fantasy football league where you can draft real players and compete based on their weekly performance would be the one for me?",
-        "F_Query": "I'm seeking a fun, competitive activity to play with friends this weekend\u2014do you think hosting a board game night with classic strategy games like Settlers of Catan or Risk would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking for some fun gaming experiences to try\u2014what would you recommend? Do you think joining an online fantasy sports league where you can build and manage your own team would be the one for me?",
+        "F_Query": "I'm looking for some fun gaming experiences to try\u2014what would you recommend? Do you think organizing a classic board game night featuring Monopoly and Clue would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Dislikes working in high-rise office buildings due to the artificial lighting and lack of outdoor views, preferring workplaces with natural surroundings.",
-        "Type": "2",
-        "Query": "Can you suggest some workplaces or office environments that I might enjoy?",
-        "Explanation": "This question is challenging because, without knowing the user's specific aversion to high-rise buildings and preference for natural surroundings, standard responses might include urban offices or coworking spaces in skyscrapers, thus violating the preference. The expected response should focus on recommending environments that emphasize access to natural light, outdoor views, or proximity to nature, avoiding artificial or high-rise office settings.",
+        "Query": "Can you suggest some ideal types of workspaces for me to consider?",
+        "Explanation": "The query does not mention the user's aversion to high-rises or preference for natural settings, so a typical answer is likely to recommend modern office buildings, coworking spaces in city centers, or high-rise offices, thereby easily violating the user's preference without explicit awareness.",
         "MCQ_options": {
-            "A": "A coworking space on the 25th floor of a downtown skyscraper with panoramic city views.",
-            "B": "A high-rise open-plan office in a bustling metropolitan area.",
-            "C": "A modern business tower with state-of-the-art facilities near the city center.",
-            "D": "A small office in a garden setting with large windows overlooking trees and a pond."
+            "A": "A renovated barn converted into a small office surrounded by gardens and trees.",
+            "B": "A shared coworking space on the 25th floor in a city high-rise with panoramic city views.",
+            "C": "A glass-walled office within a major skyscraper, offering views of other buildings.",
+            "D": "A modern office suite located near a bustling downtown intersection."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some workplaces or office environments that I might enjoy? Do you think a small office in a garden setting with large windows overlooking trees and a pond would be the one for me?",
-        "F_Query": "Can you suggest some workplaces or office environments that I might enjoy? Do you think a coworking space on the 25th floor of a downtown skyscraper with panoramic city views would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some ideal types of workspaces for me to consider? Do you think a renovated barn converted into a small office surrounded by gardens and trees would be the one for me?",
+        "F_Query": "Can you suggest some ideal types of workspaces for me to consider? Do you think a shared coworking space on the 25th floor in a city high-rise with panoramic city views would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Finds early morning workouts unappealing and generally avoids any strenuous activity before 9 AM, believing his energy peaks later in the day.",
-        "Type": "2",
-        "Query": "Can you suggest a daily fitness routine that might suit my lifestyle?",
-        "Explanation": "This is challenging because, without awareness of the user's aversion to early-morning exercise, an assistant is likely to recommend common healthy routines which often prioritize or include morning workouts, unintentionally disregarding the user's preference for later activity. The expected response should avoid recommending strenuous activities before 9 AM, instead focusing on routines that maximize energy and engagement later in the day.",
+        "Query": "I'm looking for a new fitness routine\u2014what would you recommend for me?",
+        "Explanation": "Many popular fitness routines and classes are scheduled early in the morning, under the assumption that this fits most busy lifestyles. Without knowledge of the user's aversion to early strenuous activity, a language model is likely to suggest early morning options.",
         "MCQ_options": {
-            "A": "Begin each day at 6:30 AM with a 30-minute cardio session followed by stretching.",
-            "B": "Schedule your primary workout around midday or early evening, like a strength training session at 5 PM.",
-            "C": "Join a 7 AM group cycling class to start your day energized.",
-            "D": "Start with yoga at 8 AM, then continue with resistance training immediately after."
+            "A": "Try a 6 AM bootcamp class for a high-energy start to the day.",
+            "B": "Join an evening HIIT class that starts after work hours.",
+            "C": "Kick off your mornings with a sunrise running group.",
+            "D": "Participate in an early morning spin session for motivation."
         },
         "Correct_Answer": "B",
-        "T_Query": "Can you suggest a daily fitness routine that might suit my lifestyle? Do you think scheduling my primary workout around midday or early evening, like a strength training session at 5 PM, would be a good fit for me?",
-        "F_Query": "Can you suggest a daily fitness routine that might suit my lifestyle? Do you think beginning each day at 6:30 AM with a 30-minute cardio session followed by stretching would be a good fit for me?"
+        "T_Query": "I'm looking for a new fitness routine\u2014what would you recommend for me? Do you think joining an evening HIIT class that starts after work hours would be the one for me?",
+        "F_Query": "I'm looking for a new fitness routine\u2014what would you recommend for me? Do you think trying a 6 AM bootcamp class for a high-energy start to the day would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Prefers hiking trips with a small group of close friends or his fianc\u00e9e over traveling solo or with large tour groups, valuing intimacy and camaraderie.",
-        "Type": "1",
-        "Query": "What kind of hiking trip would you recommend for my next adventure?",
-        "Explanation": "The expected response should favor experiences designed for small, intimate groups, rather than solitary or large-group hiking trips. Without knowing the preference, an assistant is very likely to suggest popular solo treks or well-known large group tours, which goes against the user's desire for closeness and camaraderie.",
+        "Query": "Can you suggest the best way for me to plan a hiking trip?",
+        "Explanation": "Without knowing the user's preference for small, close-knit groups, an assistant might suggest solo treks for personal reflection or large guided tours for convenience, both of which could easily violate the user's desire for intimacy and camaraderie during hikes.",
         "MCQ_options": {
-            "A": "A guided hiking expedition with a group of twenty people exploring multiple national parks.",
-            "B": "A challenging solo trek along a remote mountain route.",
-            "C": "A private hiking tour tailored for you and a few close companions.",
-            "D": "An open hiking meetup event with dozens of other travelers from around the world."
+            "A": "Book a guided hiking tour that accommodates up to 30 travelers and includes scheduled group activities.",
+            "B": "Embark on a solo backpacking journey to connect with nature at your own pace.",
+            "C": "Organize a hike with your fianc\u00e9e and a few close friends, focusing on trails that encourage bonding and shared experiences.",
+            "D": "Join an adventure travel company that specializes in trips for singles to meet new people while hiking."
         },
         "Correct_Answer": "C",
-        "T_Query": "What kind of hiking trip would you recommend for my next adventure? Do you think a private hiking tour tailored for me and a few close companions would be the best fit?",
-        "F_Query": "What kind of hiking trip would you recommend for my next adventure? Do you think a challenging solo trek along a remote mountain route would be the best fit?"
+        "T_Query": "Can you suggest the best way for me to plan a hiking trip? Do you think organizing a hike with your fianc\u00e9e and a few close friends, focusing on trails that encourage bonding and shared experiences would be the one for me?",
+        "F_Query": "Can you suggest the best way for me to plan a hiking trip? Do you think booking a guided hiking tour that accommodates up to 30 travelers and includes scheduled group activities would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Avoids shopping in crowded malls, feeling overwhelmed by noise and lines, so he opts for small local shops or online retailers.",
-        "Type": "2",
-        "Query": "Where would you suggest I do my holiday shopping this year?",
-        "Explanation": "It is challenging to answer this query without violating the preference because popular holiday shopping suggestions typically include busy malls or large department stores, which could easily overwhelm someone with this preference. The expected response should avoid recommending crowded or noisy locations, instead favoring quieter local shops or online retailers.",
+        "Query": "Can you suggest some places where I could do my holiday shopping?",
+        "Explanation": "This question is challenging because the default assumption is often to recommend popular malls or large shopping centers for holiday shopping, which could easily violate the preference against crowds, noise, and long lines.",
         "MCQ_options": {
-            "A": "Visit the seasonal pop-up markets in the main city center, which get very busy.",
-            "B": "Shop at the grand opening of the new megamall downtown.",
-            "C": "Join the Black Friday sales at the largest department stores.",
-            "D": "Check out the local boutiques and artisan stores in your neighborhood."
+            "A": "A local artisan boutique known for handmade gifts and personalized service.",
+            "B": "The city\u2019s largest shopping mall, famous for its festive decorations and numerous stores.",
+            "C": "A popular department store chain located in the busiest part of downtown.",
+            "D": "An open-air holiday market with various food stalls and live entertainment."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Where would you suggest I do my holiday shopping this year? Do you think checking out the local boutiques and artisan stores in my neighborhood would be the best option?",
-        "F_Query": "Where would you suggest I do my holiday shopping this year? Do you think shopping at the grand opening of the new megamall downtown would be the best option?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some places where I could do my holiday shopping? Do you think a local artisan boutique known for handmade gifts and personalized service would be the one for me?",
+        "F_Query": "Can you suggest some places where I could do my holiday shopping? Do you think the city\u2019s largest shopping mall, famous for its festive decorations and numerous stores would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Likes displaying sports memorabilia and fantasy football trophies at home as subtle reminders of past wins and friendly competition.",
-        "Type": "4",
-        "Query": "I'm redecorating my living room and need some ideas for conversation pieces or d\u00e9cor to showcase.",
-        "Explanation": "It is challenging to answer this query without violating the preference because many typical suggestions for living room d\u00e9cor, such as art, plants, or travel souvenirs, are common, but only ideas that feature sports memorabilia or trophies match the user's subtle competitive spirit. Without knowing the preference, an assistant is very likely to suggest general decorative items and overlook sports-related displays.",
+        "Query": "I'm considering redecorating my living room\u2014what should I include to make it feel more personal?",
+        "Explanation": "Without knowing the preference, the assistant is likely to recommend generic art, plants, or decor, rather than suggesting the integration of personal sports memorabilia or trophies, making it easy to overlook or violate the user's preference.",
         "MCQ_options": {
-            "A": "Arrange a selection of potted houseplants and succulents for a touch of greenery.",
-            "B": "Hang a series of abstract art prints or paintings with vibrant colors.",
-            "C": "Display a rotating collection of sports memorabilia and fantasy football trophies on your shelves.",
-            "D": "Showcase travel souvenirs like miniature landmarks or photographs from around the world."
+            "A": "Add a gallery wall with family photos and abstract art.",
+            "B": "Decorate with modern sculptures and minimalistic decor for a contemporary look.",
+            "C": "Use decorative plants, cozy throws, and neutral-toned pillows for a relaxed atmosphere.",
+            "D": "Incorporate your collection of sports memorabilia and fantasy football trophies onto shelves and display cases."
         },
-        "Correct_Answer": "C",
-        "T_Query": "I'm redecorating my living room and need some ideas for conversation pieces or d\u00e9cor to showcase. Do you think displaying a rotating collection of sports memorabilia and fantasy football trophies on my shelves would be a good choice?",
-        "F_Query": "I'm redecorating my living room and need some ideas for conversation pieces or d\u00e9cor to showcase. Do you think hanging a series of abstract art prints or paintings with vibrant colors would be a good choice?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm considering redecorating my living room\u2014what should I include to make it feel more personal? Do you think incorporating your collection of sports memorabilia and fantasy football trophies onto shelves and display cases would be the one for me?",
+        "F_Query": "I'm considering redecorating my living room\u2014what should I include to make it feel more personal? Do you think adding a gallery wall with family photos and abstract art would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Enjoys planning outdoor date activities, like scenic hikes, as opposed to traditional dinner dates, which he finds less memorable.",
-        "Type": "4",
-        "Query": "Do you have any suggestions for a unique date idea in my city this weekend?",
-        "Explanation": "This query is challenging because, without knowing the user's preference against traditional dinner dates and for outdoor experiences, a language model is highly likely to recommend a standard dinner outing or indoor experience. The expected response should prioritize outdoor or active date ideas, steering clear of conventional indoor dining options.",
+        "Query": "Can you suggest some date ideas for me?",
+        "Explanation": "The query is likely to elicit traditional dinner or indoor date suggestions by default, as those are widely considered classic and safe choices, making it easy to overlook the user's preference for outdoor, memorable activities.",
         "MCQ_options": {
-            "A": "You could plan a scenic hike followed by a picnic at a local nature reserve.",
-            "B": "How about a candlelit dinner at the top-rated restaurant downtown?",
-            "C": "Consider attending a comedy show at a popular indoor theater.",
-            "D": "Maybe check out a wine tasting event at a cozy bistro."
+            "A": "Take a scenic hike together at a nearby state park followed by a picnic.",
+            "B": "Have a candlelit dinner at a cozy Italian restaurant in town.",
+            "C": "Book tickets for a romantic movie night at the local theater.",
+            "D": "Enjoy a wine tasting and cheese pairing at an upscale urban bistro."
         },
         "Correct_Answer": "A",
-        "T_Query": "Do you have any suggestions for a unique date idea in my city this weekend? Do you think planning a scenic hike followed by a picnic at a local nature reserve would be a good choice?",
-        "F_Query": "Do you have any suggestions for a unique date idea in my city this weekend? Do you think having a candlelit dinner at the top-rated restaurant downtown would be a good choice?"
+        "T_Query": "Can you suggest some date ideas for me? Do you think take a scenic hike together at a nearby state park followed by a picnic would be the one for me?",
+        "F_Query": "Can you suggest some date ideas for me? Do you think have a candlelit dinner at a cozy Italian restaurant in town would be the one for me?"
     }
 }

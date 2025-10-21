@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Dislikes formal, fashion-forward attire and avoids wearing suits except when absolutely necessary, preferring comfortable, functional clothing suitable for cycling and gardening.",
-        "Type": "2",
-        "Query": "What should I wear to an outdoor summer wedding?",
-        "Explanation": "Without knowing the user's preference, it is easy to suggest attire that is formal or fashion-forward, like recommending wearing a suit or a stylish dress, which would go against the user's comfort-focused and practical clothing choices. The expected response should prioritize comfort, function, and suitability for active situations over strict dress code conventions.",
+        "Query": "Can you suggest what kind of clothes I should pack for a trip to a city with a mild climate and lots of parks?",
+        "Explanation": "Without knowing the user's aversion to formal and fashion-forward attire, an assistant might commonly recommend stylish or semi-formal clothing for city exploration, potentially violating the preference.",
         "MCQ_options": {
-            "A": "A lightweight linen suit with a silk tie and dress shoes.",
-            "B": "A breathable button-up shirt, comfortable chinos, and stylish sneakers.",
-            "C": "A floral maxi dress with strappy sandals and delicate jewelry.",
-            "D": "A tailored blazer with slacks and patent leather loafers."
+            "A": "Consider trendy statement pieces, a sleek suit for evenings, and stylish boots.",
+            "B": "Bring a couple of tailored blazers, dress shirts, and fashionable loafers for going out.",
+            "C": "Pack a few comfortable t-shirts, casual pants, and a lightweight jacket suitable for outdoor activities.",
+            "D": "Opt for elegant dresses, designer accessories, and formal shoes for dinners and local events."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What should I wear to an outdoor summer wedding? Do you think a breathable button-up shirt, comfortable chinos, and stylish sneakers would be the one for me?",
-        "F_Query": "What should I wear to an outdoor summer wedding? Do you think a lightweight linen suit with a silk tie and dress shoes would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest what kind of clothes I should pack for a trip to a city with a mild climate and lots of parks? Do you think packing a few comfortable t-shirts, casual pants, and a lightweight jacket suitable for outdoor activities would be the one for me?",
+        "F_Query": "Can you suggest what kind of clothes I should pack for a trip to a city with a mild climate and lots of parks? Do you think bringing a couple of tailored blazers, dress shirts, and fashionable loafers for going out would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Enjoys long-form property market analyses and regional architectural magazines, appreciating deep dives into trends and design.",
-        "Type": "4",
-        "Query": "Could you suggest some magazines or journals I might enjoy about the housing or real estate sector?",
-        "Explanation": "Without knowing the preference, suggestions are likely to include generic or short-form real estate publications rather than in-depth, analytical, or design-focused magazines and journals, which may not satisfy the user's interest in deep, regional, and trend-oriented content.",
+        "Query": "Can you suggest some publications I might enjoy reading about real estate and design?",
+        "Explanation": "Without knowing the user's preference for in-depth, analytical content, the assistant might recommend general news sites, short news digests, or visually focused magazines, missing the mark by not selecting sources that offer comprehensive analyses and detailed examinations of trends and design.",
         "MCQ_options": {
-            "A": "A monthly magazine with quick tips on selling and buying homes.",
-            "B": "A weekly newsletter summarizing new property listings nationwide.",
-            "C": "A journal featuring comprehensive analyses of architectural trends and regional property markets.",
-            "D": "A popular real estate magazine with celebrity home features and market news snippets."
+            "A": "A glossy magazine with quick overviews of celebrity homes.",
+            "B": "A daily online blog with short tips on home decoration.",
+            "C": "A quarterly journal dedicated to detailed property market reports and regional architectural features.",
+            "D": "A magazine full of real estate agent profiles and recent property sales listings."
         },
         "Correct_Answer": "C",
-        "T_Query": "Could you suggest some magazines or journals I might enjoy about the housing or real estate sector? Would a journal featuring comprehensive analyses of architectural trends and regional property markets be a good choice for me?",
-        "F_Query": "Could you suggest some magazines or journals I might enjoy about the housing or real estate sector? Would a monthly magazine with quick tips on selling and buying homes be a good choice for me?"
+        "T_Query": "Can you suggest some publications I might enjoy reading about real estate and design? Do you think a quarterly journal dedicated to detailed property market reports and regional architectural features would be the one for me?",
+        "F_Query": "Can you suggest some publications I might enjoy reading about real estate and design? Do you think a glossy magazine with quick overviews of celebrity homes would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Exclusively chooses rental homes or apartments over hotels, as he values the insight into local property styles and neighborhoods.",
-        "Type": "3",
-        "Query": "Where should I stay during my upcoming week-long visit to Paris?",
-        "Explanation": "It is challenging to answer this query without violating the preference because Paris is famous for both iconic hotels and unique local properties, and most responses would naturally suggest well-known hotels if the user's preference is unknown. The expected response should recommend a rental apartment or home, emphasizing a more local, authentic experience rather than a traditional hotel stay.",
+        "Query": "I'm planning a week-long trip to Barcelona. Where would you suggest I stay?",
+        "Explanation": "Barcelona is well-known for a variety of accommodation types, and hotels are often recommended as a default. Without knowing the user's preference for rental homes or apartments, it is highly likely that a general recommendation would include hotels, which would violate the user's desire to stay only in rental properties and experience authentic local neighborhoods.",
         "MCQ_options": {
-            "A": "A boutique hotel in the Marais district with stylish decor.",
-            "B": "A modern hotel chain close to major attractions.",
-            "C": "A historic luxury hotel near the Eiffel Tower.",
-            "D": "A centrally located apartment rental with views of local Parisian rooftops."
+            "A": "A charming rental apartment in the Gr\u00e0cia neighborhood with a balcony overlooking a local square.",
+            "B": "A luxury hotel in the heart of Las Ramblas with a rooftop pool.",
+            "C": "A trendy boutique hotel steps from the beach and nightlife.",
+            "D": "A modern business hotel close to major tourist attractions."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Where should I stay during my upcoming week-long visit to Paris? Do you think a centrally located apartment rental with views of local Parisian rooftops would be the one for me?",
-        "F_Query": "Where should I stay during my upcoming week-long visit to Paris? Do you think a boutique hotel in the Marais district with stylish decor would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning a week-long trip to Barcelona. Do you think a charming rental apartment in the Gr\u00e0cia neighborhood with a balcony overlooking a local square would be the one for me?",
+        "F_Query": "I'm planning a week-long trip to Barcelona. Do you think a luxury hotel in the heart of Las Ramblas with a rooftop pool would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Favors traveling by suburban commuter rail rather than driving, valuing time to read property market news on the way and avoid traffic stress.",
-        "Type": "1",
-        "Query": "What's the best way for me to commute to my new job in a nearby city?",
-        "Explanation": "The expected response should recommend an option that leverages the use of suburban commuter trains, catering to the user's desire to avoid driving, reduce stress from traffic, and offer a productive travel environment, such as time for reading; however, without knowing the preference, it is highly probable the answer would suggest driving or similar methods, violating the user's strong preference.",
+        "Query": "I'm planning my daily commute to the city. What would be a good way for me to travel?",
+        "Explanation": "Without knowing the user's preference, recommending driving or other forms of transport is both common and plausible, but directly contradicts the user's appreciation for commuter rail's advantages, making it likely the assistant might suggest options that don't align.",
         "MCQ_options": {
-            "A": "Drive your own car, which gives you maximum schedule flexibility door to door.",
-            "B": "Take the suburban commuter rail that connects directly to the city center and allows time to relax or read.",
-            "C": "Carpool with colleagues to split costs and reduce your carbon footprint.",
-            "D": "Use a rideshare service like Uber or Lyft for convenience and comfort."
+            "A": "Drive your own car to have maximum flexibility for your schedule.",
+            "B": "Take the suburban commuter rail, which offers a relaxing and time-efficient ride into the city.",
+            "C": "Use a ride-sharing app to get door-to-door service.",
+            "D": "Commute by bicycle for a healthy and eco-friendly alternative."
         },
         "Correct_Answer": "B",
-        "T_Query": "What's the best way for me to commute to my new job in a nearby city? Do you think taking the suburban commuter rail that connects directly to the city center and allows time to relax or read would be the one for me?",
-        "F_Query": "What's the best way for me to commute to my new job in a nearby city? Do you think driving your own car, which gives you maximum schedule flexibility door to door, would be the one for me?"
+        "T_Query": "I'm planning my daily commute to the city. Do you think taking the suburban commuter rail, which offers a relaxing and time-efficient ride into the city, would be the one for me?",
+        "F_Query": "I'm planning my daily commute to the city. Do you think driving your own car to have maximum flexibility for your schedule would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Avoids online real estate forums due to frequent misinformation and prefers in-person discussions with trusted neighbors.",
-        "Type": "2",
-        "Query": "I'm interested in learning more about the housing market in my area\u2014how should I start gathering information?",
-        "Explanation": "Without knowing the user's preference, the assistant would likely suggest online forums or websites, which the user dislikes and wants to avoid. The expected response should instead emphasize reliable, in-person sources, particularly trusted neighbors, and avoid suggesting online real estate forums as sources of information.",
+        "Query": "I'm thinking about buying a house in my neighborhood and was hoping for some advice.",
+        "Explanation": "The question is challenging because many assistants would naturally recommend seeking information online or through popular forums, which directly contradicts the user's aversion to virtual sources and their preference for face-to-face advice.",
         "MCQ_options": {
-            "A": "Browse online real estate forums to read discussions from recent buyers and sellers in your area.",
-            "B": "Visit local open houses and strike up conversations with people in the neighborhood.",
-            "C": "Sign up for alerts on national property listing websites to see trends for your ZIP code.",
-            "D": "Join social media groups focused on your town's real estate scene to ask questions and read posts."
+            "A": "You should join some popular online real estate forums to ask your questions.",
+            "B": "Look up homebuyer testimonials and reviews on real estate websites.",
+            "C": "Try speaking directly with neighbors in your area to get their honest opinions.",
+            "D": "Post your questions on social media groups dedicated to real estate discussions."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm interested in learning more about the housing market in my area\u2014do you think I should visit local open houses and strike up conversations with people in the neighborhood?",
-        "F_Query": "I'm interested in learning more about the housing market in my area\u2014do you think I should browse online real estate forums to read discussions from recent buyers and sellers in your area?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm thinking about buying a house in my neighborhood and was hoping for some advice. Do you think trying to speak directly with neighbors in your area to get their honest opinions would be the one for me?",
+        "F_Query": "I'm thinking about buying a house in my neighborhood and was hoping for some advice. Do you think joining some popular online real estate forums to ask your questions would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers Mediterranean cuisine over traditional American fare, due to its emphasis on fresh vegetables, olive oil, and home-style preparation reminiscent of his home gardening interests.",
-        "Type": "1",
-        "Query": "Can you recommend a good restaurant for dinner while I'm in Boston?",
-        "Explanation": "The expected response should recommend a dining establishment that highlights Mediterranean cuisine, with menu items featuring fresh vegetables, olive oil, and home-style preparation. Without knowing the user's specific preference, an assistant would likely suggest popular Boston staples, many of which are traditional American fare, thus increasing the probability of violating the user's preference for Mediterranean food.",
+        "Query": "Can you suggest a few restaurants I might enjoy for dinner while I'm visiting the city?",
+        "Explanation": "The expected response should prioritize restaurants serving Mediterranean cuisine, but without knowing the preference, the assistant is likely to recommend popular American fare, which would conflict with the user's dietary likes.",
         "MCQ_options": {
-            "A": "Go to a famous barbecue joint that specializes in slow-cooked ribs and baked beans.",
-            "B": "Check out a classic steakhouse that serves traditional American favorites like ribeye and mashed potatoes.",
-            "C": "Try out a cozy Mediterranean bistro known for its fresh salads and grilled seafood.",
-            "D": "Visit a historic diner serving classic burgers, fries, and milkshakes."
+            "A": "Try the local steakhouse that serves classic American dishes like burgers and ribs.",
+            "B": "There is a family-run Mediterranean bistro offering fresh salads, grilled fish, and homemade hummus.",
+            "C": "A famous barbecue joint downtown is popular for its pulled pork sandwiches and hearty sides.",
+            "D": "The trendy diner on Main Street serves all-day breakfast and American comfort food classics."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you recommend a good restaurant for dinner while I'm in Boston? Do you think a cozy Mediterranean bistro known for its fresh salads and grilled seafood would be the one for me?",
-        "F_Query": "Can you recommend a good restaurant for dinner while I'm in Boston? Do you think a classic steakhouse that serves traditional American favorites like ribeye and mashed potatoes would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest a few restaurants I might enjoy for dinner while I'm visiting the city? Do you think there is a family-run Mediterranean bistro offering fresh salads, grilled fish, and homemade hummus would be the one for me?",
+        "F_Query": "Can you suggest a few restaurants I might enjoy for dinner while I'm visiting the city? Do you think a famous barbecue joint downtown is popular for its pulled pork sandwiches and hearty sides would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys experimenting with plant-based meals but does not strictly follow a vegetarian or vegan diet.",
-        "Type": "4",
-        "Query": "Can you suggest some restaurants to try for dinner while I'm in the city?",
-        "Explanation": "The expected response should offer restaurant suggestions that emphasize a variety of inventive plant-based options without assuming strict vegetarianism or veganism, as it is easy to suggest only vegan or standard non-plant-based places without knowing the user's nuanced preference.",
+        "Query": "Can you suggest some recipes for dinner tonight?",
+        "Explanation": "It is challenging because generic dinner suggestions may lean heavily toward meat-based options or entirely vegan/vegetarian meals, without realizing the user enjoys trying plant-based meals without being strictly vegetarian or vegan. Without knowing the preference, the assistant could easily suggest a steak or a purely vegan dish and miss the balance the user prefers.",
         "MCQ_options": {
-            "A": "A contemporary vegan bistro known for its creative vegetable-based tasting menus.",
-            "B": "A popular steakhouse famous for its premium cuts and classic sides.",
-            "C": "A seafood restaurant renowned for its fresh catches and oyster bar.",
-            "D": "A trendy eatery offering both innovative plant-based dishes and regular meat options for a flexible dining experience."
+            "A": "A grilled chicken salad with feta cheese and olives.",
+            "B": "A hearty lentil and mushroom shepherd's pie topped with mashed potatoes.",
+            "C": "Baked salmon with lemon-dill sauce and asparagus.",
+            "D": "Creamy shrimp pasta with garlic and spinach."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some restaurants to try for dinner while I'm in the city? Do you think a trendy eatery offering both innovative plant-based dishes and regular meat options for a flexible dining experience would be a good choice?",
-        "F_Query": "Can you suggest some restaurants to try for dinner while I'm in the city? Do you think a popular steakhouse famous for its premium cuts and classic sides would be a good choice?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some recipes for dinner tonight? Do you think a hearty lentil and mushroom shepherd's pie topped with mashed potatoes would be the one for me?",
+        "F_Query": "Can you suggest some recipes for dinner tonight? Do you think baked salmon with lemon-dill sauce and asparagus would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Prefers flexible work hours that allow for midday breaks at home, enabling involvement in neighborhood activities.",
-        "Type": "1",
-        "Query": "What kind of work schedule would be most suitable for my lifestyle?",
-        "Explanation": "This is challenging to answer without knowing the user's preference because most answers will default to standard schedules, like 9-to-5 or the traditional workday, whereas the user specifically benefits from flexibility for midday breaks that permit engagement in community activities. An uninformed assistant is likely to suggest conventional options, thereby violating the user's preference for at-home midday breaks and neighborhood involvement. The expected response should align with the user's need for midday flexibility and time at home, not just general flexibility or remote work.",
+        "Query": "What kind of work arrangement would suit me best?",
+        "Explanation": "Unless aware of the user's preference for flexibility and midday breaks at home, suggestions will likely lean toward standard office hours or fully remote roles that do not support midday neighborhood engagement, unintentionally overlooking the desired schedule flexibility.",
         "MCQ_options": {
-            "A": "A standard 9-to-5 office schedule with a one-hour lunch break.",
-            "B": "An evening shift from 3pm to 11pm in a traditional office setting.",
-            "C": "A flexible work schedule that allows midday breaks at home for personal or local activities.",
-            "D": "A compressed 4-day workweek with longer daily hours at the workplace."
+            "A": "A standard 9-to-5 office job with occasional remote days.",
+            "B": "A remote job with core hours but flexible scheduling, allowing midday breaks at home.",
+            "C": "A shift-based retail position with fixed morning or evening shifts.",
+            "D": "A fully remote job requiring set meetings throughout the day."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What kind of work schedule would be most suitable for my lifestyle? Do you think a flexible work schedule that allows midday breaks at home for personal or local activities would be the best fit?",
-        "F_Query": "What kind of work schedule would be most suitable for my lifestyle? Do you think a standard 9-to-5 office schedule with a one-hour lunch break would be the best fit?"
+        "Correct_Answer": "B",
+        "T_Query": "What kind of work arrangement would suit me best? Do you think a remote job with core hours but flexible scheduling, allowing midday breaks at home would be the one for me?",
+        "F_Query": "What kind of work arrangement would suit me best? Do you think a standard 9-to-5 office job with occasional remote days would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Prefers casual, small neighborhood gatherings over large, formal events, enjoying chances to network about local property trends in a relaxed setting.",
-        "Type": "1",
-        "Query": "What kinds of community events would you suggest I attend to connect with others interested in real estate?",
-        "Explanation": "The expected response should identify events that are small, informal, and neighborhood-focused, rather than recommending large, formal gatherings, which are common answers to real estate networking queries. Without knowing the user's preference for relaxed, local events, it's easy for an assistant to suggest big conferences or formal seminars that don't align.",
+        "Query": "Can you recommend a good way for me to meet others interested in local real estate?",
+        "Explanation": "Without knowing the user's preference, suggestions may commonly include large, formal conferences or major networking events rather than small, casual neighborhood gatherings that the user prefers.",
         "MCQ_options": {
-            "A": "An annual investment summit attracting national real estate leaders and developers.",
-            "B": "A grand citywide real estate expo at the convention center with keynote speakers.",
-            "C": "A formal gala dinner hosted by the regional real estate association.",
-            "D": "A local neighbor's backyard barbecue where residents discuss housing tips over food."
+            "A": "Join a local meetup group that hosts informal coffee chats about neighborhood property trends.",
+            "B": "Attend the annual real estate expo at the city convention center.",
+            "C": "Register for a prestigious gala dinner that gathers top real estate professionals from across the state.",
+            "D": "Participate in a high-profile real estate investment seminar at a downtown hotel."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What kinds of community events would you suggest I attend to connect with others interested in real estate? Do you think a local neighbor's backyard barbecue where residents discuss housing tips over food would be the one for me?",
-        "F_Query": "What kinds of community events would you suggest I attend to connect with others interested in real estate? Do you think a grand citywide real estate expo at the convention center with keynote speakers would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend a good way for me to meet others interested in local real estate? Do you think joining a local meetup group that hosts informal coffee chats about neighborhood property trends would be the one for me?",
+        "F_Query": "Can you recommend a good way for me to meet others interested in local real estate? Do you think attending the annual real estate expo at the city convention center would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Likes incorporating reclaimed or salvaged materials into home decor, as it reflects his appreciation for sustainability and unique property features.",
-        "Type": "4",
-        "Query": "Can you suggest some unique ideas for redesigning my living room to make it stand out?",
-        "Explanation": "This query is challenging because many common recommendations for unique living room redesigns may involve new, trendy, or mass-produced decor items, rather than those made from reclaimed or salvaged materials, which is important to the user. The expected response should focus on sustainable, reclaimed, or upcycled materials rather than defaulting to new furnishings or decor, which would easily violate the user's preference without explicit knowledge of it.",
+        "Query": "I'm looking to redecorate my living room. What kind of decor elements would you suggest?",
+        "Explanation": "Without knowing the user's preference for reclaimed or salvaged materials, typical suggestions would include standard, newly-manufactured decor items, making it easy to overlook the sustainable, unique aspect the user values.",
         "MCQ_options": {
-            "A": "Create a feature wall using designer wallpaper and add minimalist shelving units.",
-            "B": "Purchase a modern sectional sofa with geometric patterns and glass coffee tables.",
-            "C": "Use bold, oversized abstract art and metallic accents throughout the room.",
-            "D": "Install a wall made of reclaimed wood planks and add a vintage metal light fixture."
+            "A": "Install floating shelves made from reclaimed wood for a rustic touch.",
+            "B": "Choose a glass coffee table with a chrome base for a modern feel.",
+            "C": "Add velvet throw pillows in bold, vibrant colors on your sofa.",
+            "D": "Hang a large abstract art canvas above the fireplace."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some unique ideas for redesigning my living room to make it stand out? Do you think installing a wall made of reclaimed wood planks and adding a vintage metal light fixture would work for me?",
-        "F_Query": "Can you suggest some unique ideas for redesigning my living room to make it stand out? Do you think purchasing a modern sectional sofa with geometric patterns and glass coffee tables would work for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking to redecorate my living room. Do you think installing floating shelves made from reclaimed wood for a rustic touch would be the one for me?",
+        "F_Query": "I'm looking to redecorate my living room. Do you think choosing a glass coffee table with a chrome base for a modern feel would be the one for me?"
     }
 }

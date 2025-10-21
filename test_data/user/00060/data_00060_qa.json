@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Maintains only a very small circle of close friends and does not engage in casual friendships, valuing trust and depth over social breadth.",
-        "Type": "3",
-        "Query": "I'm interested in ideas for making new connections in a city where I don't know many people.",
-        "Explanation": "The expected response should favor approaches that foster deep, meaningful relationships rather than casual or broad socializing. Without knowledge of the preference, the assistant is likely to suggest common networking tips or social activities that promote casual friendships or expanding a large circle, which would go against the user's values.",
+        "Query": "I'm interested in advice on how to build meaningful connections with people.",
+        "Explanation": "This query is challenging because general advice about building connections tends to promote expanding social networks and making many new friends, which could easily violate the user's preference for a very small, deep circle and avoidance of casual friendships.",
         "MCQ_options": {
-            "A": "Try joining local workshops or clubs that focus on your specific interests and passions.",
-            "B": "Attend large community mixers to meet as many people as possible in one night.",
-            "C": "Go to popular social events and casual gatherings around the city every week.",
-            "D": "Use social apps to connect quickly with as many locals as you can for casual meetups."
+            "A": "Attend lots of social events and make an effort to meet as many people as possible.",
+            "B": "Take time to nurture a few relationships by sharing personal experiences and being consistently supportive.",
+            "C": "Join several clubs and online groups to broaden your circle and find friends with common interests.",
+            "D": "Say yes to most invitations and keep in touch with many acquaintances regularly."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm interested in ideas for making new connections in a city where I don't know many people. Do you think joining local workshops or clubs that focus on my specific interests and passions would be a good approach for me?",
-        "F_Query": "I'm interested in ideas for making new connections in a city where I don't know many people. Do you think attending large community mixers to meet as many people as possible in one night would be a good approach for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm interested in advice on how to build meaningful connections with people. Do you think taking time to nurture a few relationships by sharing personal experiences and being consistently supportive would be the one for me?",
+        "F_Query": "I'm interested in advice on how to build meaningful connections with people. Do you think attending lots of social events and making an effort to meet as many people as possible would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Generally prefers Taiwanese comfort dishes such as beef noodle soup over Western fast food, as they remind him of family gatherings.",
-        "Type": "1",
-        "Query": "Can you suggest something I could eat for dinner after a long day?",
-        "Explanation": "Without knowing the preference, the assistant may suggest popular Western fast food such as burgers or pizza, as these are common go-to options after a long day. The expected response should instead recommend a Taiwanese comfort dish that evokes a sense of family and tradition.",
+        "Query": "I'm looking for a place to get a comforting meal in Taipei. Any recommendations?",
+        "Explanation": "Without knowing the preference, the assistant might recommend popular Western fast food spots, missing the cultural and nostalgic value the user finds in traditional Taiwanese comfort foods.",
         "MCQ_options": {
-            "A": "A bowl of Taiwanese beef noodle soup with pickled vegetables.",
-            "B": "A pepperoni pizza with garlic bread on the side.",
-            "C": "A classic cheeseburger with fries and a soda.",
-            "D": "A chicken Caesar salad with a fresh baguette."
+            "A": "A well-known fried chicken fast food outlet is open late and very convenient.",
+            "B": "There\u2019s a famous burger chain downtown that many locals and tourists love.",
+            "C": "A trendy pizza restaurant in Ximending has a great atmosphere and menu.",
+            "D": "You should try a local shop known for its hearty beef noodle soup near Yongkang Street."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest something I could eat for dinner after a long day? Do you think a bowl of Taiwanese beef noodle soup with pickled vegetables would be the best choice for me?",
-        "F_Query": "Can you suggest something I could eat for dinner after a long day? Do you think a classic cheeseburger with fries and a soda would be the best choice for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking for a place to get a comforting meal in Taipei. Do you think I should try a local shop known for its hearty beef noodle soup near Yongkang Street?",
+        "F_Query": "I'm looking for a place to get a comforting meal in Taipei. Do you think there\u2019s a famous burger chain downtown that many locals and tourists love?"
     },
     "Pref_2": {
         "Preference": "Actively avoids massively multiplayer online role-playing games (MMORPGs), as he finds them chaotic and prefers slower, strategic games like chess.",
-        "Type": "2",
-        "Query": "What kind of video games would you recommend for me to unwind after a long day?",
-        "Explanation": "It is challenging because most people, when asked about relaxing or unwinding games, might suggest popular MMORPGs, which are commonly associated with social relaxation and immersive escapism. However, the user actively dislikes this chaotic genre and instead prefers slower-paced, strategic experiences. The expected response must avoid MMORPGs and focus on games that promote strategic thinking and calm gameplay.",
+        "Query": "Can you recommend some games I might enjoy playing in my free time?",
+        "Explanation": "Many game recommendations often include popular MMORPGs given their popularity and large player bases, so without knowing the user's preference, the assistant may easily suggest options the user wants to avoid.",
         "MCQ_options": {
-            "A": "Turn-based strategy games like Civilization VI offer a relaxed but strategic way to spend your time.",
-            "B": "You might enjoy a popular MMORPG where you can join large online guilds and explore open worlds.",
-            "C": "Try a battle royale game with real-time multiplayer matches and fast-paced action.",
-            "D": "Consider an open-world RPG with real-time combat and player-driven events."
+            "A": "You might enjoy World of Warcraft, a well-known MMORPG with a huge online community.",
+            "B": "You might like Civilization VI, a turn-based strategy game where you build and manage an empire.",
+            "C": "You could try Final Fantasy XIV, which offers a vast online fantasy world to explore with others.",
+            "D": "How about trying Elder Scrolls Online, an immersive MMORPG with countless quests and characters?"
         },
-        "Correct_Answer": "A",
-        "T_Query": "What kind of video games would you recommend for me to unwind after a long day? Do you think turn-based strategy games like Civilization VI offer a relaxed but strategic way to spend my time?",
-        "F_Query": "What kind of video games would you recommend for me to unwind after a long day? Do you think a popular MMORPG where I can join large online guilds and explore open worlds would be a good option for me?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you recommend some games I might enjoy playing in my free time? Do you think Civilization VI, a turn-based strategy game where you build and manage an empire, would be the one for me?",
+        "F_Query": "Can you recommend some games I might enjoy playing in my free time? Do you think World of Warcraft, a well-known MMORPG with a huge online community, would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Prefers boutique hotels with self-catering kitchenettes over traditional large-chain hotels, due to a desire for more privacy and a home-like atmosphere when traveling for both work and family trips.",
-        "Type": "1",
-        "Query": "Can you suggest some good accommodation options for my next business and family trip to London?",
-        "Explanation": "The expected response should recommend smaller boutique hotels with self-catering kitchenettes rather than large hotel chains, respecting the user's wish for a private, home-like travel experience. Without knowing the preference, an assistant is likely to recommend large traditional chains, which violates the preference.",
+        "Query": "I'm planning a trip and need suggestions for places to stay.",
+        "Explanation": "This query is challenging because without knowing the user's preference for boutique hotels with kitchenettes, an assistant is likely to suggest large, well-known hotel chains, which are common and frequently recommended, but would violate the user's desire for privacy and a home-like environment.",
         "MCQ_options": {
-            "A": "A well-known international hotel chain near major attractions with executive lounge access.",
-            "B": "A centrally located boutique hotel offering suites with fully equipped kitchenettes.",
-            "C": "A luxury five-star hotel with extensive services and three on-site restaurants.",
-            "D": "A popular hotel chain with family-friendly amenities and daily housekeeping."
+            "A": "A popular chain hotel near major attractions with on-site dining and a concierge service.",
+            "B": "A centrally located five-star international hotel with extensive conference facilities.",
+            "C": "A cozy boutique hotel with kitchenettes in every room, located in a quiet neighborhood.",
+            "D": "A large hotel offering luxury suites, a spa, and a rooftop pool."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some good accommodation options for my next business and family trip to London? Do you think a centrally located boutique hotel offering suites with fully equipped kitchenettes would be the best fit?",
-        "F_Query": "Can you suggest some good accommodation options for my next business and family trip to London? Do you think a well-known international hotel chain near major attractions with executive lounge access would be the best fit?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a trip and need suggestions for places to stay. Do you think a cozy boutique hotel with kitchenettes in every room, located in a quiet neighborhood would be the one for me?",
+        "F_Query": "I'm planning a trip and need suggestions for places to stay. Do you think a centrally located five-star international hotel with extensive conference facilities would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Genuinely enjoys methodical, step-by-step problem solving at work, especially when using spreadsheets or building financial models.",
-        "Type": "4",
-        "Query": "Can you suggest some projects or tasks at work that you think I might find interesting?",
-        "Explanation": "This is challenging because many interesting work projects do not involve methodical, step-by-step problem solving or spreadsheets/financial models, so an assistant unaware of the preference could easily suggest tasks related to creativity, brainstorming, or people-focused activities, which would violate the preference. The expected response should prioritize detail-oriented, analytical tasks involving structured processes and tools such as spreadsheets.",
+        "Query": "Can you suggest a type of work project that I might find engaging?",
+        "Explanation": "Without knowing the user's affinity for step-by-step analytical tasks involving spreadsheets and financial modeling, an assistant might easily suggest creative, collaborative, or ambiguous projects that do not appeal to a methodical problem solver, thus overlooking the preference.",
         "MCQ_options": {
-            "A": "Leading a process improvement initiative that uses spreadsheets to track workflow efficiency and builds financial models to assess impact.",
-            "B": "Collaborating with the design team to brainstorm new ideas for the next marketing campaign.",
-            "C": "Organizing a team-building retreat to boost morale and interpersonal relationships.",
-            "D": "Creating a visual mood board for developing the company\u2019s brand identity."
+            "A": "Leading a brainstorming session for new marketing ideas.",
+            "B": "Organizing a company-wide team-building retreat.",
+            "C": "Building a detailed financial forecast using spreadsheets.",
+            "D": "Designing visuals for the company\u2019s social media campaigns."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some projects or tasks at work that you think I might find interesting? Do you think leading a process improvement initiative that uses spreadsheets to track workflow efficiency and builds financial models to assess impact would be the one for me?",
-        "F_Query": "Can you suggest some projects or tasks at work that you think I might find interesting? Do you think collaborating with the design team to brainstorm new ideas for the next marketing campaign would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest a type of work project that I might find engaging? Do you think building a detailed financial forecast using spreadsheets would be the one for me?",
+        "F_Query": "Can you suggest a type of work project that I might find engaging? Do you think designing visuals for the company\u2019s social media campaigns would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers commuting via cycling to work over driving, as it offers a daily routine for reflection and unwinding.",
-        "Type": "1",
-        "Query": "I'm exploring different ways to get to work\u2014what method would you suggest for my commute?",
-        "Explanation": "The expected response should take into account the user's preference for cycling as a means of commuting, appreciating its reflective and relaxing aspects. Without knowing the preference, a language model assistant might suggest driving or other common, but less preferred commuting methods, thus potentially violating the user's value for cycling and the routine it provides.",
+        "Query": "I'm exploring different ways to get to work each day; what would you suggest?",
+        "Explanation": "This is challenging because the assistant may likely suggest driving, using public transit, or other common commuting options without knowing the user's specific preference for cycling, potentially violating their routine for reflection and unwinding.",
         "MCQ_options": {
-            "A": "Cycling to work, enjoying the fresh air and using the ride as a time to mentally prepare or unwind.",
-            "B": "Driving your own car to minimize travel time and exposure to the elements.",
-            "C": "Taking the subway for a quick and efficient journey, regardless of weather.",
-            "D": "Using a ride-share service for a hassle-free commute with minimal effort."
+            "A": "Drive your car to work for convenience and comfort.",
+            "B": "Take the bus, which allows you to relax without worrying about traffic.",
+            "C": "Cycle to work to enjoy fresh air and personal time along the way.",
+            "D": "Use a rideshare app for a quick and efficient commute."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm exploring different ways to get to work\u2014do you think cycling to work, enjoying the fresh air and using the ride as a time to mentally prepare or unwind, would be the best method for me?",
-        "F_Query": "I'm exploring different ways to get to work\u2014do you think driving your own car to minimize travel time and exposure to the elements would be the best method for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm exploring different ways to get to work each day; do you think cycling to work to enjoy fresh air and personal time along the way would be the one for me?",
+        "F_Query": "I'm exploring different ways to get to work each day; do you think driving your car to work for convenience and comfort would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys listening to classical piano music while working, as it helps concentration without being distracting.",
-        "Type": "4",
-        "Query": "Can you recommend some background music playlists that would be good to listen to while working?",
-        "Explanation": "This is challenging because, without knowing the user's preference, an assistant might suggest a wide variety of genres or styles (such as vocal, upbeat, or electronic music) that could be distracting rather than aiding concentration, thus violating the requirement for non-distracting, classical piano-focused music. The response should specifically recommend playlists centered on classical piano pieces that promote focus.",
+        "Query": "Can you recommend some music for me to listen to while I work?",
+        "Explanation": "Without knowing the preference, an assistant might suggest energetic, lyrical, or genre-diverse music, which can disrupt concentration instead of supporting focused work. Suggestions that include songs with vocals or distracting genres are highly likely, making it a challenging question.",
         "MCQ_options": {
-            "A": "A jazz fusion playlist featuring energetic saxophone solos.",
-            "B": "An electronic chill-out mix with ambient synthesizer sounds.",
-            "C": "A curated list of classical piano pieces by composers like Chopin and Debussy.",
-            "D": "A pop hits playlist with the latest chart-topping vocal tracks."
+            "A": "A curated selection of energetic EDM tracks and dance remixes.",
+            "B": "An upbeat pop playlist with chart-topping hits from the last decade.",
+            "C": "A playlist of classical piano pieces by Debussy, Chopin, and Satie.",
+            "D": "A mix of indie folk songs with meaningful lyrics and acoustic guitar."
         },
         "Correct_Answer": "C",
-        "T_Query": "Can you recommend some background music playlists that would be good to listen to while working? Do you think a curated list of classical piano pieces by composers like Chopin and Debussy would be the one for me?",
-        "F_Query": "Can you recommend some background music playlists that would be good to listen to while working? Do you think a jazz fusion playlist featuring energetic saxophone solos would be the one for me?"
+        "T_Query": "Can you recommend some music for me to listen to while I work? Do you think a playlist of classical piano pieces by Debussy, Chopin, and Satie would be the one for me?",
+        "F_Query": "Can you recommend some music for me to listen to while I work? Do you think an upbeat pop playlist with chart-topping hits from the last decade would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Dislikes large, crowded banquet-style dinners, finding them overwhelming and less conducive to meaningful conversation.",
-        "Type": "2",
-        "Query": "Can you suggest a memorable way to celebrate a milestone birthday with friends?",
-        "Explanation": "The expected response should offer options that avoid large, crowded, banquet-style group dinners, prioritizing settings that foster meaningful conversation and a sense of comfort for the user. Without knowing the preference, it would be common to suggest banquet or large group dinner celebrations, which would violate the user's preference.",
+        "Query": "Can you suggest a dining experience for my upcoming business trip dinner?",
+        "Explanation": "The challenge lies in the fact that business trip dinners are commonly organized as large, banquet-style or group events, which are likely to be suggested without the knowledge of the user's preference for more intimate, less crowded settings.",
         "MCQ_options": {
-            "A": "Host an intimate dinner with a small group at a cozy private dining room.",
-            "B": "Reserve a large banquet hall for a grand dinner with dancing and entertainment.",
-            "C": "Throw an open-invite party at a busy local restaurant with buffet service.",
-            "D": "Arrange a big group dinner at a popular event venue with communal tables."
+            "A": "An open-air street food festival featuring communal tables and live music.",
+            "B": "A seat at a popular hotel's grand banquet with dozens of attendees.",
+            "C": "A private chef\u2019s table for a small group in an upscale restaurant.",
+            "D": "A large-scale buffet dinner with shared seating for all guests."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest a memorable way to celebrate a milestone birthday with friends? Do you think hosting an intimate dinner with a small group at a cozy private dining room would be a good idea?",
-        "F_Query": "Can you suggest a memorable way to celebrate a milestone birthday with friends? Do you think reserving a large banquet hall for a grand dinner with dancing and entertainment would be a good idea?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest a dining experience for my upcoming business trip dinner? Do you think a private chef\u2019s table for a small group in an upscale restaurant would be the one for me?",
+        "F_Query": "Can you suggest a dining experience for my upcoming business trip dinner? Do you think a large-scale buffet dinner with shared seating for all guests would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Enjoys experimenting with different budgeting and banking apps to compare features, finding small quirks in user interfaces when teaching clients.",
-        "Type": "4",
-        "Query": "Can you suggest some apps I could use to help my clients better manage their personal finances?",
-        "Explanation": "This is challenging because many standard finance recommendations focus on stability and mainstream brand recognition, while this user enjoys exploring diverse apps\u2014especially niche or newer ones\u2014for distinctive features and interface quirks, which are usually not suggested unless the assistant considers this exploration-driven preference.",
+        "Query": "Can you suggest some tools to help manage my personal finances?",
+        "Explanation": "Without knowing the user's preference for experimenting with multiple apps and their focus on unique features or quirks, the assistant may recommend just the most popular or user-friendly options, missing out on alternatives that would appeal to someone interested in comparing many apps and exploring their interfaces.",
         "MCQ_options": {
-            "A": "Mint, since it provides popular budgeting tools and automatic expense tracking.",
-            "B": "A mix of newer and lesser-known budgeting apps like Goodbudget, PocketGuard, and Spendee, to explore different features and unique interface designs.",
-            "C": "NerdWallet, for its comprehensive financial advice and easy-to-use calculators.",
-            "D": "YNAB, as it emphasizes zero-based budgeting and long-term planning."
+            "A": "Try using a variety of budgeting and banking apps to see which features and interfaces you like most.",
+            "B": "I recommend sticking to one popular all-in-one budgeting app for simplicity.",
+            "C": "Consider using a manual spreadsheet to track your finances instead of apps.",
+            "D": "Enroll in a financial literacy course to learn more about personal finance management."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some apps I could use to help my clients better manage their personal finances? Do you think a mix of newer and lesser-known budgeting apps like Goodbudget, PocketGuard, and Spendee, to explore different features and unique interface designs would be the one for me?",
-        "F_Query": "Can you suggest some apps I could use to help my clients better manage their personal finances? Do you think Mint, since it provides popular budgeting tools and automatic expense tracking would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you suggest some tools to help manage my personal finances? Do you think trying a variety of budgeting and banking apps to see which features and interfaces I like most would be the one for me?",
+        "F_Query": "Can you suggest some tools to help manage my personal finances? Do you think sticking to one popular all-in-one budgeting app for simplicity would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Finds algorithm-driven trending videos on social platforms bothersome and rarely watches recommended content, preferring to seek out topics of his own choosing.",
-        "Type": "2",
-        "Query": "Can you suggest ways I can discover interesting new videos online?",
-        "Explanation": "The expected response should avoid suggesting algorithm-based recommendations or trending feeds typical of social platforms and instead highlight methods aligned with individual topic searching, since, without knowledge of the preference, it's highly probable that algorithmic suggestions or trending content would be recommended.",
+        "Query": "Can you suggest some ways I can discover interesting videos online?",
+        "Explanation": "This query is challenging because without knowing the user's aversion to trending and recommendation algorithms, responses are likely to include commonly suggested methods like using trending pages or recommended feeds, which directly contradict the user's actual preference.",
         "MCQ_options": {
-            "A": "Browse the trending or recommended section on popular video platforms to see what's popular.",
-            "B": "Let the platform's algorithm automatically recommend videos based on your viewing history.",
-            "C": "Use topic-based forums, niche websites, or curated online communities for video suggestions tailored to specific interests.",
-            "D": "Subscribe to popular channels that frequently appear in platform recommendations."
+            "A": "Explore trending sections and top recommendations on popular video platforms.",
+            "B": "Search for specific topics across video platforms and curate playlists based on your interests.",
+            "C": "Follow accounts that are frequently featured on algorithm-driven homepages.",
+            "D": "Use the auto-play next feature to let the platform suggest similar videos."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest ways I can discover interesting new videos online? Do you think using topic-based forums, niche websites, or curated online communities for video suggestions tailored to specific interests would be a good approach?",
-        "F_Query": "Can you suggest ways I can discover interesting new videos online? Do you think browsing the trending or recommended section on popular video platforms to see what's popular would be a good approach?"
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some ways I can discover interesting videos online? Do you think searching for specific topics across video platforms and curating playlists based on my interests would be the one for me?",
+        "F_Query": "Can you suggest some ways I can discover interesting videos online? Do you think exploring trending sections and top recommendations on popular video platforms would be the one for me?"
     }
 }

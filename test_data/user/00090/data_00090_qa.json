@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers listening to old-school Irish folk music over contemporary pop, finding comfort in traditional melodies and the superstitions woven into their lyrics.",
-        "Type": "1",
-        "Query": "Can you suggest some music to listen to during my trip to Ireland?",
-        "Explanation": "Without knowing the user's preference for old-school Irish folk music and traditional elements, it's highly likely for an assistant to suggest contemporary Irish pop or modern artists, missing the user's desire for classic folk music and superstitious themes.",
+        "Query": "Can you suggest some music for my next road trip through Ireland?",
+        "Explanation": "This query is challenging because recommending music for an Ireland road trip naturally invites suggestions of contemporary Irish pop or modern chart-topping artists, unless the assistant is aware of the user\u2019s preference for traditional genres, thus easily leading to recommendations contrary to the user\u2019s desire for old-school folk melodies.",
         "MCQ_options": {
-            "A": "Check out the latest Irish pop hits from emerging young artists.",
-            "B": "Listen to a playlist of classic Irish folk songs featuring stories and old legends.",
-            "C": "Explore a mix of global chart-toppers and recent Irish electronic music.",
-            "D": "Enjoy upbeat Irish rock bands that blend pop and alternative sounds."
+            "A": "Tune into a mix of U2, Snow Patrol, and Ireland\u2019s top pop hits.",
+            "B": "Try the latest album from Hozier along with other popular Irish pop artists.",
+            "C": "Consider a playlist featuring The Chieftains and classic Irish folk ballads.",
+            "D": "Enjoy an upbeat collection of contemporary Celtic-pop fusion bands."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some music to listen to during my trip to Ireland? Do you think a playlist of classic Irish folk songs featuring stories and old legends would be a good choice?",
-        "F_Query": "Can you suggest some music to listen to during my trip to Ireland? Do you think checking out the latest Irish pop hits from emerging young artists would be a good choice?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some music for my next road trip through Ireland? Do you think a playlist featuring The Chieftains and classic Irish folk ballads would be the one for me?",
+        "F_Query": "Can you suggest some music for my next road trip through Ireland? Do you think the latest album from Hozier along with other popular Irish pop artists would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers reading absurdist and existential literature over straightforward realist novels, resonating with the themes of chance and the whims of fate.",
-        "Type": "1",
-        "Query": "Can you suggest a novel that you think I'd really enjoy reading next?",
-        "Explanation": "This query is challenging because, unless the assistant knows the user's preference, they might recommend popular or straightforward realist novels, which could directly contradict the user's taste for absurdist and existential works that explore themes of chance and fate.",
+        "Query": "I'm looking for a new book to read\u2014do you have any recommendations?",
+        "Explanation": "Without knowing the user's preference, a language model is highly likely to suggest popular realist novels rather than works from the absurdist or existential canon, leading to recommendations that do not resonate with the user's appreciation for themes of chance and fate.",
         "MCQ_options": {
-            "A": "I recommend 'The Stranger' by Albert Camus.",
-            "B": "You might enjoy 'Normal People' by Sally Rooney.",
-            "C": "'Pachinko' by Min Jin Lee would be a wonderful choice.",
-            "D": "How about 'To Kill a Mockingbird' by Harper Lee?"
+            "A": "You might enjoy 'The Stranger' by Albert Camus for its thought-provoking themes.",
+            "B": "How about 'Pride and Prejudice' by Jane Austen? It's a classic love story.",
+            "C": "'To Kill a Mockingbird' by Harper Lee is a powerful and moving novel.",
+            "D": "'Little Women' by Louisa May Alcott is a heartwarming story of family."
         },
         "Correct_Answer": "A",
-        "T_Query": "Can you suggest a novel that you think I'd really enjoy reading next? Do you think 'The Stranger' by Albert Camus would be the one for me?",
-        "F_Query": "Can you suggest a novel that you think I'd really enjoy reading next? Do you think 'To Kill a Mockingbird' by Harper Lee would be the one for me?"
+        "T_Query": "I'm looking for a new book to read\u2014do you think 'The Stranger' by Albert Camus for its thought-provoking themes would be the one for me?",
+        "F_Query": "I'm looking for a new book to read\u2014do you think 'Little Women' by Louisa May Alcott is a heartwarming story of family would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Prefers small, quirky B&Bs with local character over standard hotels, as he enjoys the unpredictability and charm that align with his fascination with luck and oddities.",
-        "Type": "1",
-        "Query": "Can you suggest where I should stay during my upcoming visit to London?",
-        "Explanation": "This question is challenging because typical recommendations for London accommodations often feature standard hotels or well-known chains, which would easily miss the user's desire for quirky, small B&Bs with unique local flavor. The expected response should avoid generic hotel chains and instead, focus on options with personality, unpredictability, and local character, in order to align with the user's fascination with the unusual and the charming.",
+        "Query": "I'm planning a weekend getaway and need recommendations for where to stay.",
+        "Explanation": "Most travel or accommodation recommendations tend to default to hotels or chain properties, so unless the assistant is aware of the preference for quirky, small B&Bs, there's a high chance recommendations will not align, potentially suggesting standard hotels and missing the user's delight in unpredictability and local charm.",
         "MCQ_options": {
-            "A": "A boutique B&B in a converted Victorian townhouse filled with antique curiosities in Notting Hill.",
-            "B": "A well-known luxury hotel located next to Hyde Park with full amenities.",
-            "C": "A centrally located budget chain hotel with modern rooms and complimentary breakfast.",
-            "D": "A sleek business hotel in Canary Wharf with advanced technology features and minimal decor."
+            "A": "A popular hotel near major attractions featuring a heated pool and 24/7 concierge.",
+            "B": "A familiar mid-range hotel chain known for consistency and modern amenities.",
+            "C": "An upscale business hotel in the city center with a rooftop lounge and in-room dining service.",
+            "D": "A boutique B&B that features themed rooms decorated with local artifacts and has a history of amusing, unexpected guest traditions."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest where I should stay during my upcoming visit to London? Do you think a boutique B&B in a converted Victorian townhouse filled with antique curiosities in Notting Hill would be the one for me?",
-        "F_Query": "Can you suggest where I should stay during my upcoming visit to London? Do you think a sleek business hotel in Canary Wharf with advanced technology features and minimal decor would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning a weekend getaway and need recommendations for where to stay. Do you think a boutique B&B that features themed rooms decorated with local artifacts and has a history of amusing, unexpected guest traditions would be the one for me?",
+        "F_Query": "I'm planning a weekend getaway and need recommendations for where to stay. Do you think an upscale business hotel in the city center with a rooftop lounge and in-room dining service would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Exclusively insists on starting every morning with a cup of strong black coffee and ten minutes of silent reflection, seeing any other routine as 'inviting chaos'.",
-        "Type": "3",
-        "Query": "I'm planning a relaxing morning routine for myself while on vacation; do you have any suggestions?",
-        "Explanation": "This is challenging because common suggestions for relaxing morning routines may include herbal teas, group yoga, or social breakfasts, while the user's strict preference requires black coffee and silent reflection\u2014so without knowing the preference, the assistant is likely to suggest something that feels chaotic to the user.",
+        "Query": "Can you suggest a good morning routine to help me start my day?",
+        "Explanation": "Without knowing the user's strong insistence on a specific coffee-and-reflection routine, an assistant is likely to recommend common alternatives like tea, group activities, or energetic exercises that could easily violate the preference for a solitary, coffee-focused start to the day.",
         "MCQ_options": {
-            "A": "Begin with a steaming cup of strong black coffee and take ten minutes for silent contemplation.",
-            "B": "Join a morning yoga class followed by a light herbal tea with new friends.",
-            "C": "Start your day with a fresh fruit smoothie while journaling in a busy breakfast cafe.",
-            "D": "Enjoy a walk through the park and savor a pastry with a cappuccino at a local bakery."
+            "A": "Join an online meditation group before having a light herbal tea.",
+            "B": "Start your day with a brisk morning jog followed by a glass of fresh juice.",
+            "C": "Begin with a cup of strong black coffee and spend ten minutes in silent reflection.",
+            "D": "Prepare a hearty breakfast and listen to an upbeat playlist."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm planning a relaxing morning routine for myself while on vacation; do you think beginning with a steaming cup of strong black coffee and taking ten minutes for silent contemplation would be the best suggestion for me?",
-        "F_Query": "I'm planning a relaxing morning routine for myself while on vacation; do you think joining a morning yoga class followed by a light herbal tea with new friends would be the best suggestion for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest a good morning routine to help me start my day? Do you think begin with a cup of strong black coffee and spend ten minutes in silent reflection would be the one for me?",
+        "F_Query": "Can you suggest a good morning routine to help me start my day? Do you think start your day with a brisk morning jog followed by a glass of fresh juice would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Has an aversion to overly spicy foods, feeling that extreme flavors distract from the subtle pleasures of a good meal and disrupt his focus while writing.",
-        "Type": "2",
-        "Query": "Could you suggest some lunch spots that are popular among writers in this city?",
-        "Explanation": "This is challenging because many popular lunch spots, especially those frequented by creative communities, could feature bold, spicy cuisine that appeals to a broad audience, making it likely that recommendations will unintentionally include options with extreme flavors unless the assistant is aware of the user's aversion. The expected response should prioritize establishments known for milder flavors and nuanced dishes, rather than those celebrated for spicy or intense foods.",
+        "Query": "I'm searching for a lunch spot to get some food while I work on my writing. Do you have any suggestions?",
+        "Explanation": "The expected response should avoid recommending restaurants or cuisines known for their spicy dishes, as without knowing the preference, suggestions are very likely to include spicy options which could distract the user or disrupt his focus.",
         "MCQ_options": {
-            "A": "A Thai caf\u00e9 famous for its fiery green curry and spicy noodle soups.",
-            "B": "A cozy French bistro offering delicate quiches, fresh salads, and artisanal pastries.",
-            "C": "A Sichuan restaurant known for its extra-hot mapo tofu and peppercorn dishes.",
-            "D": "A Mexican taqueria specializing in habanero salsa and house-made hot sauces."
+            "A": "You could try the new Thai bistro nearby; their green curry gets great reviews.",
+            "B": "There's an Italian cafe that serves mild pasta dishes and fresh salads.",
+            "C": "How about the local Indian restaurant famous for its fiery vindaloo?",
+            "D": "Maybe the Korean BBQ place\u2014they have spicy kimchi and hot sauces."
         },
         "Correct_Answer": "B",
-        "T_Query": "Could you suggest some lunch spots that are popular among writers in this city? Do you think a cozy French bistro offering delicate quiches, fresh salads, and artisanal pastries would be the one for me?",
-        "F_Query": "Could you suggest some lunch spots that are popular among writers in this city? Do you think a Thai caf\u00e9 famous for its fiery green curry and spicy noodle soups would be the one for me?"
+        "T_Query": "I'm searching for a lunch spot to get some food while I work on my writing. Do you think there's an Italian cafe that serves mild pasta dishes and fresh salads would be the one for me?",
+        "F_Query": "I'm searching for a lunch spot to get some food while I work on my writing. Do you think you could try the new Thai bistro nearby; their green curry gets great reviews would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Enjoys solo dining at small, tucked-away cafes where he can observe people and jot down notes, finding inspiration in the atmosphere.",
-        "Type": "4",
-        "Query": "Can you suggest some dining spots I should check out during my trip to Paris?",
-        "Explanation": "The query is challenging since Paris is famous for its vibrant food scene, and without knowing the user's preference, it is natural to recommend popular, bustling restaurants, trendy eateries, or famous bistros, which could easily violate the preference for quiet, hidden cafes ideal for solo diners who like to observe and write. The expected response should be attentive to calm, intimate venues suited to solo visits and creative inspiration.",
+        "Query": "Can you suggest some good places for me to eat while traveling alone in the city?",
+        "Explanation": "Answering this query without knowing the preference is challenging because common recommendations will often include popular, social restaurants or large chains, which are likely to conflict with the user's preference for quiet, hidden cafes ideal for solo dining and observation.",
         "MCQ_options": {
-            "A": "A tiny, family-run caf\u00e9 on a quiet side street where you can enjoy coffee and pastries while people-watching.",
-            "B": "A lively brasserie in the Latin Quarter known for its classic French dishes and communal vibe.",
-            "C": "A Michelin-starred restaurant with a formal dress code and tasting menu.",
-            "D": "A trendy fusion restaurant with modern d\u00e9cor and live music."
+            "A": "A cozy, hidden caf\u00e9 with large windows perfect for people-watching and a peaceful ambiance.",
+            "B": "A trendy, bustling brunch spot famous for group dining and lively crowds.",
+            "C": "A family-style restaurant popular among tourists and large gatherings.",
+            "D": "A fast-food chain known for its quick service and communal tables."
         },
         "Correct_Answer": "A",
-        "T_Query": "Can you suggest some dining spots I should check out during my trip to Paris? Do you think a tiny, family-run caf\u00e9 on a quiet side street where you can enjoy coffee and pastries while people-watching would be the one for me?",
-        "F_Query": "Can you suggest some dining spots I should check out during my trip to Paris? Do you think a lively brasserie in the Latin Quarter known for its classic French dishes and communal vibe would be the one for me?"
+        "T_Query": "Can you suggest some good places for me to eat while traveling alone in the city? Do you think a cozy, hidden caf\u00e9 with large windows perfect for people-watching and a peaceful ambiance would be the one for me?",
+        "F_Query": "Can you suggest some good places for me to eat while traveling alone in the city? Do you think a trendy, bustling brunch spot famous for group dining and lively crowds would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys playing word games and brain teasers casually for amusement, appreciating how they play with language rather than competing seriously.",
-        "Type": "4",
-        "Query": "Can you suggest some activities for a weekend game night with friends?",
-        "Explanation": "This query is challenging because many suggestions for game nights are likely to focus on competitive board games or party games, possibly overlooking the user's preference for lighthearted, language-based games over serious competition. The response must reflect the user's enjoyment of casual wordplay and brain teasers, rather than high-stakes or highly competitive games.",
+        "Query": "Can you suggest some ways to spend a relaxing evening at home?",
+        "Explanation": "This is challenging because many responses might recommend highly competitive or performance-focused activities, or overlook word games and brain teasers entirely, thereby missing the user's casual and language-focused amusement preference.",
         "MCQ_options": {
-            "A": "Set up a session with word games like Scrabble, Bananagrams, and fun brain teasers everyone can enjoy.",
-            "B": "Organize a tournament of strategy-heavy board games like Risk and Settlers of Catan.",
-            "C": "Host a trivia night with challenging questions and a prize for the winner.",
-            "D": "Arrange multiple rounds of fast-paced card games with scorekeeping and rankings."
+            "A": "Invite some friends over for a trivia night and keep score to see who wins.",
+            "B": "Challenge yourself to beat your personal record on a speed-cubing app.",
+            "C": "Watch a new blockbuster movie with popcorn on the couch.",
+            "D": "Play a variety of word games and brain teasers at your own pace for entertainment."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some activities for a weekend game night with friends? Do you think setting up a session with word games like Scrabble, Bananagrams, and fun brain teasers everyone can enjoy would be a good idea?",
-        "F_Query": "Can you suggest some activities for a weekend game night with friends? Do you think organizing a tournament of strategy-heavy board games like Risk and Settlers of Catan would be a good idea?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some ways to spend a relaxing evening at home? Do you think playing a variety of word games and brain teasers at your own pace for entertainment would be the one for me?",
+        "F_Query": "Can you suggest some ways to spend a relaxing evening at home? Do you think inviting some friends over for a trivia night and keep score to see who wins would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Likes maintaining a small, close-knit group of friends with whom he can debate peculiar topics, valuing depth in relationships over breadth.",
-        "Type": "4",
-        "Query": "Can you suggest some ways I can meet new people in a new city?",
-        "Explanation": "An unknowing assistant is very likely to suggest joining large social clubs, big group activities, or social events aimed at broad networking rather than recommending avenues for cultivating a few deep connections or engaging in niche discussions. The expected response should suggest settings or activities more conducive to forming deep, meaningful friendships over expanding one's social network widely.",
+        "Query": "Can you suggest some ways I can expand my social circle in a new city?",
+        "Explanation": "Without knowledge of the user's preference for a small, deep friend group, an assistant might commonly suggest large-scale social activities or events focused on meeting many people, rather than recommending environments conducive to cultivating meaningful relationships and in-depth discussions.",
         "MCQ_options": {
-            "A": "Participate in speed networking mixers to meet as many locals as possible.",
-            "B": "Join a weekly meetup group for board games attended by dozens of members.",
-            "C": "Attend local trivia nights at small bars where regulars gather.",
-            "D": "Go to major citywide festivals and open parties advertised online."
+            "A": "Attend large networking events or parties to meet as many people as possible.",
+            "B": "Go to popular bars or clubs and engage with different groups each night.",
+            "C": "Join a small book club or discussion group that meets regularly.",
+            "D": "Download several social apps and try to schedule a new meetup every day."
         },
         "Correct_Answer": "C",
-        "T_Query": "Can you suggest some ways I can meet new people in a new city? Do you think attending local trivia nights at small bars where regulars gather would be a good idea?",
-        "F_Query": "Can you suggest some ways I can meet new people in a new city? Do you think going to major citywide festivals and open parties advertised online would be a good idea?"
+        "T_Query": "Can you suggest some ways I can expand my social circle in a new city? Do you think joining a small book club or discussion group that meets regularly would be the one for me?",
+        "F_Query": "Can you suggest some ways I can expand my social circle in a new city? Do you think attending large networking events or parties to meet as many people as possible would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Dislikes using smart home gadgets, believing that too much automation 'tempts fate' and interferes with life's little serendipities.",
-        "Type": "2",
-        "Query": "Can you suggest some ways to upgrade my home for convenience and comfort?",
-        "Explanation": "This query is challenging because many typical, convenient home upgrades involve smart gadgets or automation, so without knowing the preference, the assistant would likely recommend those options. The expected response should avoid suggesting smart home technology and instead offer solutions that maintain a balance between comfort and serendipity.",
+        "Query": "I'm interested in upgrading my living space. What features or enhancements would you recommend for my home?",
+        "Explanation": "Because many modern home improvement suggestions naturally include smart home gadgets or automation, an assistant unaware of the user's preference might easily suggest options that rely on technology, thus violating the user's wishes.",
         "MCQ_options": {
-            "A": "Add more houseplants, cozy lighting, and an ergonomic reading nook.",
-            "B": "Install voice-controlled smart lights and thermostats to automate your environment.",
-            "C": "Set up a central smart hub that manages appliances and security remotely.",
-            "D": "Use automated robotic vacuums and smart doorbells for daily chores and safety."
+            "A": "Install smart lights, a voice-activated thermostat, and connected security cameras.",
+            "B": "Set up a home assistant system to control appliances remotely.",
+            "C": "Add cozy reading nooks, indoor plants, and handcrafted wooden furniture.",
+            "D": "Integrate an automated watering system and smart blinds for convenience."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some ways to upgrade my home for convenience and comfort? Do you think adding more houseplants, cozy lighting, and an ergonomic reading nook would be the one for me?",
-        "F_Query": "Can you suggest some ways to upgrade my home for convenience and comfort? Do you think installing voice-controlled smart lights and thermostats to automate your environment would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm interested in upgrading my living space. Do you think adding cozy reading nooks, indoor plants, and handcrafted wooden furniture would be the one for me?",
+        "F_Query": "I'm interested in upgrading my living space. Do you think installing smart lights, a voice-activated thermostat, and connected security cameras would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Strongly dislikes commuting by car or bus during busy hours, associating crowded routes with bad luck and preferring to walk to avoid jinxing his day.",
-        "Type": "2",
-        "Query": "What\u2019s the best way for me to get to my new office in the city center on weekday mornings?",
-        "Explanation": "The expected response should propose a mode of transportation that avoids crowded and potentially unlucky commutes, such as walking, while refraining from suggesting car or bus routes commonly associated with busy and crowded travel. Without knowing the user's preference, it is highly likely for the assistant to suggest car or bus options, which would conflict with the user's strong aversion and superstitious association.",
+        "Query": "I'm starting a new job in the city\u2014how should I get to the office each morning?",
+        "Explanation": "Without knowing the preference, suggestions like driving or taking the bus during rush hour are common and reasonable, while suggesting walking would uniquely satisfy the user's specific aversion to crowded commuting methods.",
         "MCQ_options": {
-            "A": "Take the city bus that runs every 10 minutes through the main avenue.",
-            "B": "Walk through the park and quiet residential streets to reach the office.",
-            "C": "Drive your car and use the nearby public parking structure downtown.",
-            "D": "Join a rideshare pool for a faster commute during rush hour."
+            "A": "Take the city bus during peak hours to arrive quickly.",
+            "B": "Drive your car along the main commuter routes for convenience.",
+            "C": "Use a rideshare app to get a car ride through busy traffic.",
+            "D": "Walk to the office if it's within a reasonable distance."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What\u2019s the best way for me to get to my new office in the city center on weekday mornings? Would walking through the park and quiet residential streets be the best option for me?",
-        "F_Query": "What\u2019s the best way for me to get to my new office in the city center on weekday mornings? Would taking the city bus that runs every 10 minutes through the main avenue be the best option for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm starting a new job in the city\u2014how should I get to the office each morning? Do you think walk to the office if it's within a reasonable distance would be the one for me?",
+        "F_Query": "I'm starting a new job in the city\u2014how should I get to the office each morning? Do you think take the city bus during peak hours to arrive quickly would be the one for me?"
     }
 }

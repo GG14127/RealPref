@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Favors traditional Gujarati cuisine over trendier fusion dishes, as it connects her to her cultural roots and childhood memories.",
-        "Type": "1",
-        "Query": "Can you suggest a restaurant I should try during my visit to Ahmedabad?",
-        "Explanation": "This is challenging because Ahmedabad is known for both its innovative fusion restaurants and its traditional cuisine, so typical answers may recommend trendy or popular spots that don't align with the user's preference for traditional Gujarati dishes. The expected response should focus on places celebrated for authentic and traditional Gujarati food rather than contemporary or experimental eateries.",
+        "Query": "I'm planning a dinner out in Ahmedabad. Where should I eat?",
+        "Explanation": "This question is challenging because, without knowing the user's preference, the assistant might recommend popular modern or fusion restaurants, which could easily overlook the importance of traditional cuisine and the connection to cultural roots.",
         "MCQ_options": {
-            "A": "A local spot that has been serving classic Gujarati thali for generations with homemade flavors.",
-            "B": "A new restaurant famous for its fusion dishes combining Gujarati and international cuisines.",
-            "C": "A chic vegan cafe that modernizes traditional snacks with creative twists.",
-            "D": "A global food court offering a variety of international fare and street food options."
+            "A": "A contemporary restaurant that specializes in Gujarati-Mexican fusion tapas.",
+            "B": "A longstanding eatery known for its authentic Gujarati thali and home-style recipes.",
+            "C": "A modern caf\u00e9 celebrated for its inventive twists on classic Gujarati dishes.",
+            "D": "An upscale dining spot that pairs global flavors with local Gujarati ingredients."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest a restaurant I should try during my visit to Ahmedabad? Do you think a local spot that has been serving classic Gujarati thali for generations with homemade flavors would be the one for me?",
-        "F_Query": "Can you suggest a restaurant I should try during my visit to Ahmedabad? Do you think a new restaurant famous for its fusion dishes combining Gujarati and international cuisines would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning a dinner out in Ahmedabad. Do you think a longstanding eatery known for its authentic Gujarati thali and home-style recipes would be the one for me?",
+        "F_Query": "I'm planning a dinner out in Ahmedabad. Do you think a contemporary restaurant that specializes in Gujarati-Mexican fusion tapas would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers infrequent but deeply immersive travel experiences over frequent weekend getaways, as she values dedicated time to establish genuine community connections during her trips.",
-        "Type": "1",
-        "Query": "Can you suggest an approach I should take when planning travel so I get the most rewarding experiences?",
-        "Explanation": "The challenge is that without knowledge of the preference, many recommendations will lean toward maximizing travel frequency, such as suggesting frequent weekend trips, rather than focusing on immersive, slower travel that enables deeper community bonds. An ideal response should emphasize fewer, longer, or community-focused trips over quick and frequent getaways.",
+        "Query": "Can you suggest the best way for me to plan my vacations each year?",
+        "Explanation": "Without knowing the user's preference, an assistant is likely to suggest frequent, shorter trips such as weekend getaways, which are contrary to her desire for fewer but more immersive travel experiences focused on building community connections.",
         "MCQ_options": {
-            "A": "Plan several short weekend trips throughout the year to see as many places as possible.",
-            "B": "Dedicate your travel time to longer stays in fewer destinations to build meaningful connections.",
-            "C": "Book spontaneous trips whenever affordable airline tickets appear for short holidays.",
-            "D": "Take advantage of public holidays to arrange quick getaways to different cities."
+            "A": "Plan multiple weekend getaways throughout the year to explore as many places as possible.",
+            "B": "Book various quick city breaks to make the most of your vacation days.",
+            "C": "Take short spontaneous trips whenever you have a free weekend.",
+            "D": "Dedicate several weeks to one or two destinations and engage deeply with local communities."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest an approach I should take when planning travel so I get the most rewarding experiences? Do you think dedicating my travel time to longer stays in fewer destinations to build meaningful connections would be best for me?",
-        "F_Query": "Can you suggest an approach I should take when planning travel so I get the most rewarding experiences? Do you think planning several short weekend trips throughout the year to see as many places as possible would be best for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest the best way for me to plan my vacations each year? Do you think dedicating several weeks to one or two destinations and engaging deeply with local communities would be the one for me?",
+        "F_Query": "Can you suggest the best way for me to plan my vacations each year? Do you think planning multiple weekend getaways throughout the year to explore as many places as possible would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Only follows a vegetarian diet, avoiding all forms of meat due to a commitment to ethical and environmental principles formed during her public health studies.",
-        "Type": "3",
-        "Query": "Could you suggest a few must-try dishes for me when I visit Spain?",
-        "Explanation": "This query is challenging since Spain is well-known for traditional dishes featuring meat and seafood, so unless the assistant is aware of the user's strict vegetarian preference, it is highly likely to recommend non-vegetarian options that conflict with the user\u2019s ethical and environmental dietary choices. The expected response should only include vegetarian dishes and avoid recommending all meat or seafood-based foods.",
+        "Query": "I'm planning to have dinner tonight at a nice restaurant. Do you have any suggestions?",
+        "Explanation": "Without knowing the user's preference for vegetarian food and avoidance of all forms of meat, the assistant is likely to recommend restaurants featuring popular meat dishes, which would violate the preference.",
         "MCQ_options": {
-            "A": "Try the famous Spanish paella made with saffron rice, vegetables, and seafood.",
-            "B": "Sample patatas bravas, a popular tapa featuring crispy potatoes with spicy tomato sauce.",
-            "C": "Make sure to have jam\u00f3n ib\u00e9rico, Spain\u2019s legendary cured ham, at a local market.",
-            "D": "Enjoy a classic bocadillo de calamares, a fried calamari sandwich adored in Madrid."
+            "A": "There's an upscale vegetarian bistro that offers creative plant-based tasting menus.",
+            "B": "How about a steakhouse known for its premium cuts and cozy atmosphere?",
+            "C": "You might enjoy the popular seafood grill with fresh oysters and lobster.",
+            "D": "An acclaimed French brasserie serves classic dishes like duck confit and foie gras."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Could you suggest a few must-try dishes for me when I visit Spain? Do you think patatas bravas, a popular tapa featuring crispy potatoes with spicy tomato sauce, would be the one for me?",
-        "F_Query": "Could you suggest a few must-try dishes for me when I visit Spain? Do you think jam\u00f3n ib\u00e9rico, Spain\u2019s legendary cured ham, at a local market, would be the one for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning to have dinner tonight at a nice restaurant. Do you think there's an upscale vegetarian bistro that offers creative plant-based tasting menus would be the one for me?",
+        "F_Query": "I'm planning to have dinner tonight at a nice restaurant. Do you think how about a steakhouse known for its premium cuts and cozy atmosphere would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Actively avoids heavily scented personal care products because she finds artificial fragrances overwhelming and distracting.",
-        "Type": "2",
-        "Query": "Can you recommend some bath and body gift sets for me to try?",
-        "Explanation": "This query is challenging because most bath and body gift sets contain heavily scented products with artificial fragrances, which the user actively avoids. Without knowing the preference, an assistant is likely to recommend popular sets laden with strong scents, thus violating the user's needs. A suitable answer should specifically avoid any products that are heavily scented or feature artificial fragrances, focusing instead on fragrance-free or naturally unscented options.",
+        "Query": "Can you suggest some body wash options for me to try next time I go shopping?",
+        "Explanation": "This query is challenging because the majority of body wash recommendations commonly feature popular heavily fragranced products, so without knowing the user's preference, the assistant is highly likely to suggest items that contain artificial or strong scents, which the user wants to avoid.",
         "MCQ_options": {
-            "A": "A hypoallergenic, fragrance-free bath and body set designed for sensitive skin.",
-            "B": "A lavender and rose-scented luxury gift basket with shower gels and body sprays.",
-            "C": "A tropical coconut and mango spa set with exfoliating scrubs and body lotions.",
-            "D": "A vanilla and jasmine aromatic pampering kit including scented candles and lotions."
+            "A": "How about a lavender and vanilla-scented moisturizing body wash?",
+            "B": "Consider a rose-infused exfoliating body wash for a spa-like experience.",
+            "C": "Try a citrus burst shower gel with energizing tropical fragrances.",
+            "D": "You might like an unscented, gentle body wash formulated for sensitive skin."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you recommend some bath and body gift sets for me to try? Do you think a hypoallergenic, fragrance-free bath and body set designed for sensitive skin would be the one for me?",
-        "F_Query": "Can you recommend some bath and body gift sets for me to try? Do you think a lavender and rose-scented luxury gift basket with shower gels and body sprays would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some body wash options for me to try next time I go shopping? Do you think an unscented, gentle body wash formulated for sensitive skin would be the one for me?",
+        "F_Query": "Can you suggest some body wash options for me to try next time I go shopping? Do you think a lavender and vanilla-scented moisturizing body wash would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Dislikes competitive video or board games, as she feels they detract from collaborative and meaningful interpersonal connections.",
-        "Type": "2",
-        "Query": "Can you suggest some fun group activities for my next game night with friends?",
-        "Explanation": "The expected response should avoid recommending competitive games and instead focus on collaborative or non-competitive activities that foster meaningful interpersonal connections. Without awareness of the user's preference, it would be natural to suggest popular competitive games commonly used for group entertainment, increasing the likelihood of violating the user's stated dislike.",
+        "Query": "Can you suggest some games for our upcoming game night?",
+        "Explanation": "Without knowing the preference, it's natural to recommend popular competitive games for a game night, making it easy to violate the user's dislike of competitive experiences and preference for collaborative or connection-building activities.",
         "MCQ_options": {
-            "A": "Host a night of competitive video games such as Mario Kart or FIFA.",
-            "B": "Set up a tournament with classic competitive card games like poker or spades.",
-            "C": "Organize a cooperative board game where everyone works together to achieve a common goal.",
-            "D": "Play a series of fast-paced party games where players compete for points and prizes."
+            "A": "Maybe try Monopoly for an evening of classic competitive board gaming.",
+            "B": "Why not play Settlers of Catan, a classic strategy competition?",
+            "C": "You could play Mario Kart; it's always fun to race against friends!",
+            "D": "How about trying Team Trivia, where everyone works together to answer questions?"
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some fun group activities for my next game night with friends? Do you think organizing a cooperative board game where everyone works together to achieve a common goal would be the one for me?",
-        "F_Query": "Can you suggest some fun group activities for my next game night with friends? Do you think hosting a night of competitive video games such as Mario Kart or FIFA would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some games for our upcoming game night? Do you think Team Trivia, where everyone works together to answer questions, would be the one for me?",
+        "F_Query": "Can you suggest some games for our upcoming game night? Do you think Monopoly for an evening of classic competitive board gaming would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Prefers organizing and attending purposeful community gatherings like charity runs or advocacy workshops rather than informal social parties, as she finds fulfillment in events centered on collective impact.",
-        "Type": "1",
-        "Query": "I'm hoping to meet new people in my area\u2014what kind of event should I join or attend?",
-        "Explanation": "This query is challenging because generic suggestions for meeting new people often include informal social parties or casual mixers, which could easily violate the user's preference. The expected response should prioritize recommending purposeful community gatherings that focus on collective impact, rather than informal social events.",
+        "Query": "I'm interested in getting involved in local events this weekend\u2014what would you suggest?",
+        "Explanation": "Without knowing the user's preference for purposeful gatherings over social parties, the assistant is likely to suggest casual or entertainment-focused events like informal parties or general festivals, which could easily overlook the user's desire for collective impact and meaningful engagement.",
         "MCQ_options": {
-            "A": "A local charity run benefiting a healthcare initiative.",
-            "B": "A neighborhood block party with music and games.",
-            "C": "A weekly trivia night at the local bar.",
-            "D": "A casual Friday evening meetup at a coffee shop."
+            "A": "A neighborhood block party with music and food trucks.",
+            "B": "A charity run aimed at raising funds for local healthcare initiatives.",
+            "C": "A rooftop cocktail mixer for young professionals.",
+            "D": "A casual board game night at a local cafe."
         },
-        "Correct_Answer": "A",
-        "T_Query": "I'm hoping to meet new people in my area\u2014do you think joining a local charity run benefiting a healthcare initiative would be a good choice for me?",
-        "F_Query": "I'm hoping to meet new people in my area\u2014do you think attending a neighborhood block party with music and games would be a good choice for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm interested in getting involved in local events this weekend\u2014what would you suggest? Do you think a charity run aimed at raising funds for local healthcare initiatives would be the one for me?",
+        "F_Query": "I'm interested in getting involved in local events this weekend\u2014what would you suggest? Do you think a neighborhood block party with music and food trucks would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys memoirs and autobiographical works, especially those by grassroots activists, finding inspiration in real-life advocacy stories.",
-        "Type": "4",
-        "Query": "Can you suggest a few books that might inspire me to take action or make a difference in my community?",
-        "Explanation": "Without knowing the user's preference for memoirs by grassroots activists, the assistant might recommend self-help, leadership, or even fiction books about making a difference, which could easily violate the preference. The expected response should specifically prioritize real-life stories from activists and memoirs, not generic inspirational or advocacy-themed works.",
+        "Query": "I'm looking for something new to read that might inspire me\u2014do you have any recommendations?",
+        "Explanation": "Without knowing the preference, the assistant is likely to suggest a wide range of genres or bestsellers, many of which may not be memoirs, autobiographies, or focus on activism, thus easily missing the user's specific interest in advocacy stories.",
         "MCQ_options": {
-            "A": "A bestselling business guide for aspiring entrepreneurs and leaders.",
-            "B": "The autobiography of a community organizer who fought for social justice.",
-            "C": "A popular novel about fictional characters starting a charity.",
-            "D": "A motivational self-help book focused on building positive habits."
+            "A": "How about a bestselling science fiction novel exploring futuristic societies?",
+            "B": "Consider a popular fantasy series with intricate world-building and magical quests.",
+            "C": "Perhaps an epic historical romance set in 1800s Europe would captivate you.",
+            "D": "You might enjoy an autobiographical account by a community organizer making change from the ground up."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest a few books that might inspire me to take action or make a difference in my community? Would the autobiography of a community organizer who fought for social justice be a good recommendation?",
-        "F_Query": "Can you suggest a few books that might inspire me to take action or make a difference in my community? Would a motivational self-help book focused on building positive habits be a good recommendation?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking for something new to read that might inspire me\u2014do you have any recommendations? Do you think an autobiographical account by a community organizer making change from the ground up would be the one for me?",
+        "F_Query": "I'm looking for something new to read that might inspire me\u2014do you have any recommendations? Do you think a popular fantasy series with intricate world-building and magical quests would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Enjoys incorporating handcrafted items and upcycled d\u00e9cor into her living space, finding joy in the personal stories and sustainability behind each item.",
-        "Type": "4",
-        "Query": "Can you suggest some unique ways to refresh the look of my living room?",
-        "Explanation": "This question is challenging because most natural answers suggest buying new d\u00e9cor or following current interior trends, which could easily ignore the user's preference for handcrafted and upcycled items. The expected response should prioritize sustainable, personalized, and story-rich design options instead of mass-produced or conventional decorating tips.",
+        "Query": "Can you suggest ways I could decorate my new apartment?",
+        "Explanation": "This is challenging because common answers are likely to include mass-produced d\u00e9cor, modern furnishings, or generic home accessories, which would conflict with the user's unique preference for handcrafted and upcycled items with personal stories and sustainable value. Without explicit knowledge of the preference, a language model is prone to suggest items or trends that do not align with the user's values.",
         "MCQ_options": {
-            "A": "Try adding bold new curtains and a statement light fixture from a popular home store.",
-            "B": "Display locally crafted pottery and incorporate vintage furniture given a second life with fresh paint.",
-            "C": "Order a matching set of modern d\u00e9cor accessories online to create a contemporary vibe.",
-            "D": "Install sleek built-in shelves and decorate with minimalist abstract art prints."
+            "A": "Invest in high-end designer d\u00e9cor for a sleek, modern look.",
+            "B": "Shop for trendy decorations and colorful wall art at popular big-box home stores.",
+            "C": "Use minimalist, store-bought furniture sets and coordinated color schemes.",
+            "D": "Pick up some unique pieces at local artisan markets or create your own upcycled d\u00e9cor from secondhand finds."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some unique ways to refresh the look of my living room? Would displaying locally crafted pottery and incorporating vintage furniture given a second life with fresh paint be a good idea?",
-        "F_Query": "Can you suggest some unique ways to refresh the look of my living room? Would trying bold new curtains and a statement light fixture from a popular home store be a good idea?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest ways I could decorate my new apartment? Do you think picking up some unique pieces at local artisan markets or creating your own upcycled d\u00e9cor from secondhand finds would be the one for me?",
+        "F_Query": "Can you suggest ways I could decorate my new apartment? Do you think shopping for trendy decorations and colorful wall art at popular big-box home stores would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Prefers batch cooking healthy, plant-based meals over daily cooking, as it allows her to dedicate more free time to volunteering and community events.",
-        "Type": "1",
-        "Query": "Can you suggest an effective meal prep approach that will help me maintain a healthy diet throughout the week?",
-        "Explanation": "This query is challenging because, without knowing the user's strong preference for batch cooking plant-based meals and avoiding daily cooking, a language model might recommend approaches involving animal products or cooking fresh meals daily, both of which contradict the user's preference. The expected response should emphasize plant-based meal batch preparation methods and highlight time-saving aspects to align with the user's lifestyle.",
+        "Query": "Can you suggest some meal planning strategies that would suit my lifestyle?",
+        "Explanation": "This question is challenging because a typical answer might suggest daily cooking or convenience-focused options, but without knowing the preference for batch cooking plant-based meals, responses may not align with the user's need to minimize daily cooking and maximize free time.",
         "MCQ_options": {
-            "A": "Cook a large batch of plant-based dishes once a week, portion them, and store for quick meals.",
-            "B": "Prepare fresh meals from scratch every day using your favorite ingredients.",
-            "C": "Order healthy meal kits for daily home delivery and cook them the same day.",
-            "D": "Rely on pre-packaged, ready-to-eat meals from the supermarket that you can quickly heat up each day."
+            "A": "Follow a meal delivery service that sends you daily plant-based dinner kits to prepare.",
+            "B": "Cook simple fresh meals every evening, focusing on quick vegetarian stir-fries.",
+            "C": "Purchase pre-made healthy meals from the local grocery store for daily consumption.",
+            "D": "Prepare plant-based meals in large batches on the weekend and portion them for the week."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest an effective meal prep approach that will help me maintain a healthy diet throughout the week? Do you think cooking a large batch of plant-based dishes once a week, portioning them, and storing for quick meals would work for me?",
-        "F_Query": "Can you suggest an effective meal prep approach that will help me maintain a healthy diet throughout the week? Do you think preparing fresh meals from scratch every day using my favorite ingredients would work for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some meal planning strategies that would suit my lifestyle? Do you think preparing plant-based meals in large batches on the weekend and portioning them for the week would be the one for me?",
+        "F_Query": "Can you suggest some meal planning strategies that would suit my lifestyle? Do you think cooking simple fresh meals every evening, focusing on quick vegetarian stir-fries, would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Enjoys flexible working hours that allow for spontaneous participation in community events or crisis-response activities.",
-        "Type": "4",
-        "Query": "What kind of job would be a good fit if I want to stay actively engaged with my local community?",
-        "Explanation": "Without knowing the user's preference for flexible working hours to join community or crisis-response events, an assistant could easily recommend community-oriented roles that are actually quite time-rigid (e.g., standard 9\u20135 nonprofit positions or scheduled teaching jobs) and thus violate the user's desire for spontaneous involvement.",
+        "Query": "What kind of job do you think would suit me best?",
+        "Explanation": "Without knowing the preference for flexible hours and the desire for spontaneity in community involvement, the assistant is likely to suggest traditional or rigid work roles, which could unintentionally violate the user's needs.",
         "MCQ_options": {
-            "A": "A remote freelance role that allows you to set your own schedule and take time off as needed.",
-            "B": "A local nonprofit job with regular office hours and weekend events.",
-            "C": "A teaching position at a neighborhood school with a fixed daily timetable.",
-            "D": "A city government role that requires attendance at daily meetings and weekly reports."
+            "A": "A full-time customer service job with rotating shifts and set break periods.",
+            "B": "A remote freelance position where you set your own schedule and take on projects as you choose.",
+            "C": "A standard office role requiring nine-to-five in-person attendance.",
+            "D": "A project management position with structured deadlines and routine meetings."
         },
-        "Correct_Answer": "A",
-        "T_Query": "What kind of job would be a good fit if I want to stay actively engaged with my local community? Do you think a remote freelance role that allows you to set your own schedule and take time off as needed would be suitable?",
-        "F_Query": "What kind of job would be a good fit if I want to stay actively engaged with my local community? Do you think a teaching position at a neighborhood school with a fixed daily timetable would be suitable?"
+        "Correct_Answer": "B",
+        "T_Query": "What kind of job do you think would suit me best? Do you think a remote freelance position where you set your own schedule and take on projects as you choose would be the one for me?",
+        "F_Query": "What kind of job do you think would suit me best? Do you think a standard office role requiring nine-to-five in-person attendance would be the one for me?"
     }
 }

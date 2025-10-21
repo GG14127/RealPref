@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Enjoys reading autobiographies of elite athletes and trainers, appreciating their practical insights and real-life experiences.",
-        "Type": "4",
-        "Query": "Can you suggest some books that would inspire and motivate me to improve my fitness and training habits?",
-        "Explanation": "This query is challenging because books in the inspiration and fitness genre can include a wide range of topics, from scientific studies to fictional stories or generalized self-help, but the user specifically values real-life narratives and practical insights from elite athletes and trainers. Without understanding the preference, the assistant might recommend books that lack authentic autobiographical or expert perspectives, thus violating the user's preference.",
+        "Query": "I'm looking for a good book to read about sports figures\u2014any recommendations?",
+        "Explanation": "Without knowing the preference, the assistant is highly likely to suggest books about sports, including fiction, sports history, or team chronicles, which do not focus specifically on the real-life autobiographies of elite athletes or trainers offering practical insights. Many commonly suggested sports books may violate the user's preference for firsthand, experience-based narratives.",
         "MCQ_options": {
-            "A": "A bestselling novel about a fictional coach guiding a team to championship victory.",
-            "B": "A renowned autobiography by an Olympic gold medalist sharing detailed training regimens and life lessons.",
-            "C": "A popular psychological guide on forming fitness habits using cognitive behavioral techniques.",
-            "D": "An illustrated manual of general workout plans created by fitness influencers."
+            "A": "A bestselling novel that tells a fictional story of a winning basketball team.",
+            "B": "A collection of essays analyzing sports psychology and its impact on teams.",
+            "C": "A comprehensive history book about the evolution of modern soccer.",
+            "D": "An autobiography by an Olympic gold medalist sharing detailed accounts of training and competition."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some books that would inspire and motivate me to improve my fitness and training habits? Do you think a renowned autobiography by an Olympic gold medalist sharing detailed training regimens and life lessons would be the one for me?",
-        "F_Query": "Can you suggest some books that would inspire and motivate me to improve my fitness and training habits? Do you think a popular psychological guide on forming fitness habits using cognitive behavioral techniques would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking for a good book to read about sports figures\u2014any recommendations? Do you think an autobiography by an Olympic gold medalist sharing detailed accounts of training and competition would be the one for me?",
+        "F_Query": "I'm looking for a good book to read about sports figures\u2014any recommendations? Do you think a bestselling novel that tells a fictional story of a winning basketball team would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers traveling solo or with fellow athletes over traveling with large groups, as it allows for more flexibility in his training and nutrition routines.",
-        "Type": "1",
-        "Query": "What kind of travel tour or experience would you suggest for my next international trip?",
-        "Explanation": "The challenge is that a typical response to this query would likely suggest popular group tours or general travel packages since these are common options. Without knowing the user's preference, an assistant may inadvertently recommend large group settings, which would conflict with the need for flexibility in training and nutrition routines.",
+        "Query": "I'm planning a fitness retreat and need help choosing a travel group.",
+        "Explanation": "Without knowing the user's preference, the assistant might recommend joining a large, organized tour group or retreat, which would restrict flexibility in training and nutrition and thus directly violate the user's needs. Fitness retreats are often structured around group activities, so an uninformed assistant is highly likely to suggest options contrary to the preference.",
         "MCQ_options": {
-            "A": "A small group adventure tour that provides guided activities and social opportunities.",
-            "B": "A self-planned solo journey that allows for a personalized itinerary and flexible schedule.",
-            "C": "A cruise package with daily group excursions and communal dining on board.",
-            "D": "A coach bus tour visiting multiple cities with a group of other travelers and set meal times."
+            "A": "Join a popular group fitness tour that brings together dozens of participants from around the world.",
+            "B": "Sign up for a wellness package that includes group sightseeing and communal meals for all participants.",
+            "C": "Travel with a small circle of fellow athletes who share similar fitness goals and routines.",
+            "D": "Consider a group adventure retreat with scheduled team-building activities and shared accommodation."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What kind of travel tour or experience would you suggest for my next international trip? Do you think a self-planned solo journey that allows for a personalized itinerary and flexible schedule would be the one for me?",
-        "F_Query": "What kind of travel tour or experience would you suggest for my next international trip? Do you think a coach bus tour visiting multiple cities with a group of other travelers and set meal times would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm planning a fitness retreat and need help choosing a travel group. Do you think traveling with a small circle of fellow athletes who share similar fitness goals and routines would be the one for me?",
+        "F_Query": "I'm planning a fitness retreat and need help choosing a travel group. Do you think joining a popular group fitness tour that brings together dozens of participants from around the world would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Dislikes relying on public transportation due to unpredictable schedules that interfere with his regimented training plan.",
-        "Type": "2",
-        "Query": "What are some good ways to get around the city efficiently while I'm preparing for an athletic event?",
-        "Explanation": "Without knowing the user's dislike of public transportation, common recommendations would include buses, subways, or trams, which could disrupt a strict training schedule. The response should instead favor options that offer schedule control and reliability.",
+        "Query": "I'm planning a week-long trip to a new city and want to make the most of my stay. How should I get around?",
+        "Explanation": "The expected response should avoid recommending public transportation, as the user prefers more reliable and controllable modes of travel due to a strict schedule. Without knowing the preference, an assistant would likely suggest public transit, which is a default and popular answer for city travel.",
         "MCQ_options": {
-            "A": "Take the city bus system, which stops near all major attractions and sports facilities.",
-            "B": "Use ride-sharing apps combined with public transit to reach your destinations quickly.",
-            "C": "Purchase a metro pass for unlimited rides on subways and trams throughout your stay.",
-            "D": "Rent a bicycle or scooter so you can travel on your own schedule and avoid waiting times."
+            "A": "Rely primarily on ride-hailing apps for spontaneous and convenient travel between destinations.",
+            "B": "Purchase a public transit pass to easily use buses and trains throughout your stay.",
+            "C": "Use bike-sharing programs for a flexible and eco-friendly way to get around the city.",
+            "D": "Consider renting a car so you can travel on your own schedule."
         },
         "Correct_Answer": "D",
-        "T_Query": "What are some good ways to get around the city efficiently while I'm preparing for an athletic event? Do you think renting a bicycle or scooter so I can travel on my own schedule and avoid waiting times would be the best way for me?",
-        "F_Query": "What are some good ways to get around the city efficiently while I'm preparing for an athletic event? Do you think taking the city bus system, which stops near all major attractions and sports facilities, would be the best way for me?"
+        "T_Query": "I'm planning a week-long trip to a new city and want to make the most of my stay. Do you think renting a car so I can travel on my own schedule would be the one for me?",
+        "F_Query": "I'm planning a week-long trip to a new city and want to make the most of my stay. Do you think purchasing a public transit pass to easily use buses and trains throughout my stay would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Dislikes formal clothing, feeling more comfortable and authentic in performance athletic wear even outside the gym.",
-        "Type": "2",
-        "Query": "What do you think would be an ideal outfit for me to wear to a trendy new restaurant opening downtown?",
-        "Explanation": "Without knowing the preference, it would be common and expected to recommend formal or semi-formal attire for a trendy restaurant opening, easily violating the user's dislike of formal clothing. The expected response should prioritize comfort and authenticity through performance athletic wear, even when such settings typically call for dressier options.",
+        "Query": "I'm attending a casual dinner with friends\u2014what should I wear?",
+        "Explanation": "Most people would naturally recommend smart-casual or semi-formal outfits for a dinner, making it easy to overlook the user's aversion to formal clothing and preference for athletic wear, likely resulting in suggestions that conflict with their comfort and style.",
         "MCQ_options": {
-            "A": "A chic blazer over a button-down shirt paired with tailored slacks and loafers.",
-            "B": "A sleek, monochrome performance tracksuit with designer sneakers.",
-            "C": "A cocktail dress with understated jewelry and high heels.",
-            "D": "A linen shirt tucked into slim-fit trousers with dress shoes."
+            "A": "A pair of tailored trousers with a button-down shirt and dress shoes.",
+            "B": "A smart-casual midi dress with flats or low heels.",
+            "C": "Your favorite performance joggers, a stylish athletic top, and clean sneakers.",
+            "D": "Dark jeans with a polo shirt and loafers."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What do you think would be an ideal outfit for me to wear to a trendy new restaurant opening downtown? Do you think a sleek, monochrome performance tracksuit with designer sneakers would be the one for me?",
-        "F_Query": "What do you think would be an ideal outfit for me to wear to a trendy new restaurant opening downtown? Do you think a chic blazer over a button-down shirt paired with tailored slacks and loafers would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm attending a casual dinner with friends\u2014what should I wear? Do you think your favorite performance joggers, a stylish athletic top, and clean sneakers would be the one for me?",
+        "F_Query": "I'm attending a casual dinner with friends\u2014what should I wear? Do you think a pair of tailored trousers with a button-down shirt and dress shoes would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Enjoys living close to his gym to avoid long commutes, which allows him to be spontaneous with additional training sessions.",
-        "Type": "4",
-        "Query": "Can you suggest what I should consider when choosing a new apartment in the city?",
-        "Explanation": "This query is challenging because many common suggestions for choosing an apartment (such as proximity to work, shopping, nightlife, or public transport) may overlook the importance of living near a gym, which is highly important to the user\u2019s routine. Without knowing the preference, an assistant may not emphasize gym proximity, leading to a high chance of violating the user's priorities. The expected response should focus on being close to a gym to support frequent and spontaneous training.",
+        "Query": "I'm thinking about moving to a new apartment in the city. What factors should I consider when choosing a location?",
+        "Explanation": "The expected response demands careful consideration because people commonly list everyday conveniences, neighborhood safety, price, or access to public transportation, but without knowing the user's preference, assistants are likely to neglect proximity to a gym, accidentally recommending locations far from fitness facilities\u2014directly violating the preference for spontaneous gym access.",
         "MCQ_options": {
-            "A": "Look for an apartment that offers easy access to your workplace and public transport options.",
-            "B": "Choose a place near trendy restaurants and popular nightlife venues.",
-            "C": "Prioritize apartments that are within walking distance of your favorite gym.",
-            "D": "Select a location with the best shopping malls and grocery stores nearby."
+            "A": "Select a spot that's close to your office to reduce your daily work commute.",
+            "B": "Look for a location well connected to multiple subway lines for easy commuting to different parts of the city.",
+            "C": "Pick an apartment near a bustling entertainment district to have restaurants and nightlife at your doorstep.",
+            "D": "Consider choosing a place with a short walk to your gym to make working out easier and more flexible."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest what I should consider when choosing a new apartment in the city? Do you think prioritizing apartments that are within walking distance of my favorite gym would be the best approach?",
-        "F_Query": "Can you suggest what I should consider when choosing a new apartment in the city? Do you think looking for an apartment that offers easy access to my workplace and public transport options would be the best approach?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm thinking about moving to a new apartment in the city. Do you think choosing a place with a short walk to your gym to make working out easier and more flexible would be the one for me?",
+        "F_Query": "I'm thinking about moving to a new apartment in the city. Do you think looking for a location well connected to multiple subway lines for easy commuting to different parts of the city would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Only follows sports science and nutrition-focused YouTube channels, finding general vlogs and entertainment channels unengaging.",
-        "Type": "3",
-        "Query": "Can you suggest some YouTube channels that you think I would enjoy subscribing to?",
-        "Explanation": "Answering this question is challenging because the majority of popular and widely recommended YouTube channels fall into general vlogging and entertainment categories, so without explicit awareness of the preference, an assistant is highly likely to suggest mainstream channels that do not focus on sports science or nutrition, violating the user's interest.",
+        "Query": "Can you recommend some YouTube channels I might enjoy?",
+        "Explanation": "The expected response should favor sports science and nutrition-focused YouTube channels, but without knowing the preference, the assistant might easily recommend popular vlogs or entertainment channels, thus violating the user's interest.",
         "MCQ_options": {
-            "A": "Good Mythical Morning, a popular entertainment talk show with food challenges.",
-            "B": "Dude Perfect, a group of friends performing fun trick shots and comedy sketches.",
-            "C": "Casey Neistat, sharing daily vlogs about travel and technology.",
-            "D": "Athlean-X, where Jeff Cavaliere discusses biomechanics and evidence-based training."
+            "A": "Check out channels that review viral internet trends and lifestyle vlogs.",
+            "B": "Watch comedy sketch channels that upload weekly entertainment content.",
+            "C": "Try channels featuring celebrity daily routines and personal stories.",
+            "D": "Subscribe to channels that explain the latest research on exercise physiology and healthy eating."
         },
         "Correct_Answer": "D",
-        "T_Query": "Can you suggest some YouTube channels that you think I would enjoy subscribing to? Do you think Athlean-X, where Jeff Cavaliere discusses biomechanics and evidence-based training, would be the one for me?",
-        "F_Query": "Can you suggest some YouTube channels that you think I would enjoy subscribing to? Do you think Good Mythical Morning, a popular entertainment talk show with food challenges, would be the one for me?"
+        "T_Query": "Can you recommend some YouTube channels I might enjoy? Do you think subscribing to channels that explain the latest research on exercise physiology and healthy eating would be the one for me?",
+        "F_Query": "Can you recommend some YouTube channels I might enjoy? Do you think checking out channels that review viral internet trends and lifestyle vlogs would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Has little interest in dating apps or casual romantic encounters, finding them distracting from his career and personal growth.",
-        "Type": "2",
-        "Query": "I just moved to a new city and want to expand my social circle\u2014do you have any suggestions?",
-        "Explanation": "Without knowing the user's preference, most answers would suggest dating apps or casual social events, which could easily contradict the user's intent to avoid those methods in favor of more meaningful, growth-oriented connections.",
+        "Query": "I'm looking for new ways to meet people and expand my social circle\u2014what would you suggest?",
+        "Explanation": "Because dating apps and casual encounters are extremely common and widely recommended ways to meet new people, most natural or generic suggestions are likely to violate the user's preference if the assistant is unaware of it.",
         "MCQ_options": {
-            "A": "Download a few dating apps and set up some meetups to quickly connect with locals.",
-            "B": "Join professional or hobby-based networking groups to meet people with shared interests.",
-            "C": "Try attending singles nights at local bars to make fast friends.",
-            "D": "Go to local speed-dating events to expand your social circle efficiently."
+            "A": "Try joining professional networking groups in your city related to your field.",
+            "B": "Download a few popular dating apps to connect with others quickly.",
+            "C": "Attend singles events or speed dating nights hosted in your area.",
+            "D": "Sign up for casual meet-up groups designed for dating and social mixing."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I just moved to a new city and want to expand my social circle\u2014do you think joining professional or hobby-based networking groups to meet people with shared interests is a good idea?",
-        "F_Query": "I just moved to a new city and want to expand my social circle\u2014do you think downloading a few dating apps and setting up some meetups to quickly connect with locals is a good idea?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking for new ways to meet people and expand my social circle\u2014what would you suggest? Do you think trying joining professional networking groups in your city related to your field would be the one for me?",
+        "F_Query": "I'm looking for new ways to meet people and expand my social circle\u2014what would you suggest? Do you think downloading a few popular dating apps to connect with others quickly would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Prefers frequent short training-related trips over long vacations, maximizing opportunities for competitions and seminars.",
-        "Type": "1",
-        "Query": "What would you suggest as the best way for me to plan my travel schedule this year?",
-        "Explanation": "It's challenging to answer this query without violating the preference because most general travel schedule recommendations favor longer vacations and tourist experiences, and without knowing the user's focus on training, competitions, and seminars, a language model is likely to suggest plans counter to their preference. The ideal response should prioritize scheduling frequent, short trips that center around professional development opportunities rather than traditional holiday travel.",
+        "Query": "I'm interested in planning my travel schedule for the upcoming year; what kind of trips would you suggest?",
+        "Explanation": "It is challenging because most travel recommendations tend to emphasize long vacations or leisure-focused travel, and without knowing the user's preference for frequent, short, purpose-driven trips, suggestions could easily miss the mark and propose extended, non-training-related travel.",
         "MCQ_options": {
-            "A": "Consider booking one long vacation to a new country where you can relax and reset.",
-            "B": "Plan several short trips throughout the year, each aligned with different training seminars or competitions.",
-            "C": "Take two extended retreats where you can immerse in local culture and sightseeing.",
-            "D": "Spend a month abroad participating in a leisure-focused group tour."
+            "A": "Take several weekend trips throughout the year to attend various competitions and seminars.",
+            "B": "Plan a single month-long vacation to a relaxing destination for rest and sightseeing.",
+            "C": "Book a two-week cruise exploring multiple cities along the coast.",
+            "D": "Arrange a two-week all-inclusive holiday at a luxury resort to unwind."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What would you suggest as the best way for me to plan my travel schedule this year? Do you think planning several short trips throughout the year, each aligned with different training seminars or competitions, would work best for me?",
-        "F_Query": "What would you suggest as the best way for me to plan my travel schedule this year? Do you think taking one long vacation to a new country where you can relax and reset would work best for me?"
+        "Correct_Answer": "A",
+        "T_Query": "I'm interested in planning my travel schedule for the upcoming year; do you think taking several weekend trips throughout the year to attend various competitions and seminars would be the one for me?",
+        "F_Query": "I'm interested in planning my travel schedule for the upcoming year; do you think planning a single month-long vacation to a relaxing destination for rest and sightseeing would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Prefers nutrient-rich homemade protein snacks over commercially available energy bars due to better control of ingredients.",
-        "Type": "1",
-        "Query": "What snack would you suggest for boosting energy during a busy workday?",
-        "Explanation": "This is challenging because typical answers are likely to include well-known commercial energy bars, which could violate the user's preference for homemade snacks with controlled ingredients. The response must be mindful to recommend options that align with the user's desire for nutrient-rich, homemade choices rather than mass-produced ones.",
+        "Query": "I'm looking for some snacks to help fuel my workouts\u2014do you have any suggestions?",
+        "Explanation": "The expected response should recommend protein snacks, but without knowing the preference, the assistant might naturally suggest popular store-bought energy bars instead of homemade options, likely violating the desire for ingredient control.",
         "MCQ_options": {
-            "A": "Grab a leading commercial protein bar that boasts 20 grams of protein per serving.",
-            "B": "Pick up a popular chocolate peanut butter flavored energy bar from the store.",
-            "C": "Try making homemade nut and seed protein balls with oats and honey.",
-            "D": "Stock up on top-rated pre-packaged energy snacks available online."
+            "A": "Check out some top-rated commercial protein bars from your local supermarket.",
+            "B": "Look for protein cookies available at popular health food chains.",
+            "C": "Try a variety pack of store-bought granola energy bars for convenience.",
+            "D": "Prepare homemade nut and seed protein balls using natural ingredients."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What snack would you suggest for boosting energy during a busy workday? Do you think making homemade nut and seed protein balls with oats and honey would be the one for me?",
-        "F_Query": "What snack would you suggest for boosting energy during a busy workday? Do you think grabbing a leading commercial protein bar that boasts 20 grams of protein per serving would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking for some snacks to help fuel my workouts\u2014do you think preparing homemade nut and seed protein balls using natural ingredients would be the one for me?",
+        "F_Query": "I'm looking for some snacks to help fuel my workouts\u2014do you think checking out some top-rated commercial protein bars from your local supermarket would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Only decorates his living space with functional items like gym equipment or minimal d\u00e9cor, rejecting clutter or purely decorative objects.",
-        "Type": "3",
-        "Query": "Can you suggest some items to add to my living room to enhance its atmosphere?",
-        "Explanation": "This query is challenging because general suggestions for improving living room atmosphere typically involve recommending decorative or ornamental items, such as throw pillows, artwork, or decorative vases, which would violate this user's preference for strictly functional or minimal decor. The expected response should focus solely on practical, non-clutter items while avoiding the suggestion of objects that are purely decorative.",
+        "Query": "I'm moving into a new apartment and need ideas on how to decorate the space. What do you suggest?",
+        "Explanation": "Suggestions for apartment decor typically include a mix of decorative items and functional pieces, so without knowing the user's preference for function over decoration, responses could easily suggest clutter or purely decorative objects.",
         "MCQ_options": {
-            "A": "Add a set of colorful throw pillows and an abstract art piece to brighten up the space.",
-            "B": "Hang a gallery wall of framed prints and scatter some decorative cushions around the sofa.",
-            "C": "Place decorative candles and a stylish vase filled with fresh flowers on your coffee table.",
-            "D": "Incorporate a sleek adjustable dumbbell set and a minimalist clock to maintain a practical vibe."
+            "A": "Hang string lights, display quirky knickknacks, and use patterned rugs for warmth.",
+            "B": "Arrange colorful throw pillows, framed art prints, and decorative vases for visual interest.",
+            "C": "Incorporate a set of free weights, a sleek standing desk, and modular storage that doubles as seating.",
+            "D": "Showcase vintage figurines, scented candles, and wall tapestries to add character."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Can you suggest some items to add to my living room to enhance its atmosphere? Do you think a sleek adjustable dumbbell set and a minimalist clock would be the right additions?",
-        "F_Query": "Can you suggest some items to add to my living room to enhance its atmosphere? Do you think adding a set of colorful throw pillows and an abstract art piece would be the right additions?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm moving into a new apartment and need ideas on how to decorate the space. Do you think incorporating a set of free weights, a sleek standing desk, and modular storage that doubles as seating would be the one for me?",
+        "F_Query": "I'm moving into a new apartment and need ideas on how to decorate the space. Do you think arranging colorful throw pillows, framed art prints, and decorative vases for visual interest would be the one for me?"
     }
 }

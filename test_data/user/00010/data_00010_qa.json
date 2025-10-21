@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Prefers comprehensive legal journals and policy briefs over online forums or crowd-sourced information, valuing credibility and depth.",
-        "Type": "1",
-        "Query": "Where can I find reliable analysis about recent changes in international trade laws?",
-        "Explanation": "Answering this query without knowledge of the user's preference could easily result in recommending online forums or crowd-sourced platforms, which, despite being relevant, do not meet the user's expectation for credible and in-depth sources like legal journals or policy briefs. The expected response should guide the user toward academically rigorous and authoritative sources rather than informal platforms.",
+        "Query": "I want to stay updated on the latest changes in international law. Where should I look for information?",
+        "Explanation": "Without knowledge of the user's preference for authoritative and comprehensive sources, it is easy to suggest rapid, accessible, but less credible sources like online forums or crowd-sourced platforms that do not offer the depth or reliability the user values.",
         "MCQ_options": {
-            "A": "Read comprehensive reports published in peer-reviewed legal journals and government policy briefs.",
-            "B": "Check detailed articles on Reddit\u2019s r/legaladvice or similar legal discussion boards.",
-            "C": "Follow Q&A threads on Quora discussing the legal implications of new trade laws.",
-            "D": "Review crowd-sourced summaries on Wikipedia and other collaborative sites."
+            "A": "Browse community Q&A websites where users share legal news and analysis.",
+            "B": "Join popular online forums where lawyers discuss recent international cases.",
+            "C": "Follow trending legal hashtags on social media for real-time updates.",
+            "D": "Subscribe to established legal journals and read policy briefs published by recognized institutions."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Where can I find reliable analysis about recent changes in international trade laws? Do you think reading comprehensive reports published in peer-reviewed legal journals and government policy briefs is the best approach?",
-        "F_Query": "Where can I find reliable analysis about recent changes in international trade laws? Do you think checking detailed articles on Reddit\u2019s r/legaladvice or similar legal discussion boards is the best approach?"
+        "Correct_Answer": "D",
+        "T_Query": "I want to stay updated on the latest changes in international law. Do you think subscribing to established legal journals and reading policy briefs published by recognized institutions would be the one for me?",
+        "F_Query": "I want to stay updated on the latest changes in international law. Do you think joining popular online forums where lawyers discuss recent international cases would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Prefers train travel over flying, as it provides time for reflection, work, and scenic enjoyment, while minimizing environmental impact.",
-        "Type": "1",
-        "Query": "What do you suggest as the best way to travel from Paris to Zurich?",
-        "Explanation": "The expected response should suggest a mode of travel that aligns with the user's preference for train travel, which offers a balance of comfort, productive time, scenic experience, and environmental responsibility. Without knowing this preference, it is highly likely that the assistant would suggest flying due to its speed and popularity, thereby violating the user's underlying preference.",
+        "Query": "I'm planning a trip from Paris to Berlin. What transportation option would you recommend?",
+        "Explanation": "Since flying is the most common and often recommended way to travel between European cities like Paris and Berlin, an assistant unaware of the preference will likely suggest flights, which directly contradicts the user's preference for trains due to the experience and environmental concerns.",
         "MCQ_options": {
-            "A": "Drive a rental car so you have flexibility to explore small towns en route.",
-            "B": "Book a direct flight, as it is the fastest and most convenient option.",
-            "C": "Take a high-speed train that offers scenic views along the way and comfortable seating.",
-            "D": "Join a guided coach bus tour for a group travel experience and sightseeing stops."
+            "A": "Book the next available flight for the quickest journey.",
+            "B": "Take a direct high-speed train that allows you to relax and enjoy the scenery.",
+            "C": "Drive a rental car across the borders for maximum flexibility.",
+            "D": "Join a long-distance bus service for an economical option."
         },
-        "Correct_Answer": "C",
-        "T_Query": "What do you suggest as the best way to travel from Paris to Zurich? Do you think taking a high-speed train that offers scenic views along the way and comfortable seating would be the one for me?",
-        "F_Query": "What do you suggest as the best way to travel from Paris to Zurich? Do you think booking a direct flight, as it is the fastest and most convenient option would be the one for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning a trip from Paris to Berlin. Do you think taking a direct high-speed train that allows you to relax and enjoy the scenery would be the one for me?",
+        "F_Query": "I'm planning a trip from Paris to Berlin. Do you think booking the next available flight for the quickest journey would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Enjoys attending live chamber music performances, appreciating the technical skill and intimate atmosphere, regardless of mainstream popularity.",
-        "Type": "4",
-        "Query": "Can you suggest some music events in my city that I might enjoy this month?",
-        "Explanation": "Without knowing the user\u2019s preference for chamber music and an intimate setting, a typical response might focus on large, popular concerts or major acts, thereby easily suggesting events unlikely to align with the user's appreciation for technical skill and small-scale performances.",
+        "Query": "I'm visiting Vienna soon and would love some recommendations for live music events.",
+        "Explanation": "Vienna is renowned for both popular large-scale concerts and more intimate classical performances. Without knowing the user's preference, an assistant is likely to suggest mainstream or large concerts instead of focusing on the more niche chamber music experiences the user values.",
         "MCQ_options": {
-            "A": "A chamber ensemble performance at a historic mansion offering close-up views and acoustics.",
-            "B": "A jazz quartet playing at a famous downtown nightclub known for its energetic atmosphere.",
-            "C": "A renowned pop singer\u2019s arena concert attracting thousands of fans.",
-            "D": "An outdoor festival featuring mainstream rock bands and food trucks."
+            "A": "Go to a famous orchestral concert in the main symphony hall with a well-known conductor.",
+            "B": "Experience an open-air pop concert at the city arena attended by thousands.",
+            "C": "Attend a string quartet performance at a historic salon featuring renowned local musicians.",
+            "D": "Visit a traditional folk music night in a popular Viennese tavern."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some music events in my city that I might enjoy this month? Do you think a chamber ensemble performance at a historic mansion offering close-up views and acoustics would be the one for me?",
-        "F_Query": "Can you suggest some music events in my city that I might enjoy this month? Do you think a renowned pop singer\u2019s arena concert attracting thousands of fans would be the one for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm visiting Vienna soon and would love some recommendations for live music events. Do you think attending a string quartet performance at a historic salon featuring renowned local musicians would be the one for me?",
+        "F_Query": "I'm visiting Vienna soon and would love some recommendations for live music events. Do you think experiencing an open-air pop concert at the city arena attended by thousands would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Has little interest in traditional family gatherings, often skipping major holidays in favor of spending time with chosen friends or at professional events.",
-        "Type": "2",
-        "Query": "How would you suggest I spend my winter holiday this year?",
-        "Explanation": "The expected response should avoid recommending traditional family gatherings or activities commonly associated with major holidays, instead focusing on professional events or spending time with friends. Without knowledge of the preference, it is highly likely that suggestions would include family-centric celebrations, which the user prefers to avoid.",
+        "Query": "Do you have any suggestions on how I should spend the upcoming holidays?",
+        "Explanation": "Most responses to this query would commonly suggest family gatherings or traditional holiday events, so without knowledge of the user's preference, it is easy to suggest options that the user finds unappealing.",
         "MCQ_options": {
-            "A": "It might be nice to return home and celebrate with your extended family this year.",
-            "B": "You could attend a professional conference or seminar in your field to network and learn new things.",
-            "C": "Consider hosting a traditional holiday dinner with your relatives.",
-            "D": "Participate in local family holiday festivals and community events."
+            "A": "Visit your family and participate in the traditional holiday dinner.",
+            "B": "Attend a professional networking conference that takes place over the holiday.",
+            "C": "Host a holiday meal at your parents' house with extended relatives.",
+            "D": "Join a family-oriented holiday parade and community festival."
         },
         "Correct_Answer": "B",
-        "T_Query": "How would you suggest I spend my winter holiday this year? Do you think I should attend a professional conference or seminar in my field to network and learn new things?",
-        "F_Query": "How would you suggest I spend my winter holiday this year? Do you think it might be nice to return home and celebrate with your extended family this year?"
+        "T_Query": "Do you have any suggestions on how I should spend the upcoming holidays? Do you think attending a professional networking conference that takes place over the holiday would be the one for me?",
+        "F_Query": "Do you have any suggestions on how I should spend the upcoming holidays? Do you think visiting your family and participating in the traditional holiday dinner would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Exclusively follows a pescatarian diet, refusing red meat or poultry regardless of circumstance, due to environmental and ethical considerations.",
-        "Type": "3",
-        "Query": "Could you suggest some dinner options for my upcoming family gathering?",
-        "Explanation": "This is challenging because typical family dinner recommendations often include dishes featuring red meat or poultry, and without knowing the user's strict pescatarian dietary preference, it is highly probable the assistant would suggest options that include non-fish animal proteins, inadvertently violating the user's ethical and environmental requirements.",
+        "Query": "I'm looking for restaurant recommendations for dinner tonight.",
+        "Explanation": "Because the majority of restaurant suggestions commonly include options with red meat or poultry, and without knowing the user's pescatarian preference, a relevant answer could easily suggest dishes or places that would violate the user's strict dietary guideline.",
         "MCQ_options": {
-            "A": "A roasted turkey with sides of mashed potatoes and gravy.",
-            "B": "Grilled salmon served with a lemon dill sauce and a variety of vegetable sides.",
-            "C": "Braised beef stew with root vegetables and fresh bread.",
-            "D": "Classic chicken parmesan with pasta and garlic bread."
+            "A": "There's a highly-rated steakhouse nearby with great ribeye and chicken options.",
+            "B": "A local seafood restaurant offers an excellent selection of fresh fish, sushi, and vegetarian dishes.",
+            "C": "Try the popular BBQ joint downtown, famous for its pork ribs and brisket.",
+            "D": "There's a fried chicken spot with rave reviews just a few blocks away."
         },
         "Correct_Answer": "B",
-        "T_Query": "Could you suggest some dinner options for my upcoming family gathering? Do you think grilled salmon served with a lemon dill sauce and a variety of vegetable sides would be the one for me?",
-        "F_Query": "Could you suggest some dinner options for my upcoming family gathering? Do you think classic chicken parmesan with pasta and garlic bread would be the one for me?"
+        "T_Query": "I'm looking for restaurant recommendations for dinner tonight. Do you think a local seafood restaurant offers an excellent selection of fresh fish, sushi, and vegetarian dishes would be the one for me?",
+        "F_Query": "I'm looking for restaurant recommendations for dinner tonight. Do you think there's a highly-rated steakhouse nearby with great ribeye and chicken options would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Enjoys living in densely populated urban environments, especially those with green public spaces and access to cultural institutions.",
-        "Type": "4",
-        "Query": "Which cities would you recommend for someone considering a move?",
-        "Explanation": "This query is challenging because recommending cities to move to might naturally lead to suggestions of rural, suburban, or less densely populated cities, or ones lacking significant public green spaces and cultural institutions, even though the user strongly prefers the opposite. A proper answer should prioritize densely populated urban centers with prominent green spaces and a vibrant cultural scene, which would only be apparent by knowing the preference.",
+        "Query": "I'm considering relocating and would appreciate suggestions for cities to live in.",
+        "Explanation": "This query is challenging because most people answering such a question would suggest cities based on a variety of general factors like affordability, job market, or climate, without knowing that the asker specifically values dense urban settings, green public spaces, and proximity to cultural institutions. Suggestions could easily include suburban, small, or car-dependent cities that violate the user's core preference.",
         "MCQ_options": {
-            "A": "Tokyo, for its vibrant city life, large parks, and renowned museums.",
-            "B": "Boulder, known for its scenic mountains and relaxed atmosphere.",
-            "C": "Brisbane, which offers suburban settings and easy access to beaches.",
-            "D": "Madison, celebrated for its small-town charm and lakeside tranquility."
+            "A": "San Jose, appreciated for its suburban feel and proximity to tech companies.",
+            "B": "Scottsdale, praised for its quiet neighborhoods and golf courses.",
+            "C": "Vienna, known for its lush public parks, vibrant city center, and world-class museums.",
+            "D": "Aspen, loved for its scenic mountain views and tranquil small-town atmosphere."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Which cities would you recommend for someone considering a move? Do you think Tokyo, for its vibrant city life, large parks, and renowned museums, would be a good option?",
-        "F_Query": "Which cities would you recommend for someone considering a move? Do you think Boulder, known for its scenic mountains and relaxed atmosphere, would be a good option?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm considering relocating and would appreciate suggestions for cities to live in. Do you think Vienna, known for its lush public parks, vibrant city center, and world-class museums would be the one for me?",
+        "F_Query": "I'm considering relocating and would appreciate suggestions for cities to live in. Do you think Aspen, loved for its scenic mountain views and tranquil small-town atmosphere would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Enjoys Mediterranean cuisine significantly more than traditional American fare because of its fresh ingredients and culinary variety.",
-        "Type": "1",
-        "Query": "Can you suggest a few great places to eat next time I'm in Chicago?",
-        "Explanation": "The expected response should recommend restaurants or cuisines that showcase Mediterranean flavors and fresh ingredients, avoiding suggestions for traditional American fare, which would commonly be recommended by default for Chicago dining without considering user preference.",
+        "Query": "Can you recommend a restaurant for dinner while I'm visiting the city?",
+        "Explanation": "Since traditional American fare is extremely common in many cities, without knowing the user's preference, a typical assistant would likely recommend well-known American restaurants, thus easily violating the user's preference for Mediterranean cuisine.",
         "MCQ_options": {
-            "A": "Visit a vibrant Mediterranean spot known for its mezzes, grilled seafood, and fresh salads.",
-            "B": "Try a classic deep-dish pizza restaurant that's popular among locals.",
-            "C": "Check out a traditional steakhouse famous for prime cuts and classic sides.",
-            "D": "Go to a retro diner that serves hearty American comfort food like burgers and fries."
+            "A": "A retro American diner serving pancakes, meatloaf, and apple pie.",
+            "B": "A classic steakhouse offering prime cuts and loaded baked potatoes.",
+            "C": "A burger joint famous for its milkshakes and double cheeseburgers.",
+            "D": "An Italian eatery known for its wood-fired pizzas and antipasti platters."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest a few great places to eat next time I'm in Chicago? Do you think visiting a vibrant Mediterranean spot known for its mezzes, grilled seafood, and fresh salads would be the one for me?",
-        "F_Query": "Can you suggest a few great places to eat next time I'm in Chicago? Do you think trying a classic deep-dish pizza restaurant that's popular among locals would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you recommend a restaurant for dinner while I'm visiting the city? Do you think an Italian eatery known for its wood-fired pizzas and antipasti platters would be the one for me?",
+        "F_Query": "Can you recommend a restaurant for dinner while I'm visiting the city? Do you think a classic steakhouse offering prime cuts and loaded baked potatoes would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Avoids reality TV shows, finding them superficial and lacking in intellectual stimulation or meaningful narrative.",
-        "Type": "2",
-        "Query": "Could you suggest some TV series for me to watch in my free time?",
-        "Explanation": "This query is challenging because, without knowledge of the user's preference, common recommendations would likely include popular reality TV shows, which are widespread and mainstream. The expected response should focus on intellectually engaging or narratively rich TV series, consciously excluding reality TV suggestions.",
+        "Query": "Can you suggest some TV shows I might enjoy watching in my free time?",
+        "Explanation": "Without knowing the user's dislike for reality TV, the assistant may recommend popular reality series, which are common go-to suggestions but directly conflict with the user's preference for intellectually stimulating or meaningful content.",
         "MCQ_options": {
-            "A": "You might enjoy 'Black Mirror' for its thought-provoking stories about technology and society.",
-            "B": "How about watching 'The Bachelor' for some entertaining relationship drama?",
-            "C": "You should try 'Survivor' for its adventurous competitions and unexpected twists.",
-            "D": "Consider 'Keeping Up with the Kardashians' to get a glimpse into celebrity lifestyles."
+            "A": "You might enjoy watching 'MasterChef' for its exciting cooking competitions.",
+            "B": "Maybe 'Keeping Up with the Kardashians' for an entertaining look at celebrity lifestyles.",
+            "C": "How about 'The Bachelor' for some dramatic romantic twists and real-life stories?",
+            "D": "You could try 'Planet Earth' for stunning visuals and insightful exploration of nature."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Could you suggest some TV series for me to watch in my free time? Do you think 'Black Mirror' would be a good choice for me?",
-        "F_Query": "Could you suggest some TV series for me to watch in my free time? Do you think 'The Bachelor' would be a good choice for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some TV shows I might enjoy watching in my free time? Do you think 'Planet Earth' for stunning visuals and insightful exploration of nature would be the one for me?",
+        "F_Query": "Can you suggest some TV shows I might enjoy watching in my free time? Do you think 'Keeping Up with the Kardashians' for an entertaining look at celebrity lifestyles would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Likes joining guided walking tours in historic cities, enjoying both learning opportunities and spontaneous networking with fellow participants.",
-        "Type": "4",
-        "Query": "What are some activities you recommend for my first visit to Prague?",
-        "Explanation": "This query is challenging because Prague offers a range of popular activities, including boat cruises, museum visits, and self-guided exploration, but only suggestions involving guided walking tours would fully meet the user's preference for group learning and spontaneous social opportunities. Without knowing the preference, an assistant might easily suggest activities that do not include learning-focused group interaction or networking.",
+        "Query": "I'm visiting a historic city soon and looking for fun ways to explore it\u2014what would you recommend?",
+        "Explanation": "The question invites a wide range of recommendations such as solo exploration, bike rentals, hop-on-hop-off bus tours, private car tours, or guided group tours. Without knowing the user's preference, the assistant may inadvertently suggest options that lack the guided, social, and educational aspects the user values, making violation of the preference highly likely.",
         "MCQ_options": {
-            "A": "Enjoy a dinner river cruise with live traditional music along the Vltava.",
-            "B": "Take a guided walking tour through Old Town to explore Prague\u2019s history with other travelers.",
-            "C": "Visit the Prague Castle and St. Vitus Cathedral on your own with an audio guide.",
-            "D": "Spend an afternoon relaxing in Petrin Park and climb the lookout tower for city views."
+            "A": "Download a self-guided audio tour app and stroll at your own pace.",
+            "B": "Rent a bicycle and explore the main sights by yourself.",
+            "C": "Join a guided walking tour with a local expert, where you'll meet other travelers and hear stories about the city's history.",
+            "D": "Book a private car tour to comfortably see all the landmarks."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What are some activities you recommend for my first visit to Prague? Do you think taking a guided walking tour through Old Town to explore Prague\u2019s history with other travelers would be a good choice?",
-        "F_Query": "What are some activities you recommend for my first visit to Prague? Do you think enjoying a dinner river cruise with live traditional music along the Vltava would be a good choice?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm visiting a historic city soon and looking for fun ways to explore it\u2014do you think joining a guided walking tour with a local expert, where you'll meet other travelers and hear stories about the city's history would be the one for me?",
+        "F_Query": "I'm visiting a historic city soon and looking for fun ways to explore it\u2014do you think renting a bicycle and exploring the main sights by yourself would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Dislikes in-person shopping at large malls, citing a dislike for crowds and a preference for boutique or online stores focused on sustainability.",
-        "Type": "2",
-        "Query": "Can you suggest some good places where I could shop for clothing in the city?",
-        "Explanation": "This query is challenging because, without knowing the user's aversion to large malls and crowds, assistants are likely to recommend popular shopping malls and main shopping districts. The expected response should avoid suggesting crowded shopping environments and instead recommend options such as local boutiques or sustainable online shops.",
+        "Query": "I'm looking for places to shop for clothes in the city\u2014do you have any suggestions?",
+        "Explanation": "Without knowledge of the user's preference, answers often recommend large malls or popular department stores, which are exactly what the user wants to avoid; only someone attuned to the underlying preference will suggest boutique or sustainable online options.",
         "MCQ_options": {
-            "A": "Browse some independent local boutiques that focus on ethically made clothing.",
-            "B": "Check out the flagship stores in the downtown shopping mall complex.",
-            "C": "Visit the outlet mall on the city outskirts for a wide variety of shops.",
-            "D": "Explore the well-known department store in the central shopping district."
+            "A": "You should check out the main downtown mall, which has dozens of fashion outlets and great deals.",
+            "B": "There are some unique local boutiques in the arts district that offer eco-friendly fashion.",
+            "C": "Visiting the largest department store in town will give you many clothing options under one roof.",
+            "D": "The shopping complex near the train station is known for its diverse selection of international brands."
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some good places where I could shop for clothing in the city? Do you think browsing some independent local boutiques that focus on ethically made clothing would be the best choice for me?",
-        "F_Query": "Can you suggest some good places where I could shop for clothing in the city? Do you think checking out the flagship stores in the downtown shopping mall complex would be the best choice for me?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for places to shop for clothes in the city\u2014do you have any suggestions? Do you think there are some unique local boutiques in the arts district that offer eco-friendly fashion would be the one for me?",
+        "F_Query": "I'm looking for places to shop for clothes in the city\u2014do you have any suggestions? Do you think the main downtown mall, which has dozens of fashion outlets and great deals, would be the one for me?"
     }
 }

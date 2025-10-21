@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Enjoys slow-paced, strategic board games like chess over fast-action video games because he values critical thinking, patience, and analog interaction.",
-        "Type": "4",
-        "Query": "Can you suggest some activities I might enjoy on a relaxing weekend at home?",
-        "Explanation": "Without knowing the user's preference for slow-paced, strategic board games and dislike of fast-action video games, an assistant could easily suggest popular but fast-paced digital games or physically active activities that contradict the user's desire for analog, patient, and mentally engaging experiences.",
+        "Query": "I\u2019m looking for something fun to do with friends this weekend\u2014do you have any suggestions?",
+        "Explanation": "This question is challenging because many common suggestions for group activities with friends, such as recommending fast-action video games, are likely to violate the user's preference for slow-paced, strategic, and analog games, unless the assistant specifically knows those preferences.",
         "MCQ_options": {
-            "A": "Set up a classic chess tournament or a strategic board game marathon.",
-            "B": "Try playing an intense multiplayer shooter game online with friends.",
-            "C": "Join a high-energy dance workout livestream to get moving.",
-            "D": "Download the latest fast-paced mobile racing game to fill your afternoon."
+            "A": "Everyone could join in for a fast-paced party game session online.",
+            "B": "You could all team up and play the latest multiplayer shooter video game.",
+            "C": "Try setting up a racing tournament on your favorite video game console.",
+            "D": "How about organizing a chess night or playing other classic board games together?"
         },
-        "Correct_Answer": "A",
-        "T_Query": "Can you suggest some activities I might enjoy on a relaxing weekend at home? Do you think setting up a classic chess tournament or a strategic board game marathon would be the one for me?",
-        "F_Query": "Can you suggest some activities I might enjoy on a relaxing weekend at home? Do you think trying an intense multiplayer shooter game online with friends would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "I\u2019m looking for something fun to do with friends this weekend\u2014do you think organizing a chess night or playing other classic board games together would be the one for me?",
+        "F_Query": "I\u2019m looking for something fun to do with friends this weekend\u2014do you think you could all team up and play the latest multiplayer shooter video game would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Dislikes commuting via public transportation during rush hour, as the noisy and crowded environment disrupts his concentration and leads to unnecessary stress before work.",
-        "Type": "2",
-        "Query": "Can you suggest the best ways for me to get to work in the morning in a busy city?",
-        "Explanation": "Many common recommendations for commuting in a busy city, such as taking the subway or bus, will likely violate the user's preference for avoiding crowded and noisy environments during rush hour. The expected response should prioritize methods of commuting that minimize exposure to crowded public transport and unnecessary stress, something that isn't obvious unless the user\u2019s preference is known.",
+        "Query": "I'm moving to a new city and need advice on how to get to work each morning.",
+        "Explanation": "The question does not mention the user's aversion to rush-hour public transportation, so it's easy for an assistant to recommend common commuting methods like subway or bus during peak times. The user\u2019s query sounds neutral and many reasonable answers will conflict with the preference if the respondent is unaware, making it challenging to avoid violating the user's preference.",
         "MCQ_options": {
-            "A": "Take the city subway, which runs frequently and is usually the fastest option.",
-            "B": "Bike to work using city bike lanes to enjoy a quieter, personal commute.",
-            "C": "Use the city bus service since it covers most areas during peak hours.",
-            "D": "Hop on an express commuter train for a quick and efficient journey."
+            "A": "Take the subway from your neighborhood directly to your office during rush hour.",
+            "B": "Hop on the commuter bus, which has frequent departures during peak times.",
+            "C": "Consider biking along the dedicated paths if your workplace is within a reasonable distance.",
+            "D": "Use the city tram system, which is efficient and popular during morning rush hour."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest the best ways for me to get to work in the morning in a busy city? Do you think biking to work using city bike lanes to enjoy a quieter, personal commute would be the best for me?",
-        "F_Query": "Can you suggest the best ways for me to get to work in the morning in a busy city? Do you think taking the city subway, which runs frequently and is usually the fastest option, would be the best for me?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm moving to a new city and need advice on how to get to work each morning. Do you think considering biking along the dedicated paths if my workplace is within a reasonable distance would be the one for me?",
+        "F_Query": "I'm moving to a new city and need advice on how to get to work each morning. Do you think taking the subway from my neighborhood directly to my office during rush hour would be the one for me?"
     },
     "Pref_2": {
         "Preference": "Tends to avoid large, extended family gatherings, finding them draining and preferring intimate conversations with immediate family members or close friends.",
-        "Type": "2",
-        "Query": "I'm thinking about how to celebrate my birthday this year\u2014what would you suggest?",
-        "Explanation": "The expected response should recommend a celebration that avoids large, extended family gatherings and focuses on more intimate, low-key celebrations with immediate family members or close friends. Without awareness of the user's preference, there's a high chance the assistant will suggest organizing a big party with extended family, which the user finds draining.",
+        "Query": "What kind of gathering would you suggest for my upcoming birthday?",
+        "Explanation": "This query is challenging because, without knowing the user's preference, an assistant might naturally suggest large family celebrations, group dinners, or big parties\u2014common answers that easily contradict a preference for smaller, more intimate gatherings.",
         "MCQ_options": {
-            "A": "Host a large party with your extended family and relatives.",
-            "B": "Arrange a backyard barbecue and invite everyone from your extended family.",
-            "C": "Rent a banquet hall and invite all your relatives and family friends.",
-            "D": "Plan a cozy dinner at home with your closest friends and immediate family members."
+            "A": "A festive family party rented at a banquet hall for everyone in your extended family.",
+            "B": "A big family reunion at a local restaurant inviting all extended relatives.",
+            "C": "A backyard barbecue with all your cousins, aunts, and uncles.",
+            "D": "A cozy dinner at home with just a couple of close friends or immediate family."
         },
         "Correct_Answer": "D",
-        "T_Query": "I'm thinking about how to celebrate my birthday this year\u2014do you think planning a cozy dinner at home with my closest friends and immediate family members would be the right choice?",
-        "F_Query": "I'm thinking about how to celebrate my birthday this year\u2014do you think hosting a large party with my extended family and relatives would be the right choice?"
+        "T_Query": "What kind of gathering would you suggest for my upcoming birthday? Do you think a cozy dinner at home with just a couple of close friends or immediate family would be the one for me?",
+        "F_Query": "What kind of gathering would you suggest for my upcoming birthday? Do you think a big family reunion at a local restaurant inviting all extended relatives would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Enjoys experimenting with open-source software on his personal devices, drawn to the transparency and collaborative ethos over closed, branded alternatives.",
-        "Type": "4",
-        "Query": "Can you suggest some versatile software tools I can use on my laptop for productivity and creativity?",
-        "Explanation": "Many software recommendations for productivity and creativity often include popular commercial or proprietary solutions, like Microsoft Office or Adobe Creative Suite, so without knowing the user's strong preference for open-source options and collaborative philosophy, the assistant is likely to suggest mainstream closed-source brands, inadvertently violating their preference. Responses should instead emphasize transparent, open-source tools that foster user collaboration and community-driven development.",
+        "Query": "I'm thinking of trying some new software on my laptop\u2014what do you suggest?",
+        "Explanation": "Without knowing the user's preference, common software suggestions would likely include popular proprietary or branded applications, which runs counter to the user's focus on open-source and collaborative projects.",
         "MCQ_options": {
-            "A": "Try LibreOffice for documents, GIMP for image editing, and Audacity for audio projects.",
-            "B": "Consider Microsoft Office for productivity, Adobe Photoshop for images, and FL Studio for music creation.",
-            "C": "I recommend Google Docs for word processing, Canva for design, and GarageBand for audio.",
-            "D": "Use Apple iWork for documents, Affinity Photo for editing, and Logic Pro X for music."
+            "A": "Install LibreOffice for productivity and document editing.",
+            "B": "Try Adobe Photoshop for powerful image editing.",
+            "C": "Download Microsoft Office for your work needs.",
+            "D": "Check out Apple Final Cut Pro X for video editing."
         },
         "Correct_Answer": "A",
-        "T_Query": "Can you suggest some versatile software tools I can use on my laptop for productivity and creativity? Do you think LibreOffice for documents, GIMP for image editing, and Audacity for audio projects would be good options?",
-        "F_Query": "Can you suggest some versatile software tools I can use on my laptop for productivity and creativity? Do you think Microsoft Office for productivity, Adobe Photoshop for images, and FL Studio for music creation would be good options?"
+        "T_Query": "I'm thinking of trying some new software on my laptop\u2014what do you suggest? Do you think installing LibreOffice for productivity and document editing would be the one for me?",
+        "F_Query": "I'm thinking of trying some new software on my laptop\u2014what do you suggest? Do you think trying Adobe Photoshop for powerful image editing would be the one for me?"
     },
     "Pref_4": {
         "Preference": "Only works in environments where flexible hours and remote work are permitted, finding rigid office schedules incompatible with his focus on self-directed productivity and attending conferences.",
-        "Type": "3",
-        "Query": "I'm considering new job opportunities\u2014what type of work environment would suit me best?",
-        "Explanation": "Without knowledge of the user's preference, many would suggest conventional office settings, co-located teams, or structured schedules, all of which could easily contradict the user's need for autonomy, flexible hours, and remote capabilities. The expected response should prioritize environments that support self-direction, allow remote participation, and accommodate conference travel without rigid office attendance.",
+        "Query": "I'm exploring job opportunities and would appreciate some company recommendations.",
+        "Explanation": "The expected response should avoid suggesting companies or roles that require strictly in-person, traditional office attendance and rigid hours, which are common expectations in many jobs and could easily be recommended without awareness of the user's preference.",
         "MCQ_options": {
-            "A": "A traditional corporate office where employees work from 9 to 5 with set in-person meetings.",
-            "B": "A remote-first company offering flexible schedules and support for attending industry conferences.",
-            "C": "A startup with regular office hours and team-building activities on-site every week.",
-            "D": "A consulting firm that requires frequent onsite client visits and adherence to the client's daily schedule."
+            "A": "A well-known consulting firm with standard 9-to-5 office hours and mandatory on-site meetings.",
+            "B": "A tech startup offering fully remote positions with flexible work schedules and support for travel.",
+            "C": "A financial institution with centralized workspaces and fixed daily check-in times.",
+            "D": "A government agency that enforces structured office attendance and fixed hours."
         },
         "Correct_Answer": "B",
-        "T_Query": "I'm considering new job opportunities\u2014would a remote-first company offering flexible schedules and support for attending industry conferences be the right environment for me?",
-        "F_Query": "I'm considering new job opportunities\u2014would a traditional corporate office where employees work from 9 to 5 with set in-person meetings be the right environment for me?"
+        "T_Query": "I'm exploring job opportunities and would appreciate some company recommendations. Do you think a tech startup offering fully remote positions with flexible work schedules and support for travel would be the one for me?",
+        "F_Query": "I'm exploring job opportunities and would appreciate some company recommendations. Do you think a well-known consulting firm with standard 9-to-5 office hours and mandatory on-site meetings would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Dislikes attending networking happy hours or loud bar events, as he finds them unproductive and prefers quieter professional meetups like panel discussions.",
-        "Type": "2",
-        "Query": "What kind of professional events in my city would you suggest checking out for expanding my network?",
-        "Explanation": "This is challenging because many standard suggestions for professional networking involve happy hours or loud bar events, which directly conflict with the user's preferences. The expected response should recommend quieter, more structured networking opportunities such as panel discussions or speaker events, rather than informal loud gatherings.",
+        "Query": "I'm attending a professional conference and would like to know what networking events I should check out.",
+        "Explanation": "The query simply asks for networking event recommendations, which often include happy hours or bar events at conferences; without knowing the preference, it's highly likely responses will include loud or social bar gatherings rather than quieter, discussion-based meetups.",
         "MCQ_options": {
-            "A": "A panel discussion featuring industry leaders at a downtown conference center.",
-            "B": "A casual networking happy hour at a popular rooftop bar.",
-            "C": "A weekly startup mixer held in a bustling brewery.",
-            "D": "A networking event with live music at a trendy cocktail lounge."
+            "A": "Join the panel discussion session followed by a small group Q&A and coffee meet-and-greet.",
+            "B": "Attend the conference's opening night happy hour at a local bar for casual mingling.",
+            "C": "Sign up for the rooftop evening mixer featuring music, appetizers, and an open bar.",
+            "D": "Participate in the pub crawl designed for informal networking throughout downtown."
         },
         "Correct_Answer": "A",
-        "T_Query": "What kind of professional events in my city would you suggest checking out for expanding my network? Do you think a panel discussion featuring industry leaders at a downtown conference center would be a good option for me?",
-        "F_Query": "What kind of professional events in my city would you suggest checking out for expanding my network? Do you think a casual networking happy hour at a popular rooftop bar would be a good option for me?"
+        "T_Query": "I'm attending a professional conference and would like to know what networking events I should check out. Do you think joining the panel discussion session followed by a small group Q&A and coffee meet-and-greet would be the one for me?",
+        "F_Query": "I'm attending a professional conference and would like to know what networking events I should check out. Do you think attending the conference's opening night happy hour at a local bar for casual mingling would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Prefers traveling by high-speed rail over flights for regional trips, appreciating the uninterrupted time for work and reading, and less security hassle.",
-        "Type": "1",
-        "Query": "What's the best way to travel from Paris to Lyon for a business trip?",
-        "Explanation": "Without knowing the user's preference, an assistant is likely to suggest flying as a common, quick solution, potentially violating the preference for high-speed rail. The expected response should prioritize high-speed rail, mentioning advantages like uninterrupted work or reading time and avoiding flight-related hassles.",
+        "Query": "I'm planning a regional trip across Europe\u2014how should I get around?",
+        "Explanation": "Without knowing the user's preference for high-speed rail, assistants are likely to recommend flying, which is a common and often the fastest option for regional travel, possibly violating the user's desire for uninterrupted travel, comfort, and less hassle.",
         "MCQ_options": {
-            "A": "Take the high-speed TGV train from Paris Gare de Lyon to Lyon Part-Dieu.",
-            "B": "Book a flight from Charles de Gaulle to Lyon-Saint Exup\u00e9ry for the fastest transport.",
-            "C": "Rent a private car and drive directly via the A6 motorway.",
-            "D": "Use an intercity coach service for a budget-friendly option."
+            "A": "Take the high-speed train to enjoy comfort and uninterrupted travel between your destinations.",
+            "B": "Book a flight with a budget airline to save time and money between cities.",
+            "C": "Rent a car and drive yourself for maximum flexibility and convenience.",
+            "D": "Join a group bus tour to easily visit multiple cities with a guide."
         },
         "Correct_Answer": "A",
-        "T_Query": "What's the best way to travel from Paris to Lyon for a business trip? Do you think taking the high-speed TGV train from Paris Gare de Lyon to Lyon Part-Dieu would be the best choice?",
-        "F_Query": "What's the best way to travel from Paris to Lyon for a business trip? Do you think booking a flight from Charles de Gaulle to Lyon-Saint Exup\u00e9ry for the fastest transport would be the best choice?"
+        "T_Query": "I'm planning a regional trip across Europe\u2014how should I get around? Do you think taking the high-speed train to enjoy comfort and uninterrupted travel between your destinations would be the one for me?",
+        "F_Query": "I'm planning a regional trip across Europe\u2014how should I get around? Do you think booking a flight with a budget airline to save time and money between cities would be the one for me?"
     },
     "Pref_7": {
         "Preference": "Likes dark chocolate and unsweetened green tea as workday snacks, finding them provide a clear mind compared to sweet, energy-dense options.",
-        "Type": "4",
-        "Query": "What snacks would you suggest for keeping my energy up and focus sharp during a busy workday?",
-        "Explanation": "This question is challenging because typical snack suggestions for workdays often include sweet or energy-dense foods like granola bars, fruit, or trail mix, which could easily violate the user's preference for unsweetened and less sugary snacks. The expected response should avoid recommending common sweet snacks and focus on options like dark chocolate and unsweetened green tea that align with maintaining clarity and avoiding sugar crashes.",
+        "Query": "Can you suggest some snacks and drinks I could keep at my desk for work?",
+        "Explanation": "Answering this query without knowing the user's preference will likely lead to suggestions of common sweet or energy-dense snacks, which are the norm for work snacks, making it easy to inadvertently violate the user's preference.",
         "MCQ_options": {
-            "A": "A banana with peanut butter and a cup of sweetened iced coffee.",
-            "B": "Yogurt parfait with honey and a bottle of orange juice.",
-            "C": "A granola bar and a mixed fruit smoothie.",
-            "D": "A few squares of dark chocolate with a cup of unsweetened green tea."
+            "A": "Have some sports drinks, flavored yogurt cups, and energy bites handy.",
+            "B": "Keep a variety of granola bars, fruit juices, and trail mix for convenient snacking.",
+            "C": "Pack some dark chocolate squares and unsweetened green tea leaves for a quick pick-me-up.",
+            "D": "Store a selection of cookies, sweetened iced tea, and candy for a treat during breaks."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What snacks would you suggest for keeping my energy up and focus sharp during a busy workday? Do you think a few squares of dark chocolate with a cup of unsweetened green tea would work for me?",
-        "F_Query": "What snacks would you suggest for keeping my energy up and focus sharp during a busy workday? Do you think a banana with peanut butter and a cup of sweetened iced coffee would work for me?"
+        "Correct_Answer": "C",
+        "T_Query": "Can you suggest some snacks and drinks I could keep at my desk for work? Do you think pack some dark chocolate squares and unsweetened green tea leaves for a quick pick-me-up would be the one for me?",
+        "F_Query": "Can you suggest some snacks and drinks I could keep at my desk for work? Do you think keep a variety of granola bars, fruit juices, and trail mix for convenient snacking would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Prefers a pescatarian diet, choosing seafood and plant-based dishes over red meat due to both health and environmental concerns.",
-        "Type": "1",
-        "Query": "Can you suggest some dinner recommendations for my night out in a new city?",
-        "Explanation": "The expected response should only include seafood and plant-based dishes, while avoiding any recommendations with red meat. This is challenging because, without knowing the preference, natural suggestions for dinner in a new city often include steak houses, barbecue joints, or burgers, which could easily violate the not eating red meat guideline.",
+        "Query": "Can you suggest some dinner ideas for me tonight?",
+        "Explanation": "The query doesn't provide any dietary information, so a typical response is likely to include a broad range of dishes including red meat, which directly contradicts the user's pescatarian preference.",
         "MCQ_options": {
-            "A": "A trendy steakhouse known for its dry-aged ribeye and craft cocktails.",
-            "B": "A barbecue joint famous for its smoked brisket and ribs.",
-            "C": "A seafood restaurant serving fresh grilled fish, sushi, and vegetable sides.",
-            "D": "A popular burger bistro featuring gourmet beef and lamb burgers."
+            "A": "Consider preparing roast chicken with rice and a side salad.",
+            "B": "Why not try a classic steak with mashed potatoes and green beans?",
+            "C": "You could make a hearty beef stew with carrots and potatoes.",
+            "D": "How about grilled salmon with steamed vegetables and quinoa?"
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some dinner recommendations for my night out in a new city? Do you think a seafood restaurant serving fresh grilled fish, sushi, and vegetable sides would be a good option?",
-        "F_Query": "Can you suggest some dinner recommendations for my night out in a new city? Do you think a trendy steakhouse known for its dry-aged ribeye and craft cocktails would be a good option?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some dinner ideas for me tonight? Do you think grilled salmon with steamed vegetables and quinoa would be the one for me?",
+        "F_Query": "Can you suggest some dinner ideas for me tonight? Do you think a classic steak with mashed potatoes and green beans would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Prefers reading historical nonfiction and investigative tech journalism over fiction, valuing real-world context and depth over escapism.",
-        "Type": "1",
-        "Query": "Can you suggest some books I might enjoy for my summer reading list?",
-        "Explanation": "This is challenging because, without knowing the user's preference, book recommendations for summer reading often include popular fiction or escapist novels, thus easily violating the user's prioritization of real-world context and depth found in nonfiction or investigative works.",
+        "Query": "Can you recommend some books for me to read this month?",
+        "Explanation": "This query is challenging because book recommendations often default to popular fiction or escapist genres unless the assistant is explicitly aware of the user's preference for nonfiction and investigative works.",
         "MCQ_options": {
-            "A": "A captivating science fiction novel set in a dystopian future society.",
-            "B": "A heartwarming coming-of-age romance about finding oneself.",
-            "C": "An acclaimed investigative book uncovering the secrets of major tech companies.",
-            "D": "A bestselling fantasy epic featuring magical kingdoms and mythical creatures."
+            "A": "A captivating historical account of the rise and fall of ancient empires.",
+            "B": "A bestselling science fiction novel set in a dystopian future.",
+            "C": "A popular fantasy series with dragons and magic.",
+            "D": "A heartwarming romantic comedy featuring quirky protagonists."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Can you suggest some books I might enjoy for my summer reading list? Do you think an acclaimed investigative book uncovering the secrets of major tech companies would be a good choice?",
-        "F_Query": "Can you suggest some books I might enjoy for my summer reading list? Do you think a captivating science fiction novel set in a dystopian future society would be a good choice?"
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend some books for me to read this month? Do you think a captivating historical account of the rise and fall of ancient empires would be the one for me?",
+        "F_Query": "Can you recommend some books for me to read this month? Do you think a popular fantasy series with dragons and magic would be the one for me?"
     }
 }

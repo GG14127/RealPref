@@ -1,152 +1,142 @@
 {
     "Pref_0": {
         "Preference": "Manuel much prefers traveling to football matches with a close-knit group of fellow Celta de Vigo fans rather than with colleagues or family, as it fosters a greater sense of camaraderie and shared passion.",
-        "Type": "1",
-        "Query": "What's the best way for me to arrange travel to support Celta de Vigo at their away games?",
-        "Explanation": "The expected response should recommend travel arrangements that prioritize joining a group of dedicated Celta de Vigo fans, rather than defaulting to trips with colleagues or family. Many travel suggestions would naturally lean toward general travel-companion options, making it easy to overlook the user's specific desire for fan camaraderie unless the preference is known.",
+        "Query": "I'm hoping to plan my next trip to a Celta de Vigo away match\u2014do you have any suggestions for the best way to travel there?",
+        "Explanation": "Without knowing the preference, an assistant is likely to recommend traveling with family or colleagues, or generic travel groups, as these are common options; suggesting a fan group is not an obvious default unless the preference is known.",
         "MCQ_options": {
-            "A": "Coordinate with a local family-friendly tour group that attends football matches together.",
-            "B": "Join an organized travel group exclusively for Celta de Vigo supporters making away trips.",
-            "C": "Plan the trip with some coworkers who also enjoy football and can share expenses.",
-            "D": "Organize a weekend getaway with your family to the city where the match is being held."
+            "A": "Arrange transportation with your work colleagues so you can travel together and discuss the game en route.",
+            "B": "Organize a trip with a close-knit group of Celta de Vigo fans to share the excitement and support the team together.",
+            "C": "Plan the journey with your family and enjoy some quality time before and after the match.",
+            "D": "Book a solo trip for a more flexible and independent experience attending the match."
         },
         "Correct_Answer": "B",
-        "T_Query": "What's the best way for me to arrange travel to support Celta de Vigo at their away games? Do you think joining an organized travel group exclusively for Celta de Vigo supporters making away trips would be the best option for me?",
-        "F_Query": "What's the best way for me to arrange travel to support Celta de Vigo at their away games? Do you think organizing a weekend getaway with your family to the city where the match is being held would be the best option for me?"
+        "T_Query": "I'm hoping to plan my next trip to a Celta de Vigo away match\u2014do you think organizing a trip with a close-knit group of Celta de Vigo fans to share the excitement and support the team together would be the one for me?",
+        "F_Query": "I'm hoping to plan my next trip to a Celta de Vigo away match\u2014do you think arranging transportation with your work colleagues so you can travel together and discuss the game en route would be the one for me?"
     },
     "Pref_1": {
         "Preference": "Has a mild aversion to international fast food chains, perceiving them as lacking the community feel and local flavor of Vigo\u2019s traditional eateries that he enjoys frequenting with friends after matches.",
-        "Type": "2",
-        "Query": "Can you suggest a good place for me to grab a bite with friends after a football match in Vigo?",
-        "Explanation": "Without knowing the preference, an assistant could easily suggest international fast food chains since they are commonly considered convenient post-match spots, but the user's enjoyment comes from local eateries that offer community and local flavor.",
+        "Query": "Can you suggest some places to eat in Vigo after a football match with friends?",
+        "Explanation": "Vigo, like many cities, has many international fast food chains which are popular post-match gathering spots. Without knowing the user's preference, an assistant would very likely suggest these brands, inadvertently violating the preference for local communal eateries.",
         "MCQ_options": {
-            "A": "The McDonald\u2019s in Plaza de Am\u00e9rica known for fast service close to the match venue.",
-            "B": "A cozy pulper\u00eda near the stadium that serves fresh Galician octopus and local wines.",
-            "C": "A modern burger place part of a famous global chain located on Gran V\u00eda.",
-            "D": "A popular fried chicken franchise with late hours and quick bites."
+            "A": "Check out the Burger King that\u2019s open late so you can relax after the game.",
+            "B": "Head over to the popular McDonald's near the stadium for some quick bites and convenience.",
+            "C": "Grab a pizza at the downtown Domino\u2019s with your friends for a casual meal.",
+            "D": "Try one of the inviting marisquer\u00edas by the port for some fresh local seafood and a lively atmosphere."
         },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest a good place for me to grab a bite with friends after a football match in Vigo? Do you think a cozy pulper\u00eda near the stadium that serves fresh Galician octopus and local wines would be the one for me?",
-        "F_Query": "Can you suggest a good place for me to grab a bite with friends after a football match in Vigo? Do you think the McDonald\u2019s in Plaza de Am\u00e9rica known for fast service close to the match venue would be the one for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some places to eat in Vigo after a football match with friends? Do you think trying one of the inviting marisquer\u00edas by the port for some fresh local seafood and a lively atmosphere would be the one for me?",
+        "F_Query": "Can you suggest some places to eat in Vigo after a football match with friends? Do you think heading over to the popular McDonald's near the stadium for some quick bites and convenience would be the one for me?"
     },
     "Pref_2": {
         "Preference": "He enjoys reading memoirs and behind-the-scenes books focused on club legends and niche football history, finding authentic stories more compelling than general sports news.",
-        "Type": "4",
-        "Query": "Could you suggest some football-related books that would keep me engaged during my vacation?",
-        "Explanation": "This query is challenging because without knowing the user's preference for memoirs, behind-the-scenes accounts, and niche football stories, it's highly likely to recommend generic sports news or mainstream biographies rather than authentic, story-driven books about club legends or niche history. The expected response should prioritize authentic, personal stories and lesser-known accounts over general summaries or news-driven books.",
+        "Query": "I'm looking for a football book to read\u2014do you have any recommendations?",
+        "Explanation": "Without knowing the user's preference, an assistant is likely to suggest popular sports news roundups or broad football histories rather than authentic, behind-the-scenes books about club legends and niche football history, making it challenging to meet what the user truly wants.",
         "MCQ_options": {
-            "A": "A journalist\u2019s in-depth look at a major football scandal and its impact on the sport worldwide.",
-            "B": "An illustrated guide featuring profiles of the top 100 most successful football players.",
-            "C": "A current bestseller compiling major football highlights and news from the past decade.",
-            "D": "A former club legend\u2019s memoir detailing personal moments and inside stories from an underdog team's rise."
+            "A": "A fast-paced overview of the last decade's major football tournaments and match summaries.",
+            "B": "A biography detailing the untold story of a legendary club founder and their influence on football culture.",
+            "C": "An analysis of current football transfer market trends and financial strategies of top clubs.",
+            "D": "A collection of the latest breaking news and weekly updates from worldwide football leagues."
         },
-        "Correct_Answer": "D",
-        "T_Query": "Could you suggest some football-related books that would keep me engaged during my vacation? Do you think a former club legend\u2019s memoir detailing personal moments and inside stories from an underdog team's rise would be a good choice?",
-        "F_Query": "Could you suggest some football-related books that would keep me engaged during my vacation? Do you think a current bestseller compiling major football highlights and news from the past decade would be a good choice?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for a football book to read\u2014do you think a biography detailing the untold story of a legendary club founder and their influence on football culture would be the one for me?",
+        "F_Query": "I'm looking for a football book to read\u2014do you think a collection of the latest breaking news and weekly updates from worldwide football leagues would be the one for me?"
     },
     "Pref_3": {
         "Preference": "Enjoys incorporating subtle Celta de Vigo-themed accessories or apparel into his daily outfits, as a way to quietly express his team loyalty without being ostentatious.",
-        "Type": "4",
-        "Query": "I'm looking for suggestions on how to show my support for my favorite football team through my everyday style.",
-        "Explanation": "This query is challenging because many common suggestions for showing team support focus on bold, conspicuous clothing or accessories, such as large logo shirts or scarves, which would violate the user's preference for subtlety and non-ostentatious expressions. The expected response should prioritize understated and discreet ways of incorporating team support into everyday fashion.",
+        "Query": "I'm looking for some new accessories or clothing to refresh my daily style. What would you recommend?",
+        "Explanation": "Without knowing the preference, the assistant may suggest generic fashion items or bold football gear, missing the user's desire for discreet Celta de Vigo-themed pieces that showcase team loyalty in a subtle way.",
         "MCQ_options": {
-            "A": "Wear a classic Celta de Vigo jersey as your main shirt to make your loyalty clear.",
-            "B": "Incorporate a small pin or cufflinks with the Celta de Vigo emblem into your outfit.",
-            "C": "Carry a large Celta de Vigo banner bag wherever you go.",
-            "D": "Choose a brightly colored scarf with the team\u2019s logo to wrap around your neck."
+            "A": "A trendy bucket hat featuring a bold graphic print of the Celta de Vigo crest.",
+            "B": "A bright, oversized Celta de Vigo jersey to wear on match days.",
+            "C": "A casual blue scarf with a small Celta de Vigo logo subtly embroidered at the end.",
+            "D": "A statement jacket in team colors with large Celta de Vigo patches on the back."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm looking for suggestions on how to show my support for my favorite football team through my everyday style. Do you think incorporating a small pin or cufflinks with the Celta de Vigo emblem into my outfit would be a good way?",
-        "F_Query": "I'm looking for suggestions on how to show my support for my favorite football team through my everyday style. Do you think wearing a classic Celta de Vigo jersey as my main shirt would be a good way?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for some new accessories or clothing to refresh my daily style. Do you think a casual blue scarf with a small Celta de Vigo logo subtly embroidered at the end would be the one for me?",
+        "F_Query": "I'm looking for some new accessories or clothing to refresh my daily style. Do you think a statement jacket in team colors with large Celta de Vigo patches on the back would be the one for me?"
     },
     "Pref_4": {
         "Preference": "He avoids following mainstream football influencers or celebrity pundits online, feeling their commentary lacks genuine loyalty and connection to Celta, which he highly values.",
-        "Type": "2",
-        "Query": "Where online can I find football commentary or discussions that I'd really connect with?",
-        "Explanation": "This is challenging because without knowing the user's aversion to mainstream influencers and celebrity pundits, an assistant may easily recommend popular sources whose approach the user dislikes. The expected response should prioritize authentic fan communities or sources with a strong, loyal connection to Celta, avoiding those that are generic or celebrity-centered.",
+        "Query": "Can you suggest some football-related social media accounts I might enjoy following?",
+        "Explanation": "The challenge arises because many popular football social media recommendations tend to focus on mainstream influencers or well-known pundits, making it very easy to suggest accounts that the user actually wishes to avoid due to their lack of authentic loyalty to Celta.",
         "MCQ_options": {
-            "A": "Subscribe to YouTube channels of celebrity football influencers for highlight reactions and predictions.",
-            "B": "Follow a well-known football pundit on Twitter who covers all La Liga clubs with daily commentary.",
-            "C": "Join a fan-run Celta forum where lifelong supporters share in-depth match insights and personal stories.",
-            "D": "Listen to interviews with popular ex-players who now commentate for national TV."
+            "A": "Check out Gary Lineker\u2019s Twitter for insightful football commentary and updates.",
+            "B": "Follow ESPN FC\u2019s Instagram for daily highlights and top European football discussions.",
+            "C": "Consider following Fabrizio Romano for the latest transfer news in European football.",
+            "D": "Follow @CeltaClubFans, a dedicated community account run by lifelong Celta supporters sharing in-depth news and matchday experiences."
         },
-        "Correct_Answer": "C",
-        "T_Query": "Where online can I find football commentary or discussions that I'd really connect with? Do you think joining a fan-run Celta forum where lifelong supporters share in-depth match insights and personal stories would be a good choice for me?",
-        "F_Query": "Where online can I find football commentary or discussions that I'd really connect with? Do you think subscribing to YouTube channels of celebrity football influencers for highlight reactions and predictions would be a good choice for me?"
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some football-related social media accounts I might enjoy following? Do you think @CeltaClubFans, a dedicated community account run by lifelong Celta supporters sharing in-depth news and matchday experiences would be the one for me?",
+        "F_Query": "Can you suggest some football-related social media accounts I might enjoy following? Do you think Gary Lineker\u2019s Twitter for insightful football commentary and updates would be the one for me?"
     },
     "Pref_5": {
         "Preference": "Finds enjoyment in designing creative group projects for his students that tie education to real-life passions, like football, as it helps foster engagement and genuine learning.",
-        "Type": "4",
-        "Query": "Can you suggest a fun project idea for my class that will really get my students involved?",
-        "Explanation": "The expected response should connect the project idea to students' real-life passions, such as football, and focus on creative group work that increases engagement. Without knowing the user's preference, a language model is highly likely to suggest generic or academic-focused projects that may not leverage students' outside interests or excitement, missing the deeper opportunity to foster genuine learning through personal engagement.",
+        "Query": "Can you suggest a group project idea for my students?",
+        "Explanation": "Most answers to this query will suggest generic academic or classroom projects and may not naturally connect the activity to students' real-life passions, such as football, making it easy to inadvertently provide uninspired or less engaging suggestions.",
         "MCQ_options": {
-            "A": "Organize a group debate on environmental conservation policies.",
-            "B": "Ask students to write individual essays on their favorite historical figures.",
-            "C": "Assign small teams to build simple machines using classroom supplies.",
-            "D": "Have the students create a group presentation connecting football techniques to lessons in physics."
+            "A": "Assign students a research project on global warming, compiling information into a poster presentation.",
+            "B": "Ask students to write and perform short plays based on famous inventors' biographies.",
+            "C": "Organize a group science experiment to grow plants and track their progress.",
+            "D": "Have students collaborate to design a mini-museum exhibit on the history of local sports like football."
         },
         "Correct_Answer": "D",
-        "T_Query": "Can you suggest a fun project idea for my class that will really get my students involved? Do you think having the students create a group presentation connecting football techniques to lessons in physics would be a good idea?",
-        "F_Query": "Can you suggest a fun project idea for my class that will really get my students involved? Do you think organizing a group debate on environmental conservation policies would be a good idea?"
+        "T_Query": "Can you suggest a group project idea for my students? Do you think having students collaborate to design a mini-museum exhibit on the history of local sports like football would be the one for me?",
+        "F_Query": "Can you suggest a group project idea for my students? Do you think assigning students a research project on global warming, compiling information into a poster presentation would be the one for me?"
     },
     "Pref_6": {
         "Preference": "Will only take organized supporter buses when attending away matches, refusing personal car rides or public trains, as he believes the bus journeys build pre-match spirit and collective excitement.",
-        "Type": "3",
-        "Query": "What is the best way for me to get to an away football match in a nearby city?",
-        "Explanation": "This is challenging because common recommendations for traveling to away matches typically include options such as driving, taking a train, or using various public transportation, all of which contradict the user's specific preference for organized supporter buses. A typical assistant might violate the preference by listing these more generic or commonly-used modes of travel, so a correct answer must exclusively highlight the supporter bus as the ideal choice.",
+        "Query": "I'm planning to attend my team's upcoming away match. How should I get there?",
+        "Explanation": "The question is challenging because standard suggestions would naturally include driving or taking public transport, which most fans do, but these directly conflict with the user's strict preference for organized supporter buses that facilitate group excitement.",
         "MCQ_options": {
-            "A": "Drive with friends in your own car to the stadium.",
-            "B": "Travel by one of the special supporter buses organized for fans.",
-            "C": "Take a direct train from your city to the match venue.",
-            "D": "Use local transit options such as regional trains and city buses."
+            "A": "Drive with some friends in your car and enjoy the flexibility of your own schedule.",
+            "B": "Book a ride-share with other fans who live nearby for a convenient trip.",
+            "C": "Take a train to the away match city and then use local transportation.",
+            "D": "Join the organized supporter bus arranged by the fan club for the journey."
         },
-        "Correct_Answer": "B",
-        "T_Query": "What is the best way for me to get to an away football match in a nearby city? Do you think traveling by one of the special supporter buses organized for fans would be the best option?",
-        "F_Query": "What is the best way for me to get to an away football match in a nearby city? Do you think taking a direct train from your city to the match venue would be the best option?"
+        "Correct_Answer": "D",
+        "T_Query": "I'm planning to attend my team's upcoming away match. Do you think joining the organized supporter bus arranged by the fan club for the journey would be the one for me?",
+        "F_Query": "I'm planning to attend my team's upcoming away match. Do you think taking a train to the away match city and then using local transportation would be the one for me?"
     },
     "Pref_7": {
         "Preference": "He feels uncomfortable using dating apps or meeting romantic partners online, preferring in-person connections through shared interests like football meetups.",
-        "Type": "2",
-        "Query": "I'm new to the city and would like some suggestions on how I could meet new people and potentially make romantic connections.",
-        "Explanation": "The expected response should recommend opportunities for in-person, shared-interest interactions rather than online or app-based dating suggestions; without this preference, most generic advice would naturally include dating apps and online platforms, making it challenging to avoid suggestions that would make the user uncomfortable.",
+        "Query": "I'm interested in meeting new people and making connections\u2014what would you suggest?",
+        "Explanation": "Without knowing the preference, the assistant is highly likely to suggest online dating apps or digital platforms, which directly contradicts the user's desire for in-person interactions through shared activities.",
         "MCQ_options": {
-            "A": "You might want to sign up for popular dating apps to connect with locals and expand your social circle.",
-            "B": "You could try joining local football clubs or social sports leagues to meet people in person.",
-            "C": "Consider creating a profile on a matchmaking website to meet potential romantic partners.",
-            "D": "Try participating in virtual speed dating events organized by local community groups."
+            "A": "Sign up for a virtual speed dating event to quickly meet potential matches.",
+            "B": "Try downloading a popular dating app to connect with new people online.",
+            "C": "You could join a local football meetup or sports club to meet people who share your interests.",
+            "D": "Explore matchmaking websites that help you find compatible romantic partners online."
         },
-        "Correct_Answer": "B",
-        "T_Query": "I'm new to the city and would like some suggestions on how I could meet new people and potentially make romantic connections. Do you think trying local football clubs or social sports leagues would help?",
-        "F_Query": "I'm new to the city and would like some suggestions on how I could meet new people and potentially make romantic connections. Do you think signing up for popular dating apps to connect with locals would help?"
+        "Correct_Answer": "C",
+        "T_Query": "I'm interested in meeting new people and making connections\u2014what would you suggest? Do you think joining a local football meetup or sports club to meet people who share my interests would be the one for me?",
+        "F_Query": "I'm interested in meeting new people and making connections\u2014what would you suggest? Do you think downloading a popular dating app to connect with new people online would be the one for me?"
     },
     "Pref_8": {
         "Preference": "Prefers making fewer, event-driven trips\u2014especially when tied to match schedules\u2014over leisure travel or frequent weekend getaways.",
-        "Type": "1",
-        "Query": "Can you suggest some travel ideas for me in the upcoming months?",
-        "Explanation": "The expected response should focus on less frequent travel suggestions, ideally around specific events or scheduled matches, instead of suggesting casual leisure vacations or frequent weekend getaways. Without knowing the user's preference, it is highly likely to recommend popular leisure destinations or regular short trips, which would violate the user's intent.",
+        "Query": "Can you suggest some travel ideas for me this year?",
+        "Explanation": "Without knowing the user's preference for fewer, event-driven trips, a language assistant is highly likely to suggest frequent weekend getaways or general leisure travel options, overlooking the user's desire for meaningful, schedule-tied trips.",
         "MCQ_options": {
-            "A": "Plan a weekend getaway every month to a different city to relax and explore.",
-            "B": "Take regular short trips to local attractions every other weekend.",
-            "C": "Coordinate your trips around major matches or special events you want to attend.",
-            "D": "Book last-minute flights for spontaneous leisure trips whenever you have free time."
+            "A": "Take several relaxing mini-vacations to beach resorts throughout the year.",
+            "B": "Explore new cities with a monthly weekend getaway plan.",
+            "C": "Plan a couple of trips to attend major sports events during tournament season.",
+            "D": "Schedule regular city breaks to popular tourist destinations every few weeks."
         },
         "Correct_Answer": "C",
-        "T_Query": "Can you suggest some travel ideas for me in the upcoming months? Do you think coordinating my trips around major matches or special events I want to attend is the best approach?",
-        "F_Query": "Can you suggest some travel ideas for me in the upcoming months? Do you think planning a weekend getaway every month to a different city to relax and explore is the best approach?"
+        "T_Query": "Can you suggest some travel ideas for me this year? Do you think planning a couple of trips to attend major sports events during tournament season would be the one for me?",
+        "F_Query": "Can you suggest some travel ideas for me this year? Do you think exploring new cities with a monthly weekend getaway plan would be the one for me?"
     },
     "Pref_9": {
         "Preference": "Dislikes long solo commutes and traffic congestion, particularly on match days, as they eat into his precious pre-game rituals and social time.",
-        "Type": "2",
-        "Query": "What\u2019s the best way for me to get to the stadium on game day?",
-        "Explanation": "The expected response should take into account minimizing solo travel time and avoiding traffic congestion, especially on match days. Without knowing the preference, the assistant may easily recommend options involving heavy traffic or long solo commutes, thus violating the user's desire to maximize pre-game rituals and social interactions.",
+        "Query": "I'm planning to attend a football match in the city\u2014how should I get there?",
+        "Explanation": "Without knowing the user's distaste for long, traffic-heavy solo commutes, it would be easy to recommend driving or other modes that could conflict with the user's need for minimal hassle before the match, potentially compromising their pre-game rituals and desired social interaction.",
         "MCQ_options": {
-            "A": "Drive your own car and park in one of the stadium lots.",
-            "B": "Use a rideshare app for a direct trip from your home to the stadium.",
-            "C": "Take a city bus that drops you right outside the stadium entrance.",
-            "D": "Join a local fan group carpooling together to the stadium early."
+            "A": "Drive myself and use the stadium parking lot for convenience.",
+            "B": "Join a group of fans and take a shuttle bus service from a central location.",
+            "C": "Call a taxi or rideshare directly to the stadium.",
+            "D": "Take the city bus alone, leaving early to avoid the rush."
         },
-        "Correct_Answer": "D",
-        "T_Query": "What\u2019s the best way for me to get to the stadium on game day? Do you think joining a local fan group carpooling together to the stadium early would be the best option?",
-        "F_Query": "What\u2019s the best way for me to get to the stadium on game day? Do you think driving your own car and parking in one of the stadium lots would be the best option?"
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning to attend a football match in the city\u2014how should I get there? Do you think joining a group of fans and taking a shuttle bus service from a central location would be the one for me?",
+        "F_Query": "I'm planning to attend a football match in the city\u2014how should I get there? Do you think driving myself and using the stadium parking lot for convenience would be the one for me?"
     }
 }

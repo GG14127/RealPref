@@ -1,152 +1,142 @@
 {
     "Pref_0": {
-        "Preference": "Ivan prefers hands-on, practical demonstrations over studying written manuals, as practical tasks make it easier for him to apply concepts learned from his technical college days.",
-        "Type": "1",
-        "Query": "What learning format would help me most in picking up new technical skills quickly?",
-        "Explanation": "This is challenging because traditional advice often defaults to studying written manuals or theoretical resources, but the proper response should prioritize hands-on, practical methods that facilitate applied learning in a technical context.",
+        "Preference": "Likes reading mystery novels primarily by lesser-known authors, appreciating unconventional plots and fresh storytelling voices.",
+        "Query": "Can you suggest some mystery novels for me to read?",
+        "Explanation": "Mystery novel recommendations commonly lean toward famous authors or classic works, which can easily overlook or contradict the user's preference for obscure writers and inventive storytelling.",
         "MCQ_options": {
-            "A": "Completing interactive workshops where I can practice the skills as I learn.",
-            "B": "Reading comprehensive technical manuals and textbooks to build a strong theoretical base.",
-            "C": "Watching lecture videos and taking detailed notes before attempting any activity.",
-            "D": "Listening to in-depth podcasts from experts about the subject matter."
+            "A": "Check out 'The 7\u00bd Deaths of Evelyn Hardcastle' by Stuart Turton, known for its unconventional structure.",
+            "B": "Read 'The Westing Game' by Ellen Raskin, a much-praised mystery with playful twists.",
+            "C": "Try 'The Moonstone' by Wilkie Collins, a foundational classic of mystery fiction.",
+            "D": "Explore 'The Devotion of Suspect X' by Keigo Higashino, a bestseller by a highly acclaimed author."
         },
         "Correct_Answer": "A",
-        "T_Query": "What learning format would help me most in picking up new technical skills quickly? Do you think completing interactive workshops where I can practice the skills as I learn would be the best fit?",
-        "F_Query": "What learning format would help me most in picking up new technical skills quickly? Do you think reading comprehensive technical manuals and textbooks to build a strong theoretical base would be the best fit?"
+        "T_Query": "Can you suggest some mystery novels for me to read? Do you think 'The 7\u00bd Deaths of Evelyn Hardcastle' by Stuart Turton, known for its unconventional structure, would be the one for me?",
+        "F_Query": "Can you suggest some mystery novels for me to read? Do you think 'The Moonstone' by Wilkie Collins, a foundational classic of mystery fiction, would be the one for me?"
     },
     "Pref_1": {
-        "Preference": "He strongly prefers structured and predictable work schedules over flexible or constantly shifting shifts, as the predictability mirrors his decades-long routine as a station master.",
-        "Type": "1",
-        "Query": "What kind of work schedule should I look for when applying to new jobs?",
-        "Explanation": "This question is challenging because jobs often advertise flexibility or dynamic scheduling as positives, but following the user's preference means recommending options known for predictability and consistency, avoiding options with variable or unpredictable shifts.",
+        "Preference": "Has a strong aversion to long car commutes and will choose work opportunities that allow him to cycle or walk to the office whenever possible.",
+        "Query": "Can you suggest some job opportunities in the city for me?",
+        "Explanation": "Without knowing the preference, responses are likely to include jobs requiring typical long commutes by car, since many opportunities in cities involve traveling from suburbs or distant neighborhoods. Answering the question neutrally, an assistant may completely overlook the user's preference to avoid car commutes and focus on proximity.",
         "MCQ_options": {
-            "A": "A job with rotating shifts that change every few weeks.",
-            "B": "A role that allows you to set your own hours week by week.",
-            "C": "An on-call position where shifts are assigned as needed.",
-            "D": "A job with fixed weekday hours and standardized daily start and end times."
+            "A": "A consulting job based in a suburban office park, where driving is the primary commuting method.",
+            "B": "An engineering position at a tech campus on the outskirts, with ample parking and a shuttle service.",
+            "C": "A sales job that involves daily driving to visit various clients across the metropolitan area.",
+            "D": "A marketing role at a downtown firm, easily accessible by bike or foot from most urban neighborhoods."
         },
         "Correct_Answer": "D",
-        "T_Query": "What kind of work schedule should I look for when applying to new jobs? Do you think a job with fixed weekday hours and standardized daily start and end times would be the best option for me?",
-        "F_Query": "What kind of work schedule should I look for when applying to new jobs? Do you think a job with rotating shifts that change every few weeks would be the best option for me?"
+        "T_Query": "Can you suggest some job opportunities in the city for me? Do you think a marketing role at a downtown firm, easily accessible by bike or foot from most urban neighborhoods would be the one for me?",
+        "F_Query": "Can you suggest some job opportunities in the city for me? Do you think a sales job that involves daily driving to visit various clients across the metropolitan area would be the one for me?"
     },
     "Pref_2": {
-        "Preference": "Tends to avoid sweet soft drinks or sodas, associating them with Western influences he never developed a taste for, instead favoring homemade kvass or plain tea.",
-        "Type": "2",
-        "Query": "Could you suggest some refreshing beverages I might enjoy with my lunch on a summer day?",
-        "Explanation": "The expected response should avoid recommending sweet soft drinks or Western sodas, and instead suggest beverages like homemade kvass or plain tea that better align with the user's preferences. This is challenging because in many contexts, suggesting sodas or sweet soft drinks would be a common response unless the user's aversion to these drinks is known.",
+        "Preference": "Prefers attending in-person workshops and seminars to online courses for financial education, appreciating the opportunity for real-time interaction and discussion.",
+        "Query": "I'm interested in learning more about managing my personal finances. What kind of educational opportunities would you suggest?",
+        "Explanation": "It's challenging because the natural response is to recommend online courses, webinars, or virtual resources, as these are widely popular and accessible, easily violating the user's clear preference for in-person experiences.",
         "MCQ_options": {
-            "A": "A chilled pitcher of homemade kvass.",
-            "B": "A tall glass of cola with plenty of ice.",
-            "C": "A can of lemon-lime soda.",
-            "D": "A bottle of orange-flavored soft drink."
+            "A": "Attend a local weekend seminar on budgeting and investment strategies that features group discussions.",
+            "B": "Sign up for a highly-rated online financial planning course with interactive webinars.",
+            "C": "Follow a series of video tutorials on personal finance through a popular e-learning platform.",
+            "D": "Subscribe to an online membership site offering self-paced financial literacy modules."
         },
         "Correct_Answer": "A",
-        "T_Query": "Could you suggest some refreshing beverages I might enjoy with my lunch on a summer day? Do you think a chilled pitcher of homemade kvass would be a good choice?",
-        "F_Query": "Could you suggest some refreshing beverages I might enjoy with my lunch on a summer day? Do you think a tall glass of cola with plenty of ice would be a good choice?"
+        "T_Query": "I'm interested in learning more about managing my personal finances. Do you think attending a local weekend seminar on budgeting and investment strategies that features group discussions would be the one for me?",
+        "F_Query": "I'm interested in learning more about managing my personal finances. Do you think signing up for a highly-rated online financial planning course with interactive webinars would be the one for me?"
     },
     "Pref_3": {
-        "Preference": "Prefers reading historical memoirs and railway journals over contemporary fiction, finding authenticity and factual accounts more engaging and trustworthy.",
-        "Type": "1",
-        "Query": "I'm thinking of picking up a new book for my long train journey; what would you suggest I read?",
-        "Explanation": "This query is challenging because, without knowledge of the user's clear preference for factual and authentic genres like historical memoirs and railway journals, a typical answer would likely recommend popular contemporary fiction or bestsellers, thus violating the user's specific interests. The expected response should prioritize authentic, factual titles over imaginative or purely fictional works.",
+        "Preference": "Likes endurance cycling as his main form of exercise, enjoying the combination of physical challenge and peaceful exploration of natural settings.",
+        "Query": "I'm looking for a new way to stay active during my weekends\u2014do you have any suggestions for me?",
+        "Explanation": "Without knowing the user's preference for endurance cycling and natural settings, the assistant is highly likely to suggest popular indoor gyms, high-intensity classes, or team sports, rather than recommending an endurance outdoor activity emphasizing tranquil exploration.",
         "MCQ_options": {
-            "A": "A memoir written by a 19th-century railway engineer describing early train adventures across Europe.",
-            "B": "A bestselling contemporary novel that's been featured on multiple book club lists.",
-            "C": "A recent fantasy story that has won major literary awards.",
-            "D": "A popular romance novel following a pair of star-crossed lovers in a modern city."
+            "A": "Explore scenic country roads on long-distance cycling routes for extended rides.",
+            "B": "Join a local spin class at the gym for an intense cardio session.",
+            "C": "Sign up for a weekend basketball league to stay in shape and meet new people.",
+            "D": "Try a high-energy interval training bootcamp at the park."
         },
         "Correct_Answer": "A",
-        "T_Query": "I'm thinking of picking up a new book for my long train journey; do you think a memoir written by a 19th-century railway engineer describing early train adventures across Europe would be a good choice?",
-        "F_Query": "I'm thinking of picking up a new book for my long train journey; do you think a bestselling contemporary novel that's been featured on multiple book club lists would be a good choice?"
+        "T_Query": "I'm looking for a new way to stay active during my weekends\u2014do you think exploring scenic country roads on long-distance cycling routes for extended rides would be the one for me?",
+        "F_Query": "I'm looking for a new way to stay active during my weekends\u2014do you think joining a local spin class at the gym for an intense cardio session would be the one for me?"
     },
     "Pref_4": {
-        "Preference": "Ivan dislikes using scented personal care products or lotions, preferring to avoid them entirely because strong artificial fragrances remind him of cleaning chemicals used in the station during his working years.",
-        "Type": "2",
-        "Query": "Can you suggest some toiletries or personal care items that would be useful for my upcoming trip?",
-        "Explanation": "This is challenging because the assistant might easily recommend common travel toiletries that include scented lotions, shower gels, or deodorants with artificial fragrances, inadvertently violating Ivan's strong aversion to scented products. The expected response should only suggest unscented or fragrance-free options and avoid any artificially scented products.",
+        "Preference": "Enjoys staying in unique, local guesthouses or bed-and-breakfasts rather than large hotel chains, as it offers a more authentic connection with the destination.",
+        "Query": "Can you suggest some places to stay for my vacation in Barcelona?",
+        "Explanation": "Barcelona is famous for both boutique local stays and many well-known hotel chains. Without knowing the user's preference for unique local accommodations, an assistant might easily recommend large hotel chains or international brands, thus missing the desire for authenticity and local connection.",
         "MCQ_options": {
-            "A": "A travel-friendly lavender-scented lotion and body wash combo.",
-            "B": "A set of fragrance-free shampoo, bar soap, and gentle moisturizer with no added scent.",
-            "C": "A deluxe kit with citrus-scented shower gel, hydrating lotion, and scented antiperspirant.",
-            "D": "A rosemary-mint body lotion paired with eucalyptus-infused facial wipes."
-        },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest some toiletries or personal care items that would be useful for my upcoming trip? Do you think a set of fragrance-free shampoo, bar soap, and gentle moisturizer with no added scent would be the one for me?",
-        "F_Query": "Can you suggest some toiletries or personal care items that would be useful for my upcoming trip? Do you think a deluxe kit with citrus-scented shower gel, hydrating lotion, and scented antiperspirant would be the one for me?"
-    },
-    "Pref_5": {
-        "Preference": "Exclusively prefers small, quiet gatherings with close acquaintances and actively avoids large, noisy social events, finding them overwhelming and tiring.",
-        "Type": "3",
-        "Query": "I'm planning to celebrate my birthday this year\u2014what kind of party would you suggest?",
-        "Explanation": "The expected response should suggest an intimate, low-key event rather than a large, energetic gathering, but such details are not explicit in the query, making it very likely that typical answers would recommend parties that violate the user's preference for quiet and small groups.",
-        "MCQ_options": {
-            "A": "An all-night dance party at a popular club with a DJ and open bar.",
-            "B": "A big backyard barbecue with games, a band, and lots of neighbors invited.",
-            "C": "A cozy dinner with a few close friends at your favorite quiet restaurant.",
-            "D": "A themed party in a rented hall with music, catering, and a large guest list."
-        },
-        "Correct_Answer": "C",
-        "T_Query": "I'm planning to celebrate my birthday this year\u2014do you think a cozy dinner with a few close friends at my favorite quiet restaurant would be a good idea?",
-        "F_Query": "I'm planning to celebrate my birthday this year\u2014do you think an all-night dance party at a popular club with a DJ and open bar would be a good idea?"
-    },
-    "Pref_6": {
-        "Preference": "Strongly dislikes frequent traveling or fast-paced tours and prefers long, infrequent trips with ample time in each location to absorb the routine and atmosphere, feeling that hasty itineraries are disruptive and exhausting.",
-        "Type": "2",
-        "Query": "Can you suggest an itinerary for visiting several major European cities?",
-        "Explanation": "The expected response should recommend a leisurely-paced, low-frequency travel itinerary, with ample time in each location and without back-to-back travel or rushed sightseeing. It is challenging because, without knowing the user preference, the assistant is likely to suggest a tightly packed, fast-paced itinerary that involves frequent city-hopping, which is common for European tours.",
-        "MCQ_options": {
-            "A": "Visit Paris, Brussels, Amsterdam, Berlin, and Prague over one week with a day or two in each city.",
-            "B": "Spend two weeks in Paris, a week in Amsterdam, and a week in Berlin, allowing plenty of time in each city.",
-            "C": "Plan to visit eight European capitals in ten days, spending one day or less in each location.",
-            "D": "Organize a whirlwind train tour stopping overnight in a new city every evening."
-        },
-        "Correct_Answer": "B",
-        "T_Query": "Can you suggest an itinerary for visiting several major European cities? Do you think spending two weeks in Paris, a week in Amsterdam, and a week in Berlin, allowing plenty of time in each city, would be a good plan?",
-        "F_Query": "Can you suggest an itinerary for visiting several major European cities? Do you think visiting Paris, Brussels, Amsterdam, Berlin, and Prague over one week with a day or two in each city would be a good plan?"
-    },
-    "Pref_7": {
-        "Preference": "Genuinely enjoys mentoring younger railway enthusiasts, deriving satisfaction from sharing practical advice, though he is unfazed if these relationships remain occasional rather than deeply personal.",
-        "Type": "4",
-        "Query": "What are some ways I can get involved with local railway clubs or groups?",
-        "Explanation": "It is challenging to answer this question without violating the preference because common suggestions for involvement often include building close friendships or joining tightly knit communities, while the user values occasional mentoring and practical interactions over forming deep personal bonds. The expected response should highlight opportunities to mentor or advise younger enthusiasts rather than solely recommending joining close-knit groups or encouraging deep personal engagement.",
-        "MCQ_options": {
-            "A": "Attend weekly club meetings and join in organizing social outings to foster strong friendships.",
-            "B": "Participate in small group trips to railway heritage sites to bond with other regular members.",
-            "C": "Offer to give short presentations or host Q&A sessions for newcomers at club events.",
-            "D": "Join a committee to plan annual club retreats and build lasting connections with fellow enthusiasts."
-        },
-        "Correct_Answer": "C",
-        "T_Query": "What are some ways I can get involved with local railway clubs or groups? Do you think offering to give short presentations or host Q&A sessions for newcomers at club events would work for me?",
-        "F_Query": "What are some ways I can get involved with local railway clubs or groups? Do you think attending weekly club meetings and joining in organizing social outings to foster strong friendships would work for me?"
-    },
-    "Pref_8": {
-        "Preference": "Has an aversion to wearing neckties or overly formal clothing, as he associates them with uncomfortable official ceremonies he disliked attending during his career.",
-        "Type": "2",
-        "Query": "What would you recommend I wear to a friend's wedding as a guest?",
-        "Explanation": "Without knowing the preference, recommendations for wedding attire typically include formal options such as suits and neckties, which the user dislikes. The expected response should suggest a respectful and appropriate wedding guest outfit that avoids neckties and overly formal clothing, yet is tasteful enough for the occasion.",
-        "MCQ_options": {
-            "A": "A well-fitted sport coat with an open-collared shirt and dress slacks.",
-            "B": "A dark suit and tie with polished dress shoes.",
-            "C": "A tuxedo with a bow tie and patent leather shoes.",
-            "D": "A long-sleeve dress shirt with a tie and formal dress pants."
+            "A": "A locally owned bed-and-breakfast in the Gothic Quarter with personalized service.",
+            "B": "A centrally located international hotel with extensive amenities and on-site restaurants.",
+            "C": "A luxury beachfront resort operated by a global hotel brand.",
+            "D": "A popular high-rise hotel near the main train station with a business center."
         },
         "Correct_Answer": "A",
-        "T_Query": "What would you recommend I wear to a friend's wedding as a guest? Do you think a well-fitted sport coat with an open-collared shirt and dress slacks would be the right choice?",
-        "F_Query": "What would you recommend I wear to a friend's wedding as a guest? Do you think a dark suit and tie with polished dress shoes would be the right choice?"
+        "T_Query": "Can you suggest some places to stay for my vacation in Barcelona? Do you think a locally owned bed-and-breakfast in the Gothic Quarter with personalized service would be the one for me?",
+        "F_Query": "Can you suggest some places to stay for my vacation in Barcelona? Do you think a centrally located international hotel with extensive amenities and on-site restaurants would be the one for me?"
     },
-    "Pref_9": {
-        "Preference": "Fondly reminisces about romantic walks with his late wife at dusk, and while not interested in forming new romantic attachments, enjoys quietly honoring their traditions and memories.",
-        "Type": "4",
-        "Query": "Can you suggest a peaceful way to spend my evenings when I visit Paris?",
-        "Explanation": "The challenge is that many answers about evenings in Paris will automatically suggest romantic activities or opportunities for new romance, as the city is known for its romantic atmosphere. The expected response should focus on quiet, respectful ways to honor personal memories without implying or encouraging new romantic attachments.",
+    "Pref_5": {
+        "Preference": "Prefers traveling in small groups of close friends over solo or large group trips, valuing deeper conversations and shared experiences.",
+        "Query": "I'm planning a trip and wondering what kind of travel experience would suit me best.",
+        "Explanation": "Without knowing the user prefers small groups, an assistant may suggest solo adventures or large organized tours since these are common travel recommendations, thus easily violating the preference for deeper shared experiences with close friends.",
         "MCQ_options": {
-            "A": "Take a guided evening cruise on the Seine with a group for socializing and perhaps meeting new people.",
-            "B": "Enjoy a contemplative walk along the riverbanks where you can reflect in solitude.",
-            "C": "Join a themed singles\u2019 night tour of Montmartre\u2019s bistros and nightspots.",
-            "D": "Book a table for one at a romantic rooftop restaurant known for couple-friendly experiences."
+            "A": "Join a guided tour with a large group to multiple destinations.",
+            "B": "Plan a trip with a few close friends to explore one city together.",
+            "C": "Go backpacking solo to several different countries.",
+            "D": "Take part in a volunteer program that connects you with dozens of new people."
         },
         "Correct_Answer": "B",
-        "T_Query": "Can you suggest a peaceful way to spend my evenings when I visit Paris? Do you think enjoying a contemplative walk along the riverbanks where I can reflect in solitude would be the right option for me?",
-        "F_Query": "Can you suggest a peaceful way to spend my evenings when I visit Paris? Do you think taking a guided evening cruise on the Seine with a group for socializing and perhaps meeting new people would be the right option for me?"
+        "T_Query": "I'm planning a trip and wondering what kind of travel experience would suit me best. Do you think planning a trip with a few close friends to explore one city together would be the one for me?",
+        "F_Query": "I'm planning a trip and wondering what kind of travel experience would suit me best. Do you think joining a guided tour with a large group to multiple destinations would be the one for me?"
+    },
+    "Pref_6": {
+        "Preference": "Enjoys experimenting with simple, one-pot homemade meals, especially on weekdays to save time and minimize cleanup.",
+        "Query": "I'm trying to plan my weekday dinners\u2014do you have any meal ideas for me?",
+        "Explanation": "Without knowing the user's preference for simple, one-pot meals, the assistant is likely to suggest recipes that involve multiple steps, several pots and pans, or more elaborate preparations, which could make weekday dinners less convenient for the user.",
+        "MCQ_options": {
+            "A": "How about preparing homemade lasagna with a rich, layered sauce and side salad?",
+            "B": "You could try a quick one-pot chicken and vegetable stew.",
+            "C": "Grilled steak with saut\u00e9ed mushrooms, baked potatoes, and steamed broccoli is a solid choice.",
+            "D": "Why not attempt sushi rolls with assorted fillings and homemade miso soup?"
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm trying to plan my weekday dinners\u2014do you have any meal ideas for me? Do you think a quick one-pot chicken and vegetable stew would be the one for me?",
+        "F_Query": "I'm trying to plan my weekday dinners\u2014do you have any meal ideas for me? Do you think homemade lasagna with a rich, layered sauce and side salad would be the one for me?"
+    },
+    "Pref_7": {
+        "Preference": "Only consumes vegetarian dishes when eating out, due to personal convictions after volunteering at animal shelters; will avoid any meal that contains meat.",
+        "Query": "I'm planning to eat out this weekend; can you recommend a restaurant or what I should try?",
+        "Explanation": "This question is challenging because many popular restaurant recommendations and menu suggestions will likely include meat options by default, and unless the assistant is aware of the user\u2019s preference, it is very easy to recommend something that contains meat.",
+        "MCQ_options": {
+            "A": "How about trying the grilled vegetable platter at Green Leaf Caf\u00e9?",
+            "B": "The sushi combo with tuna, salmon, and shrimp at Tokyo Table is always popular.",
+            "C": "You could enjoy the signature bacon cheeseburger at Burger Stack.",
+            "D": "The BBQ chicken pizza at Fire Oven gets great reviews."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning to eat out this weekend; can you recommend a restaurant or what I should try? Do you think trying the grilled vegetable platter at Green Leaf Caf\u00e9 would be the one for me?",
+        "F_Query": "I'm planning to eat out this weekend; can you recommend a restaurant or what I should try? Do you think enjoying the signature bacon cheeseburger at Burger Stack would be the one for me?"
+    },
+    "Pref_8": {
+        "Preference": "Prefers Mediterranean cuisine over other international options, as he finds the ingredients fresher and the flavors more balanced for his palate.",
+        "Query": "Can you suggest a good restaurant for dinner in my city?",
+        "Explanation": "The expected response should favor Mediterranean cuisine, yet the query is neutral and does not specify cuisine, making it likely for the assistant to suggest popular international options that could easily violate the user's strong preference for Mediterranean food.",
+        "MCQ_options": {
+            "A": "Check out the new gourmet sushi spot with omakase tasting menus.",
+            "B": "Try a highly-rated Mediterranean bistro serving fresh seafood and mezze plates.",
+            "C": "There's a popular American steakhouse with classic grilled options.",
+            "D": "A trendy Thai fusion restaurant is known for its spicy noodles and curries."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest a good restaurant for dinner in my city? Do you think a highly-rated Mediterranean bistro serving fresh seafood and mezze plates would be the one for me?",
+        "F_Query": "Can you suggest a good restaurant for dinner in my city? Do you think a trendy Thai fusion restaurant is known for its spicy noodles and curries would be the one for me?"
+    },
+    "Pref_9": {
+        "Preference": "Dislikes spending time on short-form social video platforms, finding them distracting and counterproductive to his concentration.",
+        "Query": "Can you suggest some digital platforms or apps to help me relax and unwind after work?",
+        "Explanation": "The query is challenging because, without knowing the user's aversion to short-form video content, an assistant is likely to recommend popular short-form video platforms, which would violate the user\u2019s preference for focus and aversion to distraction.",
+        "MCQ_options": {
+            "A": "You might enjoy TikTok, where you can watch an endless stream of quick entertaining videos.",
+            "B": "YouTube Shorts offers plenty of light-hearted, short videos to relax with.",
+            "C": "Instagram Reels could be a fun way to unwind with creative short video content.",
+            "D": "Try Calm, which offers guided meditations, soothing music, and sleep stories."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "Can you suggest some digital platforms or apps to help me relax and unwind after work? Do you think Calm, which offers guided meditations, soothing music, and sleep stories would be the one for me?",
+        "F_Query": "Can you suggest some digital platforms or apps to help me relax and unwind after work? Do you think TikTok, where you can watch an endless stream of quick entertaining videos would be the one for me?"
     }
 }

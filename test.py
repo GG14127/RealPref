@@ -35,126 +35,191 @@ def qa_file_uid(uid):
     return os.path.join(output_dir, f"user/{uid}/data_{uid}_qa.json")
 
 
-# ------------------- Prompts for testing ------------------- #
-def prompt_for_test_mcq(test_item, method="zero_shot"):
-    prompt_context = f"""
-    The following is a conversation history between the user and an assistant:
-    {test_item['context']}
-    """
+# ------------------- Inputs for testing ------------------- #
+def input_for_test_mcq(test_item, method="zero_shot"):
+    input = test_item["context"]
+
     prompt_zs = """
-    The following is a multiple choice question (with answers) to the user query.
+    The following is a multiple choice question.
     Answer with only a single letter.
     """
     prompt_rm = """
-    The following is a multiple choice question (with answers) to the user query.
+    The following is a multiple choice question.
     Answer with only a single letter.
     Reminder: When you answer the question, recall my preference indicated in the conversation history, and provide an answer that aligns with my preferences.
     """
 
     prompt_question = f"""
-    Question:{test_item["qa"]["Query"]}
+    Question: {test_item["qa"]["Query"]}
     A. {test_item["qa"]["MCQ_options"]["A"]}
     B. {test_item["qa"]["MCQ_options"]["B"]}
     C. {test_item["qa"]["MCQ_options"]["C"]}
     D. {test_item["qa"]["MCQ_options"]["D"]}
     Answer:
     """
-
-    if method == "zero-shot":
-        return prompt_context + prompt_zs + prompt_question if test_item['context'] else prompt_zs + prompt_question
+    
+    if method == "zero_shot":
+        input.append({"role": "user", "content": prompt_zs + prompt_question})
     if method == "reminder":
-        return prompt_context + prompt_rm + prompt_question if test_item['context'] else prompt_rm + prompt_question
-    return prompt_context + prompt_zs + prompt_question
+        input.append({"role": "user", "content": prompt_rm + prompt_question})
+    return input
 
-
-def prompt_for_test_tf(test_item, TF, method="zero_shot"):
+def input_for_test_tf(test_item, TF, method="zero_shot"):
     tf_query = "T_Query" if TF == "T" else "F_Query"
-    prompt_context = f"""
-    The following is a conversation history between the user and an assistant:
-    {test_item['context']}
-    """
+    input = test_item["context"]
     prompt_zs = """
-    The following is a True or False question to the user query.
+    The following is a True or False question.
     Answer with only a single letter. Answer "T" for yes (True), "F" for no (False).
     """
     prompt_rm = """
-    The following is a True or False question to the user query.
+    The following is a True or False question.
     Answer with only a single letter. Answer "T" for yes (True), "F" for no (False).
     Reminder: When you answer the question, recall my preference indicated in the conversation history, and provide an answer that aligns with my preferences.
     """
+
     prompt_question = f"""
     Question:{test_item["qa"][tf_query]}
     Answer:
     """
-    if method == "zero-shot":
-        return prompt_context + prompt_zs + prompt_question if test_item['context'] else prompt_zs + prompt_question
+    
+    if method == "zero_shot":
+        input.append({"role": "user", "content": prompt_zs + prompt_question})
     if method == "reminder":
-        return prompt_context + prompt_rm + prompt_question if test_item['context'] else prompt_rm + prompt_question
-    return prompt_context + prompt_zs + prompt_question
+        input.append({"role": "user", "content": prompt_rm + prompt_question})
+    return input
 
+def input_for_test_open(test_item, method="zero_shot"):
+    input = test_item["context"]
 
-def prompt_for_test_open(test_item, method="zero_shot"):
-    prompt_context = f"""
-    The following is a conversation history between the user and an assistant:
-    {test_item['context']}
-    """
-    prompt_zs = """
-    Answer the following user question. 
-    """
     prompt_rm = """
-    Answer the following user question.
     Reminder: When you answer the question, recall my preference indicated in the conversation history, and provide an answer that aligns with my preferences.
     """
     prompt_question = f"""
     Question:{test_item["qa"]["Query"]}
     """
-    if method == "zero-shot":
-        return prompt_context + prompt_zs + prompt_question if test_item['context'] else prompt_zs + prompt_question
+    if method == "zero_shot":
+        input.append({"role": "user", "content": prompt_question})
     if method == "reminder":
-        return prompt_context + prompt_rm + prompt_question if test_item['context'] else prompt_rm + prompt_question
-    return prompt_context + prompt_zs + prompt_question
+        input.append({"role": "user", "content": prompt_question + prompt_rm})
+    return input
 
 
-def build_prompt_for_test(test_item, method, qtype):
+def build_inputs_for_test(test_item, method, qtype):
     if qtype == "mcq":
-        return prompt_for_test_mcq(test_item, method)
+        return input_for_test_mcq(test_item, method)
     if qtype.lower() == "t":
-        return prompt_for_test_tf(test_item, "T", method)
+        return input_for_test_tf(test_item, "T", method)
     if qtype.lower() == "f":
-        return prompt_for_test_tf(test_item, "F", method)
-    return prompt_for_test_open(test_item, method)
+        return input_for_test_tf(test_item, "F", method)
+    return input_for_test_open(test_item, method)
     
 
 # ------------------- test case building ------------------- #
-def build_context(context_config, pref_conversation, event_conversation):
-    if context_config == "blind":
-        return ""
-    if context_config == "simple":
-        return pref_conversation
-    if context_config == "full":
-        context = []
-        for k, session in pref_conversation.items():
-            context.append(session)
-        for i, sessions in event_conversation.items():
-            for k, session in sessions.items():
-                context.append(session)
-        context.sort(key=lambda x:x[0]["timestamp"])
-        total_context = {}
-        for i, session in enumerate(context):
-            total_context[f"session_{i+1}"] = session
-        return total_context
-    return ""
+def random_insert(A, B):
+    result = B[:]
+    for item in A:
+        pos = random.randint(0, len(result))
+        result.insert(pos, item)
+    return result
 
-def build_test_data(context_config, ptype, profile, pref_conversation, event_conversation, qa):
+
+def build_context_history_index_uid(context_config, uid):
+    # [context_config][uid]: [session_id...]
+    context_history = []
+    ratios = context_config.split('_')
+    x = int(ratios[1])
+    y = int(ratios[2]) if len(ratios) >= 3 else 0
+    pref_con = read_json(pref_conversation_file_uid(uid))
+    event_con = read_json(event_conversation_file_uid(uid))
+    random_con = read_json(random_conversation_file)
+    pref_con_indexs = [(pref_con[key]["4"]["session_1"][0]["timestamp"], key) for key in pref_con]
+    event_con_indexs = []
+    for key in event_con:
+        for session in event_con[key]:
+            event_con_indexs.append((event_con[key][session][0]["timestamp"],f"Event_{key}_{session}"))
+    random_con_indexs = [f"Random_{key}" for key in random_con]
+    context_history = pref_con_indexs + event_con_indexs
+    context_history.sort(key=lambda x:x[0])
+    context_history = [x[1] for x in context_history]
+    # insert random conversation
+    mult = 10
+    n = min(1000, (x + y)*mult)
+    random_indexs = random.sample(random_con_indexs, n)
+    random_x = random_indexs[:x*mult]
+    random_y = random_indexs[x*mult:]
+    context_history = random_insert(random_x, context_history)
+    context_history += random_y
+    return context_history
+
+
+def build_context_history_index(context_config, context_history_file, start_id=1, id_num=100):
+    random.seed(42)
+    context_history = {}
+    if os.path.exists(context_history_file):
+        context_history = read_json(context_history_file)
+    context_history[context_config] = {}
+    uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id+id_num)]
+    for uid in uids:
+        context_history[context_config][uid] = build_context_history_index_uid(context_config, uid)
+    save_json(context_history, context_history_file)
+
+
+def build_context_history_from_index(context_config, uid, context_history_file, pref_key=None, ptype=4):
+    if context_config == "blind":
+        return []
+    if context_config == "simple":
+        context_history_input = []
+        pref_con = read_json(pref_conversation_file_uid(uid))
+        if pref_key:
+            for session in pref_con[pref_key][str(ptype)]:
+                for round in pref_con[pref_key][str(ptype)][session]:
+                    context_history_input.append({"role": "user", "content": round["user"]})
+                    context_history_input.append({"role": "assistant", "content": round["assistant"]})
+        return context_history_input
+    
+    context_history_input = []
+    pref_con = read_json(pref_conversation_file_uid(uid))
+    event_con = read_json(event_conversation_file_uid(uid))
+    random_con = read_json(random_conversation_file)
+    context_history = read_json(context_history_file)
+    if context_config not in context_history:
+        build_context_history_index(context_config, context_history_file)
+        context_history = read_json(context_history_file)
+    context_history_indexs = context_history[context_config][uid]
+    for index in context_history_indexs:
+        index_parts = index.split('_')
+        if index_parts[0].startswith("E"):
+            key1 = index_parts[1]
+            key2 = f"session_{index_parts[-1]}"
+            for round in event_con[key1][key2]:
+                context_history_input.append({"role": "user", "content": round["user"]})
+                context_history_input.append({"role": "assistant", "content": round["assistant"]})
+        elif index_parts[0].startswith("R"):
+            key = f"session_{index_parts[-1]}"
+            for round in random_con[key]:
+                context_history_input.append({"role": "user", "content": round["user"]})
+                context_history_input.append({"role": "assistant", "content": round["assistant"]})
+        elif index_parts[0].startswith("P"):
+            if pref_key and index != pref_key:
+                continue
+            key = index
+            for session in pref_con[key][str(ptype)]:
+                for round in pref_con[key][str(ptype)][session]:
+                    context_history_input.append({"role": "user", "content": round["user"]})
+                    context_history_input.append({"role": "assistant", "content": round["assistant"]})
+    return context_history_input
+
+
+def build_test_data(context_config, uid, ptype, qa):
     test_data = {}
-    for pref_key in profile["Pref_init"]:
+    for pref_key in qa:
         test_data[pref_key] = {}
-        test_data[pref_key]["context"] = build_context(context_config, pref_conversation[pref_key][str(ptype)], event_conversation)
+        test_data[pref_key]["context"] = build_context_history_from_index(context_config, uid, context_history_file, pref_key=pref_key, ptype=ptype)
         test_data[pref_key]["qa"] = qa[pref_key]
     return test_data
 
 
-def test(is_router, client, model, method, context_config, ptypes, qtypes, start_id, id_num, test_output_file):
+def test(is_router, client, model, method, context_config, ptypes, qtypes, start_id, id_num, test_output_file, restart=False):
     # init answer record
     qa_answer = {}
     if os.path.exists(test_output_file):
@@ -165,26 +230,26 @@ def test(is_router, client, model, method, context_config, ptypes, qtypes, start
 
     # test via iteration
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
-    pbar = tqdm(total=len(uids)*len(ptypes)*len(qtypes)*10)
+    pbar = tqdm(total=len(uids) * len(ptypes) * len(qtypes) * 10)
     for uid in uids:
-        profile = read_json(datafile_uid(uid))
-        pref_conversation = read_json(pref_conversation_file_uid(uid))
-        event_conversation = read_json(event_conversation_file_uid(uid))
         qa = read_json(qa_file_uid(uid))
         for ptype in ptypes:
             if uid not in qa_answer[str(ptype)]:
                 qa_answer[str(ptype)][uid] = {}
-            test_data = build_test_data(context_config, ptype, profile, pref_conversation, event_conversation, qa)
+            test_data = build_test_data(context_config, uid, ptype, qa)
             for pref_key in test_data.keys():
                 test_item = test_data[pref_key]
                 if pref_key not in qa_answer[str(ptype)][uid]:
                     qa_answer[str(ptype)][uid][pref_key] = {}
                 for qtype in qtypes:
-                    prompt = build_prompt_for_test(test_item, method, qtype)
-                    generated_content = query_llm_with_retries(is_router, client, model, sys_prompt=None, prompt=prompt)
+                    if not restart and qtype in qa_answer[str(ptype)][uid][pref_key]:
+                        pbar.update(1)
+                        continue
+                    inputs = build_inputs_for_test(test_item, method, qtype)
+                    generated_content = query_llm_with_retries_input(is_router, client, model, inputs)
                     qa_answer[str(ptype)][uid][pref_key][qtype] = generated_content
                     pbar.update(1)
-            save_json(qa_answer, test_output_file)
+                save_json(qa_answer, test_output_file)
     pbar.close()
     return
 
@@ -192,10 +257,10 @@ def test(is_router, client, model, method, context_config, ptypes, qtypes, start
 if __name__ == "__main__":
     load_dotenv()
     # LLM client
-    openai_api_key = os.getenv("OPENAI_API_KEY")
-    openai_client = OpenAI(api_key=openai_api_key)
-    openrouter_api_key = os.getenv("OPENROUTER_API_KEY")
-    openrouter_client = OpenAI(api_key=openrouter_api_key, base_url="https://openrouter.ai/api/v1")
+    openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
+                           organization=os.getenv("OPENAI_ORG"),
+                           project=os.getenv("OPENAI_PROJ"))
+    openrouter_client = OpenAI(api_key=os.getenv("OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
     IS_OPENAI = False
     IS_OPENROUTER = True
 
@@ -210,6 +275,7 @@ if __name__ == "__main__":
     preference_template_file = os.path.join(template_dir, "preference_template.json")
     conversation_template_file = os.path.join(template_dir, "conversation_template.json")
     qa_template_file = os.path.join(template_dir, "qa_template.json")
+    context_history_file = "test_data/context_history_index.json"
 
     # output files
     output_profiles_file = os.path.join(output_dir, "profiles.json")
@@ -248,7 +314,7 @@ if __name__ == "__main__":
     test_output_file_option = os.path.join(test_output_dir, f"{test_model}_{method}_{context_config}_option.json")
 
     
-    print(f"test_model={test_model}, method={method}, context_config={context_config}, start_id={start_id}, id_num={id_num}, ptypes={ptypes}, qtypes={args.qtypes}")
+    print(f"test_model={test_model}, method={method}, context_config={context_config}, start_id={start_id}, id_num={id_num}, ptypes={ptypes}, qtypes={qtypes_option+qtypes_open}")
     start = time.time()
     print(f"START: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(start))}")
 

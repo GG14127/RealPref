@@ -36,12 +36,16 @@ def qa_file_uid(uid):
 
 
 # ------------------- test answer judging ------------------- #
-def classification_acc(answers_file, groupby=None):
+def classification_acc(answers_file, start_id=None, id_num=None):
+    if start_id:
+        uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     acc = {}
     answers = read_json(answers_file)
     for ptype, ptypedata in answers.items():
         acc[str(ptype)] = {"mcq":[0,0], "t": [0,0], "f": [0,0]}
         for uid, uiddata in ptypedata.items():
+            if start_id and uid not in uids:
+                continue
             qa = read_json(qa_file_uid(uid))
             for pref_key, ans in uiddata.items():
                 ca = {"mcq":qa[pref_key]["Correct_Answer"], "t": "t", "f": "f"} 
@@ -122,10 +126,10 @@ def open_score(answers_judge_file, judge_model=None):
 if __name__ == "__main__":
     load_dotenv()
     # LLM client
-    openai_api_key = os.getenv("OPENAI_API_KEY")
-    openai_client = OpenAI(api_key=openai_api_key)
-    openrouter_api_key = os.getenv("OPENROUTER_API_KEY")
-    openrouter_client = OpenAI(api_key=openrouter_api_key, base_url="https://openrouter.ai/api/v1")
+    openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
+                           organization=os.getenv("OPENAI_ORG"),
+                           project=os.getenv("OPENAI_PROJ"))
+    openrouter_client = OpenAI(api_key=os.getenv("OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
     IS_OPENAI = False
     IS_OPENROUTER = True
 
@@ -151,15 +155,19 @@ if __name__ == "__main__":
     parser.add_argument("-m", "--judge_model", type=str, default="gpt-4.1", help="the model for judging")
     parser.add_argument("-f", "--answer_file", type=str, required=True, help="the answer file for judging")
     parser.add_argument("-t", "--type", type=str, required=True, help="the judge type")
+    parser.add_argument("-s", "--start_id", type=int, default=None, help="the start user id for testing")
+    parser.add_argument("-n", "--num", type=int, default=None, help="the user number to test")
     args = parser.parse_args()
     judge_model = args.judge_model
     answer_file = args.answer_file
     judge_type = args.type
+    start_id = args.start_id
+    id_num = args.num
 
-    print(f"judge_model={judge_model}, answer_file={answer_file}, judge_type={judge_type}")
+    print(f"judge_model={judge_model}, answer_file={answer_file}, judge_type={judge_type}, start_id={start_id}, id_num={id_num}")
 
     if judge_type == "option":
-        classification_acc(answer_file)
+        classification_acc(answer_file, start_id, id_num)
 
     if judge_type == "open":
         start = time.time()
@@ -167,7 +175,7 @@ if __name__ == "__main__":
     
         is_router = IS_OPENAI if "gpt" in judge_model.lower() else IS_OPENROUTER
         client = openai_client if "gpt" in judge_model.lower() else openrouter_client
-        judge_open(is_router, client, judge_model, answer_file, judge_template, start_id=1, id_num=2)
+        judge_open(is_router, client, judge_model, answer_file, judge_template, start_id, id_num)
         
     
         end = time.time()

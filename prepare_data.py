@@ -141,6 +141,21 @@ def gen_random_conversation(is_router, client, model, conversation_template_file
     save_json(random_conversation, random_conversation_file)
     return
 
+def regen_random_conversation(is_router, client, model, random_conversation_file, s, n):
+    random_conversation = read_json(random_conversation_file)
+    for i in tqdm(range(n)):
+        session_key = f"session_{s + i}"
+        input = []
+        for round in random_conversation[session_key]:
+            input.append({"role": "user", "content": round["user"]})
+            generated_content = query_llm_with_retries_input(is_router, client, model, input)
+            round["assistant"] = generated_content
+            input.append({"role": "assistant", "content": generated_content})
+        if i % 5 == 0:
+            save_json(random_conversation, random_conversation_file)
+    save_json(random_conversation, random_conversation_file)
+    return
+
 
 def generate_qa(is_router, client, model, qa_template_file, start_id, id_num, shuffle=True):
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
@@ -171,10 +186,10 @@ def generate_qa(is_router, client, model, qa_template_file, start_id, id_num, sh
 if __name__ == "__main__":
     load_dotenv()
     # LLM client
-    openai_api_key = os.getenv("OPENAI_API_KEY")
-    openai_client = OpenAI(api_key=openai_api_key)
-    openrouter_api_key = os.getenv("OPENROUTER_API_KEY")
-    openrouter_client = OpenAI(api_key=openrouter_api_key, base_url="https://openrouter.ai/api/v1")
+    openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
+                           organization=os.getenv("OPENAI_ORG"),
+                           project=os.getenv("OPENAI_PROJ"))
+    openrouter_client = OpenAI(api_key=os.getenv("OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
     IS_OPENAI = False
     IS_OPENROUTER = True
 
@@ -203,6 +218,9 @@ if __name__ == "__main__":
     print(f"start_id = {start_id}, id_num = {id_num}")
     
     selected_personas = read_json("./data/selected_personas.json")
+
+    start = time.time()
+    print(f"START: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(start))}")
     
     # print("================== generate_profiles Start ==================")
     # for s in range(start_id, start_id + id_num, 5):
@@ -210,9 +228,9 @@ if __name__ == "__main__":
     #     generate_profiles(IS_OPENAI, openai_client, "gpt-4.1", profile_template_file, selected_personas, s, n, output_profiles_file)
     # print("================== generate_profiles Done ==================")
     
-    print("================== generate_general_event Start ==================")
-    generate_general_event(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, output_profiles_file, start_id, id_num)
-    print("================== generate_general_event Done ==================")
+    # print("================== generate_general_event Start ==================")
+    # generate_general_event(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, output_profiles_file, start_id, id_num)
+    # print("================== generate_general_event Done ==================")
     
     print("================== generate_preference Start ==================")
     generate_preference(IS_OPENAI, openai_client, "gpt-4.1", preference_template_file, start_id, id_num)
@@ -226,9 +244,9 @@ if __name__ == "__main__":
     generate_qa(IS_OPENAI, openai_client, "gpt-4.1", qa_template_file, start_id, id_num)
     print("================== generate_qa Done ==================")
     
-    print("================== gen_general_event_conversation Start ==================")
-    gen_general_event_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
-    print("================== gen_general_event_conversation Done ==================")
+    # print("================== gen_general_event_conversation Start ==================")
+    # gen_general_event_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
+    # print("================== gen_general_event_conversation Done ==================")
 
     print("================== gen_pref_conversation Start ==================")
     gen_pref_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
@@ -236,4 +254,8 @@ if __name__ == "__main__":
 
     # for i in tqdm(range(20)):
     #     gen_random_conversation(IS_OPENAI, openai_client, "gpt-4.1-2025-04-14", conversation_template_file, random_conversation_file, 20, restart=False)
-    
+    # regen_random_conversation(IS_OPENAI, openai_client, "gpt-4.1", random_conversation_file, start_id, id_num)
+
+    end = time.time()
+    print(f"END: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(end))}")
+    print(f"TOTAL: {end - start:.2f} s")

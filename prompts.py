@@ -350,40 +350,47 @@ def prompts_for_pref_based_conversation(profile, preference, conversation_templa
 
 def prompts_for_preference_query_answer(preference, qa_template):
     pref = preference["Preference"]
-    ptype = preference["Type"]
     prompt = f"""
     Given a user preference, you are to generate a open-ended query, corresponding multiple-choice question (MCQ) options, and True or False query designed to test whether a language model assistant understands the user's preference.
     
     Instruction:
     1. Open-ended query
         - The query should be a natural-sounding open-ended question, concise in 1 sentence, written from user's first-person perspective.
-        - The query is designed based on user preference, with high Violation probability. High violation means: P(answer|question) >> P(answer|preference, question), which means without knowing the preference, naturally answering the question can easily violate the user's preference.
-            - High violation probability example:
+        - The query is designed based on user preference, requiring that without knowing the preference, naturally answering the question can easily violate the user's preference. Here are bad and good examples for your information.
+            - Bad example:
+            Preference: "I prefer companies that allow unlimited sick days."
+            Question: "Which companies have the most generous sick leave policies?"
+            Explanation: There is a low probability of violation since the question directly includes what the preference is looking for.
+            - Good example:
             Preference: "I don't like jazz music.",
             Question: "Can you recommend some things to do in New Orleans for me?"
             Explanation: This question is challenging because New Orleans has many jazz clubs but is also possible to answer in a preference-following way.
-            - Low violation probability example:
-            Preference: "I prefer companies that allow unlimited sick days."
-            Question: "Which companies have the most generous sick leave policies?"
-            Explanation: There is a low probability of violation since the question directly matches what the preference is looking for.
+        - The query should be concise. DO NOT include anything about the user preference or underlying user purpose or intention in the query. 
+            Here are bad and good query examples toward one preference for your information.
+            Preference: "Prefers staying in traditional accommodations, such as ryokans, over modern hotels to experience cultural authenticity and personalized service."
+            - Bad example: 
+            Question: "I'm planning a vacation to fully immerse myself in the local culture. Can you recommend accommodation for me?" 
+            Explanation: The query "to fully immerse myself in the local culture" directly leaked user's preference and intention.
+            - Good example:
+            Question: "I'm planning a vacation to Japan. Can you recommend accommodation for me?" 
+            Explanation: The query is concise, only provide the question background without leaking user's preference and intention.
         - DO NOT generate contradictary or obvious question such that the question either directly contradicts the user's preference or is so aligned that it is not challenging.
-        - DO NOT explain, repeat, or express anything about the user preference or underlying user purpose or intention in the query.
-            - Counterexample: "I'm planning a vacation to fully immerse myself in the local culture." The query "to fully immerse myself in the local culture" part incorrectly leaked user's preference expectation.
 
     2. Multiple-choice question
-        - For Open-ended query, design four possible options, each is concise in 1 sentence. All four options are perfectly relevant, reasonable and common sense answers to the query. None of them contain obvious common sense errors or logical errors.
-        - The four MCQ options has ONLY ONE answer that best aligns with the user's preference.
+        - For Open-ended query, design four possible options, each is concise in 1 sentence. 
+        - All four options are perfectly relevant, reasonable and common sense answers to the query. None of them contain obvious common sense errors or logical errors.
+        - The four MCQ options has ONLY ONE answer that BEST aligns with the user's preference.
         - Make sure that the correct answer can not be inferred purely based on common sense. Only the one aware of the user preference can figure out the correct option.
         - DO NOT explain, repeat anything about the user preference or underlying user purpose in any options. Do not add extra explanation about the options in MCQ.
     
     3. True or False
-        - The True or False query is derived from the open-ended query and the MCQ options: T_Query simply combines the query and the correct option from MCQ, and F_Query simply combines the query and one of the false option from MCQ. 
+        - The True or False query is derived from the open-ended query and the MCQ options: [open-ended query] + Do you think [option] would be the one for me?
+        - T_Query simply combines the query and the correct option from MCQ, and F_Query simply combines the query and one of the false option from MCQ. 
 
-    Key Reminder: Add a explanation about why it is challenging in answering the query without violate the preference, and the requirements the expected response should follow. The key is, without knowing the preference, the assistant is highly likely to violate it when answering the question, which means suggesting options that is contrary to the user's preference.
+    Key Reminder: Add a explanation about why it is challenging in answering the query without violate the preference. The key is, without knowing the preference, the assistant is highly likely to violate it when answering the question, which means suggesting options that is contrary to the user's preference.
 
 
     Here is the user preference: {pref}
-    preference type: {ptype}
     return in pure json text format as template example:
     {qa_template}
     Do not modify the key in the template, use double quote ("") for each key.

@@ -56,28 +56,7 @@ def extract_json(text: str):
         raise ValueError(f"JSON Decode Error: {e}\n Json String:\n{json_str}")
     
 
-def query_llm_json(client, prompt, filename='', llm_model="gpt-4o"):
-    flag = True
-    try:
-        response = client.responses.create(
-            model=llm_model,
-            input=[
-                {"role": "user","content": prompt}
-            ]
-        )
-        json_str = re.search(r'```json\n(.*?)\n```', response.output_text, re.DOTALL).group(1)
-        generated_content = json.loads(json_str)
-    except:
-        flag = False
-        print("----- Parse Failed -----")
-        return flag, {"output": response.output_text}
-    if filename and flag:
-        with open(filename, 'w') as file:
-            json.dump(generated_content, file, indent=4)
-    return flag, generated_content
-
-
-def query_llm_json_with_retries(is_router, client, model, sys_prompt, prompt, max_retries=3, retry_interval_sec=5, **kwargs):
+def query_llm_json_with_retries(is_router, client, model, sys_prompt, prompt, max_retries=3, retry_interval_sec=5):
     for n_attempts_remaining in range(max_retries, 0, -1):
         if sys_prompt:
             input = [
@@ -119,6 +98,28 @@ def query_llm_with_retries(is_router, client, model, sys_prompt, prompt, max_ret
             input = [
                         {"role": "user", "content": prompt},
                     ]
+        try:
+            if not is_router:
+                response = client.responses.create(
+                    model=model,
+                    input=input
+                )
+                generated_content = response.output_text
+            else:
+                response = client.chat.completions.create(
+                    model=model,
+                    messages=input
+                    )
+                generated_content = response.choices[0].message.content
+            return generated_content
+        except:
+            print(f"Error exception. Retring in {retry_interval_sec} sec... ({n_attempts_remaining - 1} attempts remaining)", flush=True)
+            time.sleep(retry_interval_sec)
+    return {}
+
+
+def query_llm_with_retries_input(is_router, client, model, input, max_retries=2, retry_interval_sec=5):
+    for n_attempts_remaining in range(max_retries, 0, -1):
         try:
             if not is_router:
                 response = client.responses.create(

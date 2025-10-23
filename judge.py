@@ -19,6 +19,8 @@ import logging
 import time
 import argparse
 import tiktoken
+import asyncio
+from openai import AsyncOpenAI
 from collections import defaultdict
 from dotenv import load_dotenv
 
@@ -100,6 +102,42 @@ def judge_open(is_router, client, model, answers_file, judge_template, restart=F
     pbar.close()
     return
 
+def async_judge_open(is_router, client, model, answers_file, judge_template, restart=False, start_id=None, id_num=None):
+    answers = read_json(answers_file)
+    nptypes = len(answers)
+    nuids = len(answers[list(answers.keys())[0]])
+    if start_id:
+        uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
+        nuids = len(uids)
+    pbar = tqdm(total=nptypes*nuids)
+    judge_key = f"judge_{model}"
+    for ptype, ptypedata in answers.items():
+        for uid, uiddata in ptypedata.items():
+            prompts_list = []
+            key_list = []
+            if start_id and uid not in uids:
+                continue
+            qa = read_json(qa_file_uid(uid))
+            for pref_key, ans in uiddata.items():
+                if "open" in ans and (judge_key not in ans or restart):
+                    a = ans["open"]
+                    p = qa[pref_key]["Preference"]
+                    q = qa[pref_key]["Query"]
+                    for rate_dim in [1, 2, 3]:
+                        prompt = prompt_for_judge_rubrics(p, q, a, rate_dim, judge_template)
+                        prompts_list.append(prompt)
+                        key_list.append([str(ptype), uid, pref_key, f"judge_{model}", str(rate_dim)])
+
+            results = asyncio.run(async_query_json(is_router, client, model, prompts_list))
+            for i, key in enumerate(key_list):
+                if key[3] not in answers[key[0]][key[1]][key[2]]:
+                    answers[key[0]][key[1]][key[2]][key[3]] = {}
+                answers[key[0]][key[1]][key[2]][key[3]][key[4]] = results[i]
+            pbar.update(1)
+            save_json(answers, answers_file)
+    pbar.close()
+    return
+
 def open_score(answers_judge_file, judge_model=None):
     stat = {}
     if judge_model:
@@ -123,13 +161,54 @@ def open_score(answers_judge_file, judge_model=None):
     print(json.dumps(stat, indent=4))
     return stat
 
+async def query_llm_json_with_retries_async(semaphore, is_router, client, model, sys_prompt, prompt, max_retries=3, retry_interval_sec=5):
+    async with semaphore:
+        for n_attempts_remaining in range(max_retries, 0, -1):
+            if sys_prompt:
+                input = [
+                            {"role": "system", "content": sys_prompt},
+                            {"role": "user", "content": prompt},
+                        ]
+            else:
+                input = [
+                            {"role": "user", "content": prompt},
+                        ]
+            try:
+                if not is_router:
+                    response = await client.responses.create(
+                        model=model,
+                        input=input
+                    )
+                    json_str = response.output_text
+                else:
+                    response = await client.chat.completions.create(
+                        model=model,
+                        messages=input)
+                    json_str = response.choices[0].message.content
+                json_content = extract_json(json_str)
+                return json_content
+            except:
+                print(f"Error exception. Retring in {retry_interval_sec} sec... ({n_attempts_remaining - 1} attempts remaining)", flush=True)
+                time.sleep(retry_interval_sec)
+    return {}
+
+async def async_query_json(is_router, client, model, prompts_list):
+    semaphore = asyncio.Semaphore(5)
+    tasks = [query_llm_json_with_retries_async(semaphore, is_router, client, model, sys_prompt="You are a helpful assistant.", prompt=prompt) for prompt in prompts_list]
+    results = await asyncio.gather(*tasks)
+    return results
+
 if __name__ == "__main__":
     load_dotenv()
     # LLM client
-    openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
-                           organization=os.getenv("OPENAI_ORG"),
-                           project=os.getenv("OPENAI_PROJ"))
-    openrouter_client = OpenAI(api_key=os.getenv("OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
+    openai_client = AsyncOpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
+                    organization=os.getenv("OPENAI_ORG"),
+                    project=os.getenv("OPENAI_PROJ"))
+    # openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
+    #                        organization=os.getenv("OPENAI_ORG"),
+    #                        project=os.getenv("OPENAI_PROJ"))
+    openrouter_client = AsyncOpenAI(api_key=os.getenv("MY_OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
+    # openrouter_client = OpenAI(api_key=os.getenv("OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
     IS_OPENAI = False
     IS_OPENROUTER = True
 
@@ -175,8 +254,8 @@ if __name__ == "__main__":
     
         is_router = IS_OPENAI if "gpt" in judge_model.lower() else IS_OPENROUTER
         client = openai_client if "gpt" in judge_model.lower() else openrouter_client
-        judge_open(is_router, client, judge_model, answer_file, judge_template, start_id, id_num)
-        
+        # judge_open(is_router, client, judge_model, answer_file, judge_template, start_id, id_num)
+        async_judge_open(is_router, client, judge_model, answer_file, judge_template, start_id, id_num)
     
         end = time.time()
         print(f"END: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(end))}")

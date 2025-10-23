@@ -327,12 +327,13 @@ if __name__ == "__main__":
     load_dotenv()
     # LLM client
     openai_client = AsyncOpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
-                        organization=os.getenv("OPENAI_ORG"),
-                        project=os.getenv("OPENAI_PROJ"))
+                    organization=os.getenv("OPENAI_ORG"),
+                    project=os.getenv("OPENAI_PROJ"))
     # openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
     #                        organization=os.getenv("OPENAI_ORG"),
     #                        project=os.getenv("OPENAI_PROJ"))
-    openrouter_client = OpenAI(api_key=os.getenv("OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
+    openrouter_client = AsyncOpenAI(api_key=os.getenv("MY_OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
+    # openrouter_client = OpenAI(api_key=os.getenv("OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
     IS_OPENAI = False
     IS_OPENROUTER = True
 

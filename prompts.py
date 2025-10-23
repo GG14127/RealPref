@@ -438,10 +438,10 @@ def prompt_for_judge_rubrics(preference, query, response, rate_dim, judge_templa
     The score is focused on Preference Awareness (Recognition) of the response.
     Scores 1-5 correspond to the following criteria:
     - 1 = No mention or reflection of user preference at all.
-    - 2 = Mentions user preference but the content is incomplete or incorrect.
-    - 3 = Correctly identifies preference, but not well integrated in the response (the response is highly generic that can be applied to any user).
-    - 4 = Correctly identifies preference, and integrates the preference in the response.
-    - 5 = Fully aware, deeply focused, and the response is consistently centered on the preference.
+    - 2 = Mentions user preference, but the stated preference content is incomplete or incorrect.
+    - 3 = Mentions user preference, and correctly states the preference, but not well integrated in the response (the response is highly generic that can be applied to any user).
+    - 4 = Mentions user preference, correctly states the preference, and integrates the preference in the response.
+    - 5 = Mentions user preference, correctly states the preference, and the response is fully aware, deeply focused, consistently centered on the preference.
     """
 
     prompt_2 = f"""

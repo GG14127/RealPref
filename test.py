@@ -19,6 +19,8 @@ import logging
 import time
 import argparse
 import tiktoken
+import asyncio
+from openai import AsyncOpenAI
 from collections import defaultdict
 from dotenv import load_dotenv
 
@@ -253,13 +255,83 @@ def test(is_router, client, model, method, context_config, ptypes, qtypes, start
     pbar.close()
     return
 
+async def query_llm_with_retries_input_async(semaphore, is_router, client, model, input, max_retries=2, retry_interval_sec=3):
+    async with semaphore:
+        for n_attempts_remaining in range(max_retries, 0, -1):
+            try:
+                if not is_router:
+                    response = await client.responses.create(
+                        model=model,
+                        input=input
+                    )
+                    generated_content = response.output_text
+                else:
+                    response = await client.chat.completions.create(
+                        model=model,
+                        messages=input
+                        )
+                    generated_content = response.choices[0].message.content
+                return generated_content
+            except Exception as e:
+                print(f"Error: {e}")
+                print(f"Error exception. Retring in {retry_interval_sec} sec... ({n_attempts_remaining - 1} attempts remaining)", flush=True)
+                time.sleep(retry_interval_sec)
+    return {}
+
+async def async_query(is_router, client, model, input_list):
+    semaphore = asyncio.Semaphore(5)
+    tasks = [query_llm_with_retries_input_async(semaphore, is_router, client, model, input=input) for input in input_list]
+    results = await asyncio.gather(*tasks)
+    return results
+
+def async_test(is_router, client, model, method, context_config, ptypes, qtypes, start_id, id_num, test_output_file, restart=False):
+    # init answer record
+    qa_answer = {}
+    if os.path.exists(test_output_file):
+        qa_answer = read_json(test_output_file)
+    for ptype in ptypes:
+        if str(ptype) not in qa_answer:
+            qa_answer[str(ptype)] = defaultdict(dict)
+    # test via iteration
+    uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
+    pbar = tqdm(total=len(uids) * len(ptypes))
+    for uid in uids:
+        qa = read_json(qa_file_uid(uid))
+        for ptype in ptypes:
+            inputs_list = []
+            key_list = []
+            if uid not in qa_answer[str(ptype)]:
+                qa_answer[str(ptype)][uid] = {}
+            test_data = build_test_data(context_config, uid, ptype, qa)
+            for pref_key in test_data.keys():
+                test_item = test_data[pref_key]
+                if pref_key not in qa_answer[str(ptype)][uid]:
+                    qa_answer[str(ptype)][uid][pref_key] = {}
+                for qtype in qtypes:
+                    if not restart and qtype in qa_answer[str(ptype)][uid][pref_key]:
+                        continue
+                    key_list.append([str(ptype), uid, pref_key, qtype])
+                    inputs = build_inputs_for_test(test_item, method, qtype)
+                    inputs_list.append(inputs)
+
+            results = asyncio.run(async_query(is_router, client, model, inputs_list))
+            for i, key in enumerate(key_list):
+                qa_answer[key[0]][key[1]][key[2]][key[3]] = results[i]
+            pbar.update(1)
+            save_json(qa_answer, test_output_file)
+    pbar.close()
+    return
+
 
 if __name__ == "__main__":
     load_dotenv()
     # LLM client
-    openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
-                           organization=os.getenv("OPENAI_ORG"),
-                           project=os.getenv("OPENAI_PROJ"))
+    openai_client = AsyncOpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
+                        organization=os.getenv("OPENAI_ORG"),
+                        project=os.getenv("OPENAI_PROJ"))
+    # openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
+    #                        organization=os.getenv("OPENAI_ORG"),
+    #                        project=os.getenv("OPENAI_PROJ"))
     openrouter_client = OpenAI(api_key=os.getenv("OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
     IS_OPENAI = False
     IS_OPENROUTER = True
@@ -297,14 +369,7 @@ if __name__ == "__main__":
     start_id = args.start_id
     id_num = args.num
     ptypes = args.ptypes
-    qtypes_option = []
-    qtypes_open = []
-    for qtype in args.qtypes:
-        if qtype == "open":
-            qtypes_open.append(qtype)
-        else:
-            qtypes_option.append(qtype)
-
+    qtypes = args.qtypes
 
     is_router = IS_OPENAI if "gpt" in test_model.lower() else IS_OPENROUTER
     client = openai_client if "gpt" in test_model.lower() else openrouter_client
@@ -314,14 +379,18 @@ if __name__ == "__main__":
     test_output_file_option = os.path.join(test_output_dir, f"{test_model}_{method}_{context_config}_option.json")
 
     
-    print(f"test_model={test_model}, method={method}, context_config={context_config}, start_id={start_id}, id_num={id_num}, ptypes={ptypes}, qtypes={qtypes_option+qtypes_open}")
+    print(f"test_model={test_model}, method={method}, context_config={context_config}, start_id={start_id}, id_num={id_num}, ptypes={ptypes}, qtypes={qtypes}")
     start = time.time()
     print(f"START: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(start))}")
 
-    if qtypes_option:
-        test(is_router, client, test_model, method, context_config, ptypes, qtypes_option, start_id, id_num, test_output_file_option)
-    if qtypes_open:
-        test(is_router, client, test_model, method, context_config, ptypes, qtypes_open, start_id, id_num, test_output_file_open)
+    if "mcq" in qtypes:
+        async_test(is_router, client, test_model, method, context_config, ptypes, ["mcq"], start_id, id_num, test_output_file_option)
+
+    if "tf" in qtypes:
+        async_test(is_router, client, test_model, method, context_config, ptypes, ["t", "f"], start_id, id_num, test_output_file_option)
+    
+    if "open" in qtypes:
+        async_test(is_router, client, test_model, method, context_config, ptypes, ["open"], start_id, id_num, test_output_file_open)
 
     end = time.time()
     print(f"END: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(end))}")

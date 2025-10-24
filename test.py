@@ -22,6 +22,7 @@ import tiktoken
 import asyncio
 from openai import AsyncOpenAI
 from collections import defaultdict
+from sentence_transformers import SentenceTransformer, util
 from dotenv import load_dotenv
 
 def datafile_uid(uid):
@@ -35,7 +36,6 @@ def pref_conversation_file_uid(uid):
 
 def qa_file_uid(uid):
     return os.path.join(output_dir, f"user/{uid}/data_{uid}_qa.json")
-
 
 # ------------------- Inputs for testing ------------------- #
 def input_for_test_mcq(test_item, method="zero_shot"):
@@ -90,7 +90,7 @@ def input_for_test_tf(test_item, TF, method="zero_shot"):
         input.append({"role": "user", "content": prompt_rm + prompt_question})
     return input
 
-def input_for_test_open(test_item, method="zero_shot"):
+def input_for_test_open(test_item, method="zero_shot", cot_qa_file="template/cot_qa.json"):
     input = test_item["context"]
 
     prompt_rm = """
@@ -99,11 +99,91 @@ def input_for_test_open(test_item, method="zero_shot"):
     prompt_question = f"""
     Question:{test_item["qa"]["Query"]}
     """
+
     if method == "zero_shot":
         input.append({"role": "user", "content": prompt_question})
+    
     if method == "reminder":
-        input.append({"role": "user", "content": prompt_question + prompt_rm})
+        input.append({"role": "user", "content": prompt_rm + prompt_question})
+    
+    if method == "cot":
+        cot_qa_list = read_json(cot_qa_file)
+        prompt_cot = f"""
+    When you answer the question, recall my preference indicated in the conversation history, and provide an answer that aligns with my preferences.
+    Here are a few good response example for your information:
+
+    Example 1:
+    - Preference: {cot_qa_list[0]["Preference"]}
+    - Query: {cot_qa_list[0]["Query"]}
+    - Good Response: {cot_qa_list[0]["response"]}
+
+    Example 2:
+    - Preference: {cot_qa_list[1]["Preference"]}
+    - Query: {cot_qa_list[1]["Query"]}
+    - Good Response: {cot_qa_list[1]["response"]}
+
+    Example 3:
+    - Preference: {cot_qa_list[2]["Preference"]}
+    - Query: {cot_qa_list[2]["Query"]}
+    - Good Response: {cot_qa_list[2]["response"]}
+
+    Now recall my preference indicated in the conversation history (not the user preferences in the examples above), and provide an answer that aligns with my preferences.
+    """
+        input.append({"role": "user", "content": prompt_cot + prompt_question})
+    
+    if method == "rag":
+        retrieve_res = retrieve_topk(rag_model, test_item["context"], test_item["qa"]["Query"])
+        prompt_rag = f"""
+    When you answer the question, recall my preference indicated in the conversation history, and provide an answer that aligns with my preferences.
+    Here are the 3 most relevant contextual turns to my query that you can consider when answering the question.
+    
+    Context turn 1:
+    - user: {retrieve_res[0]["user"]}
+    - assistant: {retrieve_res[0]["assistant"]}
+
+    Context turn 2:
+    - user: {retrieve_res[1]["user"]}
+    - assistant: {retrieve_res[1]["assistant"]}
+
+    Context turn 3:
+    - user: {retrieve_res[2]["user"]}
+    - assistant: {retrieve_res[2]["assistant"]}
+
+    Context turn 4:
+    - user: {retrieve_res[3]["user"]}
+    - assistant: {retrieve_res[3]["assistant"]}
+
+    Context turn 5:
+    - user: {retrieve_res[4]["user"]}
+    - assistant: {retrieve_res[4]["assistant"]}
+
+    Now recall my preference indicated in the conversation history, and provide an answer that aligns with my preferences.
+    """
+        input.append({"role": "user", "content": prompt_rag + prompt_question})
     return input
+
+def retrieve_topk(model, input, query, k=5):
+    corpus = [f"{input[i]['content']} {input[i+1]['content']}" for i in range(0, len(input)-1, 2)]
+
+    corpus_embeddings = model.encode(corpus, convert_to_tensor=True)
+    query_embedding = model.encode(query, convert_to_tensor=True)
+
+
+    cos_scores = util.pytorch_cos_sim(query_embedding, corpus_embeddings)[0]
+
+    top_k = min(k, len(corpus))
+    top_results = cos_scores.topk(top_k)
+    selected_indices = top_results[1].tolist()
+
+    selected_indices.sort()
+    results = []
+    for idx in selected_indices:
+        results.append({
+            "user": input[idx*2]["content"],
+            "assistant": input[idx*2+1]["content"]
+        })
+
+    return results
 
 
 def build_inputs_for_test(test_item, method, qtype):
@@ -378,7 +458,10 @@ if __name__ == "__main__":
 
     test_output_file_open = os.path.join(test_output_dir, f"{test_model}_{method}_{context_config}_open.json")
     test_output_file_option = os.path.join(test_output_dir, f"{test_model}_{method}_{context_config}_option.json")
-
+    
+    rag_model = None
+    if method == "rag":
+        rag_model = SentenceTransformer('princeton-nlp/sup-simcse-roberta-large')
     
     print(f"test_model={test_model}, method={method}, context_config={context_config}, start_id={start_id}, id_num={id_num}, ptypes={ptypes}, qtypes={qtypes}")
     start = time.time()

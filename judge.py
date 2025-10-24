@@ -256,8 +256,9 @@ if __name__ == "__main__":
         client = openai_client if "gpt" in judge_model.lower() else openrouter_client
         # judge_open(is_router, client, judge_model, answer_file, judge_template, start_id, id_num)
         async_judge_open(is_router, client, judge_model, answer_file, judge_template, start_id, id_num)
-    
+        open_score(answer_file)
         end = time.time()
+        
         print(f"END: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(end))}")
         print(f"TOTAL: {end - start:.2f} s")
 

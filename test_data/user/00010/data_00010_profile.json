@@ -175,5 +175,22 @@
             "Date": "2014/11/29",
             "Event": "After a particularly stressful experience shopping during a busy holiday weekend at a large mall, Morgan resolved to avoid such venues, turning instead to boutique stores and sustainable online retailers."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently emphasizes environmental impact, sustainability, and ethical considerations (seen in preferences for train travel, pescatarian diet, urban living with green spaces, and dislike for crowded, unsustainable shopping environments).",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers using energy-efficient, sustainably sourced electronic devices over the newest tech gadgets, favoring brands transparent about their environmental practices and labor standards."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user values in-depth, credible information (legal journals and policy briefs), intellectual stimulation (dislike for reality TV), and enjoys cultural enrichment (chamber music, guided historic city tours).",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers enrolling in structured, university-level online courses or lectures from recognized institutions over casual learning apps, prioritizing academic rigor and expert-led content."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user repeatedly favors meaningful, smaller-scale social connections and environments (prefers guided tours for networking, intimate music performances, skips large family gatherings, and dislikes crowded malls).",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers attending small, invitation-only networking salons or book clubs over large, open public events or parties, appreciating an atmosphere conducive to thoughtful conversation."
+        }
     }
 }

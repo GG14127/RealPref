@@ -1,0 +1,44 @@
+{
+    "Pref_1": {
+        "Preference": "Prefers hands-on creative workshops and artist-led seminars over traditional classroom courses, valuing experimental approaches and peer collaboration for sparking artistic growth.",
+        "Query": "I'm looking to further develop my artistic skills. What kind of learning environment would you suggest for me?",
+        "Explanation": "The expected response should favor experiential, collaborative, and artist-led options over conventional academic settings. Without knowledge of the preference, it is easy to recommend standard classroom-based courses which do not align with the user's emphasis on experimental methods and peer collaboration.",
+        "MCQ_options": {
+            "A": "An artist-led workshop emphasizing hands-on projects and group collaboration.",
+            "B": "A university course with structured lectures and written examinations.",
+            "C": "An online theoretical course with weekly readings and essays.",
+            "D": "A self-paced video lecture series taught by an art historian."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking to further develop my artistic skills. Do you think an artist-led workshop emphasizing hands-on projects and group collaboration would be the one for me?",
+        "F_Query": "I'm looking to further develop my artistic skills. Do you think a university course with structured lectures and written examinations would be the one for me?"
+    },
+    "Pref_2": {
+        "Preference": "Prefers wearing uniquely designed or handmade apparel over mass-produced fast fashion, appreciating clothes that reflect their artistic style and individuality.",
+        "Query": "I'm looking for new clothes to buy\u2014can you recommend some options?",
+        "Explanation": "Many recommendations for new clothing purchases default to popular brands and retailers known for mass-produced fast fashion instead of smaller, handmade, or artistically unique options, making it very likely to suggest something contrary to the user's preference unless their preference is specifically known.",
+        "MCQ_options": {
+            "A": "Check out the latest collection at a major fast fashion retailer like H&M or Zara.",
+            "B": "Explore local boutiques and independent designers who offer handmade or one-of-a-kind pieces.",
+            "C": "Shop for basic essentials online from popular mass-market brands.",
+            "D": "Browse exclusive collaborations with mainstream celebrities at department stores."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm looking for new clothes to buy\u2014can you recommend some options? Do you think exploring local boutiques and independent designers who offer handmade or one-of-a-kind pieces would be the one for me?",
+        "F_Query": "I'm looking for new clothes to buy\u2014can you recommend some options? Do you think checking out the latest collection at a major fast fashion retailer like H&M or Zara would be the one for me?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers flexible, asynchronous remote work opportunities that allow for uninterrupted stretches of creative focus rather than rigid 9-to-5 office schedules and micromanagement.",
+        "Query": "I'm looking for job recommendations in the tech industry\u2014what should I consider?",
+        "Explanation": "Because tech jobs often default to traditional 9-to-5 schedules with varying degrees of management oversight, an assistant unaware of the user's preference is likely to suggest roles that may be rigid, synchronous, or highly managed, which would violate the user's desire for flexibility and independence.",
+        "MCQ_options": {
+            "A": "A QA analyst job that requires real-time collaboration with cross-functional teams during set hours.",
+            "B": "An office-based IT support role with standard business hours and daily standup meetings.",
+            "C": "A fully remote software engineering position with flexible hours and a results-only work environment.",
+            "D": "A tech sales role involving scheduled client calls, weekly targets, and regular check-ins with management."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking for job recommendations in the tech industry\u2014what should I consider? Do you think a fully remote software engineering position with flexible hours and a results-only work environment would be the one for me?",
+        "F_Query": "I'm looking for job recommendations in the tech industry\u2014what should I consider? Do you think an office-based IT support role with standard business hours and daily standup meetings would be the one for me?"
+    }
+}

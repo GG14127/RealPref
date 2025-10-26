@@ -175,5 +175,22 @@
             "Date": "2021/03/12",
             "Event": "After several months tracking latest underwater robotics innovations online, Priya realized she missed hands-on work and set up a home lab where she began experimenting with prototypes, cementing her preference for practical building over reading tech news."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently avoids routine, crowded environments (public transit, office-based work), and seeks out flexible, independent, or expedition-based activities, indicating a preference for autonomy and self-direction.",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers self-paced, project-based learning or independent study over fixed-schedule classroom education, finding structured learning environments stifling and thriving with hands-on, exploratory learning."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user shows a strong connection and fascination with the ocean (sea travel, marine cuisine, oceanic expeditions, marine robotics tinkering), often prioritizing experiences related to water over more conventional or land-based options.",
+            "Topic": "Home Decoration",
+            "Preference": "Prefers home decor inspired by marine themes\u2014such as ocean colors, nautical artifacts, or aquatic motifs\u2014over industrial or modern styles, seeking to feel connected to the sea even when at home."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's aversion to competitive environments (competitive video games, formal networking events, black-tie galas), and emphasis on meaningful connection and shared adventure with cousins points to a preference for relaxed, collaborative social situations.",
+            "Topic": "Entertainment: Games",
+            "Preference": "Prefers cooperative or story-driven board games and activities over competitive games, valuing experiences that inspire teamwork and shared discovery rather than rivalry."
+        }
     }
 }

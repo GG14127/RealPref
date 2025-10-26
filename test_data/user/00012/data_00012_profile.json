@@ -175,5 +175,22 @@
             "Date": "2021/04/14",
             "Event": "During a conference season packed with quick business trips, Sophia realized she thrived on the excitement and networking opportunities, preferring these short bursts of travel to longer, leisurely vacations."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently values efficiency, autonomy, and productivity, as shown by her dislike for commuting by car due to lost productivity, her preference for spontaneous routines, and her enjoyment of using cutting-edge mobile productivity apps.",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers flexible, results-oriented remote work arrangements over fixed office hours, as it maximizes her sense of autonomy and optimizes her productive energy throughout the day."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user gravitates toward innovative, real-world learning (online masterclasses by entrepreneurs), keeps current with industry trends (futuristic non-fiction), and seeks actionable insights (founder interviews and live panels) rather than passive or traditional materials.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers interactive online communities for professional development over static online courses, valuing opportunities for real-time discussion, practical advice, and direct engagement with industry leaders."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's aversion to traditional relationship dynamics and family gatherings, alongside her emphasis on career-driven, like-minded companions, suggests she values professional networking and peer mentorship over conventional socializing.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers attending small, career-oriented networking meetups over large social parties, as she finds meaningful professional interactions more energizing and beneficial for her ambitions."
+        }
     }
 }

@@ -175,5 +175,22 @@
             "Date": "2020/11/03",
             "Event": "Trying out a popular short-form video app at the suggestion of students, Marcus quickly found himself distracted and unfocused, deciding to avoid such platforms moving forward to protect his productivity."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers vegetarian food when eating out due to animal welfare convictions from volunteering at animal shelters, avoids meat, and seeks out cruelty-free solutions throughout their lifestyle. Combining this with a general enjoyment of Mediterranean cuisine, which frequently incorporates plant-based and fresh ingredients, it is rational they would seek animal-friendly choices in other lifestyle areas.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers purchasing clothing and accessories made from sustainable, cruelty-free materials over leather or fast-fashion items, aligning with his ethical views and desire for quality, long-lasting items."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user values meaningful, authentic experiences: participating in in-person workshops, traveling with close friends and opting for unique local guesthouses rather than chains. This indicates they enjoy deeper engagement, sincere connection, and uniqueness.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers watching independent films or documentaries over big-budget Hollywood blockbusters, favoring original stories and genuine cultural or human insight."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user enjoys endurance cycling and hiking, both for the physical challenge and immersive experience in natural settings, and dislikes long commutes by car, preferring to walk or cycle to work. This points to both a dislike of passive travel and a desire to integrate movement and nature into daily routines.",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers flexible work schedules or remote options that allow for midday outdoor breaks or exercise sessions, rather than strict, traditional office hours that prevent regular time outside."
+        }
     }
 }

@@ -180,5 +180,22 @@
             "Date": "2018/11/12",
             "Event": "When searching for off-campus housing, Jordan toured both a modern apartment complex and an older district filled with a mix of historic buildings. The latter\u2019s unique character and textured history instantly appealed to them, initiating their preference for living in neighborhoods with visible architectural diversity."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers deep exploration, slow travel, indie learning formats, and dislikes mainstream or distracted environments. This suggests a preference for independent, deep-dive learning environments, and a focus on intellectual discovery rather than superficial consumption.",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefer self-directed, project-based learning over rigid, scheduled classes, as it allows for focused and in-depth research tailored to personal interests in architecture and history."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user consistently values historical texture, visual narrative, unconventional urban and architectural symbolism, and rejects rapid or superficial experiences. This reveals an appreciation for authenticity and craft in their environment and belongings.",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefer furnishing living spaces with antique or handcrafted decor over mass-produced modern pieces, seeking a home environment that enhances the historical ambiance and individuality."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's aversion to air travel for lack of landscape connection, preference for walking/cycling, and enjoyment of in-depth content about urban art suggest a broader value placed on mindful, sensory-rich daily experiences.",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefer spending quiet mornings observing street life and urban changes in the neighborhood over structured exercise routines or busy social mornings, valuing the inspiration drawn from gradual city changes."
+        }
     }
 }

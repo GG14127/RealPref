@@ -180,5 +180,22 @@
             "Date": "2019/03/09",
             "Event": "While dining at a high-end restaurant before a trivia night, Tom found the experience stiff compared to the vibrant atmosphere of his local pub. He realized that classic pub fare better matched his love for Bond and community gatherings."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user exhibits a preference for experiences and products that are unique, rare, or have a connection to classic or niche interests (e.g., classic British pub fare, vintage espionage novels, thematic soundtracks over pop music, collectible memorabilia).",
+            "Topic": "Shopping: Shopping",
+            "Preference": "Prefers independent specialty stores and vintage shops over mainstream online marketplaces for purchasing gifts and collectibles, valuing the sense of discovery and uniqueness connected to his passion for classic spy themes."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user avoids mainstream, mass-produced experiences (dislikes pop music, department stores, prefers rare memorabilia), and values immersive, atmospheric engagement in entertainment and social activities.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Dislikes watching blockbuster movie premieres in crowded multiplexes, preferring intimate indie theaters or private screenings where cinematic atmosphere and focused fan discussion are prioritized."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user prefers evening routines and flexibility for fan activities (evening shifts, late-night coffee/movie marathons, morning routine involving forums and tech news), valuing integration of personal interests into daily habits.",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefers a flexible, self-structured daily routine over rigid schedules to better integrate participation in international fan events, late-night media sessions, and specialized interest forums."
+        }
     }
 }

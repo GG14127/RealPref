@@ -180,5 +180,22 @@
             "Date": "2018/10/08",
             "Event": "During her early days as a library volunteer, Mary Ellen quickly formed friendships with other volunteers and librarians, realizing how much she valued the camaraderie and shared spirit of helping others."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user repeatedly favors personal connections, nostalgia, and handmade or homely touches (seen in her preference for bed-and-breakfasts, home-cooked foods, board games, handwritten notes, and home decor).",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefers borrowing physical books from the local library over using e-books or audiobooks, finding the tangible feel and historic atmosphere of libraries both comforting and meaningful."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user avoids crowds, urban environments, and technology for socializing, instead prioritizing comfort, calm, and meaningful personal experiences (as shown by her travel, social, and tech-use preferences).",
+            "Topic": "Travel: Transportation",
+            "Preference": "Prefers traveling by slower, scenic trains or quiet country roads over fast, crowded flights or highways, valuing peaceful journeys that allow for reflection and observation of local life."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user values tradition, handcraft, belonging, and local, community-oriented experiences (support for local hosts, using antiques, bonding with fellow volunteers, nostalgia in music and food).",
+            "Topic": "Shopping: Shopping",
+            "Preference": "Prefers shopping at small, locally-owned stores and farmers' markets over large retail chains, drawn to supportive community relationships and authentic products with a personal story."
+        }
     }
 }

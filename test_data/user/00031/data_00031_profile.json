@@ -180,5 +180,22 @@
             "Date": "2019/02/13",
             "Event": "After moving into her new home, Naomi visited a botanical museum and purchased several scientific prints and natural specimens. She realized that these thoughtful decorations added both meaning and warmth to her living space, far surpassing commercial d\u00e9cor."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user's preferences consistently reflect a prioritization of environmental sustainability (e.g., eco-lodges over luxury hotels, locally-sourced foods, aversion to urban pollution, sustainable home decoration), combined with a dislike for excessive consumption and technological intrusion.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers purchasing clothing made from natural fibers (like organic cotton, hemp, or linen) rather than synthetic fabrics, motivated by environmental sustainability and personal comfort."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given the user's appreciation for natural environments, relaxation through ambient music, intellectual engagement during leisure (strategy board games, stimulating friendships), and intentional avoidance of fast-paced, wasteful, or disruptive activities (such as daily car commutes and wearable tech), a similar inclination can be deduced in their reading habits.",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefers reading nature writing, scientific literature, or reflective essays over best-selling thriller novels, attracted to thoughtful and educational content that deepens her connection to the natural world."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user often blends personal interests with professional and recreational activities (photographing landscapes during fieldwork, scientific home d\u00e9cor), shows a deep respect for education, and eschews mass-market or superficial experiences.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers attending hands-on workshops, science field courses, or experiential learning retreats over large lecture-based or online courses, valuing immersive and practical engagement with topics relevant to nature and sustainability."
+        }
     }
 }

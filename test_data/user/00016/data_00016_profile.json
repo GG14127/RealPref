@@ -175,5 +175,22 @@
             "Date": "2017/08/18",
             "Event": "During a family trip to an urban center known for its food markets and ethnic neighborhoods, Samantha was exhilarated by the culinary diversity. She found urban travel more stimulating and rewarding than previous vacations in quiet, rural areas."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers flexible, hands-on, and community-driven experiences, such as direct mentorship, spontaneous social events, and flexible work schedules rather than rigid structures or anonymous institutions.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers collaborative, project-based learning environments over large lecture-based classes, as she values peer-to-peer interaction and real-world engagement for deeper understanding."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user chooses urban destinations with rich food cultures, enjoys reading about chefs overcoming adversity, and is enthusiastic about hearty, communal cuisines; these point toward valuing cultural diversity and authentic local expressions.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers independent or international food documentaries and cooking shows over mainstream culinary competition shows, because she values authentic storytelling and cultural exploration through cuisine rather than contrived entertainment."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user avoids commercial brands and prioritizes ethical sourcing in her beverage choices, prefers artisanal and hands-on products, and is drawn to local, vibrant, and handmade home d\u00e9cor.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers buying handmade, ethically-sourced household goods from local artisans or fair-trade shops rather than mass-produced items from large retail chains, due to her commitment to supporting ethical production and authentic craftsmanship."
+        }
     }
 }

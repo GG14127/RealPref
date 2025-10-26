@@ -185,5 +185,22 @@
             "Date": "2018/06/26",
             "Event": "During a particularly abundant monsoon season, Priya noticed the correlation between steady rains and vibrant crop growth. Despite minor inconveniences, she found herself looking forward to this seasonal climate due to its positive impact on local agriculture."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers hands-on, experiential learning and values in-depth, long-form information sources, which shows a preference for comprehensive understanding over superficial engagement.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers in-person expert-led seminars or field demonstrations to online summary courses, as she values interacting directly with experts and discussing questions in real time rather than passively absorbing condensed information."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given her aversion to synthetic fragrances and processed soy, and enjoyment of local farmers' markets, she displays a consistent preference for natural products and ingredients.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers natural-fiber clothing made with minimal dyes over mass-produced synthetic apparel, as she finds natural materials more comfortable for long days and appreciates the reduced use of chemical processes."
+        },
+        "Pref_3": {
+            "Infer_reason": "She favors close, family or community-oriented social interactions in both travel and daily life, avoiding large groups or public events in favor of intimacy and meaningful communication.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers volunteering at local, small-scale community initiatives over participating in major citywide festivals or networking events, because she values making a tangible impact in familiar circles and finds it more rewarding."
+        }
     }
 }

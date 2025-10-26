@@ -180,5 +180,22 @@
             "Date": "2020/11/07",
             "Event": "After stumbling upon a local boutique while biking through her neighborhood, Samantha enjoyed chatting with the owner and discovering one-of-a-kind clothes. This experience shaped her preference for boutique shopping over online or chain stores."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers artisanal and unique options in both food and fashion, enjoys hands-on and creative activities like sketching UI ideas, and values non-mainstream, tactile experiences. This suggests an appreciation for individuality and craftsmanship across different domains.",
+            "Topic": "Home Decoration",
+            "Preference": "Prefers decorating her living space with handcrafted or locally made decor items over mass-produced furnishings, as she values both uniqueness and the story behind each piece."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user avoids generic self-help books and enjoys experimenting with new digital tools and independent resources. This reflects a preference for original, creative input and aversion to mainstream, prescriptive methods.",
+            "Topic": "Learning Resources",
+            "Preference": "Prefers project-based or peer-led learning communities over standardized online courses, as collaborative and unconventional learning keeps her engaged and inspires creativity."
+        },
+        "Pref_3": {
+            "Infer_reason": "Dislikes strict schedules, finds inspiration late at night, enjoys biking for the sense of movement and freedom, and gravitates towards small, productive gatherings. These traits reveal an aversion to rigid structure and a favoritism for environments that allow spontaneity and flexibility.",
+            "Topic": "Work Conditions & Hours",
+            "Preference": "Prefers remote or hybrid work arrangements with asynchronous hours over traditional office setups, as they support her need for autonomy and facilitate creative flow."
+        }
     }
 }

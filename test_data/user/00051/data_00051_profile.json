@@ -180,5 +180,22 @@
             "Date": "2020/09/15",
             "Event": "During a graduate seminar, Samantha formed a study group with peers known for rigorous but respectful debate, fostering rewarding friendships and reinforcing her love of surrounding herself with intellectually curious individuals."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers independently owned guesthouses for interesting connections, enjoys cultivating friendships with intellectually curious peers, and prefers annotated philosophical texts, all indicating a value for depth, authenticity, and meaningful conversation over superficial interactions.",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Prefers engaging with long-form, in-depth podcasts or interviews featuring experts and thinkers over short viral videos, valuing nuanced discussion and authentic exchange of ideas."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user dislikes digital assistants for being intrusive, prefers analog study environments, annotated books, and quiet spaces, all showing a preference for tangible, distraction-free mediums that allow for reflective thinking.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers physical books and print journals over e-books or online articles for study, appreciating the tactile experience and the ability to fully focus without digital distractions."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user dislikes rush hour crowds, competitive online games due to argumentativeness, and chooses solo meals and quiet evening walks to facilitate reflection, indicating a strong preference for calm, low-stimulation environments that support introspection.",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers working in small, quiet coworking spaces or private offices rather than open-plan environments, valuing tranquil surroundings that foster deeper concentration and self-driven thought."
+        }
     }
 }

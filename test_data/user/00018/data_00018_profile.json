@@ -185,5 +185,22 @@
             "Date": "2017/03/24",
             "Event": "On a long train ride from Berlin to Vienna, Elena discovered investigative podcasts and was captivated by their depth and storytelling, which led her to favor them over brief viral content."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user's preference for immersive, hands-on learning (avoiding traditional lectures), urban exploration, and a dislike of formal networking events suggests a preference for active, experiential, and organic engagement in both leisure and professional contexts.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers documentary films or investigative series over scripted dramas or blockbuster movies, as these offer authentic insights and real-world context aligned with their curiosity and preference for depth."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user's aversion to elaborate beauty routines, preference for practical minimalism during travel, vegetarian food choices in conflict zones for ethical and safety reasons, and focus on unique objects at flea markets rather than retail shopping all point to valuing ethical, simple, and sustainable living.",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Prefers essential, ethically-produced clothing over fast fashion brands, favoring comfort and practicality for travel rather than following fleeting trends."
+        },
+        "Pref_3": {
+            "Infer_reason": "Dislikes commuting by private car due to stress and wastefulness, prefers public transit or walking, values trains over flights for cultural observation, and appreciates organic encounters, showing an integrated, mindful approach to urban life and travel.",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefers to live in dense, walkable urban neighborhoods with robust public transit, rather than in car-dependent suburbs or isolated areas, to support a lifestyle of spontaneous exploration and community engagement."
+        }
     }
 }

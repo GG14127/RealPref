@@ -175,5 +175,22 @@
             "Date": "2022/03/11",
             "Event": "After visiting a friend whose apartment was filled with smart assistants and automated gadgets, Jordan felt uneasy about the lack of privacy and noticed they struggled to concentrate on sketching. This visit reinforced their aversion to always-on smart home technology."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently seeks inspiration and learning in unconventional, niche, and creatively stimulating environments, as seen in their preference for indie arcades, spontaneous travel, niche YouTube channels, and game modding forums.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers hands-on creative workshops and artist-led seminars over traditional classroom courses, valuing experimental approaches and peer collaboration for sparking artistic growth."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user values personalization, nostalgia, and creative self-expression, evident in their fondness for decorating with vintage gaming memorabilia and aversion to generic, mainstream products and content.",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Prefers wearing uniquely designed or handmade apparel over mass-produced fast fashion, appreciating clothes that reflect their artistic style and individuality."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's dislike of artificial flavors due to lack of inspiration, avoidance of always-on smart devices for privacy and focus reasons, and preference for unconstrained, collaborative work environments all point to a desire for authenticity and autonomy.",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers flexible, asynchronous remote work opportunities that allow for uninterrupted stretches of creative focus rather than rigid 9-to-5 office schedules and micromanagement."
+        }
     }
 }

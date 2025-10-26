@@ -185,5 +185,22 @@
             "Date": "2021/02/27",
             "Event": "After enduring a prolonged traffic jam on his way to a home match, missing the pre-game meetup with friends, Manuel became increasingly frustrated with solo commutes and now plans routes that maximize group travel and minimize delays."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user values authentic, community-driven experiences (prefers traveling with fellow Celta fans, enjoys supporter buses, avoids mainstream influencers, dislikes international chain food for lack of community feel), showing a preference for meaningful social interactions over convenience or mainstream options.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers attending small, locally organized social gatherings or fan events over large, commercialized festivals or public parties, as these foster deeper connections and a sense of belonging."
+        },
+        "Pref_2": {
+            "Infer_reason": "Manuel integrates his football passion subtly into his daily life (Celta-themed apparel), enjoys creative group projects relating to real-life passions, and finds value in shared interests and authentic narratives.",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers project-based, interest-driven learning environments over standardized, test-focused education, valuing opportunities to connect curriculum with personal or community passions."
+        },
+        "Pref_3": {
+            "Infer_reason": "He avoids mainstream sources, prefers authentic stories, and chooses supporter buses over individual or impersonal options showing a belief in collective identity and authentic, grassroots perspectives.",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Prefers following small, fan-created podcasts or independent blogs about Celta de Vigo over mainstream sports news sites or major social media channels, for their genuine perspectives and stronger community sense."
+        }
     }
 }

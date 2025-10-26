@@ -195,5 +195,22 @@
             "Date": "2022/06/18",
             "Event": "After attending a smart home demonstration at a community tech meetup, Rahul purchased and tested his first sleep tracker, finding the data fascinating and helpful for his family's well-being."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently values routine, efficiency, and purposeful activities (e.g., carefully planned trips, meal prepping with his daughter, dislike of distraction from decorative trinkets, use of commute time for productive reading). These indicate a preference for optimizing time and minimizing unnecessary interruptions or decorations.",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefers a highly organized daily schedule with set time blocks for work, family, meals, and relaxation, over an unstructured, spontaneous approach to daily life; finds predictability and order help maximize family time and personal well-being."
+        },
+        "Pref_2": {
+            "Infer_reason": "Combining the aversion to competitive, stressful activities (competitive multiplayer games), preference for family activities (meal prep), vegetarianism based on family tradition, and aversion to luxury/brand-focused beauty products, the user prefers low-pressure, meaningful social interactions that reinforce family bonds over large, high-energy social events.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers small, family-centered gatherings or intimate dinners at home rather than attending large, noisy social events or parties, as these allow for deeper connection and align with his values of comfort and quality time."
+        },
+        "Pref_3": {
+            "Infer_reason": "User shows recurring interest in minimal, functional, technology-enabled solutions (e.g., smart home devices, tech-integrated home, smart grooming tools) while being indifferent to consumer tech for entertainment (e.g., gaming consoles, luxury beauty tools). This implies a preference for investing in technology that directly enhances health and day-to-day life rather than indulgent or recreational tech.",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers investing in practical, wellness-enhancing home technologies like air quality monitors, smart kitchen appliances, or health trackers, and avoids spending on entertainment gadgets or status-driven smart devices."
+        }
     }
 }

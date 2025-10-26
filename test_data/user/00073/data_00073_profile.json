@@ -185,5 +185,22 @@
             "Date": "2021/11/09",
             "Event": "When moving into a new apartment, Jamal tried decorating with gifts and accessories from friends but soon removed them, choosing to keep only practical, training-related items and minimal d\u00e9cor for focus and efficiency."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user's focus on regimented routines (training, nutrition), dislike of unpredictable schedules, and preference for living near the gym suggests a need for efficiency and self-control in daily life.",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefers setting his own work hours or freelancing over conventional 9-to-5 office jobs, as it provides maximum control over his training and recovery schedule."
+        },
+        "Pref_2": {
+            "Infer_reason": "A consistent pattern of valuing practicality, functionality (minimal d\u00e9cor, performance wear), and rejecting non-functional or distracting elements in life (dating apps, decorative objects, formal clothing).",
+            "Topic": "Tech Use",
+            "Preference": "Dislikes using feature-heavy or aesthetically-driven smart devices and prefers simple, robust fitness trackers and apps that directly support his training goals."
+        },
+        "Pref_3": {
+            "Infer_reason": "Shows dedication to learning from expert sources (athlete autobiographies, science-based channels) and an aversion to generalized or entertainment-focused media. Indicates a preference for deep, purpose-driven consumption of information.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers attending specialized workshops and certifications led by elite coaches over general fitness courses or online tutorials, prioritizing expert instruction tailored to athletic advancement."
+        }
     }
 }

@@ -175,5 +175,22 @@
             "Date": "2017/02/28",
             "Event": "During a postdoctoral fellowship with strict office hours, Priya struggled to align her best working times with the mandated schedule; afterward, she committed to pursuing only roles with flexible hours."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user values a calm, focused work environment and consciously avoids overstimulation from both social and entertainment sources (as seen in avoidance of fast-paced games, dislike of long commutes, preference for small colloquia, and sipping calming teas).",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers minimalist, clutter-free work and living spaces with muted colors and ample natural light, as these settings minimize distractions and support her deep-focus research activities."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user repeatedly prioritizes flexibility and self-direction in both work (flexible hours only) and personal tasks (analog note-taking, dislikes rigid commutes), indicating a preference for autonomy in learning and work.",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers self-paced, project-based learning environments over rigid, scheduled classroom formats, as these allow her to pursue research questions in depth and maintain creative flow."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user\u2019s food and drink choices (herbal teas, light vegetarian meals, aversion to energy-heavy diets) emphasize sustained mental clarity and balanced energy throughout the day.",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Prefers light, naturally caffeinated beverages like green tea over sugary or highly caffeinated drinks, choosing options that enhance long-term mental alertness without causing jitters or crashes."
+        }
     }
 }

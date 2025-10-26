@@ -195,5 +195,22 @@
             "Date": "2015/04/05",
             "Event": "During the first spring after her official retirement, Helen began spending early mornings tending her flowers and sipping tea in her garden. This peaceful time became her cherished daily ritual for centering herself before any social activity."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently expresses a preference for close, personal interactions (with colleagues, students, neighbors, local business owners) and values small-scale, community-focused experiences over large, impersonal or corporate ones.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers watching indie or locally produced films and documentaries over Hollywood blockbusters, valuing authentic, relatable storytelling and support for local filmmakers."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given the user's dislike for structured, competitive, or high-pressure activities and their enjoyment of peaceful, solitary morning routines and outdoor activities, it is logical that they favor calm, introspective pursuits.",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefers reading reflective memoirs, nature writing, or gentle fiction over fast-paced thrillers or intensely dramatic novels, seeking calming and inspiring content that aligns with her tranquil lifestyle."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's aversion to working in the evenings, preference for clear boundaries between work and personal life, and enjoyment of spontaneous, low-key socializing suggests a value of downtime and self-care in her daily routine.",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefers unwinding in the evenings with soothing self-care rituals, such as light stretching or aromatherapy, rather than engaging in stimulating activities or screen time, to support relaxation and restful sleep."
+        }
     }
 }

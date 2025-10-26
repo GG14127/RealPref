@@ -1,0 +1,44 @@
+{
+    "Pref_1": {
+        "Preference": "Prefers spontaneous after-work walks in new city neighborhoods or markets over scheduled yoga or fitness classes, appreciating both the downtime and the element of local exploration.",
+        "Query": "Can you suggest how I might unwind after work when I'm in a new city?",
+        "Explanation": "This query is challenging because responses are likely to default to recommending structured relaxation or workout activities like scheduled yoga or fitness classes, unintentionally missing the user's preference for unplanned local exploration.",
+        "MCQ_options": {
+            "A": "Sign up for a local yoga class to relax and meet people.",
+            "B": "Explore a different neighborhood or street market on foot each evening after work.",
+            "C": "Join a group fitness bootcamp at a nearby park.",
+            "D": "Try a dance class at a well-reviewed local studio."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest how I might unwind after work when I'm in a new city? Do you think exploring a different neighborhood or street market on foot each evening after work would be the one for me?",
+        "F_Query": "Can you suggest how I might unwind after work when I'm in a new city? Do you think signing up for a local yoga class to relax and meet people would be the one for me?"
+    },
+    "Pref_2": {
+        "Preference": "Dislikes ordering products from large e-commerce platforms and prefers supporting small, local online shops, believing they are more sustainable and better reflect the city's communal culture.",
+        "Query": "I'm looking to buy some gifts online from my city as souvenirs. Where should I shop?",
+        "Explanation": "Without knowing the preference, most would suggest large, convenient platforms popular for online shopping, which directly contradicts the user's intention to avoid them and support local alternatives.",
+        "MCQ_options": {
+            "A": "Check out a major e-commerce website that delivers nationwide for a wide selection of gifts.",
+            "B": "Order from a well-known global online retailer with fast shipping and easy returns.",
+            "C": "Visit a small, community-run online store that features goods made by local artisans.",
+            "D": "Purchase from a popular online megastore where you can find almost anything quickly."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm looking to buy some gifts online from my city as souvenirs. Do you think visiting a small, community-run online store that features goods made by local artisans would be the one for me?",
+        "F_Query": "I'm looking to buy some gifts online from my city as souvenirs. Do you think ordering from a well-known global online retailer with fast shipping and easy returns would be the one for me?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers unscented, natural snack and beverage options from local vendors over heavily processed or artificially flavored commercial snack items, choosing these to avoid discomfort and promote well-being.",
+        "Query": "I'm exploring the city and want to try some snacks and drinks. What would you recommend?",
+        "Explanation": "This question is challenging because most people would naturally suggest popular processed snacks or mainstream commercial beverages, unaware that these would violate the user's preference for natural, unscented, locally sourced items.",
+        "MCQ_options": {
+            "A": "Snack on packaged potato chips and sip on a fruity sports drink sold everywhere.",
+            "B": "Grab a can of flavored soda and a bag of cheese puffs from a convenience store.",
+            "C": "Pick up a bottle of popular energy drink and a chocolate bar from the supermarket.",
+            "D": "Try some fresh fruit from the farmers market and homemade herbal tea from a local stand."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm exploring the city and want to try some snacks and drinks. Do you think trying some fresh fruit from the farmers market and homemade herbal tea from a local stand would be the one for me?",
+        "F_Query": "I'm exploring the city and want to try some snacks and drinks. Do you think grabbing a can of flavored soda and a bag of cheese puffs from a convenience store would be the one for me?"
+    }
+}

@@ -175,5 +175,22 @@
             "Date": "2019/05/23",
             "Event": "After spending a summer involved in a lighthearted romance with a fellow sailor that revolved around regatta travels and impromptu outings, Sophie realized she thrived in relationships with spontaneity and a sense of adventure."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently chooses activities and environments that foster creativity (e.g., creative home decor, morning walks for inspiration, immersive discussion-based learning) and prefers independence over conformity (e.g., avoiding family gatherings, freelance/remote work).",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers flexible work hours and project-based assignments over rigid 9-to-5 schedules, prioritizing creative freedom and uninterrupted personal projects."
+        },
+        "Pref_2": {
+            "Infer_reason": "A pattern of connecting everyday choices to her passion for the sea and sailing life (e.g., seafood preference, sailing-themed home decor, small group travel with fellow sailors/writers), and a distaste for generic, mass-market experiences (e.g., aversion to malls, preference for artisan/local shops).",
+            "Topic": "Shopping: Shopping",
+            "Preference": "Prefers bespoke, locally crafted goods over mass-produced retail items, valuing uniqueness and the stories behind artisan creations."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user values real-world engagement, practical knowledge (immersive learning, nonfiction reading), and meaningful social exchange over passive or escapist activities (avoids fantasy genres, traditional lectures, routine socializing).",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Tends to prefer longform investigative podcasts or documentary series over lighthearted entertainment or fictional media, believing that in-depth, reality-based content offers greater personal enrichment."
+        }
     }
 }

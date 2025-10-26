@@ -195,5 +195,22 @@
             "Date": "2018/06/04",
             "Event": "After successfully negotiating for flexible hours in her role, Sonia experienced firsthand the benefits of being able to respond quickly to local needs, cementing her appreciation for adaptable work arrangements."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user values ethical and environmental principles (vegetarian diet), sustainability in personal surroundings (upcycled d\u00e9cor), and deep community connections (immersive travel, purposeful gatherings).",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers to buy clothing and accessories from fair-trade or locally owned businesses rather than fast fashion retailers, as she values ethical supply chains, sustainability, and positive community impact."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given her aversion to artificial fragrances (personal care products) and preference for mindful, health-conscious choices (plant-based meals, vegetarian diet), as well as an appreciation for traditional and natural elements (handcrafted d\u00e9cor, Gujarati cuisine).",
+            "Topic": "Home Decoration",
+            "Preference": "Prefers using unscented or naturally scented candles and home fragrances rather than heavily perfumed air fresheners, prioritizing a calm, authentic, and non-overwhelming home atmosphere."
+        },
+        "Pref_3": {
+            "Infer_reason": "Combining her love of purposeful community activities (organizing charity runs, volunteering), dislike of competitive games, and enjoyment of memoirs by activists, it\u2019s evident she finds fulfillment in cooperative and impact-driven pursuits.",
+            "Topic": "Entertainment: Games",
+            "Preference": "Prefers cooperative board or video games that encourage teamwork and shared objectives over competitive games, as she values positive social impact and meaningful group interactions."
+        }
     }
 }

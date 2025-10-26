@@ -190,5 +190,22 @@
             "Date": "2015/05/07",
             "Event": "Maddison unfollowed several celebrity news pages on social media after noticing how such content drew focus away from community issues she cared about, and resolved to avoid gossip and influencer-driven media."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently seeks meaningful, authentic, and culturally immersive experiences across travel, eating, and social settings, and values personal connection and local culture over mainstream, commercialized options.",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefers non-fiction books, memoirs, or ethnographies about traditional cultures and social issues over popular best-seller fiction, seeking substance and real-world knowledge rather than escapism."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given her aversion to digital distractions and influencer-driven content, as well as her preference for simple, low-tech tools for productivity, the user demonstrates a consistent dislike of overly commercial or algorithm-driven online environments.",
+            "Topic": "Tech Use",
+            "Preference": "Prefers open-source or ad-free, minimalistic online platforms over mainstream social media or commercial apps to minimize distraction and maintain authenticity in digital interactions."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user\u2019s choices reflect a strong preference for local, handmade, and community-oriented products and experiences, favoring personal connection and ethical production over convenience and mass-market goods.",
+            "Topic": "Shopping",
+            "Preference": "Prefers purchasing clothing and everyday goods directly from local artisans or community cooperatives over fast fashion or big-box retailers, motivated by ethical concerns and a desire for distinctiveness and connection to local culture."
+        }
     }
 }

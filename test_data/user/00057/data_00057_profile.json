@@ -175,5 +175,22 @@
             "Date": "2017/11/15",
             "Event": "After seeing an expensive decor item at a home goods store, David realized he preferred making his own or hunting for bargains rather than buying anything new and full-price. From then on, he only allowed such items into his home."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently values practicality, cost-saving, and hands-on control in food, home decor, and entertainment choices. This implies a broader appreciation for resourcefulness and self-sufficiency.",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers open-source or budget-friendly productivity software over premium branded tech tools, valuing the ability to customize and control technology use while avoiding unnecessary expenses."
+        },
+        "Pref_2": {
+            "Infer_reason": "Aversion to grooming trends and unstructured social gatherings, combined with a preference for family-centered travel and strategic games, suggests the user prefers activities with clear structure and defined purpose.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers watching documentaries or instructional series over reality TV or unscripted streaming content, as these provide clear learning outcomes and efficient use of viewing time."
+        },
+        "Pref_3": {
+            "Infer_reason": "Preference for hands-on, project-based learning, watching renovation tutorials, and engaging in multi-step consulting projects shows a pattern of interest in personal development and skill-building through practical application.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers comprehensive DIY kits or interactive online courses with tangible project outcomes over passive reading materials, valuing direct engagement and the sense of accomplishment from building new skills."
+        }
     }
 }

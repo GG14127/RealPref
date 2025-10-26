@@ -185,5 +185,22 @@
             "Date": "2019/09/22",
             "Event": "Looking for a new book, Ananda stumbled onto a popular urban planning blog recommended by a friend. Captivated by the insights into city development, he soon lost interest in the fiction books he used to read."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers urban exploration, local experiences, and avoids chain establishments; he values quick stress relief after work and dislikes city traffic. Thus, he enjoys integrating relaxation and discovery into his daily routine instead of seeking out scheduled relaxation activities.",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefers spontaneous after-work walks in new city neighborhoods or markets over scheduled yoga or fitness classes, appreciating both the downtime and the element of local exploration."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user consistently chooses public transportation and dislikes driving due to environmental and traffic concerns; he also prefers quirky guesthouses over chains and values hidden local stories, indicating a preference for authentic, sustainable choices.",
+            "Topic": "Shopping: Tech Use",
+            "Preference": "Dislikes ordering products from large e-commerce platforms and prefers supporting small, local online shops, believing they are more sustainable and better reflect the city's communal culture."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user avoids scented grooming products due to allergies and prefers herbal drinks for quick, natural stress relief, showing sensitivity to artificial ingredients and prioritizing personal comfort.",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Prefers unscented, natural snack and beverage options from local vendors over heavily processed or artificially flavored commercial snack items, choosing these to avoid discomfort and promote well-being."
+        }
     }
 }

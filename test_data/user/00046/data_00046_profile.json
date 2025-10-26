@@ -175,5 +175,22 @@
             "Date": "2019/10/15",
             "Event": "During her master's program orientation, Sophie attended a workshop on digital rights and privacy, which convinced her to exclusively use open-source software for all her academic work."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers reading academic journals and primary sources over online video tutorials for their depth, values functional and minimalist spaces for better concentration, and prefers public transport partly to utilize uninterrupted study time. This suggests a general preference for environments and resources that minimize distractions and prioritize depth over superficiality.",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers structured, distraction-free study environments such as quiet libraries or private study rooms over bustling cafes or co-working spaces, as they support focused and deep engagement with complex material."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user consistently avoids mainstream trends, such as pop music and packaged snacks, in favor of niche genres and healthier alternatives, and values open-source tools over commercial ones for privacy and depth. This demonstrates a general aversion to mainstream consumer offerings and a preference for curated, purpose-driven choices.",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers independent and privacy-focused search engines over widely-used commercial ones, as she distrusts data profiling by large tech companies and seeks more tailored, unbiased information sources."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user enjoys attending small, themed gatherings for intellectual exchange, seeks vibrant academic communities while traveling, and enjoys reading political biographies over lighter media. This points toward a preference for meaningful, intellectually stimulating social events.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers attending intimate roundtable discussions and academic salons over large networking events or general mixers, valuing depth of conversation and intellectual engagement over broad social mingling."
+        }
     }
 }

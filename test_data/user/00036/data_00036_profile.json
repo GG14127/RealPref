@@ -175,5 +175,22 @@
             "Date": "2013/12/14",
             "Event": "After attending a prestigious university gala, Evelyn felt exhausted by the surface-level small talk and crowded environment, reinforcing her aversion to large formal events and her preference for quieter, more meaningful social interactions."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user values deep intellectual engagement (prefers written texts or live discussions for philosophy, reads only physical books, enjoys mentoring and thoughtful dialogue), and prefers quiet, contemplative spaces (bicycling/walking, small towns, vintage d\u00e9cor).",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers independent, dialogue-driven films and documentaries over action-heavy blockbusters, appreciating the way such films encourage reflective thought and nuanced conversation."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user avoids stimulating or disruptive substances like sugary sodas and energy drinks, favors Mediterranean cuisine for its health benefits, and prefers immersive, calming routines (evening jazz, contemplative commutes).",
+            "Topic": "Lifestyle: Snacks & Drinks",
+            "Preference": "Prefers herbal teas or infused water over caffeinated beverages or processed snacks, valuing their gentle effects and how they support a calm, focused state during reading and reflection."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user appreciates vintage and academic aesthetics at home, values quality over convenience (physical books, artisanal meals, unique home d\u00e9cor), and enjoys thoughtful, engaging environments (small towns, mentoring, book clubs).",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Prefers classic, timeless clothing styles such as tailored blazers or vintage-inspired accessories over fast-fashion trends, finding that such styles resonate with her love of tradition, quality, and thoughtful self-expression."
+        }
     }
 }

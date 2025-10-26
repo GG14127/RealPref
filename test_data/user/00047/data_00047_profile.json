@@ -175,5 +175,22 @@
             "Date": "2022/10/13",
             "Event": "When a meticulously planned holiday felt restrictive and uninspired, Michael and his spouse ditched their schedule for a last-minute surf trip, developing a preference for impromptu travel based on current interests and opportunities."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "From preferring natural environments for work (open, beachside co-working spaces, warm coastal climates, dawn surfing) and making purposeful decisions to disconnect from tech (technology-free weekends), it\u2019s logical to infer a taste for home spaces that recreate nature\u2019s tranquility and minimalism.",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers decorating his home with natural materials, ocean-inspired colors, and minimalist decor, favoring light, airy spaces over cluttered, tech-filled rooms to reflect the calming effect of beachside environments."
+        },
+        "Pref_2": {
+            "Infer_reason": "Combining the user\u2019s enjoyment of community-driven learning (interactive courses, developer forums), collaborative workspaces, and dislike for passive entertainment (avoids binge-watching Let's Play streams), it\u2019s reasonable to deduce a preference for collaborative, hands-on group projects over solitary, lecture-based or passive study environments.",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers participating in hands-on, group-based learning experiences or workshops over traditional solitary study, finding the exchange of ideas and live feedback more motivating and creatively stimulating."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user consistently chooses sustainable, ethical, or globally inspired practices in food choices (vegetarian/seafood options; dislikes bland cuisine), and appreciates experiential novelty (early-access gadgets, spontaneous travel). This suggests a tendency toward shopping for artisanal or fair trade products.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers purchasing artisanal, ethically sourced goods over mass-produced mainstream brands, as they align with his values of novelty, global discovery, and ethical consumption."
+        }
     }
 }

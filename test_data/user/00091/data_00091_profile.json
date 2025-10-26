@@ -180,5 +180,22 @@
             "Date": "2023/02/10",
             "Event": "At a community art workshop, Mar\u00eda received a hand-painted bowl from a newcomer artist, inspiring her to start collecting and displaying handmade crafts in her home, each piece carrying a special story."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers home-cooked traditional foods to connect with her roots, enjoys reading and watching personal stories about immigration, and favors community-building over commercial experiences\u2014suggesting she values authenticity, connection, and culture over mainstream or impersonal offerings.",
+            "Topic": "Entertainment: Music",
+            "Preference": "Prefers listening to traditional and contemporary world music from immigrant or local artists over mainstream pop, as it helps her stay connected to her cultural heritage and discover meaningful stories behind the songs."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user avoids fast fashion for sustainability and community support, prefers artisanal and homemade items, and enjoys handmade crafts\u2014reflecting a strong inclination toward sustainability, ethical consumption, and supporting individual artisans.",
+            "Topic": "Shopping: Tech Use",
+            "Preference": "Dislikes buying new electronic gadgets frequently, preferring to repair old devices or purchase refurbished ones in order to minimize electronic waste and support eco-friendly practices."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user prefers public transit for social enrichment, enjoys intimate and story-driven accommodations, values flexibility to support community initiatives, and gravitates toward small gatherings for deeper connections\u2014indicating she values community integration and meaningful local exchange over efficiency or luxury.",
+            "Topic": "Travel: Transportation",
+            "Preference": "Prefers traveling by slow, local trains or buses over express or premium transport services, as the slower pace allows time for spontaneous conversations and a deeper sense of place within the communities she visits."
+        }
     }
 }

@@ -175,5 +175,22 @@
             "Date": "2021/03/17",
             "Event": "When redesigning his apartment after transitioning to Muay Thai, Marcus chose functional gear storage and inspirational fight posters over conventional decorations, finding that this setup best supported his training mindset and minimalist lifestyle."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently prioritizes discipline, solo reflection, focus in training, and rejects distractions or superficial comforts. This is shown by preferring cycling over taxis for reflection and exercise, strictly managing diet, and avoiding family gatherings and ornamental decor.",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefers reading instructional books or biographies of accomplished athletes over fiction novels, finding practical insights and stories of grit more aligned with his focused, goal-driven mentality."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user\u2019s aversion to artificial or scented products during training, preference for minimalist, function-focused home decor, and exclusive dietary choices, suggest an overall dislike for artificial stimulation and non-essential indulgences.",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Dislikes using fitness tracking gadgets with excessive notifications or social features, instead preferring simple, data-focused devices to avoid distractions and maintain training concentration."
+        },
+        "Pref_3": {
+            "Infer_reason": "The preference for local combat sports gyms over typical sightseeing, seeking technical insights from documentaries, and only living near good training facilities, all point to a value for authenticity, community engagement, and practical use over touristy or generic experiences.",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Prefers staying in local apartments or martial arts training hostels rather than hotels when traveling, valuing authentic community interaction and access to proper training over tourist amenities."
+        }
     }
 }

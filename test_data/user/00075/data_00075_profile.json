@@ -180,5 +180,22 @@
             "Date": "2017/08/08",
             "Event": "After briefly trying a voice-activated smart speaker gifted by a friend, Priya felt uncomfortable with constant digital surveillance, cementing her dislike for smart home devices and choosing to keep her space tech-free."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently prefers intimate, culturally immersive, and low-tech experiences\u2014examples include staying in locally-run inns for meaningful interactions, enjoying live folk music for cultural exchange, choosing vegetarian cuisine connected to heritage, and avoiding large, impersonal situations such as big social gatherings or hotel chains. This suggests an appreciation for authenticity and tradition.",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers decorating her home with handcrafted items, textiles, or antiques sourced from local artisans or cultural markets over mass-produced d\u00e9cor to maintain a sense of cultural connection and individuality."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given her aversion to crowded, noisy places and large social gatherings, combined with a preference for sincere, deep one-on-one conversations and quiet, familiar settings, it is likely she favors personal, private learning or entertainment. Her preference for live talks and historical non-fiction also shows a love for reflection and depth over stimulation.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers thought-provoking independent or documentary films watched at home, alone or with a close friend, over attending blockbuster movie screenings in crowded cinemas, valuing depth and quiet over spectacle and crowds."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's disdain for smart home automation (viewed as impersonal and invasive), dislike of long commutes by car, and preference for public transit or walking suggest a broader skepticism of technology that intrudes on personal or communal space. This, along with her general appreciation for cultural continuity and face-to-face engagement, indicates a critical attitude toward excessive or intrusive technology.",
+            "Topic": "Tech Use: Personal Devices",
+            "Preference": "Prefers using basic, functional mobile phones or devices without extensive tracking or personalization features over high-end, smart, data-driven devices, to maintain privacy and resist unnecessary technological intrusion."
+        }
     }
 }

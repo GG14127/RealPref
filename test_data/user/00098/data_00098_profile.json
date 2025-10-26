@@ -175,5 +175,22 @@
             "Date": "2018/01/28",
             "Event": "After immersing himself in several investigative tech journalism books for a major case, Michael found himself increasingly drawn to nonfiction for both learning and leisure, favoring it over fictional works."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently expresses a preference for environments and activities that foster focus, low sensory stimulation, and productive solitude (e.g., dislikes crowded public transport, avoids loud events, prefers flexible work). This indicates a need for quiet and personal space.",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers a minimalist, quiet home environment with personal study or work spaces over a bustling, multi-purpose shared living area, as it supports his need for uninterrupted concentration and relaxation."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given the choices of pescatarian diet for health and environment, selection of dark chocolate and green tea for mental clarity, and avoidance of energy-dense snacks, the user is attentive to both wellness and cognitive performance.",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Prefers nutrient-dense, low-sugar snacks like nuts and fresh fruit at meetings over pastries or soda, believing these options better maintain both energy and focus."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user gravitates toward open-source software for its transparency and community values, prefers reading real-world nonfiction, and opts for strategic games emphasizing depth over speed\u2014showing a respect for thoughtful, collaborative, and intellectually honest methods.",
+            "Topic": "Work & Living: Work Values",
+            "Preference": "Prefers participating in collaborative, cross-functional team projects with open communication and shared decision-making, rather than rigidly hierarchical work structures, valuing mutual transparency and intellectual engagement."
+        }
     }
 }

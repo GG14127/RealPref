@@ -185,5 +185,22 @@
             "Date": "2017/07/19",
             "Event": "Charlotte noticed her analytical skills sharpened after subscribing to several in-depth political blogs and podcasts, in contrast to feeling uninformed after exposure to viral news snippets. This experience deepened her preference for long-form media."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently prefers in-depth, focused, and reflective activities (e.g., train commuting for drafting columns, long-form podcasts and independent news blogs, small salons), and dislikes impersonal or distracting environments such as large chains or crowded settings.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers comprehensive, print-based books or scholarly journals over algorithm-driven study apps for personal enrichment, valuing the uninterrupted depth and curated insight."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given her aversion to large supermarkets and preference for artisanal or independent options, and her value for quality and connection, it's apparent the user disdains mass-market, impersonal services for daily necessities.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers sourcing household essentials from local cooperatives or independent specialty stores rather than generic online mega-retailers, appreciating community connection and traceable quality."
+        },
+        "Pref_3": {
+            "Infer_reason": "She seeks meaningful connection and depth (evidenced by preference for traveling with spouse, meaningful conversations at salons, and small gatherings), rejecting superficial or crowded social interactions.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers intimate dinner gatherings with close friends for substantial discussion over attending large, casual parties, finding the smaller setting fosters sincere relationships and thought-provoking dialogue."
+        }
     }
 }

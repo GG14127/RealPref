@@ -11,10 +11,17 @@
             "Preference": "Strongly prefer learning through storytelling and narrative-based methods and dislike dry, factual textbooks."
         }
     ],
-    "Infer_Preference":[
-        {
-            "Preference": "Prefer natural, eco-friendly cleaning products at home to align with her holistic and nature-oriented lifestyle.",
-            "Infer_reason": "The user highlights health benefits and quality, and valuing the time spent in nature."
+    "Infer_Preference":{
+        "Pref_1":{
+            "Infer_reason": "The user highlights health benefits and quality, and valuing the time spent in nature.",
+            "Topic": "Lifestyle: Home Decoration", 
+            "Preference": "Prefer natural, eco-friendly cleaning products at home to align with her holistic and nature-oriented lifestyle."
+        },
+        "Pref_2":{
+            "Infer_reason": "The user highlights health benefits and quality, and valuing the time spent in nature.",
+            "Topic": "Lifestyle: Home Decoration", 
+            "Preference": "Prefer natural, eco-friendly cleaning products at home to align with her holistic and nature-oriented lifestyle."
+            
         }
-    ]
+    }
 }

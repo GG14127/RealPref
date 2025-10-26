@@ -180,5 +180,22 @@
             "Date": "2017/04/07",
             "Event": "After attempting to use a new social media platform popular with influencers, Margot found herself overwhelmed by its repetitive viral challenges and lack of depth. She decided to avoid such platforms, instead curating a viewing list of long-form, art-focused content."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently rejects mass-market or fast options across food, fashion, and media (e.g., avoiding fast food for artisanal meals, dismissing viral content for deep-dives, and disliking mainstream fashion), favoring authenticity, depth, and unique discovery experiences.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers rare or independently published books and scholarly monographs over mainstream textbooks or e-learning platforms, due to a desire for immersive, in-depth materials with a distinctive perspective."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user's delight in ritual, history, and atmospheric experiences in both cuisine and social gatherings, as well as a penchant for immersive, themed environments, reflects a preference for structured creativity and aesthetic environments.",
+            "Topic": "Entertainment: Games",
+            "Preference": "Prefers narrative-driven, atmospheric board games or gothic-themed role-playing games over casual party games or digital apps, valuing immersive storytelling and the creation of memorable, artistic experiences."
+        },
+        "Pref_3": {
+            "Infer_reason": "Frequent mentions of avoiding fast or generic experiences (in travel, dining, fashion) in favor of slow, curated, and historical ones, plus a late-evening energy profile, suggest a dislike of hurried, impersonal social events.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers intimate, themed evening salons with curated guest lists over large, unstructured parties or business networking events, as the former allow for deeper connections and inspiration in a creatively charged atmosphere."
+        }
     }
 }

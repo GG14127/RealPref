@@ -180,5 +180,22 @@
             "Date": "2012/11/02",
             "Event": "On a colleague\u2019s suggestion, Johann briefly attempted a popular dating app following his wife's passing but felt the process superficial and unsuited to his values, deciding never to use such platforms again."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently prefers slow-paced, reflective, and immersive experiences for research and leisure (as seen in preferences for solo academic travel, long train journeys for reading, and slow research trips) and dislikes distractions (dislike of social media, aversion to commuting by car).",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers in-depth, seminar-style classes over fast-paced lectures or large online courses, valuing the opportunity for extended discussion and thoughtful engagement with primary materials."
+        },
+        "Pref_2": {
+            "Infer_reason": "A pattern emerges where the user values tangible, historical, or classic artifacts (enjoying rare manuscripts, classic clothing, antique maps), and seeks a strong connection to tradition and physical objects over modern trends or digital forms.",
+            "Topic": "Entertainment: Music",
+            "Preference": "Prefers listening to classical recordings on vinyl or live chamber music performances over streaming digital music, appreciating the authenticity and historical continuity these formats provide."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user repeatedly avoids situations that facilitate surface-level socializing or rapid, modern conveniences (dislike of social media, dating apps, current fashion trends), and instead chooses environments allowing for deeper, meaningful connections and introspective activities.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers attending intimate intellectual salons or scholarly gatherings over large parties or networking events, as these foster thoughtful conversations and meaningful connections in line with his contemplative personality."
+        }
     }
 }

@@ -175,5 +175,22 @@
             "Date": "2018/05/13",
             "Event": "At a relaxed weekend car meet, Peter shared a communal barbecue with fellow enthusiasts, discovering the enjoyment of informal group dining over more formal restaurant settings."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers hands-on workshops, tactile analog tools, and collecting realistic motorsport simulation games, all indicating a strong preference for physical interaction and authenticity over digital or abstract experiences.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers printed technical manuals and how-to books over digital e-learning platforms for self-guided skill development, finding paper resources more tangible and practical during hands-on automotive work."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user enjoys communal meals at car meets, dislikes luxury hotels, and favors staying near racetracks, showing a value for shared grassroots experiences and rejecting luxury or formal settings.",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Prefers camping at motorsport events or sharing group lodgings with fellow enthusiasts over booking private upscale accommodations, prioritizing social bonding and proximity to race activities."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user dislikes extremely hot climates affecting engine performance and comfort at race events, and only chooses to live in areas with vibrant car scenes and moderate conditions, showing aversion to environments that hinder automotive lifestyle.",
+            "Topic": "Work & Living: Climate",
+            "Preference": "Prefers relocating to regions with temperate weather that support year-round motorsports, avoiding locations where harsh climates disrupt racing schedules or vehicle enjoyment."
+        }
     }
 }

@@ -180,5 +180,22 @@
             "Date": "2018/01/11",
             "Event": "Following a particularly unlucky morning of missed buses and traffic jams that derailed his schedule, Connor started avoiding peak-hour commutes and opted to walk whenever possible, believing this minimized his bad luck."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user's fascination with luck, superstitions, unpredictability, and avoidance of routine (from B&Bs, Irish folk music, and existential literature), combined with his dislike of automation and routines that 'invite chaos', suggests he prefers games of chance or activities with unpredictable outcomes over systematic or competitive activities.",
+            "Topic": "Entertainment: Games",
+            "Preference": "Prefers playing board or card games that depend on chance and unpredictability, like roulette or poker, over highly strategic games, enjoying the thrill and randomness that align with his interest in fate."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user's appreciation of unique, quiet environments (solo dining in tucked-away cafes, small B&Bs), disinterest in crowded or conventional settings (commuting avoidance, small group of friends), and desire for inspiration and reflection, indicates a preference for working in cozy, unconventional spaces.",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefers working in eclectic, independent coffee shops or unconventional spaces over standard office environments, valuing the creative inspiration and unpredictability those places provide."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's aversion to chaos, love for starting the day with structured rituals (coffee and reflection), and irritation with disruptions and crowded commutes, point toward a dislike for spontaneous, unplanned group activities.",
+            "Topic": "Social: Social Events",
+            "Preference": "Dislikes spontaneous group outings or parties with large crowds, preferring pre-planned, intimate gatherings with close friends to maintain a sense of control and avoid unwanted chaos."
+        }
     }
 }

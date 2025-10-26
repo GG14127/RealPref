@@ -175,5 +175,22 @@
             "Date": "2019/11/02",
             "Event": "On his second date with his future fianc\u00e9e, Daniel opted for a hike at a local nature reserve instead of a typical restaurant dinner, discovering how shared outdoor activities sparked genuine connection."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "User prefers hands-on learning and practical exercises over passive lectures, enjoys strategy-based activities, and favors activities that involve analyzing real-world scenarios. These reflect a strong preference for active engagement and critical thinking. Thus, for education, it is likely the user prefers interactive learning resources (like case studies or simulation apps) over textbook-based or rote memorization methods.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers interactive, scenario-based learning tools and simulation platforms over passive reading materials, as he finds hands-on engagement sharpens his understanding and retention."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user avoids crowded malls and large group travel, enjoys intimate gatherings and values environments that reduce noise and sensory overload. This suggests an aversion to overstimulating environments, thus, it is rational to deduce he would dislike working in open-plan office layouts due to noise and distractions, preferring smaller, quieter workspaces.",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Has a strong preference for working in quiet, private office environments over noisy open-plan offices, as he finds constant noise disruptive to focus and well-being."
+        },
+        "Pref_3": {
+            "Infer_reason": "User values camaraderie and playful rivalry with close friends or siblings during activities, prefers group hiking trips, and enjoys showcasing competitive memories at home. This inclination towards shared experience and friendly competition can extend to entertainment, suggesting he prefers competitive, team-based online games over solitary or purely single-player games.",
+            "Topic": "Entertainment: Games",
+            "Preference": "Prefers competitive, team-based online games over single-player or solo games, believing the shared strategic challenge and playful rivalry foster more enjoyment and connection."
+        }
     }
 }

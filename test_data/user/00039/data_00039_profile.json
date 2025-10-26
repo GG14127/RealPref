@@ -180,5 +180,22 @@
             "Date": "2018/03/28",
             "Event": "After a trial period with several smart home devices left her feeling disconnected and annoyed by technical glitches, Sophia removed most digital automation from her home, finding satisfaction in manual routines."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers overland travel to observe wildlife, dislikes urban car commuting, enjoys foraging and contact with environments, and avoids digital automation at home for grounding. These choices reflect a desire for direct, embodied experience and minimizing technological mediation.",
+            "Topic": "Entertainment: Games",
+            "Preference": "Prefers immersive, exploration-based board games or tabletop RPGs set in natural environments over fast-paced digital games, valuing tactile, collaborative play that echoes real-world discovery and teamwork."
+        },
+        "Pref_2": {
+            "Infer_reason": "Prefers functional outdoor clothing, practical travel companions, extended research trips, and avoids high fashion and superficial tourism. This shows a value placed on depth, durability, and meaningful engagement over trendiness or appearances.",
+            "Topic": "Shopping: Fashion",
+            "Preference": "Prefers to buy long-lasting, high-quality utilitarian clothing and second-hand durable goods over trendy fast-fashion or designer brands, prioritizing utility and sustainability over aesthetics."
+        },
+        "Pref_3": {
+            "Infer_reason": "Dislikes viral animal videos for oversimplification, enjoys reading field journals for firsthand accounts, and seeks in-depth, meaningful experiences instead of fast, surface-level ones. This suggests a preference for nuanced and thoughtfully curated learning rather than mainstream, sensationalized, or bite-sized educational content.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers detailed documentaries and long-form interviews with experts over short-form educational videos or viral online tutorials, as she values depth, accuracy, and firsthand perspectives in her learning materials."
+        }
     }
 }

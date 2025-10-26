@@ -175,5 +175,22 @@
             "Date": "2019/05/16",
             "Event": "After attending an educational technology conference, Samantha began incorporating innovative tech tools into her classroom. However, despite her classroom experimentation, she never felt compelled to install smart devices at home."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user enjoys hosting small themed reading circles over large parties, prefers collaborative and project-based learning, and avoids competitive and combat-oriented games, indicating a preference for low-pressure, creative, and meaningful interactions.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers intimate, skill-sharing workshops or creative retreats over attending crowded conventions or mainstream social gatherings, prioritizing depth of experience and authentic connection."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user favors student-generated content, real-life narratives, and project-based teaching over standardized methods, as well as avoids lifestyle influencers and superficial trends.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers engaging with interdisciplinary, long-form documentary series or podcasts that prioritize depth and narrative insight over short-form, algorithm-driven media content."
+        },
+        "Pref_3": {
+            "Infer_reason": "She prefers mismatched vintage furniture and personal book collections over modern decor, enjoys literary-themed travel, and seeks flexible itineraries for discovering local culture.",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Prefers staying in locally owned guesthouses or literary-themed boutique hotels over generic hotel chains, valuing character, authenticity, and a personalized atmosphere that aligns with her love for stories and unique environments."
+        }
     }
 }

@@ -190,5 +190,22 @@
             "Date": "2023/06/05",
             "Event": "After attending a highly structured career networking event and feeling awkward and uninspired, Priya decided she would avoid such formal occasions in favor of more casual or interactive gatherings."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user values collaborative, creative activities (group projects for decor, collaborative games, brainstorming in teams) and finds rigid, solo, or competitive settings stifling (aversion to networking events and strict diets).",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers hands-on, project-based group learning activities over traditional lectures or individual assignments, as these foster creativity and immediate feedback."
+        },
+        "Pref_2": {
+            "Infer_reason": "A preference for spontaneous, mood-based cooking, trying regional street food, and creative expression in beauty routines suggests a dislike for overly standardized or rigid experiences in other routine lifestyle areas.",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Dislikes rigid, highly scheduled daily routines and instead prefers flexible, adaptive schedules that can accommodate spontaneous creative pursuits."
+        },
+        "Pref_3": {
+            "Infer_reason": "Interest in design-related nonfiction, creating handmade decor, and taking trips that allow for sketching and photography implies a strong aesthetic sensibility and preference for environments that stimulate creativity.",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefers living and working in visually stimulating, artful environments\u2014such as co-living spaces or studios decorated with personal artworks\u2014over minimalist, neutral spaces, to nurture creative inspiration."
+        }
     }
 }

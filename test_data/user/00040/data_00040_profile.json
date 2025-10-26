@@ -195,5 +195,22 @@
             "Date": "2016/07/13",
             "Event": "During a trip to a national park, Emily was struck by the warmth and eco-friendliness of a family-run B&B, which contrasted sharply with her previous stays at impersonal chain hotels, shaping her future travel choices."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user's consistent aversion to impersonal and mass-produced experiences (e.g., avoiding pre-recorded online lectures, supermarket produce, chain hotels, gym classes, and digital devices in the morning) suggests a strong preference for authentic, hands-on, and community-based engagement. This makes it rational to infer a similar outlook in learning resources.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers borrowing physical books from local libraries or community book exchanges over purchasing e-books or using large online retailers, valuing the sense of community involvement and tactile connection."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user's emphasis on outdoor activities, foraged ingredients, use of eco-lodges, bicycle commuting, and environmental sustainability suggests a holistic lifestyle aligned with ecological values across various domains, including personal care.",
+            "Topic": "Lifestyle: Beauty",
+            "Preference": "Prefers handmade, natural personal care products over commercial branded options, seeking out items from local artisans or markets due to their minimal environmental impact and connection to place."
+        },
+        "Pref_3": {
+            "Infer_reason": "Given the user\u2019s appreciation for documentaries that focus on social movements and natural history, along with travel and dining choices rooted in authenticity and ethical principles, there is an underlying value of social responsibility and learning with real-world relevance, which can extend to their entertainment media.",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Prefers subscribing to independent, nonprofit news and educational channels over commercial streaming platforms, valuing reliable, cause-driven content with a positive community impact."
+        }
     }
 }

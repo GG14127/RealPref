@@ -180,5 +180,22 @@
             "Date": "2017/08/20",
             "Event": "After feeling out of place at a large corporate sports gala, Syafiq realized his greater enjoyment comes from intimate, community-focused gatherings such as futsal socials and chess club meetings."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user's consistent preference for authentic, locally-rooted experiences (traditional cuisine, guesthouses, community gatherings), along with an aversion to fast trends and impersonal environments, suggests a value for depth, tradition, and meaningful connections.",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers home d\u00e9cor featuring handcrafted items and cultural artifacts over mass-produced, minimalist styles, as it enhances a sense of personal and cultural identity within his living space."
+        },
+        "Pref_2": {
+            "Infer_reason": "His inclination towards natural whole foods (aversion to protein shakes, preference for traditional cuisine), combined with a dislike for artificiality and preference for comfort, implies broader health-conscious and authentic choices.",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Chooses locally-produced, minimally processed snacks and beverages instead of packaged or synthetic options, prioritizing authentic flavors and natural ingredients for well-being."
+        },
+        "Pref_3": {
+            "Infer_reason": "Given the preference for regional trains for relaxation and reading, and a focus on biographies and mentorship, the user values learning and personal growth in relaxed, unhurried settings.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers in-depth books and long-form educational podcasts over online tutorial videos or quick summaries, as he finds immersive resources foster deeper understanding and reflection."
+        }
     }
 }

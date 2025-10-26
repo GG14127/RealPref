@@ -175,5 +175,22 @@
             "Date": "2021/11/14",
             "Event": "Jake attended a large networking event but felt out of place and uninspired by the impersonal atmosphere. He decided to exclusively participate in small group adventures with trusted friends instead."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user values authenticity, ruggedness, and hands-on adventure in food, travel, and reading material, disliking superficial or processed experiences.",
+            "Topic": "Entertainment: Music",
+            "Preference": "Prefers live folk or indie music performances in small outdoor venues over streaming mainstream pop music, as they feel live, raw music complements his appetite for genuine, adventurous experiences."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user consistently favors utility, technical function, and outdoor readiness in apparel, transportation, and accommodation.",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers rugged, GPS-enabled smart devices and satellite communicators over sleek, fashion-oriented gadgets, valuing adventure-oriented features for wilderness reliability."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user dislikes inauthentic, popularized media and generic socializing, preferring tightly knit adventure with close friends and niche content.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers hands-on outdoor wilderness survival workshops and guided expeditions for skill-building over standardized online courses or best-selling how-to guides, valuing immersive, practical learning in authentic settings."
+        }
     }
 }

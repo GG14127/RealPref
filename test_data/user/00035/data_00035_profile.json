@@ -190,5 +190,22 @@
             "Date": "2020/10/19",
             "Event": "After watching a school documentary on the environmental impact of meat consumption and reflecting on her own values, Sophia decided to exclusively choose vegetarian options whenever dining out, firmly refusing all non-vegetarian menus."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user's preferences for highly organized travel, focused intellectual engagement, collaborative environments, and avoidance of spontaneity or overwhelm suggest a value for structure, predictability, and intellectually stimulating tasks.",
+            "Topic": "Work & Living: Work Style & Tasks",
+            "Preference": "Prefers project-based, predictable work schedules and environments that emphasize structured, goal-oriented teamwork rather than open-ended tasks or high-pressure deadlines, aligning with her need for order and collective progress."
+        },
+        "Pref_2": {
+            "Infer_reason": "From prioritizing vegetarian meals for environmental and taste reasons, borrowing books for community sharing, and avoiding mainstream trends, the user exhibits a pattern of ethical, community-oriented, and sustainability-centered choices.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers purchasing sustainably-made or secondhand clothing and goods rather than frequent fast-fashion or mass-market shopping, motivated by environmental impact and ethical considerations."
+        },
+        "Pref_3": {
+            "Infer_reason": "Given the enjoyment of educational debates and podcasts as a way to unwind, a dislike of overwhelming and aggressive online games, participation in focused themed meetups, and inspiration drawn from quotes of diplomats, it's clear she appreciates reflective and discussion-based entertainment over passive or high-adrenaline activities.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers watching documentary films and structured panel discussions over action-oriented or purely escapist movies, as she finds content that encourages thoughtful reflection and learning more rewarding."
+        }
     }
 }

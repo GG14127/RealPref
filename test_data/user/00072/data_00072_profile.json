@@ -175,5 +175,22 @@
             "Date": "2019/06/11",
             "Event": "During a photography exhibition, Marcelo realized that the tactile nature and unpredictability of analog cameras deeply resonated with him, prompting his decision to exclusively shoot on film from that point forward."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user's preference for plant-forward meals for better creativity and lightness, combined with a dislike for rigid routines and mainstream standards, and valuing authenticity (as shown in photography and beauty), suggest a desire for flexible, creative environments. Therefore, it is reasonable to infer a preference for coworking spaces or studios with open layouts and minimal rules over corporate offices, as these environments promote creative flow and personal expression.",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers working in flexible coworking studios or creative spaces with open layouts over structured, traditional corporate offices, as such environments support free expression and creative collaboration."
+        },
+        "Pref_2": {
+            "Infer_reason": "The combined aversion to car commuting (valuing connection to city life and environmental concern), enjoyment of mixed-use, historical neighborhoods, and preference for authentic, small-scale events indicates an appreciation for urban vibrancy and community ties. It is reasonable to deduce a preference for shopping local at independent retailers over large chain stores, to support neighborhood culture and uniqueness.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers shopping at independent local stores and markets over large retail chains, as this supports the creativity and unique character of the neighborhoods he values."
+        },
+        "Pref_3": {
+            "Infer_reason": "A strong inclination toward hands-on, experiential learning, field research, and urban exploration, along with the appreciation for creative collaboration and in-person exchanges, suggests the user values immersive, creative educational content. This leads to a preference for interactive documentaries or museum installations over traditional TV documentaries or lectures.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers attending interactive documentary exhibits or multimedia installations over watching traditional TV documentaries, valuing the immersive and participatory experience for deeper inspiration."
+        }
     }
 }

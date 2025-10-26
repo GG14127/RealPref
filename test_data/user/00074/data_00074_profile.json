@@ -180,5 +180,22 @@
             "Date": "2019/06/20",
             "Event": "After relocating her private practice to a new office with abundant windows and greenery, Samantha noticed a significant improvement in her mood and her clients' comfort, confirming her love for bright, plant-filled spaces."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers slower, reflective activities and values connections with family and community (e.g., flexible scheduling for family events, traveling by train for family connection, solo morning walks for preparation), suggesting a preference for experiences that prioritize presence and mindfulness over speed or novelty.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers watching independently produced, thoughtful documentaries or slow-paced dramas over fast-paced action films, appreciating content that invites reflection and discussion with loved ones."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given the user's preference for artisanal, community-oriented purchases, valuing natural elements (e.g., sourcing home goods from local markets, working in spaces with natural light and plants), and an aversion to mainstream or trendy choices (indie folk over pop, dislike for restrictive diets), it suggests a desire for authenticity and individuality.",
+            "Topic": "Fashion",
+            "Preference": "Prefers wearing clothes made from natural fibers and produced by ethical, small-scale brands over fast fashion, valuing comfort, sustainability, and unique, handcrafted designs."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user avoids distractions and values mental clarity and authenticity (e.g., avoids smoothies at work, enjoys grounding music, chooses natural home environments), pointing to a desire for focused, mindful engagement in daily activities.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers deep-diving into long-form educational materials, like comprehensive books or in-depth workshops, over rapid online courses or bite-sized tutorials, believing thorough learning aligns better with her need for focus and reflection."
+        }
     }
 }

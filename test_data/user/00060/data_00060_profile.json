@@ -180,5 +180,22 @@
             "Date": "2019/06/30",
             "Event": "After repeatedly encountering irrelevant trending videos in his social media feeds, Michael became frustrated with the lack of control over content suggestions and resolved to manually search for content that truly interested him."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user\u2019s preference for privacy (boutique hotels), meaningful conversation (small dinners), and maintaining a small circle of close friends, reveals a consistent value on tranquility, depth, and thoughtful environments over stimulation and crowds.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers watching independent films or documentaries at home over going to blockbuster movie theaters, valuing a quieter, more personalized viewing experience that enables reflection and deeper engagement."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given the user's enjoyment of methodical problem-solving, use of budgeting apps, and preference for slow, strategic games, it\u2019s evident they appreciate analytical, structured activities that foster focus and autonomy.",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers self-paced, structured online courses with hands-on exercises over group-based or fast-paced lecture formats, as this allows for thoughtful engagement and independent mastery of material."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user\u2019s fondness for home-like environments (boutique hotels, Taiwanese comfort food), aversion to algorithm-driven content, and preference for self-selected, meaningful routines (cycling, music) indicate a desire for authenticity and personal agency in daily life.",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers customizable digital tools and platforms with minimal algorithmic interference over automated, curated experiences, seeking greater control and alignment with personal tastes."
+        }
     }
 }

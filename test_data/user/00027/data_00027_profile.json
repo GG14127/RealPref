@@ -175,5 +175,22 @@
             "Date": "2018/03/21",
             "Event": "During a sports conference trip, Sean reluctantly joined an organized sightseeing tour but left early, feeling stifled by the rigid schedule. The experience cemented his aversion to guided tours, preferring to chart his own path focused on local culture and sports."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user emphasizes firsthand, social, and communal experiences\u2014favoring live podcasts, attending games, and communal meals\u2014over solitary or mediated activities. This suggests a value for shared, spontaneous engagement.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers attending outdoor community film screenings or live sports broadcasts with friends over watching movies alone at home or in standard theaters, as he values the communal atmosphere and opportunity for spontaneous interactions."
+        },
+        "Pref_2": {
+            "Infer_reason": "The aversion to smartwatches/trackers as distractions and the dislike of guided, rigid tours indicate a preference for intuition and flexibility over highly structured or technology-mediated experiences.",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers hands-on, discussion-based workshops or peer-learning environments over rigid online courses or heavily digitized study apps, appreciating the freedom to adapt and interact in a more intuitive manner."
+        },
+        "Pref_3": {
+            "Infer_reason": "The dislike of humid climates, outdoor communal meal preference, and insistence on living near his alma mater\u2019s stadium all reflect an inclination toward comfortable, sociable environments suited to his physical and social tastes.",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers informal, flexible work environments that allow for in-person team gatherings and outdoor meetings, over highly regimented office routines or remote-only setups, as these align better with his need for comfort, sociability, and personal engagement."
+        }
     }
 }

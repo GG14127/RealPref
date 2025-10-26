@@ -180,5 +180,22 @@
             "Date": "2023/02/22",
             "Event": "When invited to co-host an open mic night at a local caf\u00e9, Jordan found the interactive, welcoming environment far more rewarding than the formal banquets they'd previously attended. They began prioritizing and organizing participatory events."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently values authenticity, ethical choices, and community-based experiences (seen in preferences for independent media, grassroots events, vegetarianism for ethical/environmental reasons, and dislike of mass-produced/fashion chain stores).",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers using open-source or community-developed software and platforms over corporate-owned mainstream apps, valuing transparency, community input, and ethical data practices."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given the user avoids fragrance-heavy and gendered products for personal identity reasons and favors mixed-age, inclusive environments in travel and learning, inclusion and comfort with diverse perspectives and self-expression are prioritized.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers educational materials and resources that emphasize diverse voices and perspectives over standardized, mono-cultural textbooks or lectures, seeking content that reflects a variety of identities and experiences."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user shows a clear pattern of environmental awareness (vegetarian diet for environmental reasons, avoids ride-shares/private cars, prefers cycling/public transit), and values physical and participatory activities.",
+            "Topic": "Home Decoration",
+            "Preference": "Prefers furnishing the home with upcycled, secondhand, or sustainably sourced d\u00e9cor rather than purchasing new, mass-produced items, to minimize environmental impact and support a more conscious lifestyle."
+        }
     }
 }

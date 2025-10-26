@@ -175,5 +175,22 @@
             "Date": "2019/04/07",
             "Event": "While helping her mother tidy the living room, Ciara tripped over a decorative vase, resulting in a minor fall and reinforcing her preference for clear, uncluttered spaces that allow easy navigation."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently prefers accessible and safe options for mobility (walking, public transportation), dislikes decorative clutter to facilitate movement at home, and seeks accessible materials for studying due to visual impairment.",
+            "Topic": "Travel: Transportation",
+            "Preference": "Prefers booking accommodations that offer in-room tactile guides and audio orientation devices over visually detailed brochures or maps, as these features ensure independent and safe navigation during travel."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user favors traditional Irish food, enjoys communal activities associated with folk music, and associates homemade meals with comfort and social gatherings.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefer intimate, traditional gatherings with shared meals and live acoustic music over large, loud parties or events, finding smaller settings foster meaningful connections and comfort through familiar cultural elements."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user avoids strong fragrances in personal care, dislikes carbonated drinks due to overwhelming sensations, and prefers environments and products that do not interfere with sensory awareness.",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers unscented or minimally scented cleaning products over heavily fragranced ones, prioritizing sensory comfort and clearer environmental awareness at home."
+        }
     }
 }

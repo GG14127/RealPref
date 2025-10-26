@@ -185,5 +185,22 @@
             "Date": "2018/04/28",
             "Event": "Bombarded by viral challenges on social media during a major cybersecurity operation, Rachel recognizes how these trends fragment her focus, prompting her to intentionally curate her online media consumption."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user demonstrates a consistent desire for privacy, autonomy, and control in personal and social settings (one-on-one time with children, preference for independent lodges, aversion to busy gatherings, preference for self-organized trips).",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers a home layout with separate, quiet work and relaxation spaces rather than open-plan communal areas, valuing uninterrupted focus and private reflection."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user values analytic challenge, mental clarity, and intellectual stimulation (aversion to sugary drinks for clarity, morning crosswords, preference for logic puzzles, intellectual surprises in romance).",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers self-paced, problem-based learning environments over lecture-driven or group-based classes, appreciating independent study and intellectually engaging material."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user repeatedly prioritizes transparency and customizability in technology (prefers open-source security software), and is skeptical of popular, commercial, or trend-driven content (avoids viral trends, prefers curated media, dislikes package tours).",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Prefers subscribing to niche, ad-free online media platforms that offer transparent sourcing and customization over mainstream, algorithm-driven streaming services."
+        }
     }
 }

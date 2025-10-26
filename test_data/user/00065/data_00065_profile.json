@@ -190,5 +190,22 @@
             "Date": "2022/05/16",
             "Event": "While attending an out-of-town art workshop, Jayden stayed in a colorful, independently run hostel decorated with murals by local artists. The creative ambience and chance encounters with fellow creatives became a memorable source of inspiration."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently favors environments, activities, and products that allow for self-expression, creativity, and individuality while disliking anything mass-produced, mainstream, or formulaic.",
+            "Topic": "Home Decoration",
+            "Preference": "Prefers eclectic, art-filled home interiors with unique handmade or vintage decor pieces over standardized, minimalist furnishings, as a way to reflect personal creativity and make the living space an extension of artistic identity."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user values autonomy, flexibility, and creative freedom in work, daily routines, and activities, while actively rejecting rigid schedules or settings that constrain spontaneous inspiration.",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers project-based, self-directed learning experiences over formal, curriculum-driven classroom settings, seeking educational environments that encourage experimentation and adapt to her bursts of inspiration."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's enjoyment of international snacks, boutique hostels, and niche communities suggests a preference for novel, unconventional experiences and connections with like-minded, creative individuals.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers attending grassroots art shows, creative workshops, or underground music nights over mainstream festivals or large commercial events, as these foster genuine connections within local creative communities and provide fresh sources of inspiration."
+        }
     }
 }

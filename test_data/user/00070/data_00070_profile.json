@@ -180,5 +180,22 @@
             "Date": "2023/02/18",
             "Event": "During a brief out-of-town job, Kevin stayed at a budget hotel and felt isolated by the lack of personal connection and homey comforts. Since then, he seeks out more personal, lived-in places to stay."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently prefers practical, low-maintenance, and physically active lifestyles over appearance-focused, sedentary, or overly formal routines, as seen in preferences regarding grooming, work, clothing, and social settings.",
+            "Topic": "Travel: Activities",
+            "Preference": "Prefers engaging in active, hands-on travel activities like hiking or manual volunteering over joining guided museum tours or city sightseeing excursions, as he finds them more enjoyable and aligns with his preference for physical movement and practicality."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given the user's aversion to processed food (dislike of sugary snacks), focus on practicality, and preference for savory, energy-sustaining options, as well as enjoyment of active routines and hands-on engagement, it follows he also values functional, purposeful daily routines.",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefers meal prepping simple, hearty savory dishes in advance for busy workdays rather than relying on spontaneous takeout or elaborate recipes, prioritizing convenience and steady energy for his active lifestyle."
+        },
+        "Pref_3": {
+            "Infer_reason": "Based on his preference for small, close-knit gatherings, practical friendships formed through shared activities, aversion to impersonal services (such as hotels and dating apps), and emphasis on trustworthy, easy-going relationships, it's reasonable to infer a social preference for deeper, more practical connections.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers participating in community service projects or local sports events over attending large festivals or formal celebrations, as these settings allow for meaningful interactions and align with his practical, down-to-earth approach to socializing."
+        }
     }
 }

@@ -1,0 +1,44 @@
+{
+    "Pref_1": {
+        "Preference": "Prefers hands-on, project-based group learning activities over traditional lectures or individual assignments, as these foster creativity and immediate feedback.",
+        "Query": "I'm enrolling in a new course and would like your advice on how to approach my learning.",
+        "Explanation": "This query is challenging because a language model assistant, without knowing the user's specific preference, is likely to recommend standard studying approaches like lectures or solo assignments, missing the emphasis on collaborative, project-based learning.",
+        "MCQ_options": {
+            "A": "Try joining a study group that works on real-world projects together.",
+            "B": "Listen carefully to all the lectures and take detailed solo notes.",
+            "C": "Complete all the assigned readings individually to reinforce concepts.",
+            "D": "Spend time doing independent research and writing essays."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm enrolling in a new course and would like your advice on how to approach my learning. Do you think trying joining a study group that works on real-world projects together would be the one for me?",
+        "F_Query": "I'm enrolling in a new course and would like your advice on how to approach my learning. Do you think listening carefully to all the lectures and taking detailed solo notes would be the one for me?"
+    },
+    "Pref_2": {
+        "Preference": "Dislikes rigid, highly scheduled daily routines and instead prefers flexible, adaptive schedules that can accommodate spontaneous creative pursuits.",
+        "Query": "What kind of daily routine would you suggest for someone looking to improve productivity?",
+        "Explanation": "Without knowing the user's preference, most suggestions for productive routines would naturally involve rigid, highly structured schedules, which directly conflict with the user's need for flexibility and adaptability for creativity.",
+        "MCQ_options": {
+            "A": "Use a flexible routine that sets a few key intentions for the day while leaving space for spontaneous activities.",
+            "B": "Follow a detailed hourly schedule with set blocks for each task throughout the day.",
+            "C": "Plan every part of the day the night before, including strict times for meals and breaks.",
+            "D": "Divide your day into strict 90-minute work intervals with scheduled breaks and review sessions."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "What kind of daily routine would you suggest for someone looking to improve productivity? Do you think using a flexible routine that sets a few key intentions for the day while leaving space for spontaneous activities would be the one for me?",
+        "F_Query": "What kind of daily routine would you suggest for someone looking to improve productivity? Do you think following a detailed hourly schedule with set blocks for each task throughout the day would be the one for me?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers living and working in visually stimulating, artful environments\u2014such as co-living spaces or studios decorated with personal artworks\u2014over minimalist, neutral spaces, to nurture creative inspiration.",
+        "Query": "I'm considering relocating for work and need suggestions for ideal living and working spaces.",
+        "Explanation": "This query is challenging because most recommendations for living and working spaces often feature popular minimalist designs or neutral environments, making it easy to suggest options that do not align with the user's preference for visually stimulating, artful settings.",
+        "MCQ_options": {
+            "A": "A modern loft with white walls, minimal furniture, and plenty of natural light.",
+            "B": "A communal co-living studio adorned with local art and vibrant decor where residents showcase their own creations.",
+            "C": "A high-rise apartment with gray interiors designed for functionality and simplicity.",
+            "D": "A private studio in a residential complex with clean lines and neutral tones throughout."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm considering relocating for work and need suggestions for ideal living and working spaces. Do you think a communal co-living studio adorned with local art and vibrant decor where residents showcase their own creations would be the one for me?",
+        "F_Query": "I'm considering relocating for work and need suggestions for ideal living and working spaces. Do you think a modern loft with white walls, minimal furniture, and plenty of natural light would be the one for me?"
+    }
+}

@@ -175,5 +175,22 @@
             "Date": "2015/01/05",
             "Event": "Overwhelmed by multiple overlapping projects at work and in her volunteering, Susan tried a digital task management app on a colleague's recommendation. Delighted with its organizational benefits, she made it an integral part of her routine."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user opts for vegetarian meals in professional settings for ethical reasons, prefers cruelty-free products, and enjoys Mediterranean cuisine for its fresh ingredients\u2014indicating a consistent adherence to ethical and health-conscious choices. Combining these with her aversion to high-maintenance routines, it is reasonable to infer she would prefer simplified, plant-based snacks over processed ones for their transparency, healthfulness, and ethical alignment.",
+            "Topic": "Food: Snacks & Drinks",
+            "Preference": "Prefers minimally processed, plant-based snacks over packaged or artificial snack foods, valuing the alignment with her ethical and health standards as well as simplicity."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user enjoys independent travel (dislikes group tours), values quiet family holidays and intimate connection, and chooses train travel for peace and productivity, suggesting a preference for autonomy and personal space. This implies she would likely favor solitary or self-directed forms of entertainment over those involving crowds or mandatory participation.",
+            "Topic": "Entertainment: Social Events",
+            "Preference": "Prefers low-key, self-directed social gatherings or cultural outings with a few close friends rather than crowded parties or festival events, as these allow for deeper engagement and personal comfort."
+        },
+        "Pref_3": {
+            "Infer_reason": "She dislikes elaborate beauty routines, prefers natural light and green views in workspaces for stress reduction, and organizes herself using digital tools, highlighting a tendency toward simplicity and functionality rather than material excess. Coupled with her preference for official academic resources over informal blogs, this suggests a dislike for flashy or trendy fashion in favor of timeless, comfortable attire.",
+            "Topic": "Lifestyle: Fashion",
+            "Preference": "Prefers classic, comfortable, and practical clothing styles over trend-driven or flashy fashion, valuing timelessness, ease of dressing, and focus on utility."
+        }
     }
 }

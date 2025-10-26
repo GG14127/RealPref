@@ -180,5 +180,22 @@
             "Date": "2018/09/03",
             "Event": "A particularly stressful morning spent stuck in rush hour traffic prompted Emily to avoid driving during peak hours and seek alternative commute arrangements."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers solo, purpose-driven travel for independence, dislikes superficial social interactions and apps, and values privacy in transportation. These suggest a priority for autonomy, focus, and meaningful engagement while minimizing distractions.",
+            "Topic": "Education: Learning Environment",
+            "Preference": "Prefers studying or working in quiet, private spaces (like personal office or private study rooms) over open-plan offices or social study groups, valuing focused, uninterrupted concentration."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user enjoys following niche engineering and assistive technology channels, beta-testing tech gadgets, and reading memoirs for inspiration in her research. This shows a preference for specialized, practical, and intellectually stimulating content that supports personal growth and professional interests.",
+            "Topic": "Entertainment: Online Media",
+            "Preference": "Prefers specialized, expert-led online courses or documentaries over mainstream entertainment platforms, as they provide deeper knowledge and directly relate to her creative and intellectual pursuits."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user exclusively wears functional, comfortable clothing, prefers savory and unconventional snacks for their variety, dislikes ride-sharing due to privacy, and rearranges schedule to avoid peak traffic. These indicate a preference for practicality, efficiency, and minimizing unnecessary discomfort or inconvenience.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers efficient, minimalistic online shopping platforms that prioritize ease of navigation and practical product selections over browsing in large, crowded malls or stores, valuing time efficiency and straightforward choices."
+        }
     }
 }

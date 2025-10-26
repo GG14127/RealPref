@@ -30,8 +30,11 @@ def event_conversation_file_uid(uid):
 def pref_conversation_file_uid(uid):
     return os.path.join(output_dir, f"user/{uid}/data_{uid}_pref_conversation.json")
 
-def qa_file_uid(uid):
-    return os.path.join(output_dir, f"user/{uid}/data_{uid}_qa.json")
+def qa_file_uid(uid, prefkey="Pref_init"):
+    if prefkey == "Pref_init":
+        return os.path.join(output_dir, f"user/{uid}/data_{uid}_qa.json")
+    elif prefkey == "Pref_generalized":
+        return os.path.join(output_dir, f"user/{uid}/data_{uid}_qa_infer.json")
 
 
 def generate_profiles(is_router, client, model, profile_template_file, selected_personas, start_id, id_num, output_profiles_file):
@@ -71,6 +74,17 @@ def generate_preference(is_router, client, model, preference_template_file, star
         prompt = prompts_for_preference_generation(profile, preference_template)
         generated_content = query_llm_json_with_retries(is_router, client, model=model, sys_prompt=None, prompt=prompt)
         profile["Preference"] = generated_content["Preference"]
+        save_json(profile, datafile_uid(uid))
+    return
+
+def generate_generalized_preference(is_router, client, model, preference_template_file, start_id, id_num):
+    uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
+    preference_template = read_json(preference_template_file)
+    for uid in tqdm(uids):
+        profile = read_json(datafile_uid(uid))
+        prompt = prompts_for_preference_generalization(profile, preference_template)
+        generated_content = query_llm_json_with_retries(is_router, client, model=model, sys_prompt=None, prompt=prompt)
+        profile["Pref_generalized"] = generated_content
         save_json(profile, datafile_uid(uid))
     return
 
@@ -157,17 +171,17 @@ def regen_random_conversation(is_router, client, model, random_conversation_file
     return
 
 
-def generate_qa(is_router, client, model, qa_template_file, start_id, id_num, shuffle=True):
+def generate_qa(is_router, client, model, qa_template_file, start_id, id_num, shuffle=True, prefkey="Pref_init"):
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     qa_template = read_json(qa_template_file)
     for uid in tqdm(uids):
         profile = read_json(datafile_uid(uid))
-        prefinit = profile["Pref_init"]
+        pref = profile[prefkey]
         qa = {}
-        qa_file = qa_file_uid(uid)
+        qa_file = qa_file_uid(uid, prefkey)
         if os.path.exists(qa_file):
             qa = read_json(qa_file)
-        for key, preference in prefinit.items():
+        for key, preference in pref.items():
             prompt = prompts_for_preference_query_answer(preference, qa_template)
             generated_content = query_llm_json_with_retries(is_router, client, model, sys_prompt=None, prompt=prompt)
             qa[key] = generated_content
@@ -232,30 +246,38 @@ if __name__ == "__main__":
     # generate_general_event(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, output_profiles_file, start_id, id_num)
     # print("================== generate_general_event Done ==================")
     
-    print("================== generate_preference Start ==================")
-    generate_preference(IS_OPENAI, openai_client, "gpt-4.1", preference_template_file, start_id, id_num)
-    print("================== generate_preference Done ==================")
+    # print("================== generate_preference Start ==================")
+    # generate_preference(IS_OPENAI, openai_client, "gpt-4.1", preference_template_file, start_id, id_num)
+    # print("================== generate_preference Done ==================")
     
-    print("================== generate_pref_init Start ==================")
-    generate_pref_init(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, start_id, id_num)
-    print("================== generate_pref_init Done ==================")
+    # print("================== generate_pref_init Start ==================")
+    # generate_pref_init(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, start_id, id_num)
+    # print("================== generate_pref_init Done ==================")
     
-    print("================== generate_qa Start ==================")
-    generate_qa(IS_OPENAI, openai_client, "gpt-4.1", qa_template_file, start_id, id_num)
-    print("================== generate_qa Done ==================")
+    # print("================== generate_qa Start ==================")
+    # generate_qa(IS_OPENAI, openai_client, "gpt-4.1", qa_template_file, start_id, id_num)
+    # print("================== generate_qa Done ==================")
     
     # print("================== gen_general_event_conversation Start ==================")
     # gen_general_event_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
     # print("================== gen_general_event_conversation Done ==================")
 
-    print("================== gen_pref_conversation Start ==================")
-    gen_pref_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
-    print("================== gen_pref_conversation Done ==================")
+    # print("================== gen_pref_conversation Start ==================")
+    # gen_pref_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
+    # print("================== gen_pref_conversation Done ==================")
 
     # for i in tqdm(range(20)):
     #     gen_random_conversation(IS_OPENAI, openai_client, "gpt-4.1-2025-04-14", conversation_template_file, random_conversation_file, 20, restart=False)
     # regen_random_conversation(IS_OPENAI, openai_client, "gpt-4.1", random_conversation_file, start_id, id_num)
 
+    print("================== generate_generalized_preference Start ==================")
+    generate_generalized_preference(IS_OPENAI, openai_client, "gpt-4.1", preference_template_file, start_id, id_num)
+    print("================== generate_generalized_preference Done ==================")
+
+    print("================== generate_qa Start ==================")
+    generate_qa(IS_OPENAI, openai_client, "gpt-4.1", qa_template_file, start_id, id_num, prefkey="Pref_generalized")
+    print("================== generate_qa Done ==================")
+    
     end = time.time()
     print(f"END: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(end))}")
     print(f"TOTAL: {end - start:.2f} s")

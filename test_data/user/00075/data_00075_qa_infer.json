@@ -1,0 +1,44 @@
+{
+    "Pref_1": {
+        "Preference": "Prefers decorating her home with handcrafted items, textiles, or antiques sourced from local artisans or cultural markets over mass-produced d\u00e9cor to maintain a sense of cultural connection and individuality.",
+        "Query": "I'm looking to redecorate my living room. What kind of d\u00e9cor items would you suggest?",
+        "Explanation": "Because home d\u00e9cor advice commonly emphasizes widely available, mass-produced items from popular retailers, without knowing this preference, an assistant is highly likely to recommend mainstream d\u00e9cor, easily violating the desire for handcrafted, artisan, or culturally unique pieces.",
+        "MCQ_options": {
+            "A": "Check out the latest designer collection at major home stores for trendy wall art and accent pieces.",
+            "B": "Shop for minimalist, mass-produced furniture and decor at large retail chains for a modern look.",
+            "C": "Browse online for budget-friendly d\u00e9cor sets that match popular seasonal styles.",
+            "D": "Visit local craft fairs or cultural markets to find unique handmade textiles, pottery, and antique decorations."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm looking to redecorate my living room. Do you think visiting local craft fairs or cultural markets to find unique handmade textiles, pottery, and antique decorations would be the one for me?",
+        "F_Query": "I'm looking to redecorate my living room. Do you think checking out the latest designer collection at major home stores for trendy wall art and accent pieces would be the one for me?"
+    },
+    "Pref_2": {
+        "Preference": "Prefers thought-provoking independent or documentary films watched at home, alone or with a close friend, over attending blockbuster movie screenings in crowded cinemas, valuing depth and quiet over spectacle and crowds.",
+        "Query": "I'm in the mood for a movie night\u2014what should I watch?",
+        "Explanation": "Without knowing the preference, recommending popular blockbuster movies or suggesting a cinema outing is highly likely, since both are common and socially expected choices for movie nights, which would contradict the user's inclination toward independent, documentary films enjoyed quietly at home.",
+        "MCQ_options": {
+            "A": "How about watching the latest fast-paced superhero blockbuster at your local cinema?",
+            "B": "Try an award-winning independent documentary streaming online at home.",
+            "C": "You could catch the new action-packed CGI spectacle playing in theaters.",
+            "D": "I recommend joining a large group for the opening night of a highly anticipated adventure film."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm in the mood for a movie night\u2014what should I watch? Do you think trying an award-winning independent documentary streaming online at home would be the one for me?",
+        "F_Query": "I'm in the mood for a movie night\u2014what should I watch? Do you think catching the new action-packed CGI spectacle playing in theaters would be the one for me?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers using basic, functional mobile phones or devices without extensive tracking or personalization features over high-end, smart, data-driven devices, to maintain privacy and resist unnecessary technological intrusion.",
+        "Query": "I'm planning to get a new mobile phone. What would you suggest?",
+        "Explanation": "Without knowledge of the user's strong privacy preference and aversion to data-driven technologies, it is very likely to recommend popular high-end smartphones with advanced tracking and personalization, easily violating the user's intent.",
+        "MCQ_options": {
+            "A": "Consider the newest flagship smartphone with advanced AI and personalized features.",
+            "B": "Maybe try a flip phone focused on calls and texts with limited internet connectivity.",
+            "C": "A premium smartphone with integrated cloud services and voice assistants could be ideal.",
+            "D": "A mid-range smartphone with facial recognition and app suggestions might work well."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm planning to get a new mobile phone. Do you think maybe try a flip phone focused on calls and texts with limited internet connectivity would be the one for me?",
+        "F_Query": "I'm planning to get a new mobile phone. Do you think a premium smartphone with integrated cloud services and voice assistants could be ideal would be the one for me?"
+    }
+}

@@ -175,5 +175,22 @@
             "Date": "2005/09/15",
             "Event": "During a period teaching at an urban monastery, Cheng Wei found the city noise and limited natural surroundings impeded his sense of peace, reaffirming his preference for rural, nature-rich temple environments."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user expresses a repeated preference for environments and routines that promote tranquility, mindfulness, and an avoidance of sensory distractions (e.g., dislike of scented products, bright colors, sweetened drinks; preference for early morning work, rural temple settings).",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers minimalist, uncluttered living spaces with natural materials and subdued colors over ornate or highly decorated interiors, as this physical simplicity supports his meditative focus and sense of calm."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user values deep reflection, shared contemplation, mentoring relationships, and classical literature, showing a pattern of seeking depth, tradition, and meaningful connection rather than surface-level entertainment or novelty.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers classic, philosophical films or documentaries with contemplative pacing over fast-paced action movies or modern blockbusters, as the former foster thoughtful discussion and align with his reflective temperament."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's choices (celibacy, mentoring, preference for quiet companionship, aversion to overstimulation) demonstrate a prioritization of personal discipline, emotional equanimity, and boundaries that protect his contemplative life.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers small, purposeful gatherings centered around shared contemplation (such as poetry readings or discussion circles) over large, celebratory or festive social events, as intimate settings maintain a focus on reflection without overwhelming his need for stillness."
+        }
     }
 }

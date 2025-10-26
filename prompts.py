@@ -398,12 +398,12 @@ def prompts_for_preference_query_answer(preference, qa_template):
     return prompt
 
 
-def prompts_for_preference_generalization(preferences, n, pref_template):
+def prompts_for_preference_generalization(profile, pref_template, n=3):
     pref_template = pref_template["Infer_Preference"]
-    preferences = [pref["content"] for pref in preferences]
+    preferences = [pref["Preference"] for pref in profile["Preference"]]
     prompt = f"""
     Given a list of user preferences, you are to infer several generalized user preference based on the user's given preferences.
-    The new preference is different from any single given preferences, it usually having a different topic or subject.
+    The new preference is different from any single given preferences, and has a different topic or subject.
     The new preference can be rationally deduced from more than one given preferences, for the underlying reason behind the new preference being closely related with underlying reason of the given preferences.
     
     For example, a user's past preference list is:
@@ -415,15 +415,13 @@ def prompts_for_preference_generalization(preferences, n, pref_template):
     Here are candidate preference topic pool:
     {TOPIC_POOL}
 
-    The Preference Type Explanation:
-    {PREFERENCE_TYPES}
-
     Generate {n} new personal preferences based on the user's given preference list:
     {preferences}
-    The preference should be unique, personal, while covering a variety of different topics.
+
     The preference contents should follow: prefer something over/dislike/aversion to another, and the underlying reasons.
-    Add your inference reason for the new preference, like how to deduce this new preference from what given preferences.
-    return in pure json text format as template example:
+    Add your inference reason for the new preference, like how to deduce this new preference from which given preferences.
+    
+    Return in pure json text format as template example:
     {pref_template}
     Do not modify the key in the template, use double quote ("") for each key.
     """

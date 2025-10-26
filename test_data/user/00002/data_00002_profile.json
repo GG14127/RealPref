@@ -175,5 +175,22 @@
             "Date": "2018/05/28",
             "Event": "When advised to upgrade to a digital POS system, Liam trialed the technology but felt it made interactions with customers less genuine. He promptly reverted to cash registers and chalk boards, much to the delight of both staff and patrons."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently prefers in-person, local, or traditional experiences (e.g., live music, local business dealings, vintage home decor, avoiding digital POS), and dislikes impersonal, large-scale, or remote solutions (e.g., city commuting, crowded tourist destinations, online courses, digital systems).",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers attending small-scale, local film screenings or community theater productions over watching blockbuster films at multiplex cinemas or streaming services, appreciating the authenticity, sense of community, and personal connections these events foster."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user demonstrates a preference for genuine, narrative-driven resources (e.g., real memoirs, advice from experienced peers) and an aversion to mass-produced or formulaic content (e.g., motivational business books, online courses).",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers learning through personal storytelling, case studies, and oral histories from community members or respected local figures, rather than using standardized test prep materials or generic textbook resources."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user enjoys incorporating local culture, artisanal elements, and traditional memorabilia into his home and business, and highly values regional identity in daily life (as seen in his support for local craft beer, home decor, cuisine, and travel).",
+            "Topic": "Fashion: Shopping",
+            "Preference": "Prefers purchasing handmade or locally designed clothing and accessories that represent regional craftsmanship and heritage, rather than shopping for global brand-name or fast-fashion items, believing this supports his values of community and authenticity."
+        }
     }
 }

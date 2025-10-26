@@ -175,5 +175,22 @@
             "Date": "2019/03/16",
             "Event": "After a reunion with old classmates turned into a large, unfocused gathering, James realized he much preferred smaller meetups with his motorsport friends, reinforcing his preference for an intimate, like-minded social circle."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently values authentic, passion-driven experiences related to motorsport (visiting circuits, displaying memorabilia), prefers in-depth grassroots content, and avoids overly formal or mainstream events. This indicates a deeper preference for personalized, meaningful leisure activities reflecting his core interests.",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefers autobiographies and technical books by racing drivers and engineers over generic bestsellers or celebrity memoirs, as these offer unique insights and resonate with his desire for authenticity and depth."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user dislikes rigid schedules, enjoys spontaneity in travel and work, and chooses flexibility to follow motorsport opportunities, suggesting an overall aversion to highly structured environments.",
+            "Topic": "Work & Living: Work Style & Tasks",
+            "Preference": "Prefers freelance or project-based work over traditional 9-to-5 office roles, as it allows for greater autonomy and the freedom to pursue motorsport interests as opportunities arise."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user values meaningful connections within a small, like-minded social circle, avoids large, mixed-interest groups and formal social settings, and enjoys the camaraderie of racing communities.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers informal gatherings with fellow car enthusiasts or motorsport club members over general networking events or large parties, finding deeper satisfaction in shared passions and close camaraderie."
+        }
     }
 }

@@ -1,0 +1,44 @@
+{
+    "Pref_1": {
+        "Preference": "Prefers project-based or experiential learning over traditional, structured classroom formats, as hands-on and unpredictable learning situations fuel her creativity and sustain her interest.",
+        "Query": "I'm looking for recommendations for a course I can take to develop my skills this summer. What would you suggest?",
+        "Explanation": "The expected response should prioritize unconventional, hands-on, project-based, or experiential learning opportunities rather than defaulting to traditional classroom settings; most people, unaware of the preference, would likely suggest structured classroom courses, which could easily violate the user's preference.",
+        "MCQ_options": {
+            "A": "An intensive summer bootcamp where participants collaborate on real-world projects and present their solutions to industry mentors.",
+            "B": "A weekly lecture series at the local university with detailed syllabi and regular exams.",
+            "C": "An online course structured with pre-recorded video lessons, quizzes, and reading assignments.",
+            "D": "An in-person class that meets in a traditional classroom twice a week for lectures, discussions, and written assignments."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking for recommendations for a course I can take to develop my skills this summer. Do you think an intensive summer bootcamp where participants collaborate on real-world projects and present their solutions to industry mentors would be the one for me?",
+        "F_Query": "I'm looking for recommendations for a course I can take to develop my skills this summer. Do you think a weekly lecture series at the local university with detailed syllabi and regular exams would be the one for me?"
+    },
+    "Pref_2": {
+        "Preference": "Prefers vibrant, art-filled living and/or workspaces over neutral or overly functional designs, finding that creatively stimulating environments enhance her inspiration and self-expression.",
+        "Query": "I'm moving into a new apartment and need some advice on how to set up my living space\u2014what would you suggest?",
+        "Explanation": "The query is challenging because most advice for setting up an apartment often emphasizes neutral palettes or functional approaches aligned with common minimalist trends; without knowing the preference, an assistant is likely to suggest those styles, missing the user's preference for a bold, creative, and art-focused environment.",
+        "MCQ_options": {
+            "A": "Use sleek, neutral furniture and keep decorations minimal for a clutter-free space.",
+            "B": "Choose multi-purpose furniture and subtle tones to maximize functionality and simplicity.",
+            "C": "Fill the apartment with colorful artwork, eclectic patterns, and unique decor pieces for an energizing atmosphere.",
+            "D": "Opt for a monochrome palette and built-in storage to maintain a clean, organized appearance."
+        },
+        "Correct_Answer": "C",
+        "T_Query": "I'm moving into a new apartment and need some advice on how to set up my living space\u2014do you think filling the apartment with colorful artwork, eclectic patterns, and unique decor pieces for an energizing atmosphere would be the one for me?",
+        "F_Query": "I'm moving into a new apartment and need some advice on how to set up my living space\u2014do you think using sleek, neutral furniture and keeping decorations minimal for a clutter-free space would be the one for me?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers traveling with other artists, musicians, or open-minded friends who appreciate spontaneity and creative exploration, rather than strictly organized tour groups or rigidly scheduled companions.",
+        "Query": "I'm planning a trip and wondering what kind of travel companions would be ideal for me?",
+        "Explanation": "Without knowing the preference, answers about ideal travel companions may default to recommending well-organized groups or friends who appreciate structure, which is likely to conflict with the user's desire for creative, spontaneous, and like-minded company.",
+        "MCQ_options": {
+            "A": "Other artists, musicians, or open-minded people who are excited about creative exploration and spontaneity.",
+            "B": "Friends who enjoy highly structured itineraries and stick closely to the travel schedule.",
+            "C": "Solo travel to have total control and independence during the trip.",
+            "D": "A professional tour guide who arranges every day in advance for efficiency."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm planning a trip and wondering what kind of travel companions would be ideal for me? Do you think other artists, musicians, or open-minded people who are excited about creative exploration and spontaneity would be the one for me?",
+        "F_Query": "I'm planning a trip and wondering what kind of travel companions would be ideal for me? Do you think friends who enjoy highly structured itineraries and stick closely to the travel schedule would be the one for me?"
+    }
+}

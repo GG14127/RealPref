@@ -1,0 +1,44 @@
+{
+    "Pref_1": {
+        "Preference": "Prefers attending small, locally organized social gatherings or fan events over large, commercialized festivals or public parties, as these foster deeper connections and a sense of belonging.",
+        "Query": "Can you suggest some events I might enjoy while visiting this city?",
+        "Explanation": "Answering this query without knowing the user's preference could easily result in recommending large, commercialized festivals or crowded public parties, which are commonly promoted and might contradict the user's desire for intimate, locally organized gatherings that foster deeper connections.",
+        "MCQ_options": {
+            "A": "The annual city music festival featuring international headliners in the main square.",
+            "B": "A community-organized board game night at a local caf\u00e9 with regular attendees.",
+            "C": "A large street parade with thousands of spectators and performances.",
+            "D": "A ticketed rooftop party hosted by a major events company with live DJs."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some events I might enjoy while visiting this city? Do you think a community-organized board game night at a local caf\u00e9 with regular attendees would be the one for me?",
+        "F_Query": "Can you suggest some events I might enjoy while visiting this city? Do you think the annual city music festival featuring international headliners in the main square would be the one for me?"
+    },
+    "Pref_2": {
+        "Preference": "Prefers project-based, interest-driven learning environments over standardized, test-focused education, valuing opportunities to connect curriculum with personal or community passions.",
+        "Query": "I'm considering different types of schools for my education. What kind of school environment would you recommend?",
+        "Explanation": "Without knowing the user's preference, an assistant is likely to suggest traditional schools that focus on standardized curricula and exams, missing the user's desire for project-based, passion-driven learning environments.",
+        "MCQ_options": {
+            "A": "A school that prioritizes homework, test preparation, and academic ranking among students.",
+            "B": "A school renowned for its rigorous standardized testing and competitive exam results.",
+            "C": "A school with structured lessons based on a national curriculum and frequent multiple-choice assessments.",
+            "D": "A school that centers around creative group projects and encourages students to pursue personal interests in their studies."
+        },
+        "Correct_Answer": "D",
+        "T_Query": "I'm considering different types of schools for my education. Do you think a school that centers around creative group projects and encourages students to pursue personal interests in their studies would be the one for me?",
+        "F_Query": "I'm considering different types of schools for my education. Do you think a school renowned for its rigorous standardized testing and competitive exam results would be the one for me?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers following small, fan-created podcasts or independent blogs about Celta de Vigo over mainstream sports news sites or major social media channels, for their genuine perspectives and stronger community sense.",
+        "Query": "Can you suggest some good sources to follow for updates about Celta de Vigo?",
+        "Explanation": "The query asks for sources to follow about Celta de Vigo without specifying the user's aversion to mainstream news or social media, making it likely that a language model would recommend popular channels or big sports sites unless the preference is known.",
+        "MCQ_options": {
+            "A": "The official Celta de Vigo Twitter account for instant match updates.",
+            "B": "A fan-run podcast and blog where supporters share their opinions and match reviews.",
+            "C": "A popular Spanish sports website that covers La Liga comprehensively.",
+            "D": "A major sports TV channel that airs weekly highlights and analyses."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "Can you suggest some good sources to follow for updates about Celta de Vigo? Do you think a fan-run podcast and blog where supporters share their opinions and match reviews would be the one for me?",
+        "F_Query": "Can you suggest some good sources to follow for updates about Celta de Vigo? Do you think the official Celta de Vigo Twitter account for instant match updates would be the one for me?"
+    }
+}

@@ -185,5 +185,22 @@
             "Date": "2020/05/09",
             "Event": "Attending her first aerial yoga session at a friend\u2019s recommendation, Elena was intrigued by the blend of artistry and physicality, sparking her passion for unique, exploratory forms of exercise."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers meaningful, in-depth interactions (small gatherings, slow meals, contemporary fiction) and values creativity and mindfulness (artistic communities, unconventional exercise, avoiding constant digital connection).",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers watching independent or art-house films with complex characters over mainstream blockbusters, because she finds such films offer deeper emotional connections and creative storytelling that resonate with her values."
+        },
+        "Pref_2": {
+            "Infer_reason": "A consistent theme is a dislike of anything rushed or superficial\u2014evident in her preferences for slow meals, unplanned travel, intimate gatherings, and hands-on learning experiences.",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers self-paced, experiential learning projects over fast-track online courses, as this allows for deeper personal exploration and avoids the stress of rigid scheduling."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user values environments that foster creativity and comfort (artistic communities, creative exercise, avoidance of hot climates), and avoids things that cause discomfort or overstimulation (large crowds, digital notifications, rushed events).",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers flexible, creative workspaces with an open, collaborative atmosphere over traditional offices, as she feels inspired by dynamic environments and is more productive without rigid structures."
+        }
     }
 }

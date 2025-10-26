@@ -185,5 +185,22 @@
             "Date": "2020/02/20",
             "Event": "Frustrated by frequent syncing issues with a new fitness tracking app, Tyrell switched back to his trusty notebook and timer, finding the process clearer and more motivating. He has continued to use analog methods ever since."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently values authenticity and real-world connection, such as preferring real athletes over influencers, reading athlete biographies, and enjoying social aspects during travel and training.",
+            "Topic": "Entertainment: Music",
+            "Preference": "Prefers listening to old-school, documentary-style sports podcasts and live commentary over highly produced, influencer-led music playlists, appreciating genuine stories and direct experiences."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user dislikes interruptions to training routines, embraces social activity in fitness or travel, and prioritizes practicality and comfort, such as biking to work and wearing athletic wear in social contexts.",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers minimalist or distraction-free phones and apps, avoiding features or notifications that could disrupt training focus or daily routines, valuing uninterrupted, purposeful engagement."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's interest in group fitness enthusiasm, casual dating for flexibility, aversion to formal structures, and preference for comfort over tradition highlight a strong independence and aversion to rigid schedules or expectations.",
+            "Topic": "Work & Living: Work Conditions & Hours",
+            "Preference": "Prefers flexible or remote work arrangements over fixed office hours, allowing time for personal training and social fitness activities, as rigid schedules are seen as limiting to his priorities."
+        }
     }
 }

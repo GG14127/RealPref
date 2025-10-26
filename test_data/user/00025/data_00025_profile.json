@@ -195,5 +195,22 @@
             "Date": "2021/03/12",
             "Event": "After experiencing multiple malfunctions with trendy but fragile camera accessories during a remote shoot, Erik invested in professional-grade, rugged gear. The reliability and enhanced performance reinforced his preference for practical equipment."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user's choices demonstrate a consistent preference for authenticity, sustainability, and inspiration from natural and cultural elements \u2014 as seen in rejecting processed foods, valuing artisanal objects, choosing environmentally focused content, and prioritizing brands with ethical standards. These signal a lifestyle that values quality, mindfulness, and ethical impact.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers supporting independent artisans and fair-trade markets over mainstream retail chains, valuing ethical sourcing and the unique stories behind handcrafted products."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user often seeks flexibility, tranquility, and genuine inspiration in travel, recreation, and social settings, with a marked aversion to rigid schedules, crowds, and competitive environments. This points to a desire for slow-paced experiences that allow for reflection and autonomy.",
+            "Topic": "Travel: Pace & Frequency",
+            "Preference": "Prefers extended, slow-paced trips over short, high-intensity vacations, valuing immersion and ample time to explore and connect creatively with each destination."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's engagement with environmental and ethical themes in wellbeing, work partnerships, and content choices, as well as their aversion to processed products and insincere social experiences, reveals a holistic value system rooted in sustainability and authenticity.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers open-access, documentary-style educational resources and journals that focus on environmental conservation and cultural heritage, disliking flashy, commercially sponsored learning platforms."
+        }
     }
 }

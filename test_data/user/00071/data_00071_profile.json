@@ -175,5 +175,22 @@
             "Date": "2018/02/18",
             "Event": "While on a business trip, Rebecca picked up a legal thriller set in South Korea and was captivated by its unique cultural and legal context. This sparked an ongoing enjoyment for international legal thrillers from non-Western countries."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently prefers environments and social formats that are calm, structured, and conducive to thoughtful exchange (as seen in the aversion to large, high-energy gatherings, preference for shared-table meals, and avoided trend-driven, flashy fashion), suggesting a value for meaningful, substantive experiences over superficial or chaotic ones.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers watching independent, dialogue-driven films or documentaries over fast-paced action blockbusters or reality TV, appreciating nuanced storytelling and opportunities for intellectual reflection."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user's thorough approach to knowledge-building (exclusive use of government and peer-reviewed publications), interest in privacy tools, and preference for open, candid team communication suggests a value for accuracy, intellectual rigor, and transparency.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers curated, academically rigorous online courses and verified educational resources over crowdsourced platforms or informal tutorials, prioritizing factual accuracy, source credibility, and systematic instruction."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user avoids urban high-rise workplaces, prefers community-centered and intergenerational events, and values proximity to green spaces and authenticity in social experiences, indicating a strong preference for community-integrated, non-metropolitan living.",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Prefers living in a walkable, mid-sized city with strong community engagement and access to green public spaces over residing in sprawling metropolitan areas or isolated suburban developments, valuing a balance of civic culture and tranquility."
+        }
     }
 }

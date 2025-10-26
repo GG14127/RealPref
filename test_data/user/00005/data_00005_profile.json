@@ -180,5 +180,22 @@
             "Date": "2016/12/07",
             "Event": "Invited to a prestigious award dinner, Noor felt stifled by the rigid etiquette and long multi-course meal. Reflecting afterwards, they decided to avoid such formal dining in favor of informal gatherings with good food and lively conversation."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently prefers independent, reflective activities\u2014such as reading speculative fiction, walking or cycling to work, and in-depth immersive travel\u2014over group-oriented or guided experiences. These imply a desire for personal autonomy and deeper engagement rather than passive or guided consumption.",
+            "Topic": "Education: Learning Style",
+            "Preference": "Prefers self-directed, project-based learning environments over standardized classroom settings or rigid online courses, valuing the freedom to explore topics in depth and at their own pace."
+        },
+        "Pref_2": {
+            "Infer_reason": "The aversion to algorithm-driven social media, preference for committed and intellectually-stimulating relationships, and enjoys speculative fiction exploring societal topics all point towards an emphasis on thoughtful, meaningful communication and authentic social interaction.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers intimate, salon-style discussion gatherings with a focus on philosophical or scientific topics over large, casual parties or networking mixers, valuing meaningful dialogue and shared intellectual curiosity."
+        },
+        "Pref_3": {
+            "Infer_reason": "A preference for train journeys (for environmental reasons and time for reflection), walking or cycling for a clear mind, and dislike of checklist-style travel or over-formal dining indicates an underlying pattern of seeking sustainability, comfort, and opportunities for mindful engagement.",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers using open-source or privacy-focused digital tools over mainstream commercial apps, prioritizing transparency, personal control, and mindful technology use instead of convenience-oriented, proprietary platforms."
+        }
     }
 }

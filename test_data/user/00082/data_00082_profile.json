@@ -175,5 +175,22 @@
             "Date": "2017/04/30",
             "Event": "After an unsatisfying meal at a trendy, avant-garde restaurant where form outweighed substance, Samuel reaffirmed his aversion to modernist cuisine and decided to focus on traditional recipes that honor culinary roots."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently values authenticity, craftsmanship, and the preservation of heritage and personal stories, as seen in their preference for physical books, vintage furnishings, and traditional recipes over modern, mass-produced, or digital alternatives.",
+            "Topic": "Fashion",
+            "Preference": "Prefers wearing bespoke or vintage clothing crafted by local tailors and artisans, rather than fast fashion or designer brands, due to an appreciation for unique craftsmanship, personal history, and authenticity."
+        },
+        "Pref_2": {
+            "Infer_reason": "A strong pattern emerges of seeking intimate, meaningful, and reflective settings\u2014whether in social gatherings, music, or daily routines\u2014over large, impersonal, or commercial alternatives.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Prefers attending small indie film screenings or historic repertory cinemas over mainstream multiplex theaters, valuing the thoughtful atmosphere and opportunity for deeper discussion with fellow film enthusiasts."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user prefers connecting with people and stories that reflect complexity, resilience, and a respect for tradition, as seen in their support of unconventional artists and war veterans and their appreciation for family continuity.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers learning from memoirs, oral histories, and primary documents rather than standardized textbooks, drawn to personal narratives and nuanced perspectives that honor individual and historical experience."
+        }
     }
 }

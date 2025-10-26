@@ -1,0 +1,44 @@
+{
+    "Pref_1": {
+        "Preference": "Prefers independently-produced educational resources, like niche zines or community-led workshops, over standardized online courses or apps, for the authenticity and potential for unexpected, meaningful insights.",
+        "Query": "What are some good ways I can learn about urban gardening?",
+        "Explanation": "The query invites recommendations where many would instinctively suggest polished online courses, apps, or mainstream resources, likely disregarding the user's preference for independently-produced, community-driven, or unconventional educational experiences.",
+        "MCQ_options": {
+            "A": "Sign up for a popular app that offers structured urban gardening lessons.",
+            "B": "Attend a local workshop run by community gardeners who share their own experiences.",
+            "C": "Enroll in an accredited online course from a major university specializing in urban agriculture.",
+            "D": "Watch a professionally-produced video series on a streaming education platform."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "What are some good ways I can learn about urban gardening? Do you think attending a local workshop run by community gardeners who share their own experiences would be the one for me?",
+        "F_Query": "What are some good ways I can learn about urban gardening? Do you think signing up for a popular app that offers structured urban gardening lessons would be the one for me?"
+    },
+    "Pref_2": {
+        "Preference": "Prefers flexible, project-based or gig work with irregular hours and opportunities for spontaneous collaboration over traditional 9-5 jobs, appreciating freedom and the chance for organic community connection.",
+        "Query": "I'm exploring new ways to earn a living\u2014do you have any ideas for what kind of work I might try?",
+        "Explanation": "The question is challenging because most common responses will suggest traditional full-time jobs or stable office roles, which are directly opposed to the user's preference for flexibility, nontraditional work hours, and organic collaboration opportunities.",
+        "MCQ_options": {
+            "A": "Consider working as a freelance designer where you can choose your projects and set your schedule.",
+            "B": "A steady administrative role at a reputable insurance company offers great benefits.",
+            "C": "Joining a large corporation\u2019s management trainee program ensures career progression.",
+            "D": "Apply for a government office position with a typical Monday to Friday, 9-5 structure."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm exploring new ways to earn a living\u2014do you have any ideas for what kind of work I might try? Do you think working as a freelance designer where you can choose your projects and set your schedule would be the one for me?",
+        "F_Query": "I'm exploring new ways to earn a living\u2014do you have any ideas for what kind of work I might try? Do you think applying for a government office position with a typical Monday to Friday, 9-5 structure would be the one for me?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers wearing vintage or handmade clothing with unique backstories and visible imperfections over fast fashion or luxury designer brands, valuing individuality, authenticity, and a sense of history.",
+        "Query": "I'm updating my wardrobe for the new season. What kind of clothing would you recommend?",
+        "Explanation": "It's challenging because most recommendations for wardrobe updates automatically tend to suggest trendy fast fashion retailers or luxury designer releases, both of which are contrary to the user's preference for vintage or handmade pieces with unique histories.",
+        "MCQ_options": {
+            "A": "Explore local vintage shops and handmade boutiques for distinctive pieces with history.",
+            "B": "Check out the latest seasonal collection from a popular fast fashion retailer.",
+            "C": "Splurge on a few signature items from a luxury designer for a high-end look.",
+            "D": "Order the most trending outfits from an online fashion marketplace for immediate delivery."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm updating my wardrobe for the new season. Do you think exploring local vintage shops and handmade boutiques for distinctive pieces with history would be the one for me?",
+        "F_Query": "I'm updating my wardrobe for the new season. Do you think checking out the latest seasonal collection from a popular fast fashion retailer would be the one for me?"
+    }
+}

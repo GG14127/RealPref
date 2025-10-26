@@ -175,5 +175,22 @@
             "Date": "2019/03/21",
             "Event": "Fatima stumbled upon a series of short documentaries about refugee stories on a social media platform. The emotional depth and optimism in these real-life accounts resonated with her, sparking a genuine enjoyment of this genre."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user follows a vegetarian diet based on ethical and humanitarian consistency, avoids heavily scented personal care products for the emotional comfort of herself and those she supports, and prefers low-tech, handwritten organization methods to minimize digital overload. These preferences highlight her focus on empathy, comfort for trauma survivors, and conscious choices to optimize well-being and reduce harm.",
+            "Topic": "Lifestyle: Home Decoration",
+            "Preference": "Prefers unscented, hypoallergenic home cleaning and laundry products, prioritizing the physical and emotional comfort of housemates and guests, to avoid fragrances that may cause discomfort or distress in sensitive individuals."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user's strong preference for experiential, hands-on learning and documentaries focused on personal resilience, along with her dislike for competitive games and formal networking events, suggests she values stories and environments that foster empathy rather than competition. This reflects a tendency to seek meaningful, emotionally resonant entertainment over entertainment that emphasizes rivalry or superficiality.",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefers reading memoirs and true accounts of humanitarian work or migration over fictional thrillers or action novels, as these real-life narratives resonate with her career values and provide inspiration and practical insight."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user enjoys quiet, decompressing commutes, avoids fast-paced games and stressful environments, and values autonomy and flexibility in work hours. Together, these show a strong need to protect her very limited downtime from overstimulation and rigid scheduling.",
+            "Topic": "Lifestyle: Daily Routine",
+            "Preference": "Prefers leisurely morning routines with ample time for reflection or relaxation, avoiding back-to-back obligations or abrupt starts to the day, as this helps her mentally prepare for emotionally demanding work."
+        }
     }
 }

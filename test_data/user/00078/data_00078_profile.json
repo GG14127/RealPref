@@ -195,5 +195,22 @@
             "Date": "2023/03/06",
             "Event": "After being required to wear a suit for an office photo shoot, Evan felt uncomfortable and decided to avoid formal attire, choosing casual, gender-neutral fashion for daily wear."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently avoids forms of travel and dining that are stressful or have ethical concerns, such as crowded airports and meat consumption, and appreciates unique, thoughtful experiences (such as urban exploration and tech-themed tours).",
+            "Topic": "Travel: Accommodation",
+            "Preference": "Prefers to stay in small, independent boutique hotels or eco-lodges instead of large chain hotels, valuing unique atmosphere, reduced crowds, and the ethical operation of the place."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given the user's strong inclination towards casual, comfortable, and gender-neutral clothing, coupled with their ethical considerations (strict vegetarianism), and preference for artisanal or tech-forward experiences, it is likely they extend these values to other routine lifestyle choices.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers shopping from local, ethically-produced, or upcycled fashion brands over mainstream fast-fashion retailers, prioritizing comfort and sustainable practices."
+        },
+        "Pref_3": {
+            "Infer_reason": "Since the user enjoys open-source learning resources, beta productivity apps, and peer exchanges, and dislikes conventional formats, they likely prefer collaborative and non-traditional resource types in other domains too.",
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers community-driven online courses and interactive, project-based learning opportunities over structured, instructor-led classes and static materials, finding them more inspiring and effective for personal growth."
+        }
     }
 }

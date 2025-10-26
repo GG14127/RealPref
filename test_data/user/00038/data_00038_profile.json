@@ -185,5 +185,22 @@
             "Date": "2012/05/28",
             "Event": "After discovering a captivating online documentary series about the evolution of rock photography, Marcus became enthusiastic about niche digital content and virtual gallery tours. He found these platforms matched his interests better than mainstream streaming services."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user consistently values authenticity, craftsmanship, and meaningful interaction with both art and daily experiences, as seen in preferences for artisanal products, independent shops, hands-on learning, and vintage travel.",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers analog or minimally designed tech devices over flashy, mass-market gadgets, seeking products that blend craftsmanship with simplicity and do not detract from his aesthetic and creative focus."
+        },
+        "Pref_2": {
+            "Infer_reason": "Given the user's appreciation for independent experiences, unique environments, and inspiration derived from surroundings, such as walking or cycling for creative stimulation and working in open studio spaces,",
+            "Topic": "Work & Living: Location & Environment",
+            "Preference": "Strongly prefers living and working in historic urban neighborhoods rich in culture and street art, over sterile modern developments, to maintain constant inspiration and access to a vibrant local community."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user's tendency to avoid trends and mass-market entertainment, as well as favoring meaningful group travel with shared artistic interests, implies a thoughtful curation of social life and gatherings.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers participating in intimate, art-focused gatherings or salon-style music soirees over large, mainstream parties or festivals, valuing deep creative conversations and authentic connections."
+        }
     }
 }

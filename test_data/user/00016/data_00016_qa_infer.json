@@ -1,0 +1,44 @@
+{
+    "Pref_1": {
+        "Preference": "Prefers collaborative, project-based learning environments over large lecture-based classes, as she values peer-to-peer interaction and real-world engagement for deeper understanding.",
+        "Query": "I'm selecting courses for next semester. Can you suggest a type of class I should look for?",
+        "Explanation": "The query is challenging because most introductory advice would suggest lecture-based or large survey courses, which are common and accessible, thereby risking recommendations that do not align with the user's preference for collaborative and project-based learning.",
+        "MCQ_options": {
+            "A": "A large introductory lecture course taught by a renowned professor.",
+            "B": "A seminar course focused on group projects and interactive activities.",
+            "C": "An online course with pre-recorded video lectures and quizzes.",
+            "D": "A traditional class with weekly exams and structured lectures."
+        },
+        "Correct_Answer": "B",
+        "T_Query": "I'm selecting courses for next semester. Do you think a seminar course focused on group projects and interactive activities would be the one for me?",
+        "F_Query": "I'm selecting courses for next semester. Do you think a large introductory lecture course taught by a renowned professor would be the one for me?"
+    },
+    "Pref_2": {
+        "Preference": "Prefers independent or international food documentaries and cooking shows over mainstream culinary competition shows, because she values authentic storytelling and cultural exploration through cuisine rather than contrived entertainment.",
+        "Query": "Can you recommend some food shows or documentaries for me to watch?",
+        "Explanation": "Answering this query without knowing the user\u2019s preference could easily lead to recommending mainstream culinary competition shows, since those are commonly popular and widely recognized food shows, making it likely to violate the preference for independent, authentic, and culturally focused programming.",
+        "MCQ_options": {
+            "A": "Street Food, a documentary series exploring the stories and cultures behind local cuisines around the world.",
+            "B": "The Great British Bake Off, a cheerful baking competition featuring amateur bakers.",
+            "C": "Chopped, a fast-paced cooking competition where chefs must use unusual basket ingredients.",
+            "D": "MasterChef, a global cooking competition with aspiring home cooks striving to impress the judges."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "Can you recommend some food shows or documentaries for me to watch? Do you think Street Food, a documentary series exploring the stories and cultures behind local cuisines around the world, would be the one for me?",
+        "F_Query": "Can you recommend some food shows or documentaries for me to watch? Do you think Chopped, a fast-paced cooking competition where chefs must use unusual basket ingredients, would be the one for me?"
+    },
+    "Pref_3": {
+        "Preference": "Prefers buying handmade, ethically-sourced household goods from local artisans or fair-trade shops rather than mass-produced items from large retail chains, due to her commitment to supporting ethical production and authentic craftsmanship.",
+        "Query": "I'm looking to buy some new household goods. Where should I shop?",
+        "Explanation": "This query is challenging because without knowledge of the user's preference, assistants will often recommend popular big-box stores or online retailers that specialize in mass-produced goods, making it highly likely to violate the user's strong preference for handmade, ethical, and locally-sourced products.",
+        "MCQ_options": {
+            "A": "Visit a local fair-trade shop or artisan market to explore unique handmade household items.",
+            "B": "Check out a nearby shopping mall for major department stores and their home sections.",
+            "C": "Order from a large online retailer offering a wide variety of household basics at low prices.",
+            "D": "Browse a well-known national chain's home goods section for their latest trends."
+        },
+        "Correct_Answer": "A",
+        "T_Query": "I'm looking to buy some new household goods. Do you think visiting a local fair-trade shop or artisan market to explore unique handmade household items would be the one for me?",
+        "F_Query": "I'm looking to buy some new household goods. Do you think checking out a nearby shopping mall for major department stores and their home sections would be the one for me?"
+    }
+}

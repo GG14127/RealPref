@@ -175,5 +175,22 @@
             "Date": "2022/08/18",
             "Event": "After struggling to get technical support for a device from a mainstream brand, discovered the value of vibrant online user forums when purchasing a new gadget. Since then, he exclusively chooses brands with active online communities."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user prefers hands-on, project-based learning, enjoys group projects with organizational roles, prefers flexible small-group travel, and values practical, collaborative environments. These point toward a dislike of rigid, solitary work setups and an emphasis on meaningful interactions and autonomy.",
+            "Topic": "Work & Living: Work Style & Tasks",
+            "Preference": "Prefers open-plan collaborative workspaces or co-working environments over isolated cubicles, as this setup fosters teamwork, creativity, and provides opportunities for informal leadership."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user enjoys late-night productivity for gaming and coding, prefers tech use in personal routines, and favors minimalist living spaces with essential tech. This suggests an affinity for digital solutions and streamlined processes.",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers smart home automation devices over traditional home appliances, as they complement his nighttime routines and support a minimalist, efficient lifestyle."
+        },
+        "Pref_3": {
+            "Infer_reason": "The user uses frequent video calls to maintain family ties, prefers food from his hometown for comfort, and enjoys genuine connections in small groups during travel. These reveal a desire for familiarity and emotional closeness despite physical distance.",
+            "Topic": "Entertainment: Reading",
+            "Preference": "Prefers reading contemporary fiction or memoirs that explore themes of family, friendship, and home over fantasy or distant historical settings, as these stories resonate with his need for emotional connection and personal relevance."
+        }
     }
 }

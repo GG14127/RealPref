@@ -190,5 +190,22 @@
             "Date": "2017/08/22",
             "Event": "Evelyn subscribed to an acclaimed business podcast series that offered deep dives into leadership and global affairs. Impressed by the depth and nuance, she began to seek out long-form audio and video content, largely ignoring popular viral videos."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "The user dislikes grand public displays of affection, prefers intimate family events, and enjoys thoughtful games and discussion-heavy media, demonstrating a clear preference for meaningful, private, and depth-oriented social interactions over shallow or public-facing experiences.",
+            "Topic": "Social: Social Events",
+            "Preference": "Prefers hosting small, intimate dinner parties with close friends and family over attending large public gatherings or parties, valuing nuanced conversation and genuine connection over spectacle."
+        },
+        "Pref_2": {
+            "Infer_reason": "The user actively avoids unpredictable or crowded transportation, chooses unique boutique accommodations, and enjoys curated travel experiences, showing a strong pattern towards seeking comfort, exclusivity, and control over her environment and experiences.",
+            "Topic": "Travel: Transportation",
+            "Preference": "Prefers hiring private drivers or personal car services over using taxis or ride-sharing apps when traveling, citing the assurance of reliability, privacy, and personalized service."
+        },
+        "Pref_3": {
+            "Infer_reason": "Drawing from her enjoyment of curated artisanal foods, classic vintage fashion finds, and carefully tailored travel plans, the user consistently values quality, uniqueness, and personalization.",
+            "Topic": "Lifestyle: Shopping",
+            "Preference": "Prefers sourcing home d\u00e9cor from artisan markets and small workshops over mass-market retailers, appreciating the unique story and craftsmanship behind each piece rather than generic, widely available items."
+        }
     }
 }

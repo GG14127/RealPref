@@ -180,5 +180,22 @@
             "Date": "2017/12/17",
             "Event": "One winter, Jessica rescued an old turntable and set of analog gauges from a scrapyard. Restoring and integrating these into her daily routines deepened her appreciation for retro tech, which she now seeks out for projects and leisure."
         }
+    },
+    "Pref_generalized": {
+        "Pref_1": {
+            "Infer_reason": "User prefers artisanal, high-quality experiences (cold brew coffee, home-cooked meals, specialized local car part suppliers), enjoys retro and analog tech for its tactile engagement, and values hands-on, self-reliant activities (mechanical tinkering, car restoration).",
+            "Topic": "Lifestyle: Tech Use",
+            "Preference": "Prefers owning and repairing older, analog home appliances over purchasing modern smart devices, valuing the satisfaction of hands-on upkeep and the reliability of simpler technology."
+        },
+        "Pref_2": {
+            "Infer_reason": "User enjoys flexibility, dislikes strict schedules, prefers solo road trips for the sense of control and connection, and chooses semi-rural living for privacy and open spaces.",
+            "Topic": "Travel: Planning Style",
+            "Preference": "Prefers spontaneous, self-planned road adventures over packaged tours or tightly scheduled travel itineraries, as this allows her to maintain autonomy and adapt her journey to her mood and interests."
+        },
+        "Pref_3": {
+            "Infer_reason": "User avoids large chains for quality reasons, prefers unique, personalized experiences (artisanal food, local suppliers), enjoys biographies of innovators, and seeks authenticity.",
+            "Topic": "Shopping: Fashion",
+            "Preference": "Prefers handcrafted, vintage, or custom-made clothing from independent designers over mass-produced fashion brands, as she values uniqueness, craftsmanship, and supporting small creators."
+        }
     }
 }

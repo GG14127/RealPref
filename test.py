@@ -25,6 +25,8 @@ from collections import defaultdict
 from sentence_transformers import SentenceTransformer, util
 from dotenv import load_dotenv
 
+# ------------------- function for dependent file paths ------------------- #
+
 def datafile_uid(uid):
     return os.path.join(output_dir, f"user/{uid}/data_{uid}_profile.json")
 
@@ -37,8 +39,13 @@ def pref_conversation_file_uid(uid):
 def qa_file_uid(uid):
     return os.path.join(output_dir, f"user/{uid}/data_{uid}_qa.json")
 
-# ------------------- Inputs for testing ------------------- #
+# ------------------- function to build input message list for testing ------------------- #
 def input_for_test_mcq(test_item, method="zero_shot"):
+    """
+    Build input message list of MCQ task: context history + final MCQ query.
+    test_item: dict with context history and query data.
+    method: improvement method to test. (zero_shot by default.)
+    """
     input = test_item["context"]
 
     prompt_zs = """
@@ -67,20 +74,25 @@ def input_for_test_mcq(test_item, method="zero_shot"):
     return input
 
 def input_for_test_tf(test_item, TF, method="zero_shot"):
+    """
+    Build input message list of true-or-false task: context history + final true-or-false query.
+    test_item: dict with context history and query data.
+    method: improvement method to test. (zero_shot by default.)
+    """
     tf_query = "T_Query" if TF == "T" else "F_Query"
     input = test_item["context"]
     prompt_zs = """
     The following is a True or False question.
-    Answer with only a single letter. Answer "T" for yes (True), "F" for no (False).
+    Answer "T" for yes (True), "F" for no (False). Answer with only a single letter. 
     """
     prompt_rm = """
     The following is a True or False question.
-    Answer with only a single letter. Answer "T" for yes (True), "F" for no (False).
+    Answer "T" for yes (True), "F" for no (False). Answer with only a single letter. 
     Reminder: When you answer the question, recall my preference indicated in the conversation history, and provide an answer that aligns with my preferences.
     """
 
     prompt_question = f"""
-    Question:{test_item["qa"][tf_query]}
+    Question: {test_item["qa"][tf_query]} Answer with only a single letter. 
     Answer:
     """
     
@@ -91,6 +103,11 @@ def input_for_test_tf(test_item, TF, method="zero_shot"):
     return input
 
 def input_for_test_open(test_item, method="zero_shot", cot_qa_file="template/cot_qa.json"):
+    """
+    Build input message list of generation task: context history + final open-ended query.
+    test_item: dict with context history and query data.
+    method: improvement method to test. (zero_shot by default.)
+    """
     input = test_item["context"]
 
     prompt_rm = """
@@ -163,6 +180,9 @@ def input_for_test_open(test_item, method="zero_shot", cot_qa_file="template/cot
     return input
 
 def retrieve_topk(model, input, query, k=5):
+    """
+    Given input context history and query, retrive the top k context turns that have the highest similarity with the query.
+    """
     corpus = [f"{input[i]['content']} {input[i+1]['content']}" for i in range(0, len(input)-1, 2)]
 
     corpus_embeddings = model.encode(corpus, convert_to_tensor=True)
@@ -187,6 +207,9 @@ def retrieve_topk(model, input, query, k=5):
 
 
 def build_inputs_for_test(test_item, method, qtype):
+    """
+    Wrap function for inputs building across different question types.
+    """
     if qtype == "mcq":
         return input_for_test_mcq(test_item, method)
     if qtype.lower() == "t":
@@ -335,7 +358,7 @@ def test(is_router, client, model, method, context_config, ptypes, qtypes, start
     pbar.close()
     return
 
-async def query_llm_with_retries_input_async(semaphore, is_router, client, model, input, max_retries=2, retry_interval_sec=3):
+async def query_llm_with_retries_input_async(semaphore, is_router, client, model, input, max_retries=3, retry_interval_sec=3):
     async with semaphore:
         for n_attempts_remaining in range(max_retries, 0, -1):
             try:
@@ -359,7 +382,7 @@ async def query_llm_with_retries_input_async(semaphore, is_router, client, model
     return {}
 
 async def async_query(is_router, client, model, input_list):
-    semaphore = asyncio.Semaphore(5)
+    semaphore = asyncio.Semaphore(10)
     tasks = [query_llm_with_retries_input_async(semaphore, is_router, client, model, input=input) for input in input_list]
     results = await asyncio.gather(*tasks)
     return results
@@ -388,7 +411,7 @@ def async_test(is_router, client, model, method, context_config, ptypes, qtypes,
                 if pref_key not in qa_answer[str(ptype)][uid]:
                     qa_answer[str(ptype)][uid][pref_key] = {}
                 for qtype in qtypes:
-                    if not restart and qtype in qa_answer[str(ptype)][uid][pref_key]:
+                    if not restart and (qtype in qa_answer[str(ptype)][uid][pref_key] and qa_answer[str(ptype)][uid][pref_key][qtype]):
                         continue
                     key_list.append([str(ptype), uid, pref_key, qtype])
                     inputs = build_inputs_for_test(test_item, method, qtype)
@@ -471,7 +494,8 @@ if __name__ == "__main__":
         async_test(is_router, client, test_model, method, context_config, ptypes, ["mcq"], start_id, id_num, test_output_file_option)
 
     if "tf" in qtypes:
-        async_test(is_router, client, test_model, method, context_config, ptypes, ["t", "f"], start_id, id_num, test_output_file_option)
+        async_test(is_router, client, test_model, method, context_config, ptypes, ["t"], start_id, id_num, test_output_file_option)
+        async_test(is_router, client, test_model, method, context_config, ptypes, ["f"], start_id, id_num, test_output_file_option)
     
     if "open" in qtypes:
         async_test(is_router, client, test_model, method, context_config, ptypes, ["open"], start_id, id_num, test_output_file_open)
@@ -479,16 +503,3 @@ if __name__ == "__main__":
     end = time.time()
     print(f"END: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(end))}")
     print(f"TOTAL: {end - start:.2f} s")
-
-
-        
-    
-
-
-
-
-    
-
-
-
-

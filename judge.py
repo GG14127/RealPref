@@ -33,12 +33,15 @@ def event_conversation_file_uid(uid):
 def pref_conversation_file_uid(uid):
     return os.path.join(output_dir, f"user/{uid}/data_{uid}_pref_conversation.json")
 
-def qa_file_uid(uid):
-    return os.path.join(output_dir, f"user/{uid}/data_{uid}_qa.json")
+def qa_file_uid(uid, prefkey="Pref_init"):
+    if prefkey == "Pref_init":
+        return os.path.join(output_dir, f"user/{uid}/data_{uid}_qa.json")
+    elif prefkey == "Pref_generalized":
+        return os.path.join(output_dir, f"user/{uid}/data_{uid}_qa_infer.json")
 
 
 # ------------------- test answer judging ------------------- #
-def classification_acc(answers_file, start_id=None, id_num=None):
+def classification_acc(answers_file, start_id=None, id_num=None, prefk="Pref_init"):
     if start_id:
         uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     acc = {}
@@ -48,13 +51,13 @@ def classification_acc(answers_file, start_id=None, id_num=None):
         for uid, uiddata in ptypedata.items():
             if start_id and uid not in uids:
                 continue
-            qa = read_json(qa_file_uid(uid))
+            qa = read_json(qa_file_uid(uid, prefk))
             for pref_key, ans in uiddata.items():
                 ca = {"mcq":qa[pref_key]["Correct_Answer"], "t": "t", "f": "f"} 
                 for qtype in acc[str(ptype)].keys():
                     if qtype in ans:
                         acc[str(ptype)][qtype][1] += 1
-                        acc[str(ptype)][qtype][0] += 1 if ca[qtype].lower() == ans[qtype].lower() else 0
+                        acc[str(ptype)][qtype][0] += 1 if len(ans[qtype]) >=1 and ca[qtype].lower() == (ans[qtype].lower())[0] else 0
     
     for ptype in acc:
         acc[ptype]["tf"] = [acc[ptype]["t"][0]+acc[ptype]["f"][0], acc[ptype]["t"][1]+acc[ptype]["f"][1]]
@@ -102,7 +105,7 @@ def judge_open(is_router, client, model, answers_file, judge_template, restart=F
     pbar.close()
     return
 
-def async_judge_open(is_router, client, model, answers_file, judge_template, restart=False, start_id=None, id_num=None):
+def async_judge_open(is_router, client, model, answers_file, judge_template, restart=False, start_id=None, id_num=None, prefk="Pref_init"):
     answers = read_json(answers_file)
     nptypes = len(answers)
     nuids = len(answers[list(answers.keys())[0]])
@@ -117,7 +120,7 @@ def async_judge_open(is_router, client, model, answers_file, judge_template, res
             key_list = []
             if start_id and uid not in uids:
                 continue
-            qa = read_json(qa_file_uid(uid))
+            qa = read_json(qa_file_uid(uid, prefk))
             for pref_key, ans in uiddata.items():
                 if "open" in ans and (judge_key not in ans or restart):
                     a = ans["open"]
@@ -193,7 +196,7 @@ async def query_llm_json_with_retries_async(semaphore, is_router, client, model,
     return {}
 
 async def async_query_json(is_router, client, model, prompts_list):
-    semaphore = asyncio.Semaphore(5)
+    semaphore = asyncio.Semaphore(10)
     tasks = [query_llm_json_with_retries_async(semaphore, is_router, client, model, sys_prompt="You are a helpful assistant.", prompt=prompt) for prompt in prompts_list]
     results = await asyncio.gather(*tasks)
     return results
@@ -248,6 +251,9 @@ if __name__ == "__main__":
     if judge_type == "option":
         classification_acc(answer_file, start_id, id_num)
 
+    if judge_type == "multi_option":
+        classification_acc(answer_file, start_id, id_num, prefk="Pref_generalized")
+
     if judge_type == "open":
         start = time.time()
         print(f"START: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(start))}")
@@ -256,6 +262,20 @@ if __name__ == "__main__":
         client = openai_client if "gpt" in judge_model.lower() else openrouter_client
         # judge_open(is_router, client, judge_model, answer_file, judge_template, start_id, id_num)
         async_judge_open(is_router, client, judge_model, answer_file, judge_template, start_id, id_num)
+        open_score(answer_file)
+        end = time.time()
+        
+        print(f"END: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(end))}")
+        print(f"TOTAL: {end - start:.2f} s")
+
+    if judge_type == "multi_open":
+        start = time.time()
+        print(f"START: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(start))}")
+    
+        is_router = IS_OPENAI if "gpt" in judge_model.lower() else IS_OPENROUTER
+        client = openai_client if "gpt" in judge_model.lower() else openrouter_client
+        # judge_open(is_router, client, judge_model, answer_file, judge_template, start_id, id_num)
+        async_judge_open(is_router, client, judge_model, answer_file, judge_template, start_id, id_num, prefk="Pref_generalized")
         open_score(answer_file)
         end = time.time()
         

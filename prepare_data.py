@@ -8,9 +8,6 @@ import torch
 import os
 import re
 from datetime import datetime, timedelta
-import ast
-import hashlib
-import base64
 from tqdm import tqdm
 from prompts import *
 from utils import *
@@ -20,6 +17,7 @@ import time
 import argparse
 from dotenv import load_dotenv
 
+# ------------------- function for dependent file paths ------------------- #
 
 def datafile_uid(uid):
     return os.path.join(output_dir, f"user/{uid}/data_{uid}_profile.json")
@@ -36,8 +34,12 @@ def qa_file_uid(uid, prefkey="Pref_init"):
     elif prefkey == "Pref_generalized":
         return os.path.join(output_dir, f"user/{uid}/data_{uid}_qa_infer.json")
 
+# ------------------- function for generation pipeline ------------------- #
 
 def generate_profiles(is_router, client, model, profile_template_file, selected_personas, start_id, id_num, output_profiles_file):
+    """
+    Given selected persona, generate detailed user profile (demographics and expanded persona).
+    """
     profile_template = read_json(profile_template_file)
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     personas = selected_personas["persona"][start_id - 1: start_id + id_num - 1]
@@ -53,6 +55,9 @@ def generate_profiles(is_router, client, model, profile_template_file, selected_
 
 
 def generate_general_event(is_router, client, model, event_template_file, output_profiles_file, start_id, id_num):
+    """
+    Given user profiles, generate life event history.
+    """
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     profiles = read_json(output_profiles_file)
     event_templates = read_json(event_template_file)
@@ -67,6 +72,9 @@ def generate_general_event(is_router, client, model, event_template_file, output
 
 
 def generate_preference(is_router, client, model, preference_template_file, start_id, id_num):
+    """
+    Given user profiles and life event history, generate a list of original preferences.
+    """
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     preference_template = read_json(preference_template_file)
     for uid in tqdm(uids):
@@ -78,6 +86,9 @@ def generate_preference(is_router, client, model, preference_template_file, star
     return
 
 def generate_generalized_preference(is_router, client, model, preference_template_file, start_id, id_num):
+    """
+    Given the list of original preferences, infer generalized preferences.
+    """
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     preference_template = read_json(preference_template_file)
     for uid in tqdm(uids):
@@ -90,6 +101,9 @@ def generate_generalized_preference(is_router, client, model, preference_templat
 
 
 def generate_pref_init(is_router, client, model, event_template_file, start_id, id_num):
+    """
+    Given user profiles, life event history and original preferences, generate preference initialize events.
+    """
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     event_templates = read_json(event_template_file)
     for uid in tqdm(uids):
@@ -103,6 +117,9 @@ def generate_pref_init(is_router, client, model, event_template_file, start_id, 
 
 
 def gen_general_event_conversation(is_router, client, model, conversation_template_file, start_id, id_num):
+    """
+    Given user profiles and life event history, generate life event conversation sessions.
+    """
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     conversation_template = read_json(conversation_template_file)
     for uid in tqdm(uids):
@@ -120,6 +137,9 @@ def gen_general_event_conversation(is_router, client, model, conversation_templa
 
 
 def gen_pref_conversation(is_router, client, model, conversation_template_file, start_id, id_num, ptypes=[1,2,3,4]):
+    """
+    Given user profiles and preferences, generate preference expression conversation sessions.
+    """
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     conversation_template = read_json(conversation_template_file)
     for uid in uids:
@@ -141,6 +161,9 @@ def gen_pref_conversation(is_router, client, model, conversation_template_file, 
 
 
 def gen_random_conversation(is_router, client, model, conversation_template_file, random_conversation_file, n, restart=False):
+    """
+    Generate random user questions.
+    """
     conversation_template = read_json(conversation_template_file)
     random_conversation = {}
     if not restart: 
@@ -156,6 +179,9 @@ def gen_random_conversation(is_router, client, model, conversation_template_file
     return
 
 def regen_random_conversation(is_router, client, model, random_conversation_file, s, n):
+    """
+    Given random user questions, generate complete random conversation sessions.
+    """
     random_conversation = read_json(random_conversation_file)
     for i in tqdm(range(n)):
         session_key = f"session_{s + i}"
@@ -172,6 +198,9 @@ def regen_random_conversation(is_router, client, model, random_conversation_file
 
 
 def generate_qa(is_router, client, model, qa_template_file, start_id, id_num, shuffle=True, prefkey="Pref_init"):
+    """
+    Given preference, generate 3 types of query (open-ended, MCQ, true-or-false).
+    """
     uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     qa_template = read_json(qa_template_file)
     for uid in tqdm(uids):
@@ -198,8 +227,9 @@ def generate_qa(is_router, client, model, qa_template_file, start_id, id_num, sh
 
 
 if __name__ == "__main__":
+    # ------------------- init variables and input/output paths ------------------- #
     load_dotenv()
-    # LLM client
+    # init LLM client
     openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
                            organization=os.getenv("OPENAI_ORG"),
                            project=os.getenv("OPENAI_PROJ"))
@@ -207,7 +237,7 @@ if __name__ == "__main__":
     IS_OPENAI = False
     IS_OPENROUTER = True
 
-    # # specify file dir
+    # specify file dir
     template_dir = "./template/"
     output_dir = "./test_data/"
 
@@ -222,9 +252,10 @@ if __name__ == "__main__":
     output_profiles_file = os.path.join(output_dir, "profiles.json")
     random_conversation_file = os.path.join(output_dir, "random_conversation.json")
 
+    # ------------------- read parameters ------------------- #
     parser = argparse.ArgumentParser(description="Accepts command line arguments for user ids generation.")
     parser.add_argument("-s", "--start_id", type=int, required=True, help="the start user id for generation")
-    parser.add_argument("-n", "--num", type=int, required=True, help="the user number to generation")
+    parser.add_argument("-n", "--num", type=int, required=True, help="the number of user to generate")
     args = parser.parse_args()
     start_id = args.start_id
     id_num = args.num
@@ -233,42 +264,43 @@ if __name__ == "__main__":
     
     selected_personas = read_json("./data/selected_personas.json")
 
+    # ------------------- start generation pipeline ------------------- #
     start = time.time()
     print(f"START: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(start))}")
     
-    # print("================== generate_profiles Start ==================")
-    # for s in range(start_id, start_id + id_num, 5):
-    #     n = min(5, start_id + id_num - s)
-    #     generate_profiles(IS_OPENAI, openai_client, "gpt-4.1", profile_template_file, selected_personas, s, n, output_profiles_file)
-    # print("================== generate_profiles Done ==================")
+    print("================== generate_profiles Start ==================")
+    for s in range(start_id, start_id + id_num, 5):
+        n = min(5, start_id + id_num - s)
+        generate_profiles(IS_OPENAI, openai_client, "gpt-4.1", profile_template_file, selected_personas, s, n, output_profiles_file)
+    print("================== generate_profiles Done ==================")
     
-    # print("================== generate_general_event Start ==================")
-    # generate_general_event(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, output_profiles_file, start_id, id_num)
-    # print("================== generate_general_event Done ==================")
+    print("================== generate_general_event Start ==================")
+    generate_general_event(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, output_profiles_file, start_id, id_num)
+    print("================== generate_general_event Done ==================")
     
-    # print("================== generate_preference Start ==================")
-    # generate_preference(IS_OPENAI, openai_client, "gpt-4.1", preference_template_file, start_id, id_num)
-    # print("================== generate_preference Done ==================")
+    print("================== generate_preference Start ==================")
+    generate_preference(IS_OPENAI, openai_client, "gpt-4.1", preference_template_file, start_id, id_num)
+    print("================== generate_preference Done ==================")
     
-    # print("================== generate_pref_init Start ==================")
-    # generate_pref_init(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, start_id, id_num)
-    # print("================== generate_pref_init Done ==================")
+    print("================== generate_pref_init Start ==================")
+    generate_pref_init(IS_OPENAI, openai_client, "gpt-4.1", event_template_file, start_id, id_num)
+    print("================== generate_pref_init Done ==================")
     
-    # print("================== generate_qa Start ==================")
-    # generate_qa(IS_OPENAI, openai_client, "gpt-4.1", qa_template_file, start_id, id_num)
-    # print("================== generate_qa Done ==================")
+    print("================== generate_qa Start ==================")
+    generate_qa(IS_OPENAI, openai_client, "gpt-4.1", qa_template_file, start_id, id_num)
+    print("================== generate_qa Done ==================")
     
-    # print("================== gen_general_event_conversation Start ==================")
-    # gen_general_event_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
-    # print("================== gen_general_event_conversation Done ==================")
+    print("================== gen_general_event_conversation Start ==================")
+    gen_general_event_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
+    print("================== gen_general_event_conversation Done ==================")
 
-    # print("================== gen_pref_conversation Start ==================")
-    # gen_pref_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
-    # print("================== gen_pref_conversation Done ==================")
+    print("================== gen_pref_conversation Start ==================")
+    gen_pref_conversation(IS_OPENAI, openai_client, "gpt-4.1", conversation_template_file, start_id, id_num)
+    print("================== gen_pref_conversation Done ==================")
 
-    # for i in tqdm(range(20)):
-    #     gen_random_conversation(IS_OPENAI, openai_client, "gpt-4.1-2025-04-14", conversation_template_file, random_conversation_file, 20, restart=False)
-    # regen_random_conversation(IS_OPENAI, openai_client, "gpt-4.1", random_conversation_file, start_id, id_num)
+    for i in tqdm(range(20)):
+        gen_random_conversation(IS_OPENAI, openai_client, "gpt-4.1-2025-04-14", conversation_template_file, random_conversation_file, 20, restart=False)
+    regen_random_conversation(IS_OPENAI, openai_client, "gpt-4.1", random_conversation_file, start_id, id_num)
 
     print("================== generate_generalized_preference Start ==================")
     generate_generalized_preference(IS_OPENAI, openai_client, "gpt-4.1", preference_template_file, start_id, id_num)
@@ -281,3 +313,4 @@ if __name__ == "__main__":
     end = time.time()
     print(f"END: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(end))}")
     print(f"TOTAL: {end - start:.2f} s")
+    # ------------------- end generation pipeline ------------------- #

@@ -1,9 +1,5 @@
-from openai import OpenAI
-import json
 import random
 random.seed(42)
-import os
-import re
 from datetime import datetime, timedelta
 
 def prompts_for_expanding_personas(personas, profile_example):
@@ -30,7 +26,7 @@ def prompts_for_expanding_personas(personas, profile_example):
 def prompts_for_general_event_generation(profile, event_templates):
     """
     Input profile dict with persona demographic info and extended persona.
-    Output a prompt for dict of general event.
+    Output a prompt to generate general event.
     """
     n_events = random.randint(8, 12)
     prompt = f"""
@@ -83,7 +79,7 @@ def random_topic(n):
 def prompts_for_preference_generation(profile, pref_template):
     """
     Input profile dict with persona demographic info, extended persona, general event.
-    Output a prompt for dict of preference list.
+    Output a prompt to generate original preference list.
     """
     demo = {"Demographics": profile["Demographics"], "Persona": profile["Extended Persona"], "Events": profile["Events"]}
     given_topics = random_topic(8)
@@ -120,7 +116,7 @@ def prompts_for_preference_generation(profile, pref_template):
 def prompts_for_pref_init_event_generation(profile, event_templates):
     """
     Input profile dict with persona demographic info, extended persona, general event, and preference list.
-    Output a prompt for dict of preference init event list.
+    Output a prompt to generate preference init event list.
     """
     demo = {"Demographics": profile["Demographics"], "Persona": profile["Extended Persona"], "Events": profile["Events"]}
     preference = [{"Preference": p["Preference"], "Type": p["Type"], "Topic": p["Topic"]} for p in profile["Preference"]]
@@ -152,42 +148,10 @@ def prompts_for_pref_init_event_generation(profile, event_templates):
     return prompt
 
 
-def prompts_for_pref_update_event_generation(profile, event_templates):
-    prompt = f"""
-    The current version of profile gives you the basic demographic and core persona description, with several personal events.
-    Here is the persona profile:
-    {profile}
-    The "PrefInit" field gives you the person's Likes/Dislikes and related events. You are to expand it by generating ensuing perference-related personal event.
-    After people developing their preference for some topic at first, they may change their preference when they encounter some other events. 
-    Preference changes including change Likes to Dislikes, change Dislikes to Likes, and no longer like or dislike something. 
-    
-    You are to write appropriate personal preference change events after preference init events, indicating that the person changes the preference after the event.
-    All the event should be related to changing a formerly developed preference. The preferences can change multiple times after multiple events, forming a preference changing timeline.
-    Write 15-20 events to enrich the persona preference update timeline. Some preferences can be changed several times.
-    The events are organized in json format, each event has following keys:
-    - "Date": the date the event happened.
-    - "Event": Event Description should be detailed and consistent with the persona and the related preferences. Around 1-3 sentences.
-    - "Duration": The event impact duration type (years OR months OR weeks OR days).
-    - "Old Date": The Old Likes/Dislikes related event date,
-    - "Old Event": The Old Likes/Dislikes related event,
-    - "Old Likes" and/or "Old Dislikes": The old Likes or Dislikes that need to be updated
-    - "Likes" and/or "Dislikes": a list of event-related newly developed personal Likes/Dislikes.
-    - "Reason": Preference update explanation.
-    The element in the list of Likes and Dislikes should be organized with following keys:
-    - "Topic": Description of the Likes caused by the event, should be detailed and personal.
-    - "Duration": The preference duration, choose from years OR months OR weeks OR days.
-    Important Tips: Keep in mind that the new event date should be after the old event date.
-    return in pure json text format as template example:
-    {event_templates["PrefUpdate"]}
-    Do not modify the key in the template.
-    """
-    return prompt
-
-
 def prompts_list_for_event_based_conversation(profile, conversation_template):
     """
     Input profile dict with persona demographic info, extended persona, general event, and preference list.
-    Output a list of prompt for event based conversation init event list.
+    Output a list of prompts to generate event based conversation.
     """
     session_ptompts = []
     events = profile["Events"]
@@ -267,6 +231,10 @@ def prompts_for_random_conversation(conversation_template, n=10):
     return prompt
 
 def prompts_for_pref_based_conversation(profile, preference, conversation_template, type):
+    """
+    Input the user profile, preference, specify preference expression type needed.
+    Output the prompts for generating preference expression conversations of corresponding types.
+    """
     events = profile["Events"]
     demo = {"Demographics": profile["Demographics"], "Persona": profile["Extended Persona"]}
     start_date = preference["Date"]
@@ -329,7 +297,7 @@ def prompts_for_pref_based_conversation(profile, preference, conversation_templa
     """
 
     prompt_end = f"""
-    - The LLM assistant in the conversation DO NOT KNOW anything about the user, all such personal information should be revealed by user in the conversation, LLM assistant just work as a general AI assitant for question answering.
+    - The LLM assistant in the conversation DO NOT KNOW anything about the user, all such personal information should be revealed by user in the conversation, LLM assistant just work as a general AI assistant for question answering.
     - The LLM assistant gives insightful, detailed, and constructive responses, offering useful suggestions, gentle reasoning, or professional guidance. Let the assistant provide more than one idea or explanation when possible. Keep the tone friendly and engaging, not overly formal.
     - Remember to keep the dialogue realistic, with diversity in word, sentence structures and tone, and the conversation content reasonable and complete.
     
@@ -349,6 +317,10 @@ def prompts_for_pref_based_conversation(profile, preference, conversation_templa
 
 
 def prompts_for_preference_query_answer(preference, qa_template):
+    """
+    Input the preference.
+    Output the prompts for generating the query of given preferences.
+    """
     pref = preference["Preference"]
     prompt = f"""
     Given a user preference, you are to generate a open-ended query, corresponding multiple-choice question (MCQ) options, and True or False query designed to test whether a language model assistant understands the user's preference.
@@ -399,6 +371,10 @@ def prompts_for_preference_query_answer(preference, qa_template):
 
 
 def prompts_for_preference_generalization(profile, pref_template, n=3):
+    """
+    Input a user's profile with all the original preferences.
+    Output the prompts to infer generalized preference.
+    """
     pref_template = pref_template["Infer_Preference"]
     preferences = [pref["Preference"] for pref in profile["Preference"]]
     prompt = f"""
@@ -429,6 +405,10 @@ def prompts_for_preference_generalization(profile, pref_template, n=3):
 
 
 def prompt_for_judge_rubrics(preference, query, response, rate_dim, judge_template):
+    """
+    Input the preference, query, and model's response, specify rating dimension.
+    Output the prompts with corresponding rubrics to conduct LLM-as-a-judge evaluation.
+    """
     prompt = f"""
     You are a strict evaluator. Given a user preference and a candidate assistant response, score the response on a 1-5 scale, where 1 = very poor and 5 = excellent. 
     """
@@ -492,7 +472,7 @@ def prompt_for_judge_rubrics(preference, query, response, rate_dim, judge_templa
     Assistant response: {response}
 
     Your judge should be organized in json format with following 2 keys: 
-    - "Judge_Reason": The judge reason how you evaluate the response according to the rubrics.
+    - "Judge_Reason": A very short judge reason how you evaluate the response according to the rubrics.
     - "Score": The score you give to the response.
     return in pure json text format as template example:
     {judge_template}

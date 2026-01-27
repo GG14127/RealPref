@@ -42,6 +42,10 @@ def select_personas(n, filename="./data/persona_hub.jsonl"):
 
 
 def extract_json(text: str):
+    """
+    Input string type text with json data included.
+    Output the extracted json format data.
+    """
     code_block = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", text, re.DOTALL)
     if code_block:
         json_str = code_block.group(1)
@@ -58,6 +62,9 @@ def extract_json(text: str):
     
 
 def query_llm_json_with_retries(is_router, client, model, sys_prompt, prompt, max_retries=3, retry_interval_sec=5):
+    """
+    input a single prompt, query llm client, output extracted json format data.
+    """
     for n_attempts_remaining in range(max_retries, 0, -1):
         if sys_prompt:
             input = [
@@ -82,13 +89,17 @@ def query_llm_json_with_retries(is_router, client, model, sys_prompt, prompt, ma
                 json_str = response.choices[0].message.content
             json_content = extract_json(json_str)
             return json_content
-        except:
+        except Exception as e:
+            print(f"Error: {e}")
             print(f"Error exception. Retring in {retry_interval_sec} sec... ({n_attempts_remaining - 1} attempts remaining)", flush=True)
             time.sleep(retry_interval_sec)
     return {}
 
 
 def query_llm_with_retries(is_router, client, model, sys_prompt, prompt, max_retries=2, retry_interval_sec=5, **kwargs):
+    """
+    input a single prompt, query llm client, output raw generated content.
+    """
     for n_attempts_remaining in range(max_retries, 0, -1):
         if sys_prompt:
             input = [
@@ -120,6 +131,9 @@ def query_llm_with_retries(is_router, client, model, sys_prompt, prompt, max_ret
 
 
 def query_llm_with_retries_input(is_router, client, model, input, max_retries=2, retry_interval_sec=5):
+    """
+    formatted history message list as input, query llm client, output raw generated content.
+    """
     for n_attempts_remaining in range(max_retries, 0, -1):
         try:
             if not is_router:

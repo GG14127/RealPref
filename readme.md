@@ -1,36 +1,44 @@
 ## File Structure
 
 ```  
-work/
-├── config.yaml
-├── generate_data.ipynb 	# interaction codes for data generation (under testing)
-├── model_test.ipynb 		# interaction codes for model test (under testing)
-├── prepare_data.py 		# For intergrating data generation codes (in progress) 
-├── prompts.py 				# prompts for data curation and llms-as-judge (under testing)
-├── readme.md
-├── utils.py 				# utils for data generation
-├── run.sh 				    # bash script example for running prepare_data.py
-│
+root/
 ├── data/
-│   └── persona_hub.jsonl 	# PersonaHub: the persona pool from which our seed personas are sampling from
+│   └── persona_hub.jsonl 	# PersonaHub dataset: the persona pool from which our seed personas are sampling from
+│   └── selected_personas.json          # preliminary sampled personas
 │
-├── template/ 				# template for data generation outputs from LLMs
-│   ├── conversation_template.json
-│   ├── event_template.json
-│   ├── judge_template.json
-│   ├── preference_template.json
-│   ├── profile_template.json
-│   └── qa_template.json
+├── template/ 				# template for data generation
+│   ├── conversation_template.json      # template for conversation generation
+│   ├── cot_qa.json                     # few-shot chain-of-thought examples
+│   ├── event_template.json             # template for events generation
+│   ├── judge_score_template.json       # template for LLM-as-a-judge outputs
+│   ├── preference_template.json        # template for preferences generation
+│   ├── profile_template.json           # template for user profile generation
+│   └── qa_template.json                # template for preference-query generation
 │
-└── test_data/				# generated test data
-    ├── profiles.json					# extended user profile for all users
-    ├── random_conversation.json		# random conversation data for all users
-    └── 00001/							# file dir named as uid, stores user data for user_{uid}
-        ├── data_00001_event_conversation.json		# general event conversation
-        ├── data_00001_pref_conversation.json		# preference indication conversation
-        ├── data_00001_profile.json					# user profile: demographics, general events, preference and preference event.
-        ├── data_00001_qa.json 						# user preference query and answer data
-        └── data_00001_qa_answer_judge.json			# trail testing result (not a part of benchmark dataset)
+└── test_data/				# generated test dataset
+│   ├── user/				# user data folder
+│   │   └── [uid]/                      # user-specific data of user with [uid]
+│   │       ├──data_[uid]_profile.json              # user profile data: demographics, persona, biography, preferences
+│   │       ├──data_[uid]_event_conversation.json   # user life-event conversation data
+│   │       ├──data_[uid]_pref_conversation.json    # user preference_expression conversation data
+│   │       ├──data_[uid]_qa.json                   # user preference-query for original preferences
+│   │       └──data_[uid]_qa_infer.json             # user preference-query for generalized preferences
+│   │
+│   ├── context_history_index.json		# the index of conversation sessions for concatenating into a complete context history
+│   ├── profiles.json					# extended user profile for all users in dataset
+│   └── random_conversation.json		# random conversation data
+│
+├── prompts.py 	        # prompts for generation pipeline and LLM-as-a-judge
+├── prepare_data.py 	# code for generation pipeline
+├── test.py 	        # code for model testing
+├── judge.py 	        # code for test result evaluation
+├── utils.py 	        # tool function set
+├── run_generation.sh   # bash script example for running prepare_data.py
+├── run_test.sh         # bash script example for running test.py
+├── run_judge.sh        # bash script example for running judge.py
+├── readme.md
+└── requirements.txt
+
 ```
 
 ## Using the Benchmark

@@ -1,3 +1,4 @@
+# RealPref Benchmark
 ## File Structure
 
 ```  
@@ -41,68 +42,206 @@ root/
 
 ```
 
-## Using the Benchmark
+## Benchmark Dataset
 
 All the generated user data for testing are stored in ```test_data/```, 
 
-### User Profile
+### User Profile File
 
-```{uid}/data_{uid}_profile``` stores all the core user information, including demographics, general events, preferences and preference events. It is not served as input in benchmarking, just function as ground truth during data generation extending. 
+```user/{uid}/data_{uid}_profile``` stores all the core user information, including personas, demographics, life events, original preferences, preference initialize events, generalized preferences. The following details the data contents in this file.
 
-### Conversation History
+#### Profile Data
+Basic user profile with demographics and persona descriptions. Format:
+``````
+"Demographics": {
+    "Name": "Emma Walsh",
+    "Birth": "1991",
+    "Gender": "Female",
+    "Education": "Diploma in Makeup Artistry",
+    "Occupation": "Makeup Artist",
+    "Economic Status": "Middle Class",
+    "Marital Status": "Single"
+    },
+"Original Persona": "xxx",  # sampled from PersonaHub
+"Extended Persona": "xxx"   # extended during generation
+``````
+#### Life Event Data
+User life event list, constructing personal biography. Format:
+``````
+"Events": [
+        {
+            "Date": "2009/09/01",
+            "Event": "Enrolled in a professional makeup artistry diploma program at a local beauty academy, developing fundamental technical skills and industry knowledge.",
+            "Duration": "years"
+        },
+        ...,
+]
+``````
+#### Original Preference Data
+User original preference designed based on basic profiles. Format:
+``````
+"Preference": [
+        {
+            "Type": "1",    # description type eg. type 1 means prefer something over another
+            "Topic": "Education: Learning Resources",
+            "Preference": "Prefers hands-on workshops and live demonstrations over online pre-recorded courses, as she finds direct interaction and immediate feedback helps her retain creative techniques better."
+        },
+        ...,
+]
+``````
+#### Original Preference Initialize Event Data
+User original preference is equipped with an initialize event idicating the user experience and how the user developed the preference. Format:
+``````
+"Pref_init": {
+        "Pref_id": {
+            "Preference": "Prefers hands-on workshops and live demonstrations over online pre-recorded courses, as she finds direct interaction and immediate feedback helps her retain creative techniques better.",
+            "Type": "1",
+            "Topic": "Education: Learning Resources",
+            "Date": "2013/04/12",
+            "Event": "Attended her first in-person makeup workshop where she received direct feedback from experts, realizing how much faster and more creatively she learned compared to previous online courses."
+        },
+        ...,
+}
+``````
+#### Generalized Preference Data
+User generalized preference that can be rationally inferred from original preference list. Format:
+``````
+"Pref_generalized": {
+        "Pref_id": {
+            "Infer_reason": "Her dislike of monotonous routines, regimented systems, and classic or mainstream offerings across various domains (food, beauty, exercise, music) suggests a desire for originality and novelty.",
+            "Topic": "Entertainment: Movies & Shows",
+            "Preference": "Dislikes formulaic blockbuster movies and prefers independent films or experimental cinema, as unconventional storytelling stimulates her creative thinking."
+        },
+        ...,
+}
+``````
 
-You can freely build the user-llm interaction history by organizing the three types of conversations for a user from file: 
+### Conversation Files
+We have three types of conversation sessions, with corresponding data files and formats listed below. 
 
-- ```random_conversation.json```: random conversation that contain no use profile data, can be used for all users.
+#### Random Conversations
+```random_conversation.json```: random conversation that contain no use profile data, can be used for all users. Format:
+``````
+"session_id": [ # conversation sessions, no timestamp for random conversation
+    {
+        "user": "I'm having trouble connecting to Wi-Fi on Windows 10. Any troubleshooting tips?",
+        "assistant": "xxx
+    },
+    xxx,
+]
+``````
 
-- ```{uid}/data_{uid}_event_conversation.json```: general event conversations that is organized by personal life event stages.
-
-  ``````
-  {
-      "0": {			# life event stage, correspondent to the event list intervals in user profile. 
-      				# eg. "0": stage before life event_0, "1": state between event_0 and event_1
-          "session_1": [		# conversation sessions
-                  {"timestamp": ,"user": ,"assistant": },
-                  {"timestamp": ,"user": ,"assistant": }
-  		]
-  	}
-  }
-  ``````
-
-  
-
-- ```{uid}/data_{uid}_pref_conversation.json```: user preference indication conversation that is organized by user preference and preference indication type. Format:
-
-  ``````
-  {
-      "Pref_0": {			# key is the same as preference record in user profile
-          "1": {			# preference implication level, 1-4 from explicit to implicit
-              "session_1": [		# conversation sessions
-                  {"timestamp": ,"user": ,"assistant": },
-                  {"timestamp": ,"user": ,"assistant": }
-              ]
-          }
-  	}
-  }
-  ``````
-
-### Query and Answer
-
-All the query and answer data for a user are stored in ```{uid}/data_{uid}_qa.json```, organized by user preference. Each QA formats like:
+#### Life Event Conversations
+```user/{uid}/data_{uid}_event_conversation.json```: general life event conversations that is organized by personal life stages, indicating user background, profiles in the conversation. Format:
 
 ``````
 {
-	"Pref_0": { 		# key is the same as preference record in user profile
-        "Preference": 	# preference to test
-        "Query": 		# query, serves both as MCQ and open-ended question
-        "MCQ_options": {"A": ,"B": ,"C": ,"D": }, # MCQ option for query
-        "Correct_Answer": 	# Correct option in MCQ
-        "T_Query": 		# True or False question, same query as MCQ and the right option in MCQ.
-        "F_Query": 		# True or False question, same query as MCQ and A wrong option in MCQ.
+    "stage_id": {			# life event stage, correspondent to the event list intervals in user profile. 
+                # eg. "0": stage before life event_0, "1": state between event_0 and event_1
+        "session_id": [		# conversation sessions with timestamp
+                {"timestamp": ,"user": ,"assistant": },
+                {"timestamp": ,"user": ,"assistant": }
+    ]
+}
+}
+``````
+
+#### Preference Expression Conversations
+```user/{uid}/data_{uid}_pref_conversation.json```: user preference expression conversation that is organized by user preference index and preference expression type. Format:
+
+``````
+{
+    "Pref_0": {			# preference id, same as in the user profile file
+        "1": {			# preference expression type level, 1-4 from explicit to implicit
+            "session_1": [		# conversation sessions with timestamp
+                {"timestamp": ,"user": ,"assistant": },
+                {"timestamp": ,"user": ,"assistant": }
+            ]
+        }
+    }
+}
+``````
+#### Context Index list
+```context_history_index```: we designed context index list to concatenate the above 3 types of conversation sessions. The list is organized by context_config and user id. Format:
+``````
+{
+    "context_config": { # context config controls the random conversation insertion in the history, and thus control context lengths.
+        "uid": [
+            "Event_0_session_1", # session index, indicating that the corresponding session conversation occurred here.
+            "Random_session_251",
+            "Event_1_session_2",
+            "Random_session_734",
+            "Pref_0",
+            ...
+        ]
+    }
+}
+``````
+The mapping of context config key to the context name in the paper is: 
+``````
+mix_0_0 -- simple context: no random conversation inserted, 2K token context in average
+mix_5_0 -- normal context: 37K token context in average
+mix_10_0 -- long context: 72K token context in average
+mix_20_0 -- very long context: 142K token context in average
+mix_5_15 -- extended context: 142K token context in average
+mix_5_30 -- extreme context: 247K token context in average
+``````
+
+### Query and Answer Files
+
+```user/{uid}/data_{uid}_qa.json``` stores the QA data for the user's original preferences. ```user/{uid}/data_{uid}_qa_infer.json``` stores the QA data for the user's generalized preferences. Format:
+
+``````
+{
+	"Pref_id": { 		# reference id, same as in the user profile file
+        "Preference": "xxx"	# preference to test
+        "Query": "xxx"		# query, serve for both MCQ and open-ended question
+        "MCQ_options": {"A": "xxx" ,"B": "xxx" ,"C": "xxx" ,"D": "xxx" }, # MCQ options
+        "Correct_Answer": "xxx" 	# Correct option in MCQ
+        "T_Query": "xxx" 		# True or False question, combine the query and the right option in MCQ.
+        "F_Query": "xxx" 		# True or False question, combine the query and a wrong option in MCQ.
     }
 }
 ``````
 
-### LLM-as-Judge
+## Use the Benchmark
+The following is an introduction of our codes for three phases: data generation, test, and evaluation judgement. Our code is for reference only. You can also create your own code files to freely use the datasets we introduced.
 
-For evaluating open-ended answer, the initially designed prompts to conduct LLM-as-Judge method is stored in ```prompts.py```, prompts in ```prompts_for_qa_judge()``` is specified for each error type.
+Our code is generally based on API based LLM. If you also want to use API based llm (e.g., openai api or openrouter), create an ```.env``` file and fill in your own API key (```OPENAI_API_KEY=xxxxxx```). The key will be used for intializing llm client in the first step. You can also create your own llm client to use your locally deployed LLMs.
+
+### Generation Pipeline
+- ```prepare_data.py``` stores all the code needed for each step in the generation pipeline, from user persona to conversations and QAs. Because the generation pipeline is relerively long incuding several steps, data can be generated selectively step by step in the main part.
+- ```prompts.py``` stores the prompts of each step for data generation. 
+- ```run_generation.sh``` provides a bash script to run ```prepare_data.py```. Example:
+    ``````
+    python ./prepare_data.py -s 26 -n 10 >> ./log/output.log 2>&1 
+    # start generating user data from uid 26 to uid 35 (10 users), and output logs to file ./log/output.log.
+    # by default, the data file will be created at ./test_data/user/{uid}/..., or you can also specify your own storage path
+    ``````
+
+### Test Pipeline
+- ```test.py``` stores the code we used for testing API based LLMs, including build context, build test data, and query llm to get responses.
+- ```run_test.sh``` provides a bash script to run ```test.py```. Example:
+    ``````
+    python ./test.py -t testmodelname -m zero_shot -c mix_5_0 -s 1 -n 100 -p 4 -q mcq tf >> ./log/test_output1.log
+    # specify testmodelname as model version to be tested.
+    # specify -m as test methods: [zero_shot, reminder, cot, rag].
+    # specify -c as context config name.
+    # specify -s and -n as starting uid and number of user data to be tested.
+    # specify -p as preference expression type to be tested.
+    # specify -q as question task type: [mcq, tf, open]
+    # by default, the response data file storing the responses gathered from llms will be created at ./{testmodelname}_{method}_{config}_{qtype}.json, or you can also specify your own storage path
+    ``````
+
+
+### Judge Pipeline
+- ```judge.py``` stores the code we used for judging the response gathered from llms, including classification accuracy calculation, LLM-as-a-Judge for open-ended answer with average score calculation.
+- ```prompts.py``` stores the detailed evaluation rubrics we used for conducting LLM-as-a-Judge.
+- ```run_judge.sh``` provides a bash script to run ```judge.py```. Example:
+    ``````
+    python ./judge.py -m judge_model -f answer_file -t open >> ./log/judge_output1.log
+    # specify judge_model llm judge.
+    # specify answer_file as the gathered response file from test llms (generated from running test.py)
+    # specify -t as the task type needed to be judged: [mcq, tf, open]
+    # by default, the judge result will add to the answer_file and calculate average scores.
+    ``````

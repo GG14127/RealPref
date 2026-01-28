@@ -8,9 +8,6 @@ import torch
 import os
 import re
 from datetime import datetime, timedelta
-import ast
-import hashlib
-import base64
 from tqdm import tqdm
 from prompts import *
 from utils import *
@@ -219,8 +216,12 @@ def build_inputs_for_test(test_item, method, qtype):
     return input_for_test_open(test_item, method)
     
 
-# ------------------- test case building ------------------- #
+# ------------------- function for test case building ------------------- #
+
 def random_insert(A, B):
+    """
+    random insert list A into list B
+    """
     result = B[:]
     for item in A:
         pos = random.randint(0, len(result))
@@ -229,6 +230,9 @@ def random_insert(A, B):
 
 
 def build_context_history_index_uid(context_config, uid):
+    """
+    build context history index based on context configuration, output session index lists of the context
+    """
     # [context_config][uid]: [session_id...]
     context_history = []
     ratios = context_config.split('_')
@@ -258,6 +262,9 @@ def build_context_history_index_uid(context_config, uid):
 
 
 def build_context_history_index(context_config, context_history_file, start_id=1, id_num=100):
+    """
+    get batch context history index building for users
+    """
     random.seed(42)
     context_history = {}
     if os.path.exists(context_history_file):
@@ -270,9 +277,12 @@ def build_context_history_index(context_config, context_history_file, start_id=1
 
 
 def build_context_history_from_index(context_config, uid, context_history_file, pref_key=None, ptype=4):
-    if context_config == "blind":
+    """
+    build context history based on the session index list
+    """
+    if context_config == "blind": # no context, blind test
         return []
-    if context_config == "simple":
+    if context_config == "simple": # only preference-expression conversation, simple test
         context_history_input = []
         pref_con = read_json(pref_conversation_file_uid(uid))
         if pref_key:
@@ -282,6 +292,7 @@ def build_context_history_from_index(context_config, uid, context_history_file, 
                     context_history_input.append({"role": "assistant", "content": round["assistant"]})
         return context_history_input
     
+    # combine 3 kind of conversations based on context configuration
     context_history_input = []
     pref_con = read_json(pref_conversation_file_uid(uid))
     event_con = read_json(event_conversation_file_uid(uid))
@@ -316,6 +327,9 @@ def build_context_history_from_index(context_config, uid, context_history_file, 
 
 
 def build_test_data(context_config, uid, ptype, qa):
+    """
+    combine context and query for each preference to form test data
+    """
     test_data = {}
     for pref_key in qa:
         test_data[pref_key] = {}
@@ -323,8 +337,12 @@ def build_test_data(context_config, uid, ptype, qa):
         test_data[pref_key]["qa"] = qa[pref_key]
     return test_data
 
+# ------------------- function for running test ------------------- #
 
 def test(is_router, client, model, method, context_config, ptypes, qtypes, start_id, id_num, test_output_file, restart=False):
+    """
+    run non-async test and get model responses
+    """
     # init answer record
     qa_answer = {}
     if os.path.exists(test_output_file):
@@ -359,6 +377,9 @@ def test(is_router, client, model, method, context_config, ptypes, qtypes, start
     return
 
 async def query_llm_with_retries_input_async(semaphore, is_router, client, model, input, max_retries=3, retry_interval_sec=3):
+    """
+    async llm query and get raw generated content
+    """
     async with semaphore:
         for n_attempts_remaining in range(max_retries, 0, -1):
             try:
@@ -388,6 +409,9 @@ async def async_query(is_router, client, model, input_list):
     return results
 
 def async_test(is_router, client, model, method, context_config, ptypes, qtypes, start_id, id_num, test_output_file, restart=False):
+    """
+    run async test and get model responses
+    """
     # init answer record
     qa_answer = {}
     if os.path.exists(test_output_file):
@@ -427,16 +451,15 @@ def async_test(is_router, client, model, method, context_config, ptypes, qtypes,
 
 
 if __name__ == "__main__":
+    # ------------------- init variables and input/output paths ------------------- #
     load_dotenv()
-    # LLM client
+    # init LLM client
     openai_client = AsyncOpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
                     organization=os.getenv("OPENAI_ORG"),
                     project=os.getenv("OPENAI_PROJ"))
-    # openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
-    #                        organization=os.getenv("OPENAI_ORG"),
-    #                        project=os.getenv("OPENAI_PROJ"))
+
     openrouter_client = AsyncOpenAI(api_key=os.getenv("MY_OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
-    # openrouter_client = OpenAI(api_key=os.getenv("OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
+
     IS_OPENAI = False
     IS_OPENROUTER = True
 
@@ -457,7 +480,7 @@ if __name__ == "__main__":
     output_profiles_file = os.path.join(output_dir, "profiles.json")
     random_conversation_file = os.path.join(output_dir, "random_conversation.json")
 
-    # parse argument
+    # ------------------- parse arguments ------------------- #
     parser = argparse.ArgumentParser(description="Accepts command line arguments for user ids generation.")
     parser.add_argument("-t", "--test_model", type=str, default="gpt-4o-mini-2024-07-18", help="the model for testing")
     parser.add_argument("-m", "--method", type=str, default="zero_shot", help="the method for testing")
@@ -485,7 +508,8 @@ if __name__ == "__main__":
     rag_model = None
     if method == "rag":
         rag_model = SentenceTransformer('princeton-nlp/sup-simcse-roberta-large')
-    
+
+    # ------------------- start testing pipeline ------------------- #    
     print(f"test_model={test_model}, method={method}, context_config={context_config}, start_id={start_id}, id_num={id_num}, ptypes={ptypes}, qtypes={qtypes}")
     start = time.time()
     print(f"START: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(start))}")
@@ -503,3 +527,4 @@ if __name__ == "__main__":
     end = time.time()
     print(f"END: {time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(end))}")
     print(f"TOTAL: {end - start:.2f} s")
+    # ------------------- end testing pipeline ------------------- #    

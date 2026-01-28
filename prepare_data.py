@@ -252,7 +252,7 @@ if __name__ == "__main__":
     output_profiles_file = os.path.join(output_dir, "profiles.json")
     random_conversation_file = os.path.join(output_dir, "random_conversation.json")
 
-    # ------------------- read parameters ------------------- #
+    # ------------------- parse arguments ------------------- #
     parser = argparse.ArgumentParser(description="Accepts command line arguments for user ids generation.")
     parser.add_argument("-s", "--start_id", type=int, required=True, help="the start user id for generation")
     parser.add_argument("-n", "--num", type=int, required=True, help="the number of user to generate")

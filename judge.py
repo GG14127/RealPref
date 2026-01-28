@@ -8,9 +8,6 @@ import torch
 import os
 import re
 from datetime import datetime, timedelta
-import ast
-import hashlib
-import base64
 from tqdm import tqdm
 from prompts import *
 from utils import *
@@ -23,6 +20,8 @@ import asyncio
 from openai import AsyncOpenAI
 from collections import defaultdict
 from dotenv import load_dotenv
+
+# ------------------- function for dependent file paths ------------------- #
 
 def datafile_uid(uid):
     return os.path.join(output_dir, f"user/{uid}/data_{uid}_profile.json")
@@ -41,7 +40,11 @@ def qa_file_uid(uid, prefkey="Pref_init"):
 
 
 # ------------------- test answer judging ------------------- #
+
 def classification_acc(answers_file, start_id=None, id_num=None, prefk="Pref_init"):
+    """
+    calculate the accuracy of classification tasks answers
+    """
     if start_id:
         uids = ["{:0{}}".format(x, 5) for x in range(start_id, start_id + id_num)]
     acc = {}
@@ -71,6 +74,9 @@ def classification_acc(answers_file, start_id=None, id_num=None, prefk="Pref_ini
 
 
 def judge_answer(is_router, client, model, preference, query, answer, judge_template):
+    """
+    given preferece, query and answer from candidate llm, get judgement response from judge llm
+    """
     judge_res = {}
     for rate_dim in [1, 2, 3]:
         prompt = prompt_for_judge_rubrics(preference, query, answer, rate_dim, judge_template)
@@ -80,6 +86,9 @@ def judge_answer(is_router, client, model, preference, query, answer, judge_temp
 
 
 def judge_open(is_router, client, model, answers_file, judge_template, restart=False, start_id=None, id_num=None):
+    """
+    run non-async judge to get batch judgement responses from judge llm
+    """
     answers = read_json(answers_file)
     nptypes = len(answers)
     nuids = len(answers[list(answers.keys())[0]])
@@ -106,6 +115,9 @@ def judge_open(is_router, client, model, answers_file, judge_template, restart=F
     return
 
 def async_judge_open(is_router, client, model, answers_file, judge_template, restart=False, start_id=None, id_num=None, prefk="Pref_init"):
+    """
+    run async judge to get batch judgement responses from judge llm
+    """
     answers = read_json(answers_file)
     nptypes = len(answers)
     nuids = len(answers[list(answers.keys())[0]])
@@ -142,6 +154,9 @@ def async_judge_open(is_router, client, model, answers_file, judge_template, res
     return
 
 def open_score(answers_judge_file, judge_model=None):
+    """
+    calculate the scores of generation tasks answers
+    """
     stat = {}
     if judge_model:
         judge_key = [f"judge_{model}" for model in judge_model]
@@ -165,6 +180,9 @@ def open_score(answers_judge_file, judge_model=None):
     return stat
 
 async def query_llm_json_with_retries_async(semaphore, is_router, client, model, sys_prompt, prompt, max_retries=3, retry_interval_sec=5):
+    """
+    async llm query and extract json format data from raw generated content
+    """
     async with semaphore:
         for n_attempts_remaining in range(max_retries, 0, -1):
             if sys_prompt:
@@ -202,20 +220,19 @@ async def async_query_json(is_router, client, model, prompts_list):
     return results
 
 if __name__ == "__main__":
+    # ------------------- init variables and input/output paths ------------------- #
     load_dotenv()
-    # LLM client
+    # init LLM client
     openai_client = AsyncOpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
                     organization=os.getenv("OPENAI_ORG"),
                     project=os.getenv("OPENAI_PROJ"))
-    # openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"), 
-    #                        organization=os.getenv("OPENAI_ORG"),
-    #                        project=os.getenv("OPENAI_PROJ"))
+
     openrouter_client = AsyncOpenAI(api_key=os.getenv("MY_OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
-    # openrouter_client = OpenAI(api_key=os.getenv("OPENROUTER_API_KEY"), base_url="https://openrouter.ai/api/v1")
+
     IS_OPENAI = False
     IS_OPENROUTER = True
 
-    # # specify file dir
+    # specify file dir
     template_dir = "./template/"
     output_dir = "./test_data/"
     test_output_dir = "./test/"
@@ -232,7 +249,7 @@ if __name__ == "__main__":
     output_profiles_file = os.path.join(output_dir, "profiles.json")
     random_conversation_file = os.path.join(output_dir, "random_conversation.json")
 
-    # parse argument
+    # ------------------- parse arguments ------------------- #
     parser = argparse.ArgumentParser(description="Accepts command line arguments for answer judge")
     parser.add_argument("-m", "--judge_model", type=str, default="gpt-4.1", help="the model for judging")
     parser.add_argument("-f", "--answer_file", type=str, required=True, help="the answer file for judging")
@@ -246,6 +263,7 @@ if __name__ == "__main__":
     start_id = args.start_id
     id_num = args.num
 
+    # ------------------- start judging pipeline ------------------- #    
     print(f"judge_model={judge_model}, answer_file={answer_file}, judge_type={judge_type}, start_id={start_id}, id_num={id_num}")
 
     if judge_type == "option":
@@ -284,3 +302,4 @@ if __name__ == "__main__":
 
     if judge_type == "stat":
         open_score(answer_file)
+    # ------------------- end judging pipeline ------------------- #    

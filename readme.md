@@ -205,9 +205,9 @@ mix_5_30 -- extreme context: 247K token context in average
 ``````
 
 ## Use the Benchmark
-The following is an introduction of our codes for three phases: data generation, test, and evaluation judgement. Our code is for reference only. You can also create your own code files to freely use the datasets we introduced.
+The following is an introduction of our codes for three phases: data generation, test, and evaluation judgement. Our code is for reference only. You can also create your own code files to freely use the datasets we provided.
 
-Our code is generally based on API based LLM. If you also want to use API based llm (e.g., openai api or openrouter), create an ```.env``` file and fill in your own API key (```OPENAI_API_KEY=xxxxxx```). The key will be used for intializing llm client in the first step. You can also create your own llm client to use your locally deployed LLMs.
+Our code is generally working with API based LLM. If you also want to use API based LLM (e.g., openai api or openrouter), create an ```.env``` file and fill in your own API key (```OPENAI_API_KEY=xxxxxx```). The key will be used for intializing llm client in the first step. You can also create your own llm client to use your locally deployed LLMs.
 
 ### Generation Pipeline
 - ```prepare_data.py``` stores all the code needed for each step in the generation pipeline, from user persona to conversations and QAs. Because the generation pipeline is relerively long incuding several steps, data can be generated selectively step by step in the main part.

@@ -1,4 +1,32 @@
 # RealPref Benchmark
+This repository contains code and data for the paper **Towards Realistic Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions**. It includes dataset and scripts for generation and evaluation.
+
+## Overview
+Beyond serving as general-purpose assistants that support users in everyday contexts, there is a growing need for LLMs to support personalized needs: As users engage in long-term interactions with LLMs, they naturally reveal personal information, such as preferences and habits, through various forms of expression. In turn, users expect assistants to adapt to such signals and provide tailored responses to serve individual needs.
+<p align="center">
+  <img src="figure/intro.png" alt="An Example of User-LLM Interaction" width="400">
+</p>
+<p align="center">
+  <em>An Example of User-LLM Interaction: the conversation consists of several sessions on various topics. The user expresses a food preference in a previous session and then, after several sessions, asks the LLM for food-related recommendations.</em>
+</p>
+
+We aim to answer: Can LLMs effectively 
+- **capture** user preferences from complex user expressions, 
+- **retain and follow** user preferences across extended interaction contexts
+- **generalize** user preference understanding to unseen scenarios? 
+
+We propose ***RealPref***, a benchmark that features diverse user biographies, varying levels of preference expressions, and comprehensive evaluation protocols, constructing a testing environment that simulates the complexities of realistic, long-horizon user-LLM interactions. Key components and features are summarized below:
+
+- **Dataset Construction**: a user-centered long-horizon dialogue dataset that incorporates diverse preference expressions (from explicit to implicit) and generalization scenarios to simulate the complexity of authentic user-LLM interactions.
+- **Evaluation Framework**: a multi-faceted evaluation protocol consisting of multiple-choice, true-or-false, and open-ended tasks, supported by granular and systematic rubrics to assess open-ended answers.
+
+<p align="center">
+  <img src="figure/generation_pipeline.png" alt="Generation Pipeline Overview" width="700">
+</p>
+<p align="center">
+  <em>Generation Pipeline Overview. Starting from user personas, we construct detailed user profiles and biographies with diverse preferences. Using these, we construct rich conversation sessions that cover preference expressions from explicit to implicit, and concatenate them into a long-horizon context for each user. For each preference, generation and classification task queries are designed, with corresponding evaluation protocols.</em>
+</p>
+
 ## File Structure
 
 ```  

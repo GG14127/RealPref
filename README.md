@@ -1,5 +1,5 @@
 # RealPref Benchmark
-[![Paper](https://img.shields.io/badge/Paper-EMNLP%202026-blue)](https://aclanthology.org/2026.findings-emnlp.2378/)
+[![Paper](https://img.shields.io/badge/Paper-EMNLP%202026%20Findings-blue)](https://aclanthology.org/2026.findings-emnlp.2378/)
 [![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-green)](./LICENSE)
 
 This repository contains code and data for the paper [**Towards Natural Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions**](https://aclanthology.org/2026.findings-emnlp.2378/). It includes dataset and scripts for generation and evaluation.

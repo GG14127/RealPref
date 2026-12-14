@@ -1,5 +1,5 @@
 # RealPref Benchmark
-This repository contains code and data for the paper **Towards Realistic Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions**. It includes dataset and scripts for generation and evaluation.
+This repository contains code and data for the paper [**Towards Natural Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions**](https://aclanthology.org/2026.findings-emnlp.2378/). It includes dataset and scripts for generation and evaluation.
 
 ## Overview
 Beyond serving as general-purpose assistants that support users in everyday contexts, there is a growing need for LLMs to support personalized needs: As users engage in long-term interactions with LLMs, they naturally reveal personal information, such as preferences and habits, through various forms of expression. In turn, users expect assistants to adapt to such signals and provide tailored responses to serve individual needs.
@@ -273,3 +273,42 @@ Our code is generally working with API based LLM. If you also want to use API ba
     # specify -t as the task type needed to be judged: [mcq, tf, open]
     # by default, the judge result will add to the answer_file and calculate average scores.
     ``````
+
+
+## License
+
+The RealPref dataset is licensed under the
+[CC BY-NC 4.0 License](https://creativecommons.org/licenses/by-nc/4.0/).
+
+You are free to use, share, and adapt the dataset for non-commercial
+purposes, provided that appropriate attribution is given and any
+modifications are indicated.
+
+For commercial use, please contact the authors for permission.
+
+## Citation
+
+If you find RealPref useful in your research, please cite our paper:
+
+```bibtex
+@inproceedings{guo-etal-2026-towards,
+    title = "Towards Natural Personalization: Evaluating Long-Horizon Preference Following in Personalized User-{LLM} Interactions",
+    author = "Guo, Qianyun  and
+      Li, Yibo  and
+      Liu, Yue  and
+      Hooi, Bryan",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.2378/",
+    doi = "10.18653/2026.findings-emnlp.2378",
+    pages = "51070--51105",
+    ISBN = "979-8-89176-462-0"
+}
+```
